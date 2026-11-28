@@ -37,6 +37,7 @@ OUT_DIR = ROOT / "out"
 PREV_DIR = OUT_DIR / "previews"
 REVIEW_DIR = OUT_DIR / "review"
 VERDICTS_FILE = ROOT / "state" / "verdicts.json"
+SHELF_REVIEW_FILE = ROOT / "state" / "shelf_review.json"     # the editor's second look at the shelf
 # the sound of every queued moment, kept from the minute it was found (carried between runs by the Actions cache)
 AUDIO_DIR = Path(os.environ.get("CLIP_AUDIO_DIR") or Path.home() / "clip-audio")
 W, H = 1080, 1920
@@ -1207,6 +1208,51 @@ def load_verdicts():
         return None
 
 
+def latest_shelf_review():
+    """state/shelf_review.json as it is on the main branch right now, "{}" when there is none."""
+    try:
+        subprocess.run(["git", "fetch", "-q", "--depth", "1", "origin", "main"], cwd=ROOT, check=True, timeout=60)
+        r = subprocess.run(["git", "show", "FETCH_HEAD:state/shelf_review.json"], cwd=ROOT,
+                           capture_output=True, text=True, timeout=30)
+        if r.returncode == 0:
+            return r.stdout
+    except Exception:  # noqa  (no git, offline)
+        pass
+    return SHELF_REVIEW_FILE.read_text() if SHELF_REVIEW_FILE.exists() else "{}"
+
+
+def review_shelf(state):
+    """The editor's second look at finished videos on the shelf (state/shelf_review.json, id -> {score, why,
+    drop}, written with `tools/editor.py shelf`): a new score moves a video up or down the line, the best one
+    goes out first; `drop` takes it off the shelf for good. 28.11: Vsevolod asked to look through the shelf
+    again before the English channel starts, its first days were judged by a looser bar and cut longer."""
+    if not state["shelf"]:
+        return
+    try:
+        rv = json.loads(latest_shelf_review())
+    except ValueError as e:
+        log("WARN state/shelf_review.json is unreadable:", repr(e))
+        return
+    for cid, r in (rv.items() if isinstance(rv, dict) else []):
+        ent = state["shelf"].get(cid)
+        if not ent or not isinstance(r, dict):
+            continue
+        try:
+            score = int(r["score"]) if r.get("score") is not None else None
+        except (TypeError, ValueError):
+            continue
+        why = str(r.get("why") or "")[:200]
+        if r.get("drop"):
+            del state["shelf"][cid]
+            state["rejected"][cid] = {"at": now_utc().isoformat(), "login": ent.get("login"), "kind": ent.get("kind"),
+                                      "why": f"editor, second look at the shelf: {score if score is not None else '?'}/10, {why}",
+                                      "vod": ent.get("vod"), "vod_t": ent.get("vod_t")}
+            log(f"shelf: taken off {ent.get('login')} {cid[-12:]} ({ent.get('hook')}): {why[:120]}")
+        elif score is not None and score != ent.get("score"):
+            log(f"shelf: {ent.get('login')} {cid[-12:]} ({ent.get('hook')}) re-rated {ent.get('score')} -> {score}")
+            ent["score"] = score
+
+
 def apply_reviews(cfg, state, verdicts=None):
     """Pick up verdicts the editor wrote to state/verdicts.json for candidates waiting in 'pending'."""
     if not state["pending"]:
@@ -1541,6 +1587,9 @@ def publish_due(cfg, state, dry):
             save_state(state)
             free = [] if dry else [p for p in free if p not in to]
     shelve_due(cfg, state, dry)
+    if not dry:
+        review_shelf(state)
+        save_state(state)
     shelf_due(cfg, state, dry)
 
 

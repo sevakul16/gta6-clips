@@ -5,7 +5,9 @@
                                 [--gambling] [--cam 0.0 0.6 0.25 0.4] [--hook "2-4 WORDS"] [--cover-at 18.5]
                                 [--no-subs]
   python tools/editor.py amend ID [--hook "..."] [--cover-at 18.5] [--caption "..."] [--no-subs]   change a verdict
-  python tools/editor.py push               commit state/verdicts.json and push it to main
+  python tools/editor.py shelf ID --score 7 --why "..." [--drop]     second look at a finished video on the shelf:
+                                a new score moves it in the line (best first), --drop takes it off for good
+  python tools/editor.py push               commit state/verdicts.json and state/shelf_review.json, push to main
 
 Rubric (same as judge.py): worth posting only when GTA 6 gameplay or an in-game cutscene is clearly on
 screen and something specific happens (crash, chase, shootout, glitch, fail, surprise, discovery, or a
@@ -31,6 +33,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 VERDICTS = ROOT / "state" / "verdicts.json"
+SHELF_REVIEW = ROOT / "state" / "shelf_review.json"
 
 
 def load():
@@ -64,6 +67,11 @@ def main():
     m.add_argument("--cover-at", type=float)
     m.add_argument("--caption")
     m.add_argument("--no-subs", action="store_true")
+    sh = sub.add_parser("shelf")
+    sh.add_argument("id")
+    sh.add_argument("--score", type=int, required=True)
+    sh.add_argument("--why", required=True)
+    sh.add_argument("--drop", action="store_true")
     sub.add_parser("push")
     a = ap.parse_args()
 
@@ -110,8 +118,17 @@ def main():
             v[a.id]["no_subs"] = True
         VERDICTS.write_text(json.dumps(v, ensure_ascii=False, indent=1))
         print("amended", a.id, v[a.id])
+    elif a.cmd == "shelf":
+        rv = json.loads(SHELF_REVIEW.read_text()) if SHELF_REVIEW.exists() else {}
+        rv[a.id] = {"at": dt.datetime.now(dt.timezone.utc).isoformat(), "score": a.score, "why": a.why}
+        if a.drop:
+            rv[a.id]["drop"] = True
+        SHELF_REVIEW.write_text(json.dumps(rv, ensure_ascii=False, indent=1))
+        print("shelf", a.id, rv[a.id])
     elif a.cmd == "push":
         git("add", "state/verdicts.json")
+        if SHELF_REVIEW.exists():
+            git("add", "state/shelf_review.json")
         if git("diff", "--cached", "--quiet", check=False).returncode == 0:
             print("nothing new")
             return
