@@ -1,0 +1,36 @@
+name: shelf sheets
+
+# Manual: contact sheets of the finished videos on the shelf go to the branch `shelf`, so that the editor can
+# give them a second look (tools/editor.py shelf). Nothing is posted and the state is not changed.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: shelf-sheets
+  cancel-in-progress: false
+
+jobs:
+  sheets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cache ffmpeg
+        uses: actions/cache@v4
+        with:
+          path: ~/ffmpeg
+          key: ffmpeg-btbn-v1
+      - name: Install ffmpeg (static build)
+        run: |
+          if [ ! -x ~/ffmpeg/bin/ffmpeg ]; then
+            mkdir -p ~/ffmpeg && curl -sSL --retry 3 https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz | tar xJ -C ~/ffmpeg --strip-components=1
+          fi
+          echo "$HOME/ffmpeg/bin" >> "$GITHUB_PATH"
+      - name: Sheets of the shelf (branch shelf)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/shelf_sheets.py
