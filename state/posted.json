@@ -4870,6 +4870,30 @@
    "kind": "chat",
    "vod": "2943427718",
    "vod_t": 18939.821743
+  },
+  "chat-2943266963-745": {
+   "at": "2026-11-28T23:41:24.879416+00:00",
+   "why": "no sound in the recording (56 s of 56 s are silent)",
+   "login": "t2x2",
+   "kind": "chat",
+   "vod": "2943266963",
+   "vod_t": 33497.528682
+  },
+  "SleepyPuzzledMangoUncleNox-l46SfwqiaJ2MKuFB": {
+   "at": "2026-11-28T23:41:33.022521+00:00",
+   "why": "streamer fills the screen, no gameplay",
+   "login": "chloeyummyyy",
+   "kind": "clip",
+   "vod": "2942031070",
+   "vod_t": 928
+  },
+  "chat-2943266963-747": {
+   "at": "2026-11-28T23:41:38.483234+00:00",
+   "why": "no sound in the recording (56 s of 56 s are silent)",
+   "login": "t2x2",
+   "kind": "chat",
+   "vod": "2943266963",
+   "vod_t": 33592.579843
   }
  },
  "pending": {
@@ -5357,6 +5381,634 @@
     "static_share": 0.0,
     "peak_db": 8.109973907470703,
     "level_db": -37.83894729614258
+   },
+   "silence": []
+  },
+  "chat-2943524212-347": {
+   "id": "chat-2943524212-347",
+   "url": "https://www.twitch.tv/videos/2943524212",
+   "section": [
+    15576.557013,
+    15632.557013
+   ],
+   "kind": "chat",
+   "views": 44,
+   "title": "",
+   "vod": "2943524212",
+   "vod_t": 15576.557013,
+   "group": "en",
+   "login": "shylily",
+   "name": "Shylily",
+   "viewers": 4690,
+   "chat_score": 8.8,
+   "found_at": "2026-11-28T23:41:06.222640+00:00",
+   "spike_at": "2026-11-28T23:25:08.557013+00:00",
+   "chat": [
+    "15x om",
+    "5x o7",
+    "4x AINTNOWAY",
+    "2x Cooked",
+    "2x ICANT",
+    "gg",
+    "Lol",
+    "Dentge",
+    "OF COURSE!",
+    "I can't",
+    "shyyFacepalm",
+    "its so Cooked",
+    "KEKL"
+   ],
+   "source": "cut from the live stream at a chat spike: 44 chatters in 15 s, 8.8x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-11-28T23:42:07.885634+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 61.2,
+   "words": [
+    {
+     "word": " Up!",
+     "start": 2.83,
+     "end": 3.41
+    },
+    {
+     "word": " The",
+     "start": 10.62,
+     "end": 10.8
+    },
+    {
+     "word": " strat",
+     "start": 10.8,
+     "end": 11.14
+    },
+    {
+     "word": " turns",
+     "start": 11.14,
+     "end": 11.46
+    },
+    {
+     "word": " like",
+     "start": 11.46,
+     "end": 11.76
+    },
+    {
+     "word": " shit!",
+     "start": 11.76,
+     "end": 12.2
+    },
+    {
+     "word": " You",
+     "start": 23.36,
+     "end": 23.42
+    },
+    {
+     "word": " can't",
+     "start": 23.42,
+     "end": 23.84
+    },
+    {
+     "word": " laugh!",
+     "start": 23.84,
+     "end": 24.1
+    },
+    {
+     "word": " Stay",
+     "start": 24.44,
+     "end": 24.68
+    },
+    {
+     "word": " under",
+     "start": 24.68,
+     "end": 24.86
+    },
+    {
+     "word": " that!",
+     "start": 24.86,
+     "end": 25.16
+    },
+    {
+     "word": " Rats!",
+     "start": 27.67,
+     "end": 27.91
+    },
+    {
+     "word": " UGH!",
+     "start": 28.05,
+     "end": 28.53
+    },
+    {
+     "word": " Hooks",
+     "start": 38.83,
+     "end": 39.11
+    },
+    {
+     "word": " off!",
+     "start": 39.11,
+     "end": 39.21
+    },
+    {
+     "word": " Classic",
+     "start": 39.85,
+     "end": 40.45
+    },
+    {
+     "word": " angle!",
+     "start": 40.45,
+     "end": 40.89
+    },
+    {
+     "word": " You",
+     "start": 42.55,
+     "end": 42.97
+    },
+    {
+     "word": " know",
+     "start": 42.97,
+     "end": 43.21
+    },
+    {
+     "word": " who",
+     "start": 43.21,
+     "end": 43.45
+    },
+    {
+     "word": " you",
+     "start": 43.45,
+     "end": 43.55
+    },
+    {
+     "word": " fucking",
+     "start": 43.55,
+     "end": 44.15
+    },
+    {
+     "word": " win!",
+     "start": 44.15,
+     "end": 44.53
+    },
+    {
+     "word": " Try",
+     "start": 44.85,
+     "end": 45.09
+    },
+    {
+     "word": " to",
+     "start": 45.09,
+     "end": 45.17
+    },
+    {
+     "word": " hold",
+     "start": 45.17,
+     "end": 45.35
+    },
+    {
+     "word": " long!",
+     "start": 45.35,
+     "end": 45.61
+    },
+    {
+     "word": " Straight",
+     "start": 46.07,
+     "end": 46.43
+    },
+    {
+     "word": " starts",
+     "start": 46.43,
+     "end": 46.65
+    },
+    {
+     "word": " to",
+     "start": 46.65,
+     "end": 46.85
+    },
+    {
+     "word": " connect!",
+     "start": 46.85,
+     "end": 47.17
+    },
+    {
+     "word": " UGH!",
+     "start": 47.47,
+     "end": 47.73
+    },
+    {
+     "word": " Up!",
+     "start": 48.61,
+     "end": 49.05
+    },
+    {
+     "word": " Go",
+     "start": 50.59,
+     "end": 50.69
+    },
+    {
+     "word": " faster!",
+     "start": 50.69,
+     "end": 52.05
+    },
+    {
+     "word": " Go",
+     "start": 52.27,
+     "end": 52.31
+    },
+    {
+     "word": " faster!",
+     "start": 52.31,
+     "end": 52.75
+    },
+    {
+     "word": " You",
+     "start": 53.15,
+     "end": 53.31
+    },
+    {
+     "word": " wanted",
+     "start": 53.31,
+     "end": 53.45
+    },
+    {
+     "word": " to",
+     "start": 53.45,
+     "end": 53.63
+    },
+    {
+     "word": " get",
+     "start": 53.63,
+     "end": 53.79
+    },
+    {
+     "word": " away?",
+     "start": 53.79,
+     "end": 54.09
+    },
+    {
+     "word": " Up!",
+     "start": 55.05,
+     "end": 55.49
+    },
+    {
+     "word": " Mr.",
+     "start": 55.81,
+     "end": 56.01
+    },
+    {
+     "word": " Ayah!",
+     "start": 56.21,
+     "end": 56.31
+    }
+   ],
+   "metrics": {
+    "motion": 0.3628125,
+    "motion_p90": 0.6065277777777779,
+    "static_share": 0.0,
+    "peak_db": 9.821341514587402,
+    "level_db": -24.195152282714844
+   },
+   "silence": []
+  },
+  "chat-2943524212-349": {
+   "id": "chat-2943524212-349",
+   "url": "https://www.twitch.tv/videos/2943524212",
+   "section": [
+    15671.663,
+    15727.663
+   ],
+   "kind": "chat",
+   "views": 42,
+   "title": "",
+   "vod": "2943524212",
+   "vod_t": 15671.663,
+   "group": "en",
+   "login": "shylily",
+   "name": "Shylily",
+   "viewers": 4690,
+   "chat_score": 6.0,
+   "found_at": "2026-11-28T23:41:06.319512+00:00",
+   "spike_at": "2026-11-28T23:26:43.663000+00:00",
+   "chat": [
+    "17x om",
+    "6x WICKED",
+    "5x Cinema",
+    "4x ICANT",
+    "2x Saved",
+    "LMAOOOOO NOT SHOT",
+    "nailed it",
+    "LOL",
+    "WICKED a flip",
+    "WICKED HOLY",
+    "MONKA",
+    "Doing tricks on it",
+    "nice roll om"
+   ],
+   "source": "cut from the live stream at a chat spike: 42 chatters in 15 s, 6.0x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-11-28T23:42:34.569930+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.2,
+   "words": [
+    {
+     "word": " Bitch!",
+     "start": 2.58,
+     "end": 2.92
+    },
+    {
+     "word": " Ah!",
+     "start": 8.59,
+     "end": 9.07
+    },
+    {
+     "word": " Ah!",
+     "start": 9.71,
+     "end": 9.99
+    },
+    {
+     "word": " I",
+     "start": 15.84,
+     "end": 16.0
+    },
+    {
+     "word": " got",
+     "start": 16.0,
+     "end": 16.16
+    },
+    {
+     "word": " this",
+     "start": 16.16,
+     "end": 16.38
+    },
+    {
+     "word": " this",
+     "start": 16.38,
+     "end": 16.52
+    },
+    {
+     "word": " time!",
+     "start": 16.52,
+     "end": 16.76
+    },
+    {
+     "word": " I",
+     "start": 17.64,
+     "end": 17.74
+    },
+    {
+     "word": " got",
+     "start": 17.74,
+     "end": 17.92
+    },
+    {
+     "word": " it",
+     "start": 17.92,
+     "end": 18.06
+    },
+    {
+     "word": " this",
+     "start": 18.06,
+     "end": 18.24
+    },
+    {
+     "word": " time!",
+     "start": 18.24,
+     "end": 18.46
+    },
+    {
+     "word": " Guys,",
+     "start": 23.2,
+     "end": 23.44
+    },
+    {
+     "word": " hold",
+     "start": 23.56,
+     "end": 23.64
+    },
+    {
+     "word": " on!",
+     "start": 23.64,
+     "end": 23.88
+    },
+    {
+     "word": " Right",
+     "start": 24.26,
+     "end": 24.58
+    },
+    {
+     "word": " with",
+     "start": 54.5,
+     "end": 54.72
+    },
+    {
+     "word": " it!",
+     "start": 54.72,
+     "end": 55.0
+    },
+    {
+     "word": " Shoot!",
+     "start": 55.8,
+     "end": 56.12
+    }
+   ],
+   "metrics": {
+    "motion": 0.36625,
+    "motion_p90": 0.5847291666666666,
+    "static_share": 0.0,
+    "peak_db": 10.81591510772705,
+    "level_db": -23.816850662231445
+   },
+   "silence": []
+  },
+  "chat-2943501971-383": {
+   "id": "chat-2943501971-383",
+   "url": "https://www.twitch.tv/videos/2943501971",
+   "section": [
+    17224.524162,
+    17280.524162
+   ],
+   "kind": "chat",
+   "views": 106,
+   "title": "",
+   "vod": "2943501971",
+   "vod_t": 17224.524162,
+   "group": "en",
+   "login": "zackrawrr",
+   "name": "zackrawrr",
+   "viewers": 44230,
+   "chat_score": 2.94,
+   "found_at": "2026-11-28T23:41:06.441684+00:00",
+   "spike_at": "2026-11-28T23:34:23.524162+00:00",
+   "chat": [
+    "20x LOL",
+    "12x om",
+    "5x nice",
+    "4x o7",
+    "4x KEKW",
+    "4x LMAO",
+    "4x LUL",
+    "4x LO",
+    "2x LMFAO",
+    "BROOOOO",
+    "vice city style",
+    "rip mom",
+    "AHAHAHA",
+    "bro",
+    "0 driving skills xD",
+    "like mother like daugther",
+    "...."
+   ],
+   "source": "cut from the live stream at a chat spike: 106 chatters in 15 s, 2.9x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-11-28T23:43:01.761125+00:00",
+   "cam": [
+    0,
+    85,
+    726,
+    511
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 61.0,
+   "words": [
+    {
+     "word": " Ma",
+     "start": 3.57,
+     "end": 4.23
+    },
+    {
+     "word": " what's",
+     "start": 4.23,
+     "end": 4.91
+    },
+    {
+     "word": " up",
+     "start": 4.91,
+     "end": 4.97
+    },
+    {
+     "word": " with",
+     "start": 4.97,
+     "end": 5.07
+    },
+    {
+     "word": " this",
+     "start": 5.07,
+     "end": 5.21
+    },
+    {
+     "word": " m7",
+     "start": 5.21,
+     "end": 5.73
+    },
+    {
+     "word": " situation?",
+     "start": 5.73,
+     "end": 6.37
+    },
+    {
+     "word": " It's",
+     "start": 11.8,
+     "end": 12.22
+    },
+    {
+     "word": " just",
+     "start": 12.22,
+     "end": 12.38
+    },
+    {
+     "word": " me.",
+     "start": 12.38,
+     "end": 12.8
+    },
+    {
+     "word": " Come",
+     "start": 13.1,
+     "end": 13.94
+    },
+    {
+     "word": " on",
+     "start": 13.94,
+     "end": 14.36
+    },
+    {
+     "word": " Me",
+     "start": 15.88,
+     "end": 16.72
+    },
+    {
+     "word": " a",
+     "start": 16.72,
+     "end": 17.52
+    },
+    {
+     "word": " Camino's",
+     "start": 17.52,
+     "end": 18.2
+    },
+    {
+     "word": " weather",
+     "start": 18.2,
+     "end": 18.4
+    },
+    {
+     "word": " fuck",
+     "start": 18.4,
+     "end": 18.86
+    },
+    {
+     "word": " are",
+     "start": 18.86,
+     "end": 19.18
+    },
+    {
+     "word": " you",
+     "start": 19.18,
+     "end": 19.48
+    },
+    {
+     "word": " Go",
+     "start": 39.02,
+     "end": 39.86
+    },
+    {
+     "word": " go",
+     "start": 39.86,
+     "end": 40.7
+    },
+    {
+     "word": " we",
+     "start": 40.7,
+     "end": 40.82
+    },
+    {
+     "word": " gotta",
+     "start": 40.82,
+     "end": 40.92
+    },
+    {
+     "word": " get",
+     "start": 40.92,
+     "end": 41.06
+    },
+    {
+     "word": " this",
+     "start": 41.06,
+     "end": 41.24
+    },
+    {
+     "word": " bitch",
+     "start": 41.24,
+     "end": 41.42
+    }
+   ],
+   "metrics": {
+    "motion": 0.5539611106393818,
+    "motion_p90": 0.7597180945911522,
+    "static_share": 0.00411522633744856,
+    "peak_db": 7.492469787597656,
+    "level_db": -27.6590576171875
    },
    "silence": []
   }
@@ -7264,6 +7916,6 @@
    "seconds": 20.1
   }
  },
- "checked_n": 667,
+ "checked_n": 673,
  "check_errors": {}
 }
