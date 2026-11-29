@@ -6891,6 +6891,228 @@
     "level_db": -26.162471771240234
    },
    "silence": []
+  },
+  "chat-2943884707-567": {
+   "id": "chat-2943884707-567",
+   "url": "https://www.twitch.tv/videos/2943884707",
+   "section": [
+    25511.538754,
+    25567.538754
+   ],
+   "kind": "chat",
+   "views": 72,
+   "title": "",
+   "vod": "2943884707",
+   "vod_t": 25511.538754,
+   "group": "en",
+   "login": "supertf",
+   "name": "supertf",
+   "viewers": 5911,
+   "chat_score": 4.5,
+   "found_at": "2026-11-29T08:59:12.111143+00:00",
+   "spike_at": "2026-11-29T08:53:18.538754+00:00",
+   "chat": [
+    "31x kindahungry",
+    "9x omgBruh",
+    "4x o",
+    "2x Aware",
+    "Bruh",
+    "dont say it",
+    "omg bruh",
+    "glorpNotL",
+    "Seeya man",
+    "alright bet",
+    "HOOOOOOOOOLY",
+    "raul seems like the type of guy to run you around a bunch"
+   ],
+   "source": "cut from the live stream at a chat spike: 72 chatters in 15 s, 4.5x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-11-29T08:59:46.403343+00:00",
+   "cam": [
+    112,
+    351,
+    273,
+    192
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.1,
+   "words": [
+    {
+     "word": " me",
+     "start": 0.0,
+     "end": 0.4
+    },
+    {
+     "word": " um",
+     "start": 0.4,
+     "end": 2.4
+    },
+    {
+     "word": " I'm",
+     "start": 2.4,
+     "end": 3.82
+    },
+    {
+     "word": " not",
+     "start": 10.25,
+     "end": 10.55
+    },
+    {
+     "word": " why",
+     "start": 10.55,
+     "end": 12.19
+    },
+    {
+     "word": " don't",
+     "start": 12.19,
+     "end": 12.31
+    },
+    {
+     "word": " we",
+     "start": 12.31,
+     "end": 12.43
+    },
+    {
+     "word": " do",
+     "start": 12.43,
+     "end": 12.69
+    },
+    {
+     "word": " more",
+     "start": 12.69,
+     "end": 13.03
+    },
+    {
+     "word": " money",
+     "start": 13.03,
+     "end": 13.35
+    },
+    {
+     "word": " from",
+     "start": 13.35,
+     "end": 13.55
+    },
+    {
+     "word": " our",
+     "start": 13.55,
+     "end": 13.71
+    },
+    {
+     "word": " fucking",
+     "start": 13.71,
+     "end": 14.17
+    },
+    {
+     "word": " it",
+     "start": 14.17,
+     "end": 14.45
+    },
+    {
+     "word": " from",
+     "start": 14.45,
+     "end": 15.71
+    },
+    {
+     "word": " the",
+     "start": 15.71,
+     "end": 15.93
+    },
+    {
+     "word": " the",
+     "start": 15.93,
+     "end": 16.19
+    },
+    {
+     "word": " bank",
+     "start": 16.19,
+     "end": 16.51
+    },
+    {
+     "word": " robbery",
+     "start": 16.51,
+     "end": 16.97
+    },
+    {
+     "word": " when",
+     "start": 16.97,
+     "end": 18.21
+    },
+    {
+     "word": " the",
+     "start": 19.49,
+     "end": 19.61
+    },
+    {
+     "word": " hell's",
+     "start": 19.61,
+     "end": 19.81
+    },
+    {
+     "word": " that",
+     "start": 19.81,
+     "end": 19.99
+    },
+    {
+     "word": " shit",
+     "start": 19.99,
+     "end": 20.09
+    },
+    {
+     "word": " coming",
+     "start": 20.09,
+     "end": 20.37
+    },
+    {
+     "word": " in",
+     "start": 20.37,
+     "end": 20.65
+    },
+    {
+     "word": " like",
+     "start": 20.65,
+     "end": 21.63
+    },
+    {
+     "word": " hello",
+     "start": 26.72,
+     "end": 26.98
+    },
+    {
+     "word": " went",
+     "start": 26.98,
+     "end": 28.06
+    },
+    {
+     "word": " into",
+     "start": 34.3,
+     "end": 34.52
+    },
+    {
+     "word": " Cole's",
+     "start": 34.52,
+     "end": 35.0
+    },
+    {
+     "word": " funeral",
+     "start": 35.0,
+     "end": 35.42
+    },
+    {
+     "word": " guys",
+     "start": 38.01,
+     "end": 40.21
+    }
+   ],
+   "metrics": {
+    "motion": 0.04030874785591767,
+    "motion_p90": 0.6367495711835335,
+    "static_share": 0.2556053811659193,
+    "peak_db": 22.409992218017578,
+    "level_db": -45.67230987548828
+   },
+   "silence": []
   }
  },
  "pool": {
@@ -8843,6 +9065,6 @@
    "seconds": 21.6
   }
  },
- "checked_n": 734,
+ "checked_n": 735,
  "check_errors": {}
 }
