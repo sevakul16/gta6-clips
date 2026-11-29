@@ -1,44 +1,4 @@
 {
- "chat-2941998603-723": {
-  "at": "2026-11-27T15:14:06.596933+00:00",
-  "moment_score": 3,
-  "what_happens": "Avatar streamer (ironmouse). Story mission in a dark hospital: half a minute of cutscene taking wounded Jason out of his bed, a gunman appears and the player is wasted within seconds. Mostly cutscene with a story spoiler, very dark picture, the avatar is hard to see.",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
- "chat-2940859463-3063": {
-  "at": "2026-11-27T15:14:06.636670+00:00",
-  "moment_score": 2,
-  "what_happens": "Run across roofs and through a yard with almost no speech, broken up by the stream's offline placeholder screens and a weapon wheel; the chat pays respects to the dropped stream. No readable event, two silent stretches, technical glitches in the picture.",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
- "chat-2941998603-763": {
-  "at": "2026-11-27T15:14:06.686652+00:00",
-  "moment_score": 3,
-  "what_happens": "Avatar streamer (ironmouse). Scripted night chase shooting at police cars from a moving car, no speech recognised at all, very dark picture with the avatar barely visible. No single moment.",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
- "chat-2942196441-131": {
-  "at": "2026-11-27T15:14:06.730885+00:00",
-  "moment_score": 3,
-  "what_happens": "Loading the car boot and a slow drive to the bank while the streamer agrees with a chatter that the heist will be botched. Talk before a mission, no game event.",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
- "chat-2941998603-753": {
-  "at": "2026-11-27T15:14:06.777274+00:00",
-  "moment_score": 3,
-  "what_happens": "Avatar streamer (ironmouse). Dark garage shootout, talk about a non-lethal headshot, then a scripted crawl for the gun and a rescue cutscene. Dark picture, mostly scripted, story spoiler.",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
  "RespectfulEmpathicPonyWOOP-UACbHvIUU7P09gJf": {
   "at": "2026-11-27T16:16:31.581640+00:00",
   "moment_score": 2,
@@ -2526,5 +2486,61 @@
   "keep_end": 63.0,
   "hook": "Are we doing this?",
   "cover_at": 49.8
+ },
+ "chat-2942704974-3115": {
+  "at": "2026-11-29T15:14:19.253458+00:00",
+  "moment_score": 3,
+  "what_happens": "Story cutscene confrontation, then the pause menu with talk about the plot and the marathon; no gameplay event",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2942704974-3136": {
+  "at": "2026-11-29T15:14:19.312194+00:00",
+  "moment_score": 4,
+  "what_happens": "Stealth mission: lockpick and a routine guard takedown with whispered shushing, then 15 s of pause menu; mild, half the clip is a menu",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2944172578-369": {
+  "at": "2026-11-29T15:14:19.355200+00:00",
+  "moment_score": 3,
+  "what_happens": "Story cutscene with a major plot reveal and the reaction over the pause menu; cutscene only, spoiler",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2944253931-125": {
+  "at": "2026-11-29T15:14:19.412316+00:00",
+  "moment_score": 2,
+  "what_happens": "Choosing rims and rim size in the car shop menu with chat; no event",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2944253931-144": {
+  "at": "2026-11-29T15:14:19.456570+00:00",
+  "moment_score": 3,
+  "what_happens": "Dark night cutscene at the airfield before a driving mission; no gameplay event in the clip",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2944273241-106": {
+  "at": "2026-11-29T15:14:19.512457+00:00",
+  "moment_score": 4,
+  "what_happens": "Wrong dialogue choice makes the mission partner walk away, then a save reload; nothing happens on screen and the sound is near mute (-46 dB)",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2944273241-122": {
+  "at": "2026-11-29T15:14:19.558031+00:00",
+  "moment_score": 5,
+  "what_happens": "Motorbike escape from a shootout: hits a pole, later wedges behind a truck; ordinary crashes with almost no spoken reaction",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
  }
 }
