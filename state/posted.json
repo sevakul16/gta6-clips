@@ -1501,22 +1501,6 @@
   }
  },
  "rejected": {
-  "chat-2940936974-298": {
-   "at": "2026-11-26T05:52:33.589656+00:00",
-   "why": "streamer fills the screen, no gameplay",
-   "login": "silky",
-   "kind": "chat",
-   "vod": "2940936974",
-   "vod_t": 13392.581712
-  },
-  "chat-2940736052-634": {
-   "at": "2026-11-26T05:53:23.404999+00:00",
-   "why": "picture is almost static (motion 0.02)",
-   "login": "berleezy",
-   "kind": "chat",
-   "vod": "2940736052",
-   "vod_t": 28498.576516
-  },
   "chat-2940912874-387": {
    "at": "2026-11-26T06:15:42.563670+00:00",
    "why": "picture is almost static (motion 0.03)",
@@ -7037,6 +7021,366 @@
     "level_db": -34.270511627197266
    },
    "silence": []
+  },
+  "chat-2943877411-328": {
+   "id": "chat-2943877411-328",
+   "url": "https://www.twitch.tv/videos/2943877411",
+   "section": [
+    14725.295952,
+    14781.295952
+   ],
+   "kind": "chat",
+   "views": 38,
+   "title": "",
+   "vod": "2943877411",
+   "vod_t": 14725.295952,
+   "group": "en",
+   "login": "quarterjade",
+   "name": "QuarterJade",
+   "viewers": 3807,
+   "chat_score": 9.5,
+   "found_at": "2026-11-29T06:01:02.103565+00:00",
+   "spike_at": "2026-11-29T05:44:19.295952+00:00",
+   "chat": [
+    "12x MONKA",
+    "4x o",
+    "dino???",
+    "huh",
+    "T-Rex? Is that you?",
+    "R3 L3 focus can see stuff",
+    "monkaHide",
+    "LOL",
+    "get out and look fam",
+    "oh its bigfoot"
+   ],
+   "source": "cut from the live stream at a chat spike: 38 chatters in 15 s, 9.5x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-11-29T06:01:47.065130+00:00",
+   "cam": [
+    0,
+    135,
+    432,
+    304
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 64.6,
+   "words": [
+    {
+     "word": " When",
+     "start": 0.64,
+     "end": 1.08
+    },
+    {
+     "word": " the",
+     "start": 1.08,
+     "end": 1.22
+    },
+    {
+     "word": " fuck",
+     "start": 1.22,
+     "end": 1.42
+    },
+    {
+     "word": " is",
+     "start": 1.42,
+     "end": 1.62
+    },
+    {
+     "word": " driving",
+     "start": 1.62,
+     "end": 1.88
+    },
+    {
+     "word": " a",
+     "start": 1.88,
+     "end": 2.16
+    },
+    {
+     "word": " game",
+     "start": 2.16,
+     "end": 2.36
+    },
+    {
+     "word": " ever",
+     "start": 2.36,
+     "end": 2.6
+    },
+    {
+     "word": " been",
+     "start": 2.6,
+     "end": 2.82
+    },
+    {
+     "word": " a",
+     "start": 2.82,
+     "end": 3.14
+    },
+    {
+     "word": " reflection",
+     "start": 3.14,
+     "end": 3.54
+    },
+    {
+     "word": " of",
+     "start": 3.54,
+     "end": 3.78
+    },
+    {
+     "word": " you",
+     "start": 3.78,
+     "end": 3.96
+    },
+    {
+     "word": " and",
+     "start": 3.96,
+     "end": 4.12
+    },
+    {
+     "word": " like",
+     "start": 4.12,
+     "end": 5.46
+    },
+    {
+     "word": " I'm",
+     "start": 5.46,
+     "end": 6.24
+    },
+    {
+     "word": " pretty",
+     "start": 6.24,
+     "end": 6.36
+    },
+    {
+     "word": " good",
+     "start": 6.36,
+     "end": 6.58
+    },
+    {
+     "word": " at",
+     "start": 6.58,
+     "end": 6.72
+    },
+    {
+     "word": " valor",
+     "start": 6.72,
+     "end": 6.94
+    },
+    {
+     "word": " But",
+     "start": 6.94,
+     "end": 7.36
+    },
+    {
+     "word": " I've",
+     "start": 7.36,
+     "end": 7.56
+    },
+    {
+     "word": " never",
+     "start": 7.56,
+     "end": 7.72
+    },
+    {
+     "word": " shot",
+     "start": 7.72,
+     "end": 8.12
+    },
+    {
+     "word": " anybody",
+     "start": 8.12,
+     "end": 8.32
+    },
+    {
+     "word": " in",
+     "start": 8.32,
+     "end": 8.66
+    },
+    {
+     "word": " real",
+     "start": 8.66,
+     "end": 8.76
+    },
+    {
+     "word": " life",
+     "start": 8.76,
+     "end": 9.12
+    },
+    {
+     "word": " What",
+     "start": 22.88,
+     "end": 23.32
+    },
+    {
+     "word": " the",
+     "start": 23.32,
+     "end": 23.44
+    },
+    {
+     "word": " fuck",
+     "start": 23.44,
+     "end": 23.74
+    },
+    {
+     "word": " is",
+     "start": 23.74,
+     "end": 23.88
+    },
+    {
+     "word": " that",
+     "start": 23.88,
+     "end": 24.0
+    },
+    {
+     "word": " sound",
+     "start": 24.0,
+     "end": 24.4
+    },
+    {
+     "word": " What",
+     "start": 27.24,
+     "end": 27.68
+    },
+    {
+     "word": " the",
+     "start": 27.68,
+     "end": 27.88
+    },
+    {
+     "word": " fuck",
+     "start": 27.88,
+     "end": 28.16
+    },
+    {
+     "word": " is",
+     "start": 28.16,
+     "end": 28.3
+    },
+    {
+     "word": " that",
+     "start": 28.3,
+     "end": 28.46
+    },
+    {
+     "word": " sound",
+     "start": 28.46,
+     "end": 28.94
+    },
+    {
+     "word": " I've",
+     "start": 30.0,
+     "end": 30.28
+    },
+    {
+     "word": " ever",
+     "start": 30.28,
+     "end": 30.48
+    },
+    {
+     "word": " come",
+     "start": 30.48,
+     "end": 30.8
+    },
+    {
+     "word": " shopping",
+     "start": 30.8,
+     "end": 31.26
+    },
+    {
+     "word": " in",
+     "start": 31.26,
+     "end": 31.48
+    },
+    {
+     "word": " those",
+     "start": 31.48,
+     "end": 31.7
+    },
+    {
+     "word": " Guys?",
+     "start": 33.1,
+     "end": 33.58
+    },
+    {
+     "word": " What",
+     "start": 36.48,
+     "end": 36.72
+    },
+    {
+     "word": " is",
+     "start": 36.72,
+     "end": 36.94
+    },
+    {
+     "word": " that?",
+     "start": 36.94,
+     "end": 37.16
+    },
+    {
+     "word": " I",
+     "start": 38.28,
+     "end": 38.76
+    },
+    {
+     "word": " don't",
+     "start": 38.76,
+     "end": 38.92
+    },
+    {
+     "word": " understand",
+     "start": 38.92,
+     "end": 39.16
+    },
+    {
+     "word": " where",
+     "start": 39.16,
+     "end": 39.4
+    },
+    {
+     "word": " it's",
+     "start": 39.4,
+     "end": 39.52
+    },
+    {
+     "word": " coming",
+     "start": 39.52,
+     "end": 39.76
+    },
+    {
+     "word": " from",
+     "start": 39.76,
+     "end": 40.0
+    },
+    {
+     "word": " What?",
+     "start": 57.39,
+     "end": 57.87
+    },
+    {
+     "word": " What?",
+     "start": 59.39,
+     "end": 59.87
+    },
+    {
+     "word": " I'm",
+     "start": 63.68,
+     "end": 63.84
+    },
+    {
+     "word": " sorry",
+     "start": 63.84,
+     "end": 64.08
+    }
+   ],
+   "metrics": {
+    "motion": 0.5014139008781069,
+    "motion_p90": 0.657240660812621,
+    "static_share": 0.14396887159533073,
+    "peak_db": 5.019615173339844,
+    "level_db": -24.554611206054688
+   },
+   "silence": []
   }
  },
  "pool": {
@@ -9194,6 +9538,6 @@
    "seconds": 20.8
   }
  },
- "checked_n": 714,
+ "checked_n": 715,
  "check_errors": {}
 }
