@@ -1534,14 +1534,6 @@
   }
  },
  "rejected": {
-  "TacitAggressiveChoughRuleFive-DGDvjSSiHHRSa411": {
-   "at": "2026-11-26T11:42:36.145696+00:00",
-   "why": "no sound in the recording (45 s of 45 s are silent)",
-   "login": "bratishkinoff",
-   "kind": "clip",
-   "vod": "2938328156",
-   "vod_t": 10528
-  },
   "KawaiiAlertWatercressTBCheesePull-w7ei5XMGIcZvT9PP": {
    "at": "2026-11-26T12:25:48.407500+00:00",
    "why": "editor: 2/10, Photo mission with naked sunbathers by a pool in close view, then 15 s of a 'could not delete the save' error screen. Nudity, no event",
@@ -6671,6 +6663,155 @@
     "level_db": -52.41056823730469
    },
    "silence": []
+  },
+  "chat-2944009689-576": {
+   "id": "chat-2944009689-576",
+   "url": "https://www.twitch.tv/videos/2944009689",
+   "section": [
+    25899.985988,
+    25955.985988
+   ],
+   "kind": "chat",
+   "views": 44,
+   "title": "",
+   "vod": "2944009689",
+   "vod_t": 25899.985988,
+   "group": "en",
+   "login": "ironmouse",
+   "name": "ironmouse",
+   "viewers": 10516,
+   "chat_score": 5.5,
+   "found_at": "2026-11-29T11:56:41.427679+00:00",
+   "spike_at": "2026-11-29T11:40:52.985988+00:00",
+   "chat": [
+    "14x om",
+    "6x D:",
+    "3x AAAA",
+    "2x clappi",
+    "2x gasp",
+    "2x LOL",
+    "um bro",
+    "LMAOOOO",
+    "what?",
+    "😠",
+    "om ͏",
+    "Lmfao",
+    "BRO",
+    "zekeTOPKEK \"Here is the tip!\""
+   ],
+   "source": "cut from the live stream at a chat spike: 44 chatters in 15 s, 5.5x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-11-29T11:57:16.276081+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.7,
+   "words": [
+    {
+     "word": " Close",
+     "start": 0.0,
+     "end": 0.84
+    },
+    {
+     "word": " the",
+     "start": 5.93,
+     "end": 6.25
+    },
+    {
+     "word": " hair!",
+     "start": 6.25,
+     "end": 6.71
+    },
+    {
+     "word": " Close",
+     "start": 7.69,
+     "end": 8.49
+    },
+    {
+     "word": " my",
+     "start": 8.49,
+     "end": 8.83
+    },
+    {
+     "word": " new",
+     "start": 8.83,
+     "end": 8.99
+    },
+    {
+     "word": " hair!",
+     "start": 8.99,
+     "end": 9.47
+    },
+    {
+     "word": " Hot",
+     "start": 13.28,
+     "end": 13.68
+    },
+    {
+     "word": " together!",
+     "start": 20.04,
+     "end": 20.46
+    },
+    {
+     "word": " Yes!",
+     "start": 21.02,
+     "end": 21.32
+    },
+    {
+     "word": " Stop!",
+     "start": 21.72,
+     "end": 21.86
+    },
+    {
+     "word": " Oh,",
+     "start": 22.54,
+     "end": 22.84
+    },
+    {
+     "word": " that's",
+     "start": 22.92,
+     "end": 23.22
+    },
+    {
+     "word": " great!",
+     "start": 23.22,
+     "end": 23.5
+    },
+    {
+     "word": " Pero",
+     "start": 30.2,
+     "end": 30.46
+    },
+    {
+     "word": " cara,",
+     "start": 30.46,
+     "end": 30.64
+    },
+    {
+     "word": " voy",
+     "start": 30.78,
+     "end": 30.94
+    },
+    {
+     "word": " yo.",
+     "start": 30.94,
+     "end": 31.14
+    },
+    {
+     "word": " Yes!",
+     "start": 38.87,
+     "end": 39.29
+    }
+   ],
+   "metrics": {
+    "motion": 0.2775,
+    "motion_p90": 0.6840625,
+    "static_share": 0.030973451327433628,
+    "peak_db": 19.584667205810547,
+    "level_db": -28.152217864990234
+   },
+   "silence": []
   }
  },
  "pool": {
@@ -8592,6 +8733,6 @@
    "seconds": 21.6
   }
  },
- "checked_n": 751,
+ "checked_n": 752,
  "check_errors": {}
 }
