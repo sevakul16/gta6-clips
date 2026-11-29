@@ -1483,7 +1483,21 @@
    "vod": "2935449800",
    "vod_t": 38836.660841,
    "hook": "Abducted by aliens",
-   "request_id": "d0953227fabc4b5981cff3ea9c45240a"
+   "request_id": "d0953227fabc4b5981cff3ea9c45240a",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "https://www.youtube.com/watch?v=N1q26lzs4Lw",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    },
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7713366305834945831"
+    }
+   ]
   }
  },
  "rejected": {
@@ -6011,6 +6025,1042 @@
     "level_db": -27.6590576171875
    },
    "silence": []
+  },
+  "chat-2942704974-1988": {
+   "id": "chat-2942704974-1988",
+   "url": "https://www.twitch.tv/videos/2942704974",
+   "section": [
+    89424.123759,
+    89480.123759
+   ],
+   "kind": "chat",
+   "views": 43,
+   "title": "",
+   "vod": "2942704974",
+   "vod_t": 89424.123759,
+   "group": "ru",
+   "login": "frametamer666",
+   "name": "frametamer666",
+   "viewers": 5409,
+   "chat_score": 4.3,
+   "found_at": "2026-11-29T00:03:49.114375+00:00",
+   "spike_at": "2026-11-29T00:02:56.123759+00:00",
+   "chat": [
+    "КХАХАХВХВАВХ",
+    "фХахахахкхкхах",
+    "НЕЛЬЗЯ БЛЯТЬ",
+    "хвхвхвххвввхвх",
+    "АХХАХХАХАХАх",
+    "голодный (",
+    "КАК ЮЛЬКИН ГОЛОС",
+    "@elegant1x707 ПРИВ"
+   ],
+   "source": "cut from the live stream at a chat spike: 43 chatters in 15 s, 4.3x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-11-29T00:05:17.103363+00:00",
+   "cam": [
+    0,
+    320,
+    541,
+    381
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.0,
+   "words": [
+    {
+     "word": " Ты",
+     "start": 7.99,
+     "end": 8.55
+    },
+    {
+     "word": " уже",
+     "start": 8.55,
+     "end": 8.75
+    },
+    {
+     "word": " сам",
+     "start": 8.75,
+     "end": 8.91
+    },
+    {
+     "word": " бог",
+     "start": 8.91,
+     "end": 9.13
+    },
+    {
+     "word": " велел.",
+     "start": 9.13,
+     "end": 9.49
+    },
+    {
+     "word": " Я",
+     "start": 23.9,
+     "end": 24.46
+    },
+    {
+     "word": " еблон.",
+     "start": 24.46,
+     "end": 24.84
+    },
+    {
+     "word": " Тит,",
+     "start": 30.06,
+     "end": 30.62
+    },
+    {
+     "word": " на",
+     "start": 40.41,
+     "end": 40.55
+    },
+    {
+     "word": " носкопы,",
+     "start": 40.55,
+     "end": 41.11
+    },
+    {
+     "word": " смотри.",
+     "start": 41.19,
+     "end": 41.55
+    },
+    {
+     "word": " Сидит",
+     "start": 41.61,
+     "end": 41.93
+    },
+    {
+     "word": " хрусть.",
+     "start": 41.93,
+     "end": 42.21
+    },
+    {
+     "word": " Заткнись,",
+     "start": 42.47,
+     "end": 43.03
+    },
+    {
+     "word": " блять!",
+     "start": 43.11,
+     "end": 43.43
+    },
+    {
+     "word": " Блять,",
+     "start": 49.53,
+     "end": 49.83
+    },
+    {
+     "word": " даже",
+     "start": 50.05,
+     "end": 50.05
+    },
+    {
+     "word": " не",
+     "start": 50.05,
+     "end": 50.21
+    },
+    {
+     "word": " вздумай",
+     "start": 50.21,
+     "end": 50.59
+    },
+    {
+     "word": " хромкоть,",
+     "start": 50.59,
+     "end": 51.09
+    },
+    {
+     "word": " ебаное",
+     "start": 51.17,
+     "end": 51.47
+    },
+    {
+     "word": " яблоко.",
+     "start": 51.47,
+     "end": 51.87
+    },
+    {
+     "word": " Даже",
+     "start": 51.95,
+     "end": 52.13
+    },
+    {
+     "word": " не",
+     "start": 52.13,
+     "end": 52.33
+    },
+    {
+     "word": " вздумай,",
+     "start": 52.33,
+     "end": 52.77
+    },
+    {
+     "word": " блять.",
+     "start": 52.85,
+     "end": 53.11
+    },
+    {
+     "word": " Ах",
+     "start": 53.89,
+     "end": 54.19
+    },
+    {
+     "word": " ты,",
+     "start": 54.19,
+     "end": 54.31
+    },
+    {
+     "word": " блять,",
+     "start": 54.45,
+     "end": 54.69
+    },
+    {
+     "word": " человек,",
+     "start": 54.85,
+     "end": 55.09
+    },
+    {
+     "word": " ты",
+     "start": 55.15,
+     "end": 55.51
+    },
+    {
+     "word": " ебаный.",
+     "start": 55.51,
+     "end": 55.93
+    }
+   ],
+   "metrics": {
+    "motion": 0.12265176214873467,
+    "motion_p90": 0.6395435491383326,
+    "static_share": 0.13452914798206278,
+    "peak_db": 23.007976531982422,
+    "level_db": -35.29221725463867
+   },
+   "silence": []
+  },
+  "chat-2943501971-401": {
+   "id": "chat-2943501971-401",
+   "url": "https://www.twitch.tv/videos/2943501971",
+   "section": [
+    18037.111729,
+    18093.111729
+   ],
+   "kind": "chat",
+   "views": 112,
+   "title": "",
+   "vod": "2943501971",
+   "vod_t": 18037.111729,
+   "group": "en",
+   "login": "zackrawrr",
+   "name": "zackrawrr",
+   "viewers": 38777,
+   "chat_score": 3.29,
+   "found_at": "2026-11-29T00:03:49.180929+00:00",
+   "spike_at": "2026-11-28T23:47:56.111729+00:00",
+   "chat": [
+    "20x lol",
+    "8x EZ",
+    "7x KEKW",
+    "4x Pog",
+    "4x LUL",
+    "3x LO",
+    "3x BASED",
+    "3x om",
+    "2x W PIZZA OVEN",
+    "2x ICANT",
+    "is this funny",
+    "gay",
+    "He's gonna buy it lmao",
+    "Cooking",
+    "HAHAHA",
+    "they are the gays",
+    "CRUNCH",
+    "ofc"
+   ],
+   "source": "cut from the live stream at a chat spike: 112 chatters in 15 s, 3.3x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-11-29T00:05:39.646276+00:00",
+   "cam": [
+    0,
+    145,
+    621,
+    437
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 63.0,
+   "words": [
+    {
+     "word": " You're",
+     "start": 0.91,
+     "end": 1.47
+    },
+    {
+     "word": " really",
+     "start": 1.47,
+     "end": 1.69
+    },
+    {
+     "word": " thinking",
+     "start": 1.69,
+     "end": 1.95
+    },
+    {
+     "word": " about",
+     "start": 1.95,
+     "end": 2.19
+    },
+    {
+     "word": " this",
+     "start": 2.19,
+     "end": 2.45
+    },
+    {
+     "word": " sale",
+     "start": 2.45,
+     "end": 2.73
+    },
+    {
+     "word": " Why",
+     "start": 3.81,
+     "end": 4.29
+    },
+    {
+     "word": " not",
+     "start": 4.29,
+     "end": 4.51
+    },
+    {
+     "word": " I",
+     "start": 4.51,
+     "end": 4.85
+    },
+    {
+     "word": " was",
+     "start": 4.85,
+     "end": 4.85
+    },
+    {
+     "word": " going",
+     "start": 4.85,
+     "end": 5.11
+    },
+    {
+     "word": " come",
+     "start": 5.11,
+     "end": 6.03
+    },
+    {
+     "word": " on",
+     "start": 6.03,
+     "end": 6.15
+    },
+    {
+     "word": " stay",
+     "start": 6.15,
+     "end": 6.37
+    },
+    {
+     "word": " close.",
+     "start": 6.37,
+     "end": 6.67
+    },
+    {
+     "word": " It'd",
+     "start": 6.77,
+     "end": 7.05
+    },
+    {
+     "word": " be",
+     "start": 7.05,
+     "end": 7.13
+    },
+    {
+     "word": " fine.",
+     "start": 7.13,
+     "end": 7.41
+    },
+    {
+     "word": " I",
+     "start": 7.49,
+     "end": 7.79
+    },
+    {
+     "word": " think",
+     "start": 7.79,
+     "end": 8.29
+    },
+    {
+     "word": " I",
+     "start": 8.29,
+     "end": 8.55
+    },
+    {
+     "word": " like",
+     "start": 8.55,
+     "end": 8.81
+    },
+    {
+     "word": " it",
+     "start": 8.81,
+     "end": 9.27
+    },
+    {
+     "word": " Backyard",
+     "start": 10.73,
+     "end": 11.21
+    },
+    {
+     "word": " yep",
+     "start": 11.21,
+     "end": 11.69
+    },
+    {
+     "word": " right",
+     "start": 11.69,
+     "end": 11.99
+    },
+    {
+     "word": " this",
+     "start": 11.99,
+     "end": 12.17
+    },
+    {
+     "word": " way.",
+     "start": 12.17,
+     "end": 12.37
+    },
+    {
+     "word": " You're",
+     "start": 12.73,
+     "end": 13.21
+    },
+    {
+     "word": " gonna",
+     "start": 13.21,
+     "end": 13.31
+    },
+    {
+     "word": " love",
+     "start": 13.31,
+     "end": 13.93
+    },
+    {
+     "word": " it.",
+     "start": 13.93,
+     "end": 14.13
+    },
+    {
+     "word": " Yeah,",
+     "start": 14.19,
+     "end": 14.45
+    },
+    {
+     "word": " it's",
+     "start": 14.49,
+     "end": 14.67
+    },
+    {
+     "word": " fine",
+     "start": 14.67,
+     "end": 14.91
+    },
+    {
+     "word": " be",
+     "start": 14.91,
+     "end": 15.71
+    },
+    {
+     "word": " all",
+     "start": 15.71,
+     "end": 15.85
+    },
+    {
+     "word": " right",
+     "start": 15.85,
+     "end": 16.33
+    },
+    {
+     "word": " very",
+     "start": 16.33,
+     "end": 17.07
+    },
+    {
+     "word": " space.",
+     "start": 17.07,
+     "end": 17.39
+    },
+    {
+     "word": " It's",
+     "start": 17.39,
+     "end": 17.61
+    },
+    {
+     "word": " a",
+     "start": 17.61,
+     "end": 17.61
+    },
+    {
+     "word": " nice",
+     "start": 17.61,
+     "end": 17.69
+    },
+    {
+     "word": " place",
+     "start": 17.69,
+     "end": 18.03
+    },
+    {
+     "word": " It",
+     "start": 18.85,
+     "end": 19.33
+    },
+    {
+     "word": " is",
+     "start": 19.33,
+     "end": 19.55
+    },
+    {
+     "word": " it's",
+     "start": 19.55,
+     "end": 19.79
+    },
+    {
+     "word": " a",
+     "start": 19.79,
+     "end": 19.83
+    },
+    {
+     "word": " nice",
+     "start": 19.83,
+     "end": 20.01
+    },
+    {
+     "word": " place.",
+     "start": 20.01,
+     "end": 20.27
+    },
+    {
+     "word": " What's",
+     "start": 20.33,
+     "end": 20.59
+    },
+    {
+     "word": " wrong",
+     "start": 20.59,
+     "end": 20.71
+    },
+    {
+     "word": " of",
+     "start": 20.71,
+     "end": 21.53
+    },
+    {
+     "word": " throw",
+     "start": 21.53,
+     "end": 22.37
+    },
+    {
+     "word": " a",
+     "start": 22.37,
+     "end": 22.55
+    },
+    {
+     "word": " party",
+     "start": 22.55,
+     "end": 23.05
+    },
+    {
+     "word": " Putting",
+     "start": 23.73,
+     "end": 24.21
+    },
+    {
+     "word": " a",
+     "start": 24.21,
+     "end": 24.39
+    },
+    {
+     "word": " pool.",
+     "start": 24.39,
+     "end": 25.07
+    },
+    {
+     "word": " You",
+     "start": 25.39,
+     "end": 25.65
+    },
+    {
+     "word": " know,",
+     "start": 25.65,
+     "end": 25.77
+    },
+    {
+     "word": " I",
+     "start": 25.87,
+     "end": 25.89
+    },
+    {
+     "word": " I",
+     "start": 25.89,
+     "end": 26.89
+    },
+    {
+     "word": " could",
+     "start": 26.89,
+     "end": 27.09
+    },
+    {
+     "word": " see",
+     "start": 27.09,
+     "end": 27.31
+    },
+    {
+     "word": " a",
+     "start": 27.31,
+     "end": 27.47
+    },
+    {
+     "word": " luau",
+     "start": 27.47,
+     "end": 27.73
+    },
+    {
+     "word": " party.",
+     "start": 27.73,
+     "end": 28.07
+    },
+    {
+     "word": " Yeah,",
+     "start": 28.63,
+     "end": 29.11
+    },
+    {
+     "word": " he's",
+     "start": 29.17,
+     "end": 29.35
+    },
+    {
+     "word": " looking",
+     "start": 29.35,
+     "end": 29.53
+    },
+    {
+     "word": " for",
+     "start": 29.53,
+     "end": 29.69
+    },
+    {
+     "word": " a",
+     "start": 29.69,
+     "end": 29.79
+    },
+    {
+     "word": " place",
+     "start": 29.79,
+     "end": 29.97
+    },
+    {
+     "word": " to",
+     "start": 29.97,
+     "end": 30.13
+    },
+    {
+     "word": " bury",
+     "start": 30.13,
+     "end": 30.37
+    },
+    {
+     "word": " us,",
+     "start": 30.37,
+     "end": 30.67
+    },
+    {
+     "word": " huh?",
+     "start": 30.77,
+     "end": 30.83
+    },
+    {
+     "word": " Just",
+     "start": 30.91,
+     "end": 31.27
+    },
+    {
+     "word": " chill",
+     "start": 31.27,
+     "end": 31.67
+    },
+    {
+     "word": " chillin.",
+     "start": 31.67,
+     "end": 32.25
+    },
+    {
+     "word": " What's",
+     "start": 34.45,
+     "end": 34.61
+    },
+    {
+     "word": " this?",
+     "start": 34.61,
+     "end": 34.79
+    },
+    {
+     "word": " Oh",
+     "start": 35.51,
+     "end": 35.95
+    },
+    {
+     "word": " That",
+     "start": 35.95,
+     "end": 36.19
+    },
+    {
+     "word": " that's",
+     "start": 36.19,
+     "end": 36.75
+    },
+    {
+     "word": " just",
+     "start": 36.75,
+     "end": 36.93
+    },
+    {
+     "word": " one",
+     "start": 36.93,
+     "end": 37.35
+    },
+    {
+     "word": " of",
+     "start": 37.35,
+     "end": 37.45
+    },
+    {
+     "word": " those",
+     "start": 37.45,
+     "end": 37.73
+    },
+    {
+     "word": " outdoor",
+     "start": 37.73,
+     "end": 38.35
+    },
+    {
+     "word": " pizza",
+     "start": 38.35,
+     "end": 38.81
+    },
+    {
+     "word": " ovens.",
+     "start": 38.81,
+     "end": 39.57
+    },
+    {
+     "word": " You",
+     "start": 39.57,
+     "end": 39.75
+    },
+    {
+     "word": " know,",
+     "start": 39.75,
+     "end": 39.93
+    },
+    {
+     "word": " that's",
+     "start": 40.11,
+     "end": 40.53
+    },
+    {
+     "word": " easy",
+     "start": 40.53,
+     "end": 40.95
+    },
+    {
+     "word": " enough",
+     "start": 40.95,
+     "end": 41.17
+    },
+    {
+     "word": " to",
+     "start": 41.17,
+     "end": 41.33
+    },
+    {
+     "word": " lose",
+     "start": 41.33,
+     "end": 41.47
+    },
+    {
+     "word": " it.",
+     "start": 41.47,
+     "end": 41.63
+    },
+    {
+     "word": " No",
+     "start": 42.01,
+     "end": 42.45
+    },
+    {
+     "word": " It",
+     "start": 43.21,
+     "end": 43.65
+    },
+    {
+     "word": " stays",
+     "start": 43.65,
+     "end": 43.97
+    },
+    {
+     "word": " I",
+     "start": 43.97,
+     "end": 44.99
+    },
+    {
+     "word": " make",
+     "start": 46.3,
+     "end": 46.46
+    },
+    {
+     "word": " my",
+     "start": 46.46,
+     "end": 46.6
+    },
+    {
+     "word": " own",
+     "start": 46.6,
+     "end": 46.72
+    },
+    {
+     "word": " dough",
+     "start": 46.72,
+     "end": 46.92
+    },
+    {
+     "word": " It's",
+     "start": 48.16,
+     "end": 48.6
+    },
+    {
+     "word": " fucking",
+     "start": 48.6,
+     "end": 48.84
+    },
+    {
+     "word": " delicious",
+     "start": 48.84,
+     "end": 49.36
+    },
+    {
+     "word": " They're",
+     "start": 50.18,
+     "end": 50.62
+    },
+    {
+     "word": " gonna",
+     "start": 50.62,
+     "end": 50.78
+    },
+    {
+     "word": " do",
+     "start": 50.78,
+     "end": 51.32
+    },
+    {
+     "word": " they're",
+     "start": 51.32,
+     "end": 51.78
+    },
+    {
+     "word": " gonna",
+     "start": 51.78,
+     "end": 51.86
+    },
+    {
+     "word": " buy",
+     "start": 51.86,
+     "end": 52.2
+    },
+    {
+     "word": " it.",
+     "start": 52.2,
+     "end": 52.44
+    },
+    {
+     "word": " Okay.",
+     "start": 52.44,
+     "end": 52.68
+    },
+    {
+     "word": " Oh",
+     "start": 55.54,
+     "end": 55.98
+    },
+    {
+     "word": " my",
+     "start": 55.98,
+     "end": 56.2
+    },
+    {
+     "word": " god",
+     "start": 56.2,
+     "end": 56.56
+    },
+    {
+     "word": " Well,",
+     "start": 56.56,
+     "end": 57.16
+    },
+    {
+     "word": " I",
+     "start": 57.2,
+     "end": 57.24
+    },
+    {
+     "word": " think",
+     "start": 57.24,
+     "end": 57.38
+    },
+    {
+     "word": " you",
+     "start": 57.38,
+     "end": 57.54
+    },
+    {
+     "word": " may",
+     "start": 57.54,
+     "end": 57.64
+    },
+    {
+     "word": " need",
+     "start": 57.64,
+     "end": 57.8
+    },
+    {
+     "word": " some",
+     "start": 57.8,
+     "end": 57.98
+    },
+    {
+     "word": " time",
+     "start": 57.98,
+     "end": 58.28
+    },
+    {
+     "word": " to",
+     "start": 58.28,
+     "end": 58.54
+    },
+    {
+     "word": " think",
+     "start": 58.54,
+     "end": 58.76
+    },
+    {
+     "word": " it",
+     "start": 58.76,
+     "end": 58.94
+    },
+    {
+     "word": " over.",
+     "start": 58.94,
+     "end": 59.2
+    },
+    {
+     "word": " I'm",
+     "start": 59.46,
+     "end": 59.76
+    },
+    {
+     "word": " only",
+     "start": 59.76,
+     "end": 59.92
+    },
+    {
+     "word": " we",
+     "start": 59.92,
+     "end": 60.06
+    },
+    {
+     "word": " can",
+     "start": 60.06,
+     "end": 60.2
+    },
+    {
+     "word": " leave",
+     "start": 60.2,
+     "end": 60.32
+    },
+    {
+     "word": " the",
+     "start": 60.32,
+     "end": 60.44
+    },
+    {
+     "word": " keys",
+     "start": 60.44,
+     "end": 60.62
+    },
+    {
+     "word": " with",
+     "start": 60.62,
+     "end": 60.78
+    },
+    {
+     "word": " them,",
+     "start": 60.78,
+     "end": 61.0
+    },
+    {
+     "word": " right?",
+     "start": 61.02,
+     "end": 61.3
+    },
+    {
+     "word": " I",
+     "start": 61.5,
+     "end": 61.5
+    },
+    {
+     "word": " don't",
+     "start": 61.5,
+     "end": 61.6
+    },
+    {
+     "word": " know",
+     "start": 61.6,
+     "end": 61.7
+    },
+    {
+     "word": " why",
+     "start": 61.7,
+     "end": 61.78
+    },
+    {
+     "word": " wait",
+     "start": 61.78,
+     "end": 61.96
+    },
+    {
+     "word": " exchange",
+     "start": 61.96,
+     "end": 62.34
+    },
+    {
+     "word": " numbers",
+     "start": 62.34,
+     "end": 62.66
+    }
+   ],
+   "metrics": {
+    "motion": 0.2772523244629689,
+    "motion_p90": 0.510019236934915,
+    "static_share": 0.0,
+    "peak_db": 9.626056671142578,
+    "level_db": -29.586734771728516
+   },
+   "silence": []
   }
  },
  "pool": {
@@ -7916,6 +8966,6 @@
    "seconds": 20.1
   }
  },
- "checked_n": 673,
+ "checked_n": 675,
  "check_errors": {}
 }
