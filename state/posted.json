@@ -1637,6 +1637,26 @@
    "ok": false,
    "error": "RuntimeError('yt-dlp: ERROR: [twitch:vod] 2944273241: Video 2944273241 does not exist')",
    "login": "cohhcarnage"
+  },
+  "chat-2942820363-493": {
+   "at": "2026-11-29T23:05:40.246165+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "shelf": true,
+   "login": "supertf",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2942820363",
+   "kind": "chat",
+   "score": 7,
+   "caption": "\"Relax, I got a plan.\" The plan: jump a bike off the parking garage roof 💀",
+   "vod": "2942820363",
+   "vod_t": 22170.830654,
+   "hook": "I got a plan",
+   "request_id": "2bc61aa4d464494aa6882077deb46c81"
   }
  },
  "rejected": {
@@ -8266,6 +8286,178 @@
     "level_db": -36.8446159362793
    },
    "silence": []
+  },
+  "chat-2944508618-400": {
+   "id": "chat-2944508618-400",
+   "url": "https://www.twitch.tv/videos/2944508618",
+   "section": [
+    17964.873208,
+    18020.873208
+   ],
+   "kind": "chat",
+   "views": 41,
+   "title": "",
+   "vod": "2944508618",
+   "vod_t": 17964.873208,
+   "group": "en",
+   "login": "shylily",
+   "name": "Shylily",
+   "viewers": 4488,
+   "chat_score": 6.83,
+   "found_at": "2026-11-29T23:04:46.736334+00:00",
+   "spike_at": "2026-11-29T23:02:58.873208+00:00",
+   "chat": [
+    "11x om",
+    "5x o7",
+    "3x KEKW",
+    "2x o",
+    "god hi",
+    "@Mikivericks it really is pretty lighting shyyChill",
+    "creWheeze",
+    "nvm",
+    "LMAO",
+    "HOLY",
+    "shyyRave",
+    "um"
+   ],
+   "source": "cut from the live stream at a chat spike: 41 chatters in 15 s, 6.8x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-11-29T23:05:24.296452+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 59.5,
+   "words": [
+    {
+     "word": " I",
+     "start": 6.99,
+     "end": 7.43
+    },
+    {
+     "word": " am",
+     "start": 7.43,
+     "end": 7.55
+    },
+    {
+     "word": " flooring",
+     "start": 7.55,
+     "end": 8.15
+    },
+    {
+     "word": " that",
+     "start": 8.15,
+     "end": 8.33
+    },
+    {
+     "word": " gas",
+     "start": 8.33,
+     "end": 8.65
+    },
+    {
+     "word": " until",
+     "start": 8.65,
+     "end": 8.99
+    },
+    {
+     "word": " I",
+     "start": 8.99,
+     "end": 9.19
+    },
+    {
+     "word": " see",
+     "start": 9.19,
+     "end": 9.41
+    },
+    {
+     "word": " a",
+     "start": 9.41,
+     "end": 9.55
+    },
+    {
+     "word": " finished",
+     "start": 9.55,
+     "end": 9.83
+    },
+    {
+     "word": " line",
+     "start": 9.83,
+     "end": 10.21
+    },
+    {
+     "word": " of",
+     "start": 10.21,
+     "end": 10.39
+    },
+    {
+     "word": " fucking",
+     "start": 10.39,
+     "end": 10.77
+    },
+    {
+     "word": " God,",
+     "start": 10.77,
+     "end": 11.15
+    },
+    {
+     "word": " bro.",
+     "start": 11.31,
+     "end": 11.43
+    },
+    {
+     "word": " I",
+     "start": 11.65,
+     "end": 11.77
+    },
+    {
+     "word": " am",
+     "start": 11.77,
+     "end": 11.91
+    },
+    {
+     "word": " not",
+     "start": 11.91,
+     "end": 12.11
+    },
+    {
+     "word": " taking",
+     "start": 12.11,
+     "end": 12.51
+    },
+    {
+     "word": " it",
+     "start": 12.51,
+     "end": 12.67
+    },
+    {
+     "word": " off",
+     "start": 12.67,
+     "end": 12.89
+    },
+    {
+     "word": " the",
+     "start": 12.89,
+     "end": 13.21
+    },
+    {
+     "word": " fucking",
+     "start": 13.21,
+     "end": 13.53
+    },
+    {
+     "word": " gas.",
+     "start": 13.53,
+     "end": 13.97
+    }
+   ],
+   "metrics": {
+    "motion": 0.39666666666666667,
+    "motion_p90": 0.7106805555555555,
+    "static_share": 0.0,
+    "peak_db": 6.009163856506348,
+    "level_db": -21.363096237182617
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -9239,7 +9431,12 @@
    "cover": "supertf_42820363-493_cover.jpg",
    "cover_ms": 200,
    "volume": -18.2,
-   "seconds": 31.1
+   "seconds": 31.1,
+   "sent": {
+    "tiktok": "2026-11-29T23:05:40.246165+00:00",
+    "youtube": "2026-11-29T23:05:40.246165+00:00"
+   },
+   "sent_at": "2026-11-29T23:05:40.246165+00:00"
   },
   "chat-2943252066-164": {
    "artifact": "shelf-46163540717",
@@ -9507,6 +9704,6 @@
    "seconds": 22.1
   }
  },
- "checked_n": 832,
+ "checked_n": 833,
  "check_errors": {}
 }
