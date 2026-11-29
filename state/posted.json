@@ -1583,7 +1583,21 @@
    "vod": "2943706810",
    "vod_t": 15719.20087,
    "hook": "I have a parachute",
-   "request_id": "782b24080ca444b880e32645f07c57d3"
+   "request_id": "782b24080ca444b880e32645f07c57d3",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "https://www.youtube.com/watch?v=PyasI91vRIE",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    },
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7713627453016608039"
+    }
+   ]
   }
  },
  "rejected": {
@@ -8516,6 +8530,404 @@
     "level_db": -31.42906951904297
    },
    "silence": []
+  },
+  "chat-2944273241-303": {
+   "id": "chat-2944273241-303",
+   "url": "https://www.twitch.tv/videos/2944273241",
+   "section": [
+    13598.797066,
+    13654.797066
+   ],
+   "kind": "chat",
+   "views": 40,
+   "title": "",
+   "vod": "2944273241",
+   "vod_t": 13598.797066,
+   "group": "en",
+   "login": "cohhcarnage",
+   "name": "CohhCarnage",
+   "viewers": 11462,
+   "chat_score": 5.0,
+   "found_at": "2026-11-29T16:58:49.518876+00:00",
+   "spike_at": "2026-11-29T16:52:46.797066+00:00",
+   "chat": [
+    "5x KEKW",
+    "5x D:",
+    "4x LUL",
+    "2x cohhLUL",
+    "2x yeet",
+    "YUP",
+    "damn cohh is brutal",
+    "rep lost",
+    "EZ holy based",
+    "lmao",
+    "aaaahahahahaha KEKW",
+    "just a joke bro",
+    "cohhD"
+   ],
+   "source": "cut from the live stream at a chat spike: 40 chatters in 15 s, 5.0x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-11-29T16:59:19.139814+00:00",
+   "cam": [
+    0,
+    420,
+    378,
+    266
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 65.0,
+   "words": [
+    {
+     "word": " now",
+     "start": 9.42,
+     "end": 9.9
+    },
+    {
+     "word": " what",
+     "start": 9.9,
+     "end": 10.28
+    },
+    {
+     "word": " guys",
+     "start": 10.28,
+     "end": 12.18
+    },
+    {
+     "word": " someone's",
+     "start": 12.18,
+     "end": 12.92
+    },
+    {
+     "word": " coming",
+     "start": 12.92,
+     "end": 13.16
+    },
+    {
+     "word": " oh",
+     "start": 13.16,
+     "end": 14.46
+    },
+    {
+     "word": " nice",
+     "start": 14.46,
+     "end": 15.82
+    },
+    {
+     "word": " car",
+     "start": 15.82,
+     "end": 16.6
+    },
+    {
+     "word": " do",
+     "start": 16.6,
+     "end": 17.34
+    },
+    {
+     "word": " we",
+     "start": 17.34,
+     "end": 17.56
+    },
+    {
+     "word": " get",
+     "start": 17.56,
+     "end": 17.88
+    },
+    {
+     "word": " it",
+     "start": 17.88,
+     "end": 18.12
+    },
+    {
+     "word": " guys",
+     "start": 20.17,
+     "end": 21.23
+    },
+    {
+     "word": " I'm",
+     "start": 21.23,
+     "end": 21.87
+    },
+    {
+     "word": " gonna",
+     "start": 21.87,
+     "end": 21.97
+    },
+    {
+     "word": " give",
+     "start": 21.97,
+     "end": 22.11
+    },
+    {
+     "word": " you",
+     "start": 22.11,
+     "end": 22.21
+    },
+    {
+     "word": " a",
+     "start": 22.21,
+     "end": 22.31
+    },
+    {
+     "word": " second",
+     "start": 22.31,
+     "end": 22.59
+    },
+    {
+     "word": " to",
+     "start": 22.59,
+     "end": 22.81
+    },
+    {
+     "word": " think",
+     "start": 22.81,
+     "end": 22.99
+    },
+    {
+     "word": " about",
+     "start": 22.99,
+     "end": 23.29
+    },
+    {
+     "word": " this",
+     "start": 23.29,
+     "end": 23.65
+    },
+    {
+     "word": " hey",
+     "start": 23.65,
+     "end": 24.63
+    },
+    {
+     "word": " he",
+     "start": 24.63,
+     "end": 25.07
+    },
+    {
+     "word": " threw",
+     "start": 25.07,
+     "end": 25.39
+    },
+    {
+     "word": " it",
+     "start": 25.39,
+     "end": 25.63
+    },
+    {
+     "word": " it",
+     "start": 25.63,
+     "end": 25.93
+    },
+    {
+     "word": " was",
+     "start": 25.93,
+     "end": 26.09
+    },
+    {
+     "word": " him",
+     "start": 26.09,
+     "end": 26.41
+    },
+    {
+     "word": " shut",
+     "start": 26.41,
+     "end": 27.59
+    },
+    {
+     "word": " up",
+     "start": 27.59,
+     "end": 27.81
+    },
+    {
+     "word": " dick",
+     "start": 27.81,
+     "end": 28.17
+    },
+    {
+     "word": " face",
+     "start": 28.17,
+     "end": 28.49
+    },
+    {
+     "word": " what",
+     "start": 28.49,
+     "end": 29.43
+    },
+    {
+     "word": " you",
+     "start": 30.81,
+     "end": 30.87
+    },
+    {
+     "word": " guys",
+     "start": 30.87,
+     "end": 31.03
+    },
+    {
+     "word": " waiting",
+     "start": 31.03,
+     "end": 31.27
+    },
+    {
+     "word": " for",
+     "start": 31.27,
+     "end": 31.55
+    },
+    {
+     "word": " backup",
+     "start": 31.55,
+     "end": 32.59
+    },
+    {
+     "word": " hey",
+     "start": 32.59,
+     "end": 37.75
+    },
+    {
+     "word": " you",
+     "start": 37.75,
+     "end": 42.91
+    },
+    {
+     "word": " want",
+     "start": 42.91,
+     "end": 43.03
+    },
+    {
+     "word": " to",
+     "start": 43.03,
+     "end": 43.05
+    },
+    {
+     "word": " play",
+     "start": 43.05,
+     "end": 43.23
+    },
+    {
+     "word": " a",
+     "start": 43.23,
+     "end": 43.39
+    },
+    {
+     "word": " game",
+     "start": 43.39,
+     "end": 43.71
+    },
+    {
+     "word": " well",
+     "start": 43.71,
+     "end": 45.95
+    },
+    {
+     "word": " you",
+     "start": 45.95,
+     "end": 46.25
+    },
+    {
+     "word": " want",
+     "start": 46.25,
+     "end": 46.33
+    },
+    {
+     "word": " to",
+     "start": 46.33,
+     "end": 46.33
+    },
+    {
+     "word": " play",
+     "start": 46.33,
+     "end": 46.61
+    },
+    {
+     "word": " a",
+     "start": 46.61,
+     "end": 46.75
+    },
+    {
+     "word": " game",
+     "start": 46.75,
+     "end": 47.11
+    },
+    {
+     "word": " well",
+     "start": 47.11,
+     "end": 47.83
+    },
+    {
+     "word": " it's",
+     "start": 47.83,
+     "end": 48.15
+    },
+    {
+     "word": " fun",
+     "start": 48.15,
+     "end": 48.35
+    },
+    {
+     "word": " when",
+     "start": 48.35,
+     "end": 48.49
+    },
+    {
+     "word": " we",
+     "start": 48.49,
+     "end": 48.59
+    },
+    {
+     "word": " throw",
+     "start": 48.59,
+     "end": 48.81
+    },
+    {
+     "word": " stuff",
+     "start": 48.81,
+     "end": 48.97
+    },
+    {
+     "word": " over",
+     "start": 48.97,
+     "end": 49.25
+    },
+    {
+     "word": " the",
+     "start": 49.25,
+     "end": 49.35
+    },
+    {
+     "word": " side",
+     "start": 49.35,
+     "end": 49.69
+    },
+    {
+     "word": " isn't",
+     "start": 49.69,
+     "end": 49.91
+    },
+    {
+     "word": " it",
+     "start": 49.91,
+     "end": 50.45
+    },
+    {
+     "word": " fun",
+     "start": 60.66,
+     "end": 61.18
+    },
+    {
+     "word": " game",
+     "start": 61.18,
+     "end": 61.44
+    }
+   ],
+   "metrics": {
+    "motion": 0.3033518735362998,
+    "motion_p90": 0.6038788056206089,
+    "static_share": 0.06563706563706563,
+    "peak_db": 11.384572982788086,
+    "level_db": -32.73369598388672
+   },
+   "silence": []
   }
  },
  "pool": {
@@ -10079,6 +10491,6 @@
    "seconds": 27.6
   }
  },
- "checked_n": 782,
+ "checked_n": 783,
  "check_errors": {}
 }
