@@ -1567,14 +1567,6 @@
   }
  },
  "rejected": {
-  "chat-2941274494-180": {
-   "at": "2026-11-26T15:01:09.967991+00:00",
-   "why": "picture is almost static (motion 0.00)",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2941274494",
-   "vod_t": 8092.322176
-  },
   "chat-2941187177-384": {
    "at": "2026-11-26T15:22:41.145409+00:00",
    "why": "editor: no webcam in the picture",
@@ -5134,6 +5126,14 @@
    "kind": "chat",
    "vod": "2944273241",
    "vod_t": 2058.395587
+  },
+  "chat-2944273241-155": {
+   "at": "2026-11-29T15:05:50.726471+00:00",
+   "why": "picture is almost static (motion 0.00)",
+   "login": "cohhcarnage",
+   "kind": "chat",
+   "vod": "2944273241",
+   "vod_t": 6975.60531
   }
  },
  "pending": {
@@ -10251,6 +10251,6 @@
    "seconds": 27.6
   }
  },
- "checked_n": 767,
+ "checked_n": 768,
  "check_errors": {}
 }
