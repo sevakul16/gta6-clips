@@ -1704,6 +1704,161 @@
      "post_url": "https://www.tiktok.com/@gta6.viral42/video/7713883154024631585"
     }
    ]
+  },
+  "SuperEmpathicDragonRuleFive-m-rpWynZMWy6O_YU": {
+   "at": "2026-11-30T13:11:42.264994+00:00",
+   "ok": true,
+   "profile": "gta6",
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "login": "bratishkinoff",
+   "group": "ru",
+   "url": "https://www.twitch.tv/bratishkinoff/clip/SuperEmpathicDragonRuleFive-m-rpWynZMWy6O_YU",
+   "kind": "clip",
+   "score": 7,
+   "caption": "«Скутер реальная тема». Тема продержалась пять секунд 🛵💥",
+   "vod": "2944411795",
+   "vod_t": 2475,
+   "hook": "Скутер реальная тема",
+   "request_id": "e705def0cb6340ceae116a71b2463b75",
+   "cand": {
+    "id": "SuperEmpathicDragonRuleFive-m-rpWynZMWy6O_YU",
+    "url": "https://www.twitch.tv/bratishkinoff/clip/SuperEmpathicDragonRuleFive-m-rpWynZMWy6O_YU",
+    "section": null,
+    "kind": "clip",
+    "views": 341,
+    "title": "СКУТЕР РЕАЛЬНАЯ ТЕМА",
+    "vod": "2944411795",
+    "vod_t": 2475,
+    "group": "ru",
+    "login": "bratishkinoff",
+    "name": "bratishkinOFF",
+    "source": "Twitch clip made by a viewer, 341 views, titled \"СКУТЕР РЕАЛЬНАЯ ТЕМА\"",
+    "at": "2026-11-30T06:32:36.571598+00:00",
+    "cam": [
+     103,
+     613,
+     428,
+     301
+    ],
+    "size": [
+     2560,
+     1440
+    ],
+    "dur": 19.3,
+    "words": [
+     {
+      "word": " А",
+      "start": 0.24,
+      "end": 0.78
+     },
+     {
+      "word": " вот",
+      "start": 0.78,
+      "end": 0.88
+     },
+     {
+      "word": " скута",
+      "start": 0.88,
+      "end": 1.2
+     },
+     {
+      "word": " реальная",
+      "start": 1.2,
+      "end": 1.5
+     },
+     {
+      "word": " тема",
+      "start": 1.5,
+      "end": 2.36
+     },
+     {
+      "word": " Ну",
+      "start": 4.86,
+      "end": 5.42
+     },
+     {
+      "word": " что",
+      "start": 5.42,
+      "end": 5.62
+     },
+     {
+      "word": " блять",
+      "start": 5.62,
+      "end": 5.92
+     },
+     {
+      "word": " я",
+      "start": 5.92,
+      "end": 6.06
+     },
+     {
+      "word": " упал",
+      "start": 6.06,
+      "end": 6.42
+     },
+     {
+      "word": " БЛЯТЬ",
+      "start": 11.76,
+      "end": 12.44
+     },
+     {
+      "word": " НУЙ",
+      "start": 12.44,
+      "end": 12.78
+     },
+     {
+      "word": " Седка",
+      "start": 12.78,
+      "end": 13.7
+     },
+     {
+      "word": " ебана",
+      "start": 13.7,
+      "end": 14.18
+     },
+     {
+      "word": " я",
+      "start": 14.18,
+      "end": 14.38
+     },
+     {
+      "word": " почти",
+      "start": 14.38,
+      "end": 14.62
+     },
+     {
+      "word": " Я",
+      "start": 14.62,
+      "end": 15.76
+     },
+     {
+      "word": " почти",
+      "start": 15.76,
+      "end": 15.96
+     },
+     {
+      "word": " доехал",
+      "start": 15.96,
+      "end": 16.64
+     }
+    ],
+    "metrics": {
+     "motion": 0.23482658959537572,
+     "motion_p90": 0.7039017341040463,
+     "static_share": 0.013157894736842105,
+     "peak_db": 10.918804168701172,
+     "level_db": -31.971284866333008
+    },
+    "silence": [],
+    "caption": "«Скутер реальная тема». Тема продержалась пять секунд 🛵💥",
+    "hook": "Скутер реальная тема",
+    "cover_at": 10.4,
+    "score": 7,
+    "keep": null
+   }
   }
  },
  "rejected": {
@@ -5738,6 +5893,14 @@
    "kind": "chat",
    "vod": "2945058027",
    "vod_t": 18229.617874
+  },
+  "chat-2945139117-240": {
+   "at": "2026-11-30T13:11:13.785842+00:00",
+   "why": "picture is almost static (motion 0.03)",
+   "login": "blackufa",
+   "kind": "chat",
+   "vod": "2945139117",
+   "vod_t": 10771.226692
   }
  },
  "pending": {
@@ -7008,146 +7171,285 @@
     "level_db": -27.67377471923828
    },
    "silence": []
-  }
- },
- "pool": {
-  "SuperEmpathicDragonRuleFive-m-rpWynZMWy6O_YU": {
-   "id": "SuperEmpathicDragonRuleFive-m-rpWynZMWy6O_YU",
-   "url": "https://www.twitch.tv/bratishkinoff/clip/SuperEmpathicDragonRuleFive-m-rpWynZMWy6O_YU",
-   "section": null,
-   "kind": "clip",
-   "views": 341,
-   "title": "СКУТЕР РЕАЛЬНАЯ ТЕМА",
-   "vod": "2944411795",
-   "vod_t": 2475,
+  },
+  "chat-2945139117-249": {
+   "id": "chat-2945139117-249",
+   "url": "https://www.twitch.tv/videos/2945139117",
+   "section": [
+    11206.768502,
+    11262.768502
+   ],
+   "kind": "chat",
+   "views": 46,
+   "title": "",
+   "vod": "2945139117",
+   "vod_t": 11206.768502,
    "group": "ru",
-   "login": "bratishkinoff",
-   "name": "bratishkinOFF",
-   "source": "Twitch clip made by a viewer, 341 views, titled \"СКУТЕР РЕАЛЬНАЯ ТЕМА\"",
-   "at": "2026-11-30T06:32:36.571598+00:00",
-   "cam": [
-    103,
-    613,
-    428,
-    301
+   "login": "blackufa",
+   "name": "BlackUFA",
+   "viewers": 3183,
+   "chat_score": 4.18,
+   "found_at": "2026-11-30T13:08:34.266633+00:00",
+   "spike_at": "2026-11-30T13:07:41.768502+00:00",
+   "chat": [
+    "17x LUL",
+    "4x KEKW",
+    "4x KEKG",
+    "и в ластах ))",
+    "Красотка",
+    "удобно, наверное",
+    "Готовая приехала LUL",
+    "ААААААААААА",
+    "Ахахахахах",
+    "Она готова",
+    "как она ехала то"
    ],
+   "source": "cut from the live stream at a chat spike: 46 chatters in 15 s, 4.2x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-11-30T13:10:48.442246+00:00",
+   "cam": null,
    "size": [
-    2560,
-    1440
+    1920,
+    1080
    ],
-   "dur": 19.3,
+   "dur": 63.0,
    "words": [
     {
+     "word": " Лю",
+     "start": 0.62,
+     "end": 0.98
+    },
+    {
+     "word": " сей,",
+     "start": 0.98,
+     "end": 1.78
+    },
+    {
+     "word": " блядь",
+     "start": 5.61,
+     "end": 5.81
+    },
+    {
+     "word": " она",
+     "start": 5.81,
+     "end": 5.95
+    },
+    {
+     "word": " крапит",
+     "start": 5.95,
+     "end": 6.77
+    },
+    {
+     "word": " какой",
+     "start": 6.77,
+     "end": 7.17
+    },
+    {
+     "word": "-нибудь",
+     "start": 7.17,
+     "end": 7.69
+    },
+    {
+     "word": " банк",
+     "start": 7.69,
+     "end": 8.65
+    },
+    {
+     "word": " это",
+     "start": 9.18,
+     "end": 9.51
+    },
+    {
+     "word": " что?",
+     "start": 9.51,
+     "end": 9.83
+    },
+    {
      "word": " А",
-     "start": 0.24,
-     "end": 0.78
+     "start": 11.37,
+     "end": 11.53
     },
     {
-     "word": " вот",
-     "start": 0.78,
-     "end": 0.88
+     "word": "-а",
+     "start": 11.53,
+     "end": 12.49
     },
     {
-     "word": " скута",
-     "start": 0.88,
-     "end": 1.2
+     "word": "-а",
+     "start": 15.66,
+     "end": 16.06
     },
     {
-     "word": " реальная",
-     "start": 1.2,
-     "end": 1.5
+     "word": "-а",
+     "start": 16.06,
+     "end": 16.12
     },
     {
-     "word": " тема",
-     "start": 1.5,
-     "end": 2.36
+     "word": "-а",
+     "start": 16.12,
+     "end": 16.45
     },
     {
      "word": " Ну",
-     "start": 4.86,
-     "end": 5.42
+     "start": 32.44,
+     "end": 32.68
     },
     {
-     "word": " что",
-     "start": 5.42,
-     "end": 5.62
+     "word": "-у",
+     "start": 32.68,
+     "end": 32.92
     },
     {
-     "word": " блять",
-     "start": 5.62,
-     "end": 5.92
+     "word": "-у",
+     "start": 32.92,
+     "end": 32.96
+    },
+    {
+     "word": "-у",
+     "start": 32.96,
+     "end": 33.72
+    },
+    {
+     "word": " А",
+     "start": 38.27,
+     "end": 38.37
+    },
+    {
+     "word": " это",
+     "start": 38.37,
+     "end": 38.61
+    },
+    {
+     "word": " ее",
+     "start": 38.61,
+     "end": 38.73
+    },
+    {
+     "word": " тачка",
+     "start": 38.73,
+     "end": 39.11
+    },
+    {
+     "word": " ты",
+     "start": 39.11,
+     "end": 39.35
+    },
+    {
+     "word": " на",
+     "start": 40.76,
+     "end": 41.68
+    },
+    {
+     "word": " тачке",
+     "start": 41.68,
+     "end": 42.06
+    },
+    {
+     "word": " своя",
+     "start": 42.06,
+     "end": 42.3
+    },
+    {
+     "word": " приехала",
+     "start": 42.3,
+     "end": 42.74
+    },
+    {
+     "word": " Господи",
+     "start": 49.46,
+     "end": 50.26
+    },
+    {
+     "word": " боже",
+     "start": 50.26,
+     "end": 50.6
+    },
+    {
+     "word": " мой,",
+     "start": 50.6,
+     "end": 50.92
     },
     {
      "word": " я",
-     "start": 5.92,
-     "end": 6.06
+     "start": 51.06,
+     "end": 51.16
     },
     {
-     "word": " упал",
-     "start": 6.06,
-     "end": 6.42
+     "word": " не",
+     "start": 51.16,
+     "end": 51.24
     },
     {
-     "word": " БЛЯТЬ",
-     "start": 11.76,
-     "end": 12.44
+     "word": " могу",
+     "start": 51.24,
+     "end": 51.52
     },
     {
-     "word": " НУЙ",
-     "start": 12.44,
-     "end": 12.78
+     "word": " ox",
+     "start": 51.52,
+     "end": 51.8
     },
     {
-     "word": " Седка",
-     "start": 12.78,
-     "end": 13.7
+     "word": " Sweden",
+     "start": 51.8,
+     "end": 52.2
     },
     {
-     "word": " ебана",
-     "start": 13.7,
-     "end": 14.18
+     "word": " эта",
+     "start": 52.2,
+     "end": 53.06
     },
     {
-     "word": " я",
-     "start": 14.18,
-     "end": 14.38
+     "word": " игра",
+     "start": 55.21,
+     "end": 55.51
     },
     {
-     "word": " почти",
-     "start": 14.38,
-     "end": 14.62
+     "word": " просто",
+     "start": 55.51,
+     "end": 55.83
     },
     {
-     "word": " Я",
-     "start": 14.62,
-     "end": 15.76
+     "word": " меня",
+     "start": 55.83,
+     "end": 56.19
     },
     {
-     "word": " почти",
-     "start": 15.76,
-     "end": 15.96
+     "word": " не",
+     "start": 57.01,
+     "end": 57.37
     },
     {
-     "word": " доехал",
-     "start": 15.96,
-     "end": 16.64
+     "word": " очень",
+     "start": 57.37,
+     "end": 57.63
+    },
+    {
+     "word": " любит...",
+     "start": 57.63,
+     "end": 58.15
+    },
+    {
+     "word": " сегодня",
+     "start": 58.15,
+     "end": 58.27
+    },
+    {
+     "word": " поехать",
+     "start": 62.52,
+     "end": 62.85
     }
    ],
    "metrics": {
-    "motion": 0.23482658959537572,
-    "motion_p90": 0.7039017341040463,
-    "static_share": 0.013157894736842105,
-    "peak_db": 10.918804168701172,
-    "level_db": -31.971284866333008
+    "motion": 0.2743055555555556,
+    "motion_p90": 0.4938888888888889,
+    "static_share": 0.15139442231075698,
+    "peak_db": 9.83056640625,
+    "level_db": -27.438323974609375
    },
-   "silence": [],
-   "caption": "«Скутер реальная тема». Тема продержалась пять секунд 🛵💥",
-   "hook": "Скутер реальная тема",
-   "cover_at": 10.4,
-   "score": 7,
-   "keep": null
+   "silence": []
   }
  },
+ "pool": {},
  "no_vod": {},
  "holds": {
   "gta6": {}
@@ -8381,6 +8683,6 @@
    "seconds": 29.1
   }
  },
- "checked_n": 924,
+ "checked_n": 926,
  "check_errors": {}
 }
