@@ -1707,22 +1707,6 @@
   }
  },
  "rejected": {
-  "BelovedCleanMonitorArsonNoSexy-fopKLMmGJCBntQsU": {
-   "at": "2026-11-27T12:15:55.108577+00:00",
-   "why": "editor: 2/10, Eleven seconds of talk: the streamer calls the character's mother a slur twice and then backpedals, while the camera sits behind a woman in leggings. A slur as the joke, no game event, too short to cut.",
-   "login": "xalisa",
-   "kind": "clip",
-   "vod": "2941183053",
-   "vod_t": 18404
-  },
-  "chat-2941998603-519": {
-   "at": "2026-11-27T12:15:55.109354+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "ironmouse",
-   "kind": "chat",
-   "vod": "2941998603",
-   "vod_t": 23329.993363
-  },
   "chat-2940859463-2892": {
    "at": "2026-11-27T12:37:35.646114+00:00",
    "why": "picture is almost static (motion 0.01)",
@@ -5754,223 +5738,600 @@
    "kind": "chat",
    "vod": "2945058027",
    "vod_t": 20808.036522
+  },
+  "chat-2945058027-406": {
+   "at": "2026-11-30T12:25:58.763902+00:00",
+   "why": "editor: no webcam in the picture",
+   "login": "ironmouse",
+   "kind": "chat",
+   "vod": "2945058027",
+   "vod_t": 18229.617874
   }
  },
  "pending": {
-  "chat-2945058027-406": {
-   "id": "chat-2945058027-406",
+  "chat-2945058027-483": {
+   "id": "chat-2945058027-483",
    "url": "https://www.twitch.tv/videos/2945058027",
    "section": [
-    18229.617874,
-    18285.617874
+    21726.218092,
+    21782.218092
    ],
    "kind": "chat",
-   "views": 46,
+   "views": 37,
    "title": "",
    "vod": "2945058027",
-   "vod_t": 18229.617874,
+   "vod_t": 21726.218092,
    "group": "en",
    "login": "ironmouse",
    "name": "ironmouse",
-   "viewers": 7204,
-   "chat_score": 3.83,
-   "found_at": "2026-11-30T11:20:20.989521+00:00",
-   "spike_at": "2026-11-30T11:09:08.617874+00:00",
+   "viewers": 8255,
+   "chat_score": 3.08,
+   "found_at": "2026-11-30T12:24:38.220279+00:00",
+   "spike_at": "2026-11-30T12:07:25.218092+00:00",
    "chat": [
-    "13x om",
-    "10x CACA",
-    "4x om ͏",
-    "2x lol",
-    "hehehe",
-    "freer bike",
-    "dang",
-    "eatcaca",
-    "caca ironmouseSABERDANCE",
-    "HAHAHA",
-    "xdd",
-    "D:"
+    "3x monka",
+    "2x is that a well?",
+    "2x henyaHenyasweat",
+    "uuh",
+    "https://t.co/jNufESgHaS Click Flick/Captain merch is now available on Weverse wh",
+    "Follow the light Mouse",
+    "vei0",
+    "F that!!!",
+    "umm",
+    "Ohh this bit",
+    "giant nest"
    ],
-   "source": "cut from the live stream at a chat spike: 46 chatters in 15 s, 3.8x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
-   "at": "2026-11-30T11:20:49.422085+00:00",
+   "source": "cut from the live stream at a chat spike: 37 chatters in 15 s, 3.1x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-11-30T12:25:05.795751+00:00",
    "cam": null,
    "size": [
     1920,
     1080
    ],
-   "dur": 64.5,
+   "dur": 60.5,
    "words": [
     {
-     "word": " Oh,",
-     "start": 0.0,
-     "end": 0.42
-    },
-    {
-     "word": " let's",
-     "start": 0.44,
-     "end": 0.76
-    },
-    {
-     "word": " do",
-     "start": 0.76,
-     "end": 0.9
-    },
-    {
-     "word": " it.",
-     "start": 0.9,
-     "end": 1.08
-    },
-    {
-     "word": " Fuck",
-     "start": 1.5,
-     "end": 1.9
-    },
-    {
-     "word": " yeah!",
-     "start": 1.9,
-     "end": 2.34
+     "word": " But",
+     "start": 1.07,
+     "end": 1.47
     },
     {
      "word": " I",
-     "start": 25.58,
-     "end": 25.86
+     "start": 1.47,
+     "end": 1.59
     },
     {
-     "word": " bet",
-     "start": 25.86,
-     "end": 26.02
+     "word": " think",
+     "start": 1.59,
+     "end": 1.71
     },
     {
-     "word": " there's",
-     "start": 26.02,
-     "end": 26.34
+     "word": " the",
+     "start": 1.71,
+     "end": 1.87
     },
     {
-     "word": " gators",
-     "start": 26.34,
-     "end": 26.68
+     "word": " car's",
+     "start": 1.87,
+     "end": 2.19
     },
     {
-     "word": " down",
-     "start": 26.68,
-     "end": 27.0
+     "word": " having",
+     "start": 2.19,
+     "end": 2.41
     },
     {
-     "word": " there.",
-     "start": 27.0,
-     "end": 27.34
+     "word": " an",
+     "start": 2.41,
+     "end": 2.51
     },
     {
-     "word": " Water",
-     "start": 35.1,
-     "end": 35.3
+     "word": " orgasm.",
+     "start": 2.51,
+     "end": 3.07
     },
     {
-     "word": " looks",
-     "start": 35.3,
-     "end": 35.48
+     "word": " What",
+     "start": 3.69,
+     "end": 3.93
     },
     {
-     "word": " like",
-     "start": 35.48,
-     "end": 35.64
+     "word": " the",
+     "start": 18.14,
+     "end": 18.3
     },
     {
-     "word": " shit.",
-     "start": 35.64,
-     "end": 36.06
+     "word": " fuck?",
+     "start": 18.3,
+     "end": 18.58
     },
     {
-     "word": " You",
-     "start": 36.44,
-     "end": 36.5
+     "word": " Uh...",
+     "start": 35.98,
+     "end": 36.52
     },
     {
-     "word": " want",
-     "start": 36.5,
-     "end": 36.56
-    },
-    {
-     "word": " me",
-     "start": 36.56,
-     "end": 36.66
-    },
-    {
-     "word": " to",
-     "start": 36.66,
+     "word": " Is",
+     "start": 36.52,
      "end": 36.74
     },
     {
-     "word": " jump",
+     "word": " anyone",
      "start": 36.74,
-     "end": 36.9
-    },
-    {
-     "word": " in",
-     "start": 36.9,
      "end": 37.02
     },
     {
-     "word": " that",
-     "start": 37.02,
-     "end": 37.16
-    },
-    {
-     "word": " caca",
-     "start": 37.16,
-     "end": 37.36
-    },
-    {
-     "word": " water?",
-     "start": 37.36,
-     "end": 37.74
-    },
-    {
-     "word": " Fuck",
-     "start": 54.65,
-     "end": 54.87
-    },
-    {
-     "word": " up",
-     "start": 54.87,
-     "end": 55.05
-    },
-    {
-     "word": " their",
-     "start": 55.05,
-     "end": 55.23
-    },
-    {
-     "word": " bike.",
-     "start": 55.23,
-     "end": 55.55
-    },
-    {
-     "word": " Get",
-     "start": 61.02,
-     "end": 61.24
-    },
-    {
      "word": " out",
-     "start": 61.24,
-     "end": 61.42
+     "start": 37.02,
+     "end": 37.34
     },
     {
-     "word": " of",
-     "start": 61.42,
-     "end": 61.54
+     "word": " there?",
+     "start": 37.34,
+     "end": 37.62
     },
     {
-     "word": " here.",
-     "start": 61.54,
-     "end": 61.72
+     "word": " What",
+     "start": 44.53,
+     "end": 44.97
+    },
+    {
+     "word": " the",
+     "start": 44.97,
+     "end": 45.23
+    },
+    {
+     "word": " fuck?",
+     "start": 45.23,
+     "end": 45.67
+    },
+    {
+     "word": " I",
+     "start": 46.09,
+     "end": 46.19
+    },
+    {
+     "word": " can't",
+     "start": 54.03,
+     "end": 54.15
+    },
+    {
+     "word": " see",
+     "start": 54.15,
+     "end": 54.41
+    },
+    {
+     "word": " anything.",
+     "start": 54.41,
+     "end": 54.77
+    },
+    {
+     "word": " There's",
+     "start": 56.29,
+     "end": 56.83
+    },
+    {
+     "word": " a",
+     "start": 56.83,
+     "end": 56.93
+    },
+    {
+     "word": " bag",
+     "start": 56.93,
+     "end": 57.15
+    },
+    {
+     "word": " on",
+     "start": 57.15,
+     "end": 57.35
+    },
+    {
+     "word": " the",
+     "start": 57.35,
+     "end": 57.47
+    },
+    {
+     "word": " floor.",
+     "start": 57.47,
+     "end": 57.67
     }
    ],
    "metrics": {
-    "motion": 0.37805555555555553,
-    "motion_p90": 0.6463472222222222,
-    "static_share": 0.038910505836575876,
-    "peak_db": 14.411880493164062,
-    "level_db": -34.62628173828125
+    "motion": 0.10111111111111111,
+    "motion_p90": 0.27402777777777776,
+    "static_share": 0.012448132780082987,
+    "peak_db": 10.089803695678711,
+    "level_db": -34.6799430847168
+   },
+   "silence": []
+  },
+  "chat-2945058027-492": {
+   "id": "chat-2945058027-492",
+   "url": "https://www.twitch.tv/videos/2945058027",
+   "section": [
+    22111.764292,
+    22167.764292
+   ],
+   "kind": "chat",
+   "views": 63,
+   "title": "",
+   "vod": "2945058027",
+   "vod_t": 22111.764292,
+   "group": "en",
+   "login": "ironmouse",
+   "name": "ironmouse",
+   "viewers": 8255,
+   "chat_score": 2.74,
+   "found_at": "2026-11-30T12:24:38.273952+00:00",
+   "spike_at": "2026-11-30T12:13:50.764292+00:00",
+   "chat": [
+    "17x ono",
+    "5x o7",
+    "5x FLASHBANG",
+    "4x glorp",
+    "3x uh oh",
+    "3x MONKA",
+    "shes prEGGnant",
+    "WE ARE GETTING PROBED",
+    "what the",
+    "Welll Fuck",
+    "bye",
+    "nilaScared",
+    "fifigo1Panick",
+    "your turn"
+   ],
+   "source": "cut from the live stream at a chat spike: 63 chatters in 15 s, 2.7x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-11-30T12:25:28.698881+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.5,
+   "words": [
+    {
+     "word": " Dark",
+     "start": 0.72,
+     "end": 1.4
+    },
+    {
+     "word": " naked.",
+     "start": 1.4,
+     "end": 2.96
+    },
+    {
+     "word": " So",
+     "start": 25.03,
+     "end": 25.39
+    },
+    {
+     "word": " I",
+     "start": 25.39,
+     "end": 25.51
+    },
+    {
+     "word": " retrieve",
+     "start": 25.51,
+     "end": 25.99
+    },
+    {
+     "word": " your",
+     "start": 25.99,
+     "end": 26.67
+    },
+    {
+     "word": " car.",
+     "start": 26.67,
+     "end": 27.19
+    },
+    {
+     "word": " Oh,",
+     "start": 34.1,
+     "end": 34.48
+    },
+    {
+     "word": " shit!",
+     "start": 34.66,
+     "end": 34.88
+    },
+    {
+     "word": " What",
+     "start": 35.86,
+     "end": 35.86
+    },
+    {
+     "word": " the",
+     "start": 35.86,
+     "end": 35.86
+    },
+    {
+     "word": " fuck?",
+     "start": 35.86,
+     "end": 36.16
+    },
+    {
+     "word": " What",
+     "start": 37.6,
+     "end": 38.62
+    },
+    {
+     "word": " the",
+     "start": 45.02,
+     "end": 45.4
+    },
+    {
+     "word": " heck?",
+     "start": 45.4,
+     "end": 45.4
+    },
+    {
+     "word": " What",
+     "start": 45.94,
+     "end": 46.96
+    },
+    {
+     "word": " the",
+     "start": 49.26,
+     "end": 49.52
+    },
+    {
+     "word": " heck?",
+     "start": 49.52,
+     "end": 49.82
+    },
+    {
+     "word": " Jason?",
+     "start": 52.48,
+     "end": 53.12
+    },
+    {
+     "word": " Jay?",
+     "start": 53.89,
+     "end": 54.4
+    },
+    {
+     "word": " Hey!",
+     "start": 55.04,
+     "end": 55.54
+    }
+   ],
+   "metrics": {
+    "motion": 0.1967361111111111,
+    "motion_p90": 0.5057361111111112,
+    "static_share": 0.008888888888888889,
+    "peak_db": 21.128870010375977,
+    "level_db": -41.179969787597656
+   },
+   "silence": []
+  },
+  "chat-2945058027-498": {
+   "id": "chat-2945058027-498",
+   "url": "https://www.twitch.tv/videos/2945058027",
+   "section": [
+    22411.27531,
+    22467.27531
+   ],
+   "kind": "chat",
+   "views": 41,
+   "title": "",
+   "vod": "2945058027",
+   "vod_t": 22411.27531,
+   "group": "en",
+   "login": "ironmouse",
+   "name": "ironmouse",
+   "viewers": 8255,
+   "chat_score": 2.73,
+   "found_at": "2026-11-30T12:24:38.358445+00:00",
+   "spike_at": "2026-11-30T12:18:50.275310+00:00",
+   "chat": [
+    "17x om",
+    "4x lol",
+    "2x Yo",
+    "he ran LUL",
+    "LUL",
+    "I'm here",
+    "wtf",
+    "the alien lol",
+    "Classic jason",
+    "That’s why no headlights",
+    "he walked all the way"
+   ],
+   "source": "cut from the live stream at a chat spike: 41 chatters in 15 s, 2.7x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-11-30T12:25:54.909160+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 65.5,
+   "words": [
+    {
+     "word": " I",
+     "start": 0.86,
+     "end": 1.38
+    },
+    {
+     "word": " had",
+     "start": 1.38,
+     "end": 1.5
+    },
+    {
+     "word": " a",
+     "start": 1.5,
+     "end": 1.86
+    },
+    {
+     "word": " dream",
+     "start": 1.86,
+     "end": 2.12
+    },
+    {
+     "word": " that",
+     "start": 2.12,
+     "end": 4.14
+    },
+    {
+     "word": " I",
+     "start": 4.14,
+     "end": 4.26
+    },
+    {
+     "word": " was",
+     "start": 4.26,
+     "end": 4.52
+    },
+    {
+     "word": " a",
+     "start": 4.52,
+     "end": 4.7
+    },
+    {
+     "word": " bunny",
+     "start": 4.7,
+     "end": 5.04
+    },
+    {
+     "word": " in",
+     "start": 5.04,
+     "end": 5.34
+    },
+    {
+     "word": " a",
+     "start": 5.34,
+     "end": 5.48
+    },
+    {
+     "word": " page's",
+     "start": 5.48,
+     "end": 6.06
+    },
+    {
+     "word": " pet",
+     "start": 6.06,
+     "end": 6.38
+    },
+    {
+     "word": " shop,",
+     "start": 6.38,
+     "end": 6.92
+    },
+    {
+     "word": " I",
+     "start": 7.12,
+     "end": 7.74
+    },
+    {
+     "word": " told",
+     "start": 7.74,
+     "end": 7.88
+    },
+    {
+     "word": " you",
+     "start": 7.88,
+     "end": 8.06
+    },
+    {
+     "word": " no",
+     "start": 8.06,
+     "end": 9.14
+    },
+    {
+     "word": " one",
+     "start": 9.14,
+     "end": 9.28
+    },
+    {
+     "word": " answered,",
+     "start": 9.28,
+     "end": 9.54
+    },
+    {
+     "word": " oh",
+     "start": 9.9,
+     "end": 10.68
+    },
+    {
+     "word": " my",
+     "start": 10.68,
+     "end": 11.02
+    },
+    {
+     "word": " god",
+     "start": 11.02,
+     "end": 11.2
+    },
+    {
+     "word": " he's",
+     "start": 11.2,
+     "end": 11.44
+    },
+    {
+     "word": " driving",
+     "start": 11.44,
+     "end": 11.68
+    },
+    {
+     "word": " to",
+     "start": 11.68,
+     "end": 12.06
+    },
+    {
+     "word": " me.",
+     "start": 12.06,
+     "end": 12.24
+    },
+    {
+     "word": " What",
+     "start": 42.48,
+     "end": 42.78
+    },
+    {
+     "word": " the",
+     "start": 42.78,
+     "end": 42.92
+    },
+    {
+     "word": " fuck?",
+     "start": 42.92,
+     "end": 43.3
+    },
+    {
+     "word": " Okay",
+     "start": 43.44,
+     "end": 43.62
+    },
+    {
+     "word": " we'll",
+     "start": 43.62,
+     "end": 43.84
+    },
+    {
+     "word": " fuck",
+     "start": 43.84,
+     "end": 44.02
+    },
+    {
+     "word": " off",
+     "start": 44.02,
+     "end": 44.26
+    },
+    {
+     "word": " then.",
+     "start": 44.26,
+     "end": 44.52
+    },
+    {
+     "word": " What?",
+     "start": 52.22,
+     "end": 52.74
+    }
+   ],
+   "metrics": {
+    "motion": 0.4034027777777778,
+    "motion_p90": 0.6069444444444444,
+    "static_share": 0.08045977011494253,
+    "peak_db": 8.159161567687988,
+    "level_db": -22.103214263916016
    },
    "silence": []
   }
@@ -7346,6 +7707,6 @@
    "seconds": 29.1
   }
  },
- "checked_n": 920,
+ "checked_n": 923,
  "check_errors": {}
 }
