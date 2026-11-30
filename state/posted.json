@@ -1674,14 +1674,6 @@
   }
  },
  "rejected": {
-  "chat-2941301054-975": {
-   "at": "2026-11-27T01:45:29.738630+00:00",
-   "why": "picture is almost static (motion 0.03)",
-   "login": "bratishkinoff",
-   "kind": "chat",
-   "vod": "2941301054",
-   "vod_t": 43845.021272
-  },
   "chat-2941731348-226": {
    "at": "2026-11-27T02:28:44.900025+00:00",
    "why": "editor: no webcam in the picture",
@@ -8578,6 +8570,171 @@
     "level_db": -35.13335418701172
    },
    "silence": []
+  },
+  "chat-2944644083-431": {
+   "id": "chat-2944644083-431",
+   "url": "https://www.twitch.tv/videos/2944644083",
+   "section": [
+    19368.938095,
+    19424.938095
+   ],
+   "kind": "chat",
+   "views": 80,
+   "title": "",
+   "vod": "2944644083",
+   "vod_t": 19368.938095,
+   "group": "en",
+   "login": "realkatieb",
+   "name": "RealKatieB",
+   "viewers": 5945,
+   "chat_score": 4.71,
+   "found_at": "2026-11-30T02:03:53.526150+00:00",
+   "spike_at": "2026-11-30T01:46:05.938095+00:00",
+   "chat": [
+    "8x yes",
+    "7x OH",
+    "7x o7",
+    "6x well",
+    "2x OMG",
+    "2x NOOOO",
+    "2x bro",
+    "2x oof",
+    "2x PROTECT HIM",
+    "2x girl",
+    "2x rip",
+    "2x well yeah",
+    "use your slow mode",
+    "Gir",
+    "YOU HAVE TO COVER HIM",
+    "protect him!",
+    "ITS OOOOOOOKK ITS OKKK WALK IT OFFFF",
+    "@sassysuzie2 LMFAO",
+    "lock in",
+    "okay but is 10k really worth all that???"
+   ],
+   "source": "cut from the live stream at a chat spike: 80 chatters in 15 s, 4.7x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-11-30T02:04:25.876978+00:00",
+   "cam": [
+    93,
+    368,
+    331,
+    233
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 65.0,
+   "words": [
+    {
+     "word": " Today",
+     "start": 21.62,
+     "end": 22.38
+    },
+    {
+     "word": " Jbaby",
+     "start": 23.26,
+     "end": 24.02
+    },
+    {
+     "word": " I'm",
+     "start": 24.02,
+     "end": 24.24
+    },
+    {
+     "word": " behind",
+     "start": 24.24,
+     "end": 24.44
+    },
+    {
+     "word": " you",
+     "start": 24.44,
+     "end": 24.74
+    },
+    {
+     "word": " Fuck",
+     "start": 35.18,
+     "end": 35.94
+    },
+    {
+     "word": " Jason",
+     "start": 44.96,
+     "end": 45.44
+    },
+    {
+     "word": " that",
+     "start": 45.44,
+     "end": 46.42
+    },
+    {
+     "word": " my",
+     "start": 46.42,
+     "end": 46.6
+    },
+    {
+     "word": " fault",
+     "start": 46.6,
+     "end": 47.06
+    },
+    {
+     "word": " I",
+     "start": 47.06,
+     "end": 48.42
+    },
+    {
+     "word": " didn't",
+     "start": 48.42,
+     "end": 48.58
+    },
+    {
+     "word": " shoot",
+     "start": 48.58,
+     "end": 48.8
+    },
+    {
+     "word": " him",
+     "start": 48.8,
+     "end": 48.96
+    },
+    {
+     "word": " Get",
+     "start": 61.96,
+     "end": 63.36
+    },
+    {
+     "word": " the",
+     "start": 63.36,
+     "end": 63.36
+    },
+    {
+     "word": " fuck",
+     "start": 63.36,
+     "end": 63.36
+    },
+    {
+     "word": " out",
+     "start": 63.36,
+     "end": 63.36
+    },
+    {
+     "word": " Go",
+     "start": 63.36,
+     "end": 63.36
+    },
+    {
+     "word": " go",
+     "start": 63.36,
+     "end": 64.38
+    }
+   ],
+   "metrics": {
+    "motion": 0.27097382350808497,
+    "motion_p90": 0.5212239866579653,
+    "static_share": 0.16602316602316602,
+    "peak_db": 6.7176666259765625,
+    "level_db": -33.17733383178711
+   },
+   "silence": []
   }
  },
  "pool": {
@@ -10281,6 +10438,6 @@
    "seconds": 22.1
   }
  },
- "checked_n": 856,
+ "checked_n": 857,
  "check_errors": {}
 }
