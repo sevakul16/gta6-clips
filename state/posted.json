@@ -1674,14 +1674,6 @@
   }
  },
  "rejected": {
-  "chat-2941731348-330": {
-   "at": "2026-11-27T02:50:32.108106+00:00",
-   "why": "picture is almost static (motion 0.00)",
-   "login": "avoidingthepuddle",
-   "kind": "chat",
-   "vod": "2941731348",
-   "vod_t": 14852.301953
-  },
   "KindTacitFloofBuddhaBar-tmFb0wmfjQyNnfwR": {
    "at": "2026-11-27T03:33:57.036776+00:00",
    "why": "editor: 3/10, Lucia stands by a shack during a phone call with Jason while a tiny figure far in the field huffs from a gas can; 'what is it doing'. The joke is a barely visible background detail, the picture hardly moves.",
@@ -7619,6 +7611,58 @@
     "level_db": -30.41187286376953
    },
    "silence": []
+  },
+  "chat-2944724939-405": {
+   "id": "chat-2944724939-405",
+   "url": "https://www.twitch.tv/videos/2944724939",
+   "section": [
+    18200.450155,
+    18256.450155
+   ],
+   "kind": "chat",
+   "views": 44,
+   "title": "",
+   "vod": "2944724939",
+   "vod_t": 18200.450155,
+   "group": "en",
+   "login": "penta",
+   "name": "PENTA",
+   "viewers": 3103,
+   "chat_score": 4.0,
+   "found_at": "2026-11-30T03:10:34.470701+00:00",
+   "spike_at": "2026-11-30T03:00:21.450155+00:00",
+   "chat": [
+    "16x om",
+    "2x oh",
+    "2x KEKL",
+    "2x lol",
+    "2x LUL",
+    "OMEGALUL",
+    "OMEGALAUGHING",
+    "KEKW",
+    "hahhahahah",
+    "Lmao",
+    "MingLee",
+    "LMFAO",
+    "ha"
+   ],
+   "source": "cut from the live stream at a chat spike: 44 chatters in 15 s, 4.0x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-11-30T03:11:06.590607+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.0,
+   "words": [],
+   "metrics": {
+    "motion": 0.47854166666666664,
+    "motion_p90": 0.7713472222222223,
+    "static_share": 0.04035874439461883,
+    "peak_db": 5.4990081787109375,
+    "level_db": -34.34748077392578
+   },
+   "silence": []
   }
  },
  "pool": {
@@ -9322,6 +9366,6 @@
    "seconds": 22.1
   }
  },
- "checked_n": 864,
+ "checked_n": 865,
  "check_errors": {}
 }
