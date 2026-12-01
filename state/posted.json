@@ -5834,6 +5834,14 @@
    "kind": "chat",
    "vod": "2946192491",
    "vod_t": 10501.384818
+  },
+  "FuriousGoldenWatercressVoteYea-mTAZurs88Gp_7s26": {
+   "at": "2026-12-01T19:13:49.812568+00:00",
+   "why": "streamer fills the screen, no gameplay",
+   "login": "skywhywalker",
+   "kind": "clip",
+   "vod": "2945301676",
+   "vod_t": 4323
   }
  },
  "pending": {
@@ -9065,6 +9073,180 @@
     "level_db": -23.25897979736328
    },
    "silence": []
+  },
+  "chat-2946168609-370": {
+   "id": "chat-2946168609-370",
+   "url": "https://www.twitch.tv/videos/2946168609",
+   "section": [
+    16643.933215,
+    16699.933215
+   ],
+   "kind": "chat",
+   "views": 65,
+   "title": "",
+   "vod": "2946168609",
+   "vod_t": 16643.933215,
+   "group": "en",
+   "login": "elajjaz",
+   "name": "Elajjaz",
+   "viewers": 6178,
+   "chat_score": 5.42,
+   "found_at": "2026-12-01T19:13:13.704978+00:00",
+   "spike_at": "2026-12-01T19:02:00.933215+00:00",
+   "chat": [
+    "15x keke",
+    "11x WICKED",
+    "7x CLIVE",
+    "4x catDespair",
+    "3x LULE",
+    "2x Clive Pog",
+    "sodaJam",
+    "classic Jesn moment",
+    "Its gonna be tough now because Ela forgot to disguise himself.",
+    "CLIVE Returns",
+    "Jesn I like this hat",
+    "They have better aim at civilians than on Lucia and Clive Jesn",
+    "jorkin give my hat back",
+    "Casual Fridays GIGACHAD"
+   ],
+   "source": "cut from the live stream at a chat spike: 65 chatters in 15 s, 5.4x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-01T19:14:18.314426+00:00",
+   "cam": [
+    0,
+    400,
+    525,
+    369
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 61.6,
+   "words": [
+    {
+     "word": " oh",
+     "start": 13.89,
+     "end": 14.41
+    },
+    {
+     "word": " no",
+     "start": 14.41,
+     "end": 14.59
+    },
+    {
+     "word": " come",
+     "start": 25.51,
+     "end": 26.03
+    },
+    {
+     "word": " on",
+     "start": 31.09,
+     "end": 31.61
+    },
+    {
+     "word": " let's",
+     "start": 31.61,
+     "end": 31.79
+    },
+    {
+     "word": " go",
+     "start": 31.79,
+     "end": 32.01
+    },
+    {
+     "word": " why",
+     "start": 32.01,
+     "end": 33.01
+    },
+    {
+     "word": " does",
+     "start": 44.98,
+     "end": 45.14
+    },
+    {
+     "word": " he",
+     "start": 45.14,
+     "end": 45.3
+    },
+    {
+     "word": " have",
+     "start": 45.3,
+     "end": 45.52
+    },
+    {
+     "word": " the",
+     "start": 45.52,
+     "end": 45.64
+    },
+    {
+     "word": " blue",
+     "start": 45.64,
+     "end": 45.9
+    },
+    {
+     "word": " hat",
+     "start": 45.9,
+     "end": 46.26
+    },
+    {
+     "word": " on",
+     "start": 46.26,
+     "end": 46.54
+    },
+    {
+     "word": " what",
+     "start": 46.54,
+     "end": 47.22
+    },
+    {
+     "word": " the",
+     "start": 47.22,
+     "end": 47.38
+    },
+    {
+     "word": " fuck",
+     "start": 47.38,
+     "end": 47.76
+    },
+    {
+     "word": " I",
+     "start": 47.76,
+     "end": 48.02
+    },
+    {
+     "word": " said",
+     "start": 48.02,
+     "end": 48.6
+    },
+    {
+     "word": " put",
+     "start": 48.6,
+     "end": 48.8
+    },
+    {
+     "word": " the",
+     "start": 48.8,
+     "end": 48.96
+    },
+    {
+     "word": " helmet",
+     "start": 48.96,
+     "end": 49.24
+    },
+    {
+     "word": " on",
+     "start": 49.24,
+     "end": 49.5
+    }
+   ],
+   "metrics": {
+    "motion": 0.4835283251231527,
+    "motion_p90": 0.7120997536945812,
+    "static_share": 0.004081632653061225,
+    "peak_db": 7.577024459838867,
+    "level_db": -24.865203857421875
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -10436,6 +10618,6 @@
    "seconds": 21.1
   }
  },
- "checked_n": 1155,
+ "checked_n": 1157,
  "check_errors": {}
 }
