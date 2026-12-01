@@ -6406,6 +6406,83 @@
     "level_db": -39.91584396362305
    },
    "silence": []
+  },
+  "FaithfulCautiousBunnyPunchTrees-z6ChnWRqOtUlVsFo": {
+   "id": "FaithfulCautiousBunnyPunchTrees-z6ChnWRqOtUlVsFo",
+   "vod": "2944217202",
+   "vod_t": 25915,
+   "group": "ru",
+   "views": 1002,
+   "title": "с днем матери",
+   "url": "https://www.twitch.tv/dmitry_bale/clip/FaithfulCautiousBunnyPunchTrees-z6ChnWRqOtUlVsFo",
+   "section": null,
+   "kind": "clip",
+   "hot": true,
+   "login": "dmitry_bale",
+   "name": "DMITRY_BALE",
+   "source": "Twitch clip made by a viewer, 1002 views: one of the most viewed GTA 6 clips on Twitch right now, titled \"с днем матери\"",
+   "at": "2026-12-01T11:55:37.642330+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 15.2,
+   "words": [
+    {
+     "word": " Мать,",
+     "start": 3.68,
+     "end": 4.6
+    },
+    {
+     "word": " ты",
+     "start": 4.84,
+     "end": 4.84
+    },
+    {
+     "word": " что?",
+     "start": 4.84,
+     "end": 5.06
+    },
+    {
+     "word": " Ты",
+     "start": 5.66,
+     "end": 5.8
+    },
+    {
+     "word": " что,",
+     "start": 5.8,
+     "end": 5.96
+    },
+    {
+     "word": " долбанулась?",
+     "start": 5.98,
+     "end": 6.76
+    },
+    {
+     "word": " Остудила",
+     "start": 12.36,
+     "end": 13.08
+    },
+    {
+     "word": " своя",
+     "start": 13.08,
+     "end": 13.4
+    },
+    {
+     "word": " траханье?",
+     "start": 13.4,
+     "end": 14.16
+    }
+   ],
+   "metrics": {
+    "motion": 0.4356597222222222,
+    "motion_p90": 0.7306458333333333,
+    "static_share": 0.016666666666666666,
+    "peak_db": 15.285600662231445,
+    "level_db": -32.540496826171875
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -7697,6 +7774,6 @@
    "seconds": 29.1
   }
  },
- "checked_n": 1106,
+ "checked_n": 1107,
  "check_errors": {}
 }
