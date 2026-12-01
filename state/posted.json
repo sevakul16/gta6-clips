@@ -1824,87 +1824,20 @@
    "vod_t": 15843,
    "hook": "Я имба, смотри",
    "request_id": "c999046183674d9a979301f2b743395e",
-   "cand": {
-    "id": "DignifiedBelovedSandpiperStoneLightning-Z-WxBvfLObnTdgcf",
-    "url": "https://www.twitch.tv/bratishkinoff/clip/DignifiedBelovedSandpiperStoneLightning-Z-WxBvfLObnTdgcf",
-    "section": null,
-    "kind": "clip",
-    "views": 301,
-    "title": "ЛЮСИЯ ДОГОНЯЕТ",
-    "vod": "2945223687",
-    "vod_t": 15843,
-    "group": "ru",
-    "login": "bratishkinoff",
-    "name": "bratishkinOFF",
-    "source": "Twitch clip made by a viewer, 301 views, titled \"ЛЮСИЯ ДОГОНЯЕТ\"",
-    "at": "2026-12-01T09:22:04.728574+00:00",
-    "cam": [
-     55,
-     604,
-     449,
-     316
-    ],
-    "size": [
-     2560,
-     1440
-    ],
-    "dur": 13.9,
-    "words": [
-     {
-      "word": " Да",
-      "start": 4.53,
-      "end": 5.05
-     },
-     {
-      "word": " ну",
-      "start": 5.05,
-      "end": 5.23
-     },
-     {
-      "word": " и",
-      "start": 5.23,
-      "end": 5.37
-     },
-     {
-      "word": " башит,",
-      "start": 5.37,
-      "end": 5.89
-     },
-     {
-      "word": " я",
-      "start": 5.97,
-      "end": 6.05
-     },
-     {
-      "word": " имбалдый,",
-      "start": 6.05,
-      "end": 6.63
-     },
-     {
-      "word": " смотри!",
-      "start": 6.63,
-      "end": 7.01
-     },
-     {
-      "word": " Блядь!",
-      "start": 10.15,
-      "end": 10.79
-     }
-    ],
-    "metrics": {
-     "motion": 0.35802334856065554,
-     "motion_p90": 0.6450003625552898,
-     "static_share": 0.0,
-     "peak_db": 8.249778747558594,
-     "level_db": -31.71329689025879
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "https://www.youtube.com/watch?v=By7fwbYGa1Y",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
     },
-    "silence": [],
-    "caption": "Сказал «я имба, смотри» и тут же разбил машину. Люсия догнала на велике 💀",
-    "hook": "Я имба, смотри",
-    "cover_at": 12.1,
-    "score": 6,
-    "keep": null
-   }
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.viral42/video/7714263587732180263"
+    }
+   ]
   }
  },
  "rejected": {
