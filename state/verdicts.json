@@ -1,52 +1,4 @@
 {
- "chat-2943926244-429": {
-  "at": "2026-11-29T09:14:24.188854+00:00",
-  "moment_score": 4,
-  "what_happens": "Heist getaway on foot, switches characters and finds the partner suddenly standing next to them, chat jokes about teleporting. Confusing without context, mostly running through streets, no clear payoff.",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
- "chat-2943926244-462": {
-  "at": "2026-11-29T09:14:24.234823+00:00",
-  "moment_score": 4,
-  "what_happens": "Night shootout while leaving a building, runs out the front into police fire and gets wasted. Ordinary mission death, dark footage with a red damage haze, slurs in the on-screen chat.",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
- "chat-2943926244-464": {
-  "at": "2026-11-29T09:14:24.285966+00:00",
-  "moment_score": 4,
-  "what_happens": "Night police chase with repeated bumps into walls and bushes while screaming, then hides in a salon. Dark footage, ordinary chase, chat mostly complains about the volume; slur in the speech.",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
- "chat-2943884707-525": {
-  "at": "2026-11-29T09:14:24.330307+00:00",
-  "moment_score": 4,
-  "what_happens": "Scripted heist escape: firefight with police in a construction zone, running after the crew. Mission set piece without an unexpected event.",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
- "chat-2943884707-533": {
-  "at": "2026-11-29T09:14:24.381681+00:00",
-  "moment_score": 5,
-  "what_happens": "Heist escape: steals a taxi as the getaway car, drives into a highway pile-up in the wrong lane, mission failed because a crew member died; chat laughs. Mission fail with a decent reaction but no verbal setup, hazy cluttered footage. Below the bar for a stocked EN shelf.",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
- "chat-2943884707-567": {
-  "at": "2026-11-29T09:14:24.427618+00:00",
-  "moment_score": 2,
-  "what_happens": "Moves money between accounts on the in-game phone, then the save menu and a loading screen. No gameplay event, near-mute sound.",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
  "SmallConsiderateWrenYee-4EkdquGkCRYuqDnb": {
   "at": "2026-11-29T10:13:44.432348+00:00",
   "moment_score": 4,
@@ -2584,5 +2536,73 @@
   "gameplay_visible": true,
   "gambling_ad": false,
   "caption": ""
+ },
+ "chat-2945787826-547": {
+  "at": "2026-12-01T09:17:24.391544+00:00",
+  "moment_score": 2,
+  "what_happens": "Story cutscene in a helicopter, then a fly-to-the-bridge objective. Cutscene and story spoiler, no event.",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2945787826-558": {
+  "at": "2026-12-01T09:17:24.443468+00:00",
+  "moment_score": 2,
+  "what_happens": "Night-vision stealth at a base with crude scripted dialogue. Dark, no event.",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2945787826-566": {
+  "at": "2026-12-01T09:17:24.490568+00:00",
+  "moment_score": 3,
+  "what_happens": "Very dark night mission defending a helicopter with a rifle. No readable event, almost no speech.",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2945787826-570": {
+  "at": "2026-12-01T09:17:24.543487+00:00",
+  "moment_score": 1,
+  "what_happens": "Story walk through a dark spa ending on a nude NPC in a pool. Nudity, story scene, near-mute (-39.7 dB).",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2945787826-572": {
+  "at": "2026-12-01T09:17:24.586087+00:00",
+  "moment_score": 2,
+  "what_happens": "Story cutscene with an NPC in a towel and a returning-character reveal. Cutscene and story spoiler.",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2945787826-575": {
+  "at": "2026-12-01T09:17:24.637365+00:00",
+  "moment_score": 1,
+  "what_happens": "Story cutscene with a pleading character at gunpoint and blood. Violent cutscene, spoiler.",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2945787826-587": {
+  "at": "2026-12-01T09:17:24.681523+00:00",
+  "moment_score": 1,
+  "what_happens": "Not GTA 6: a clip of another game watched in a browser, then full-screen webcam talk about music. Near-mute (-46.5 dB).",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "DignifiedBelovedSandpiperStoneLightning-Z-WxBvfLObnTdgcf": {
+  "at": "2026-12-01T09:17:24.722564+00:00",
+  "moment_score": 6,
+  "what_happens": "Driving a battered hatchback on a daytime highway with the front-facing camera, brags to chat (I am cracked, watch), crashes a second later; the partner character rides up to the wreck on a bicycle and the driver asks for help. Verbal setup self-own with a clear payoff. Detector cam box is correct; sponsor widgets and betting logo sit at x>0.84, outside the crop.",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": "Сказал «я имба, смотри» и тут же разбил машину. Люсия догнала на велике 💀",
+  "keep_start": 0.0,
+  "keep_end": 13.9,
+  "hook": "Я имба, смотри",
+  "cover_at": 12.1
  }
 }
