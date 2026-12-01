@@ -1,64 +1,4 @@
 {
- "chat-2942704974-3419": {
-  "at": "2026-11-29T18:14:10.219822+00:00",
-  "moment_score": 3,
-  "what_happens": "Night crash into a swamp, then a long stay in the audio settings complaining about the in-game music; mostly menus, dark",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
- "chat-2944253931-403": {
-  "at": "2026-11-29T18:14:10.277837+00:00",
-  "moment_score": 3,
-  "what_happens": "Map and a stunt-mission cutscene with banter to chat; no gameplay event in the clip",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
- "chat-2944402022-113": {
-  "at": "2026-11-29T18:14:10.336725+00:00",
-  "moment_score": 2,
-  "what_happens": "Gun shop and eyewear menus with talk about buying weapons; no event",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
- "chat-2944411795-93": {
-  "at": "2026-11-29T18:14:10.386847+00:00",
-  "moment_score": 3,
-  "what_happens": "Looting a drug lab after a shootout, bodies on the floor and plants; no event, drug theme",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
- "chat-2944411795-98": {
-  "at": "2026-11-29T18:14:10.429309+00:00",
-  "moment_score": 3,
-  "what_happens": "Rant about the wanted system while driving with three stars; opinion talk, nothing happens",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
- "chat-2944411795-113": {
-  "at": "2026-11-29T18:14:10.479272+00:00",
-  "moment_score": 3,
-  "what_happens": "Running, stealing a car and talking about outfits and makeup; no event",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
- "chat-2944273241-323": {
-  "at": "2026-11-29T18:14:10.524764+00:00",
-  "moment_score": 6,
-  "what_happens": "Police chase in a smoking sports car ends at a construction barrier: the car blows, both characters land on the overpass wall on fire, WASTED, shocked face and a delighted reaction afterwards",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": "Smoking engine, police chase, one barrier. \"Never had that happen before\" 🔥💀",
-  "keep_start": 37.5,
-  "keep_end": 58.0,
-  "hook": "Never had that happen",
-  "cover_at": 42.0
- },
  "chat-2942704974-3466": {
   "at": "2026-11-29T19:14:54.467837+00:00",
   "moment_score": 3,
@@ -2579,6 +2519,80 @@
   "at": "2026-12-01T17:14:21.179994+00:00",
   "moment_score": 1,
   "what_happens": "Story cutscene in a meat locker with a character forced onto a chopping block at gunpoint. No webcam and no avatar; violent cutscene, spoiler, near-mute (-43.5 dB median with no speech from the streamer).",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2946140806-334": {
+  "at": "2026-12-01T18:17:23.316326+00:00",
+  "moment_score": 6,
+  "what_happens": "Motorbike ride with Lucia as passenger; says this is me after the stream on the way to get fast food, crashes three seconds later, both riders thrown, says thats not me and apologises to Lucia. Verbal setup self-own with clear payoff, 40x LOL in chat. Saved cam box drawn and verified.",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": "This is me on the way to get fast food after stream. Three seconds later 💀",
+  "keep_start": 27.0,
+  "keep_end": 48.0,
+  "cam": [
+   0.06,
+   0.625,
+   0.3,
+   0.375
+  ],
+  "hook": "That's not me",
+  "cover_at": 39.2
+ },
+ "chat-2946149798-286": {
+  "at": "2026-12-01T18:17:23.362554+00:00",
+  "moment_score": 2,
+  "what_happens": "Car shop menu, walking around a lot at dusk, phone menu and reading donations; no event.",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2946168609-230": {
+  "at": "2026-12-01T18:17:23.405954+00:00",
+  "moment_score": 2,
+  "what_happens": "Scripted club scene at a DJ booth with dancers and suggestive song lyrics; no event.",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2946168609-242": {
+  "at": "2026-12-01T18:17:23.449691+00:00",
+  "moment_score": 2,
+  "what_happens": "Club concert cutscene with a rap performance; licensed-style music scene, no event.",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2946168609-251": {
+  "at": "2026-12-01T18:17:23.504597+00:00",
+  "moment_score": 2,
+  "what_happens": "Story mission escorting a performer through a dark club with explicit song lyrics, then the pause menu with retry options; no event.",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2946192491-190": {
+  "at": "2026-12-01T18:17:23.552229+00:00",
+  "moment_score": 2,
+  "what_happens": "Tyre-flip gym minigame with scripted dialogue; no webcam and no avatar; no speech from the streamer.",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2946192491-222": {
+  "at": "2026-12-01T18:17:23.604688+00:00",
+  "moment_score": 2,
+  "what_happens": "Stealth mission on a cruise ship, tranquilizer cookie for a guard dog; no webcam and no avatar; almost no speech.",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2946192491-234": {
+  "at": "2026-12-01T18:17:23.659199+00:00",
+  "moment_score": 2,
+  "what_happens": "Dark night mission planting explosives under a bridge; no webcam and no avatar; no event.",
   "gameplay_visible": true,
   "gambling_ad": false,
   "caption": ""
