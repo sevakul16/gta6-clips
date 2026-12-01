@@ -1808,22 +1808,6 @@
   }
  },
  "rejected": {
-  "chat-2942820363-578": {
-   "at": "2026-11-28T08:58:47.989326+00:00",
-   "why": "picture is almost static (motion 0.03)",
-   "login": "supertf",
-   "kind": "chat",
-   "vod": "2942820363",
-   "vod_t": 25980.080625
-  },
-  "chat-2942791227-624": {
-   "at": "2026-11-28T08:59:43.663133+00:00",
-   "why": "streamer fills the screen, no gameplay",
-   "login": "ludwig",
-   "kind": "chat",
-   "vod": "2942791227",
-   "vod_t": 28061.964113
-  },
   "chat-2943050203-174": {
    "at": "2026-11-28T09:20:57.735753+00:00",
    "why": "picture is almost static (motion 0.04)",
@@ -5999,6 +5983,14 @@
    "kind": "chat",
    "vod": "2945787826",
    "vod_t": 22833.885385
+  },
+  "chat-2945787826-596": {
+   "at": "2026-12-01T09:10:01.353686+00:00",
+   "why": "picture is almost static (motion 0.04)",
+   "login": "supertf",
+   "kind": "chat",
+   "vod": "2945787826",
+   "vod_t": 26806.84992
   }
  },
  "pending": {
@@ -9047,6 +9039,522 @@
     "level_db": -28.374860763549805
    },
    "silence": []
+  },
+  "chat-2945787826-587": {
+   "id": "chat-2945787826-587",
+   "url": "https://www.twitch.tv/videos/2945787826",
+   "section": [
+    26396.646739,
+    26452.646739
+   ],
+   "kind": "chat",
+   "views": 101,
+   "title": "",
+   "vod": "2945787826",
+   "vod_t": 26396.646739,
+   "group": "en",
+   "login": "supertf",
+   "name": "supertf",
+   "viewers": 5877,
+   "chat_score": 2.66,
+   "found_at": "2026-12-01T09:08:37.663661+00:00",
+   "spike_at": "2026-12-01T08:52:19.646739+00:00",
+   "chat": [
+    "34x WereGood",
+    "20x donkWalk",
+    "3x no",
+    "2x prePffttt",
+    "2x dude",
+    "2x Listening",
+    "2x donkWalk ͏",
+    "Thought he said funk",
+    "dude are you stuck in 2023",
+    "i would rather let the bar hit me",
+    "I dont think phonk is the worst but its whatever",
+    "why are u larping gym",
+    "yessssssssssss",
+    "donkWalk EZ",
+    "imagine taking a shit to this"
+   ],
+   "source": "cut from the live stream at a chat spike: 101 chatters in 15 s, 2.7x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-01T09:09:08.387583+00:00",
+   "cam": [
+    366,
+    96,
+    268,
+    189
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.0,
+   "words": [
+    {
+     "word": " What",
+     "start": 2.93,
+     "end": 3.39
+    },
+    {
+     "word": " do",
+     "start": 3.39,
+     "end": 3.45
+    },
+    {
+     "word": " you",
+     "start": 3.45,
+     "end": 3.49
+    },
+    {
+     "word": " think",
+     "start": 3.49,
+     "end": 3.57
+    },
+    {
+     "word": " the",
+     "start": 3.57,
+     "end": 3.67
+    },
+    {
+     "word": " worst",
+     "start": 3.67,
+     "end": 3.87
+    },
+    {
+     "word": " genre",
+     "start": 3.87,
+     "end": 4.17
+    },
+    {
+     "word": " of",
+     "start": 4.17,
+     "end": 4.37
+    },
+    {
+     "word": " music",
+     "start": 4.37,
+     "end": 4.55
+    },
+    {
+     "word": " is",
+     "start": 4.55,
+     "end": 4.93
+    },
+    {
+     "word": " and",
+     "start": 4.93,
+     "end": 5.57
+    },
+    {
+     "word": " why",
+     "start": 5.57,
+     "end": 5.71
+    },
+    {
+     "word": " is",
+     "start": 5.71,
+     "end": 5.85
+    },
+    {
+     "word": " it",
+     "start": 5.85,
+     "end": 5.91
+    },
+    {
+     "word": " funk?",
+     "start": 5.91,
+     "end": 6.15
+    },
+    {
+     "word": " But",
+     "start": 10.37,
+     "end": 10.85
+    },
+    {
+     "word": " you",
+     "start": 10.85,
+     "end": 11.33
+    },
+    {
+     "word": " know",
+     "start": 11.33,
+     "end": 11.43
+    },
+    {
+     "word": " who",
+     "start": 11.43,
+     "end": 11.55
+    },
+    {
+     "word": " actually",
+     "start": 11.55,
+     "end": 11.79
+    },
+    {
+     "word": " listen",
+     "start": 11.79,
+     "end": 11.99
+    },
+    {
+     "word": " to",
+     "start": 11.99,
+     "end": 12.09
+    },
+    {
+     "word": " funk",
+     "start": 12.09,
+     "end": 12.39
+    },
+    {
+     "word": " Super",
+     "start": 13.91,
+     "end": 14.39
+    },
+    {
+     "word": " super",
+     "start": 14.39,
+     "end": 14.87
+    },
+    {
+     "word": " actually",
+     "start": 14.87,
+     "end": 15.29
+    },
+    {
+     "word": " listens",
+     "start": 15.29,
+     "end": 15.59
+    },
+    {
+     "word": " to",
+     "start": 15.59,
+     "end": 15.77
+    },
+    {
+     "word": " funk.",
+     "start": 15.77,
+     "end": 16.03
+    },
+    {
+     "word": " I'm",
+     "start": 16.15,
+     "end": 16.61
+    },
+    {
+     "word": " so",
+     "start": 16.61,
+     "end": 16.87
+    },
+    {
+     "word": " dead",
+     "start": 16.87,
+     "end": 17.07
+    },
+    {
+     "word": "-ass",
+     "start": 17.07,
+     "end": 17.31
+    },
+    {
+     "word": " I",
+     "start": 18.81,
+     "end": 19.29
+    },
+    {
+     "word": " just",
+     "start": 19.29,
+     "end": 19.77
+    },
+    {
+     "word": " like",
+     "start": 19.77,
+     "end": 20.17
+    },
+    {
+     "word": " I",
+     "start": 20.17,
+     "end": 20.55
+    },
+    {
+     "word": " just",
+     "start": 20.55,
+     "end": 20.69
+    },
+    {
+     "word": " see",
+     "start": 20.69,
+     "end": 20.83
+    },
+    {
+     "word": " like",
+     "start": 20.83,
+     "end": 21.07
+    },
+    {
+     "word": " a",
+     "start": 21.07,
+     "end": 21.35
+    },
+    {
+     "word": " guy",
+     "start": 21.35,
+     "end": 21.59
+    },
+    {
+     "word": " walking",
+     "start": 21.59,
+     "end": 21.93
+    },
+    {
+     "word": " the",
+     "start": 21.93,
+     "end": 22.27
+    },
+    {
+     "word": " straight",
+     "start": 22.27,
+     "end": 22.43
+    },
+    {
+     "word": " line",
+     "start": 22.43,
+     "end": 22.67
+    },
+    {
+     "word": " in",
+     "start": 22.67,
+     "end": 22.85
+    },
+    {
+     "word": " the",
+     "start": 22.85,
+     "end": 22.91
+    },
+    {
+     "word": " TikTok",
+     "start": 22.91,
+     "end": 23.07
+    },
+    {
+     "word": " edit",
+     "start": 23.07,
+     "end": 23.41
+    },
+    {
+     "word": " every",
+     "start": 23.41,
+     "end": 23.73
+    },
+    {
+     "word": " time",
+     "start": 23.73,
+     "end": 23.97
+    },
+    {
+     "word": " You",
+     "start": 25.19,
+     "end": 25.67
+    },
+    {
+     "word": " guys",
+     "start": 25.67,
+     "end": 25.79
+    },
+    {
+     "word": " don't",
+     "start": 25.79,
+     "end": 25.91
+    },
+    {
+     "word": " fuck",
+     "start": 25.91,
+     "end": 26.07
+    },
+    {
+     "word": " with",
+     "start": 26.07,
+     "end": 26.23
+    },
+    {
+     "word": " it",
+     "start": 26.23,
+     "end": 26.43
+    },
+    {
+     "word": " That's",
+     "start": 28.4,
+     "end": 28.88
+    },
+    {
+     "word": " actually",
+     "start": 28.88,
+     "end": 29.26
+    },
+    {
+     "word": " your",
+     "start": 29.26,
+     "end": 29.42
+    },
+    {
+     "word": " worst",
+     "start": 29.42,
+     "end": 29.84
+    },
+    {
+     "word": " ick.",
+     "start": 29.84,
+     "end": 30.26
+    },
+    {
+     "word": " Okay,",
+     "start": 30.66,
+     "end": 31.14
+    },
+    {
+     "word": " but",
+     "start": 31.16,
+     "end": 31.3
+    },
+    {
+     "word": " imagine",
+     "start": 31.3,
+     "end": 31.6
+    },
+    {
+     "word": " grinding",
+     "start": 31.6,
+     "end": 32.1
+    },
+    {
+     "word": " out",
+     "start": 32.1,
+     "end": 32.32
+    },
+    {
+     "word": " a",
+     "start": 32.32,
+     "end": 32.44
+    },
+    {
+     "word": " set",
+     "start": 32.44,
+     "end": 32.66
+    },
+    {
+     "word": " to",
+     "start": 32.66,
+     "end": 32.84
+    },
+    {
+     "word": " this",
+     "start": 32.84,
+     "end": 33.1
+    },
+    {
+     "word": " Why",
+     "start": 33.1,
+     "end": 34.2
+    },
+    {
+     "word": " is",
+     "start": 51.77,
+     "end": 51.87
+    },
+    {
+     "word": " everyone",
+     "start": 51.87,
+     "end": 52.01
+    },
+    {
+     "word": " laughing?",
+     "start": 52.01,
+     "end": 52.51
+    }
+   ],
+   "metrics": {
+    "motion": 0.09342930444697833,
+    "motion_p90": 0.2605615735461802,
+    "static_share": 0.03587443946188341,
+    "peak_db": 24.75102996826172,
+    "level_db": -46.50389099121094
+   },
+   "silence": []
+  },
+  "DignifiedBelovedSandpiperStoneLightning-Z-WxBvfLObnTdgcf": {
+   "id": "DignifiedBelovedSandpiperStoneLightning-Z-WxBvfLObnTdgcf",
+   "url": "https://www.twitch.tv/bratishkinoff/clip/DignifiedBelovedSandpiperStoneLightning-Z-WxBvfLObnTdgcf",
+   "section": null,
+   "kind": "clip",
+   "views": 301,
+   "title": "ЛЮСИЯ ДОГОНЯЕТ",
+   "vod": "2945223687",
+   "vod_t": 15843,
+   "group": "ru",
+   "login": "bratishkinoff",
+   "name": "bratishkinOFF",
+   "source": "Twitch clip made by a viewer, 301 views, titled \"ЛЮСИЯ ДОГОНЯЕТ\"",
+   "at": "2026-12-01T09:09:34.562717+00:00",
+   "cam": [
+    55,
+    604,
+    449,
+    316
+   ],
+   "size": [
+    2560,
+    1440
+   ],
+   "dur": 13.9,
+   "words": [
+    {
+     "word": " Да",
+     "start": 4.53,
+     "end": 5.05
+    },
+    {
+     "word": " ну",
+     "start": 5.05,
+     "end": 5.23
+    },
+    {
+     "word": " и",
+     "start": 5.23,
+     "end": 5.37
+    },
+    {
+     "word": " башит,",
+     "start": 5.37,
+     "end": 5.89
+    },
+    {
+     "word": " я",
+     "start": 5.97,
+     "end": 6.05
+    },
+    {
+     "word": " имбалдый,",
+     "start": 6.05,
+     "end": 6.63
+    },
+    {
+     "word": " смотри!",
+     "start": 6.63,
+     "end": 7.01
+    },
+    {
+     "word": " Блядь!",
+     "start": 10.15,
+     "end": 10.79
+    }
+   ],
+   "metrics": {
+    "motion": 0.35802334856065554,
+    "motion_p90": 0.6450003625552898,
+    "static_share": 0.0,
+    "peak_db": 8.249778747558594,
+    "level_db": -31.71329689025879
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -10366,6 +10874,6 @@
    "seconds": 29.1
   }
  },
- "checked_n": 1097,
+ "checked_n": 1100,
  "check_errors": {}
 }
