@@ -1942,54 +1942,6 @@
   }
  },
  "rejected": {
-  "chat-2943706810-408": {
-   "at": "2026-11-29T04:33:10.046923+00:00",
-   "why": "editor: 4/10, Armored car run with wanted stars, types cheat codes on the in-game phone while driving, gets blown up and wasted. Ordinary death in a cheat run, no verbal setup, black screens for a third of the clip; two stronger agent00 clips already on the shelf.",
-   "login": "agent00",
-   "kind": "chat",
-   "vod": "2943706810",
-   "vod_t": 18351.973012
-  },
-  "chat-2943877411-198": {
-   "at": "2026-11-29T04:33:10.047303+00:00",
-   "why": "editor: 4/10, Story mission: bar cutscene, then a night parking-lot brawl with a short soldier while a crowd watches; streamer laughs. Mostly cutscene, dark footage, scripted fight.",
-   "login": "quarterjade",
-   "kind": "chat",
-   "vod": "2943877411",
-   "vod_t": 8884.376329
-  },
-  "chat-2943884707-145": {
-   "at": "2026-11-29T04:33:10.047733+00:00",
-   "why": "editor: 4/10, Scripted helicopter door-gunner mission, shoots down choppers and picks up a bazooka while joking 'not lethal'. Mission set piece, no unexpected event or self-own, dusk footage.",
-   "login": "supertf",
-   "kind": "chat",
-   "vod": "2943884707",
-   "vod_t": 6524.166954
-  },
-  "chat-2943560364-639": {
-   "at": "2026-11-29T04:33:10.048097+00:00",
-   "why": "editor: 3/10, Wanders around a mansion looking for a door, steals a car, spots a peacock on the lawn. Exploration talk, no event; fundraiser bar burned into the gameplay area.",
-   "login": "hasanabi",
-   "kind": "chat",
-   "vod": "2943560364",
-   "vod_t": 28756.141266
-  },
-  "chat-2943706810-426": {
-   "at": "2026-11-29T04:33:10.048532+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "agent00",
-   "kind": "chat",
-   "vod": "2943706810",
-   "vod_t": 19133.189671
-  },
-  "chat-2943706810-428": {
-   "at": "2026-11-29T04:33:10.048922+00:00",
-   "why": "editor: 2/10, Blows up a car, then follows a limping dog at night while chat urges to kill it; a slur in the speech. Hurting an animal as the joke, very dark.",
-   "login": "agent00",
-   "kind": "chat",
-   "vod": "2943706810",
-   "vod_t": 19228.230186
-  },
   "chat-2943877411-246": {
    "at": "2026-11-29T04:54:19.880913+00:00",
    "why": "picture is almost static (motion 0.02)",
@@ -5997,6 +5949,14 @@
    "kind": "chat",
    "vod": "2946378346",
    "vod_t": 31723.019044
+  },
+  "chat-2946809755-64": {
+   "at": "2026-12-02T04:42:25.117773+00:00",
+   "why": "streamer fills the screen, no gameplay",
+   "login": "fanum",
+   "kind": "chat",
+   "vod": "2946809755",
+   "vod_t": 2839.509443
   }
  },
  "pending": {
@@ -7510,6 +7470,986 @@
     "static_share": 0.10222222222222223,
     "peak_db": 16.3015079498291,
     "level_db": -34.286380767822266
+   },
+   "silence": []
+  },
+  "chat-2946378346-760": {
+   "id": "chat-2946378346-760",
+   "url": "https://www.twitch.tv/videos/2946378346",
+   "section": [
+    34159.511899,
+    34215.511899
+   ],
+   "kind": "chat",
+   "views": 102,
+   "title": "",
+   "vod": "2946378346",
+   "vod_t": 34159.511899,
+   "group": "en",
+   "login": "hasanabi",
+   "name": "HasanAbi",
+   "viewers": 16992,
+   "chat_score": 3.09,
+   "found_at": "2026-12-02T04:41:51.209095+00:00",
+   "spike_at": "2026-12-02T04:33:58.511899+00:00",
+   "chat": [
+    "15x Ohhh",
+    "8x hasNews",
+    "6x CAUGHT",
+    "5x KEKL",
+    "4x KEKW",
+    "3x MONKA",
+    "2x ROCCO",
+    "2x oh",
+    "2x o",
+    "2x Mhm",
+    "2x EZ",
+    "2x Rip",
+    "RIPBOZO",
+    "hasPBS",
+    "DEI and primal",
+    "YEP",
+    "WHAAAT NO WAYYYYY",
+    "dang",
+    "vinny",
+    "GG"
+   ],
+   "source": "cut from the live stream at a chat spike: 102 chatters in 15 s, 3.1x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-02T04:42:55.126700+00:00",
+   "cam": [
+    1525,
+    429,
+    336,
+    236
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 65.4,
+   "words": [
+    {
+     "word": " I",
+     "start": 0.0,
+     "end": 0.7
+    },
+    {
+     "word": " don't",
+     "start": 0.7,
+     "end": 1.18
+    },
+    {
+     "word": " know",
+     "start": 1.18,
+     "end": 2.94
+    },
+    {
+     "word": " maybe",
+     "start": 4.92,
+     "end": 5.16
+    },
+    {
+     "word": " I",
+     "start": 5.16,
+     "end": 5.44
+    },
+    {
+     "word": " mean",
+     "start": 5.44,
+     "end": 5.56
+    },
+    {
+     "word": " some",
+     "start": 5.56,
+     "end": 5.8
+    },
+    {
+     "word": " people",
+     "start": 5.8,
+     "end": 6.08
+    },
+    {
+     "word": " find",
+     "start": 6.08,
+     "end": 6.46
+    },
+    {
+     "word": " banks",
+     "start": 6.46,
+     "end": 6.82
+    },
+    {
+     "word": " with",
+     "start": 6.82,
+     "end": 7.0
+    },
+    {
+     "word": " the",
+     "start": 7.0,
+     "end": 7.12
+    },
+    {
+     "word": " vaults",
+     "start": 7.12,
+     "end": 7.52
+    },
+    {
+     "word": " open",
+     "start": 7.52,
+     "end": 7.68
+    },
+    {
+     "word": " somehow,",
+     "start": 7.68,
+     "end": 8.2
+    },
+    {
+     "word": " but",
+     "start": 8.2,
+     "end": 9.16
+    },
+    {
+     "word": " with",
+     "start": 9.16,
+     "end": 9.32
+    },
+    {
+     "word": " the",
+     "start": 9.32,
+     "end": 9.44
+    },
+    {
+     "word": " osmani",
+     "start": 9.44,
+     "end": 9.86
+    },
+    {
+     "word": " missions",
+     "start": 9.86,
+     "end": 10.42
+    },
+    {
+     "word": " With",
+     "start": 15.93,
+     "end": 16.61
+    },
+    {
+     "word": " the",
+     "start": 16.61,
+     "end": 16.75
+    },
+    {
+     "word": " osmani",
+     "start": 16.75,
+     "end": 17.13
+    },
+    {
+     "word": " missions",
+     "start": 17.13,
+     "end": 17.57
+    },
+    {
+     "word": " you",
+     "start": 17.57,
+     "end": 17.75
+    },
+    {
+     "word": " have",
+     "start": 17.75,
+     "end": 17.95
+    },
+    {
+     "word": " to",
+     "start": 17.95,
+     "end": 18.13
+    },
+    {
+     "word": " do",
+     "start": 18.13,
+     "end": 18.29
+    },
+    {
+     "word": " it",
+     "start": 18.29,
+     "end": 18.53
+    },
+    {
+     "word": " I've",
+     "start": 26.31,
+     "end": 26.99
+    },
+    {
+     "word": " done",
+     "start": 26.99,
+     "end": 27.15
+    },
+    {
+     "word": " the",
+     "start": 27.15,
+     "end": 27.33
+    },
+    {
+     "word": " grenade",
+     "start": 27.33,
+     "end": 27.63
+    },
+    {
+     "word": " technique",
+     "start": 27.63,
+     "end": 28.27
+    },
+    {
+     "word": " I",
+     "start": 28.27,
+     "end": 28.61
+    },
+    {
+     "word": " used",
+     "start": 28.61,
+     "end": 28.83
+    },
+    {
+     "word": " to",
+     "start": 28.83,
+     "end": 28.99
+    },
+    {
+     "word": " do",
+     "start": 28.99,
+     "end": 29.15
+    },
+    {
+     "word": " it.",
+     "start": 29.15,
+     "end": 29.33
+    },
+    {
+     "word": " It's",
+     "start": 29.35,
+     "end": 29.57
+    },
+    {
+     "word": " just",
+     "start": 29.57,
+     "end": 29.73
+    },
+    {
+     "word": " it's",
+     "start": 29.73,
+     "end": 30.63
+    },
+    {
+     "word": " inconceivable",
+     "start": 30.63,
+     "end": 31.01
+    },
+    {
+     "word": " Cops",
+     "start": 33.23,
+     "end": 33.91
+    },
+    {
+     "word": " a",
+     "start": 33.91,
+     "end": 34.17
+    },
+    {
+     "word": " crime",
+     "start": 34.17,
+     "end": 34.71
+    },
+    {
+     "word": " spree",
+     "start": 34.71,
+     "end": 35.19
+    },
+    {
+     "word": " couple",
+     "start": 35.19,
+     "end": 35.63
+    },
+    {
+     "word": " dead",
+     "start": 35.63,
+     "end": 36.19
+    },
+    {
+     "word": " cocaine",
+     "start": 36.19,
+     "end": 36.91
+    },
+    {
+     "word": " stolen",
+     "start": 36.91,
+     "end": 37.41
+    },
+    {
+     "word": " from",
+     "start": 37.41,
+     "end": 37.77
+    },
+    {
+     "word": " under",
+     "start": 37.77,
+     "end": 38.29
+    },
+    {
+     "word": " Coast",
+     "start": 38.29,
+     "end": 38.63
+    },
+    {
+     "word": " Guard's",
+     "start": 38.63,
+     "end": 38.99
+    },
+    {
+     "word": " nose",
+     "start": 38.99,
+     "end": 39.25
+    },
+    {
+     "word": " Police",
+     "start": 39.25,
+     "end": 39.95
+    },
+    {
+     "word": " offering",
+     "start": 39.95,
+     "end": 40.57
+    },
+    {
+     "word": " reward",
+     "start": 40.57,
+     "end": 41.15
+    },
+    {
+     "word": " for",
+     "start": 41.15,
+     "end": 41.49
+    },
+    {
+     "word": " missing",
+     "start": 41.49,
+     "end": 41.91
+    },
+    {
+     "word": " drugs",
+     "start": 41.91,
+     "end": 42.31
+    },
+    {
+     "word": " dog",
+     "start": 42.31,
+     "end": 42.67
+    },
+    {
+     "word": " The",
+     "start": 43.65,
+     "end": 44.29
+    },
+    {
+     "word": " crime",
+     "start": 44.29,
+     "end": 44.59
+    },
+    {
+     "word": " spree",
+     "start": 44.59,
+     "end": 44.97
+    },
+    {
+     "word": " couple",
+     "start": 44.97,
+     "end": 45.33
+    },
+    {
+     "word": " who",
+     "start": 45.33,
+     "end": 45.57
+    },
+    {
+     "word": " have",
+     "start": 45.57,
+     "end": 45.69
+    },
+    {
+     "word": " been",
+     "start": 45.69,
+     "end": 45.79
+    },
+    {
+     "word": " creating",
+     "start": 45.79,
+     "end": 46.13
+    },
+    {
+     "word": " mayhem",
+     "start": 46.13,
+     "end": 46.65
+    },
+    {
+     "word": " across",
+     "start": 46.65,
+     "end": 46.97
+    },
+    {
+     "word": " the",
+     "start": 46.97,
+     "end": 47.15
+    },
+    {
+     "word": " state",
+     "start": 47.15,
+     "end": 47.33
+    },
+    {
+     "word": " of",
+     "start": 47.33,
+     "end": 47.49
+    },
+    {
+     "word": " Leonida",
+     "start": 47.49,
+     "end": 48.01
+    },
+    {
+     "word": " are",
+     "start": 48.01,
+     "end": 48.39
+    },
+    {
+     "word": " dead",
+     "start": 48.39,
+     "end": 48.69
+    },
+    {
+     "word": " Captain",
+     "start": 49.15,
+     "end": 49.47
+    },
+    {
+     "word": " Aldo",
+     "start": 49.47,
+     "end": 49.81
+    },
+    {
+     "word": " Mendez",
+     "start": 49.81,
+     "end": 50.29
+    },
+    {
+     "word": " of",
+     "start": 50.29,
+     "end": 50.47
+    },
+    {
+     "word": " my",
+     "start": 50.47,
+     "end": 50.61
+    },
+    {
+     "word": " city",
+     "start": 50.61,
+     "end": 50.85
+    },
+    {
+     "word": " police",
+     "start": 50.85,
+     "end": 51.11
+    },
+    {
+     "word": " department",
+     "start": 51.11,
+     "end": 51.53
+    },
+    {
+     "word": " confirmed",
+     "start": 51.53,
+     "end": 52.05
+    },
+    {
+     "word": " earlier",
+     "start": 52.05,
+     "end": 52.45
+    },
+    {
+     "word": " that",
+     "start": 52.45,
+     "end": 52.71
+    },
+    {
+     "word": " the",
+     "start": 52.71,
+     "end": 52.83
+    },
+    {
+     "word": " couple's",
+     "start": 52.83,
+     "end": 53.21
+    },
+    {
+     "word": " law",
+     "start": 53.21,
+     "end": 53.43
+    },
+    {
+     "word": "-breaking",
+     "start": 53.43,
+     "end": 53.71
+    },
+    {
+     "word": " travels",
+     "start": 53.71,
+     "end": 54.15
+    },
+    {
+     "word": " have",
+     "start": 54.15,
+     "end": 54.55
+    },
+    {
+     "word": " finally",
+     "start": 54.55,
+     "end": 54.99
+    },
+    {
+     "word": " come",
+     "start": 54.99,
+     "end": 55.31
+    },
+    {
+     "word": " to",
+     "start": 55.31,
+     "end": 55.49
+    },
+    {
+     "word": " Talk",
+     "start": 55.49,
+     "end": 55.65
+    },
+    {
+     "word": " about",
+     "start": 55.65,
+     "end": 55.91
+    },
+    {
+     "word": " us.",
+     "start": 55.91,
+     "end": 56.29
+    },
+    {
+     "word": " We",
+     "start": 56.35,
+     "end": 56.55
+    },
+    {
+     "word": " have",
+     "start": 56.55,
+     "end": 56.67
+    },
+    {
+     "word": " been",
+     "start": 56.67,
+     "end": 56.79
+    },
+    {
+     "word": " chasing",
+     "start": 56.79,
+     "end": 57.07
+    },
+    {
+     "word": " down",
+     "start": 57.07,
+     "end": 57.41
+    },
+    {
+     "word": " this",
+     "start": 57.41,
+     "end": 57.57
+    },
+    {
+     "word": " pair",
+     "start": 57.57,
+     "end": 57.79
+    },
+    {
+     "word": " of",
+     "start": 57.79,
+     "end": 57.93
+    },
+    {
+     "word": " dangerous",
+     "start": 57.93,
+     "end": 58.19
+    },
+    {
+     "word": " lunatics",
+     "start": 58.19,
+     "end": 58.69
+    },
+    {
+     "word": " forever.",
+     "start": 58.69,
+     "end": 59.15
+    },
+    {
+     "word": " Thank",
+     "start": 59.39,
+     "end": 59.89
+    },
+    {
+     "word": " you.",
+     "start": 59.89,
+     "end": 60.27
+    },
+    {
+     "word": " Yes,",
+     "start": 60.35,
+     "end": 60.67
+    },
+    {
+     "word": " money.",
+     "start": 60.73,
+     "end": 61.23
+    },
+    {
+     "word": " There's",
+     "start": 61.57,
+     "end": 62.21
+    },
+    {
+     "word": " the",
+     "start": 62.21,
+     "end": 62.27
+    },
+    {
+     "word": " truck",
+     "start": 62.27,
+     "end": 62.59
+    }
+   ],
+   "metrics": {
+    "motion": 0.32767747081429915,
+    "motion_p90": 0.4618954390544558,
+    "static_share": 0.0,
+    "peak_db": 5.553890228271484,
+    "level_db": -21.25544548034668
+   },
+   "silence": []
+  },
+  "chat-2946378346-749": {
+   "id": "chat-2946378346-749",
+   "url": "https://www.twitch.tv/videos/2946378346",
+   "section": [
+    33679.525627,
+    33735.525627
+   ],
+   "kind": "chat",
+   "views": 109,
+   "title": "",
+   "vod": "2946378346",
+   "vod_t": 33679.525627,
+   "group": "en",
+   "login": "hasanabi",
+   "name": "HasanAbi",
+   "viewers": 16992,
+   "chat_score": 2.73,
+   "found_at": "2026-12-02T04:41:51.263775+00:00",
+   "spike_at": "2026-12-02T04:25:58.525627+00:00",
+   "chat": [
+    "28x BOOMIES",
+    "3x DinoDance",
+    "3x exemSturdy",
+    "3x DIOR",
+    "3x BILLIE JEAN",
+    "2x WOOO",
+    "2x WOOOO",
+    "2x POP",
+    "2x lebronJAM",
+    "2x POP SMOKE BOOMIES",
+    "2x RIP pop smoke",
+    "2x Dansi",
+    "AH",
+    "im glad she’s doing alright (:",
+    "RIP Poo Smoje",
+    "@HasanAbi Have you found anyone guns on the ground or grenades hidden around ? I",
+    "RRRRRR",
+    "Damn i havent gone back to the house",
+    "billie jean billie jean BOOMIES",
+    "Wait who’s Delores?"
+   ],
+   "source": "cut from the live stream at a chat spike: 109 chatters in 15 s, 2.7x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-02T04:43:22.355752+00:00",
+   "cam": [
+    1518,
+    419,
+    352,
+    248
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 65.4,
+   "words": [
+    {
+     "word": " Has",
+     "start": 16.34,
+     "end": 16.72
+    },
+    {
+     "word": " he",
+     "start": 16.72,
+     "end": 16.8
+    },
+    {
+     "word": " gone",
+     "start": 16.8,
+     "end": 16.94
+    },
+    {
+     "word": " to",
+     "start": 16.94,
+     "end": 17.06
+    },
+    {
+     "word": " the",
+     "start": 17.06,
+     "end": 17.16
+    },
+    {
+     "word": " wreckage",
+     "start": 17.16,
+     "end": 17.4
+    },
+    {
+     "word": " of",
+     "start": 17.4,
+     "end": 17.48
+    },
+    {
+     "word": " the",
+     "start": 17.48,
+     "end": 17.56
+    },
+    {
+     "word": " south?",
+     "start": 17.56,
+     "end": 17.7
+    },
+    {
+     "word": " Yes,",
+     "start": 17.84,
+     "end": 17.96
+    },
+    {
+     "word": " I",
+     "start": 18.06,
+     "end": 18.16
+    },
+    {
+     "word": " got",
+     "start": 18.16,
+     "end": 18.4
+    },
+    {
+     "word": " my",
+     "start": 18.4,
+     "end": 18.72
+    },
+    {
+     "word": " mementos,",
+     "start": 18.72,
+     "end": 19.46
+    },
+    {
+     "word": " my",
+     "start": 19.64,
+     "end": 19.76
+    },
+    {
+     "word": " stash.",
+     "start": 19.76,
+     "end": 20.6
+    },
+    {
+     "word": " I",
+     "start": 21.6,
+     "end": 22.1
+    },
+    {
+     "word": " pet",
+     "start": 22.1,
+     "end": 22.36
+    },
+    {
+     "word": " Dolores",
+     "start": 22.36,
+     "end": 22.86
+    },
+    {
+     "word": " one",
+     "start": 22.86,
+     "end": 23.12
+    },
+    {
+     "word": " last",
+     "start": 23.12,
+     "end": 23.44
+    },
+    {
+     "word": " time,",
+     "start": 23.44,
+     "end": 23.96
+    },
+    {
+     "word": " gave",
+     "start": 24.4,
+     "end": 26.28
+    },
+    {
+     "word": " Dolores",
+     "start": 26.28,
+     "end": 26.8
+    },
+    {
+     "word": " a",
+     "start": 26.8,
+     "end": 26.98
+    },
+    {
+     "word": " kissy",
+     "start": 26.98,
+     "end": 27.34
+    },
+    {
+     "word": " poo,",
+     "start": 27.34,
+     "end": 27.62
+    },
+    {
+     "word": " acknowledged",
+     "start": 29.06,
+     "end": 29.56
+    },
+    {
+     "word": " that",
+     "start": 29.56,
+     "end": 30.0
+    },
+    {
+     "word": " she",
+     "start": 30.0,
+     "end": 30.16
+    },
+    {
+     "word": " was",
+     "start": 30.16,
+     "end": 30.32
+    },
+    {
+     "word": " doing",
+     "start": 30.32,
+     "end": 30.54
+    },
+    {
+     "word": " a",
+     "start": 30.54,
+     "end": 30.72
+    },
+    {
+     "word": " lot",
+     "start": 30.72,
+     "end": 30.88
+    },
+    {
+     "word": " better",
+     "start": 30.88,
+     "end": 31.18
+    },
+    {
+     "word": " without",
+     "start": 31.18,
+     "end": 31.84
+    },
+    {
+     "word": " me",
+     "start": 31.84,
+     "end": 32.14
+    },
+    {
+     "word": " in",
+     "start": 32.14,
+     "end": 32.24
+    },
+    {
+     "word": " her",
+     "start": 32.24,
+     "end": 32.36
+    },
+    {
+     "word": " life,",
+     "start": 32.36,
+     "end": 32.72
+    },
+    {
+     "word": " you",
+     "start": 32.94,
+     "end": 33.02
+    },
+    {
+     "word": " know,",
+     "start": 33.02,
+     "end": 33.14
+    },
+    {
+     "word": " that",
+     "start": 33.22,
+     "end": 33.32
+    },
+    {
+     "word": " kind",
+     "start": 33.32,
+     "end": 33.58
+    },
+    {
+     "word": " of",
+     "start": 33.58,
+     "end": 33.66
+    },
+    {
+     "word": " good",
+     "start": 33.66,
+     "end": 33.84
+    },
+    {
+     "word": " stuff.",
+     "start": 33.84,
+     "end": 34.16
+    },
+    {
+     "word": " What",
+     "start": 42.92,
+     "end": 43.22
+    },
+    {
+     "word": " is",
+     "start": 43.22,
+     "end": 43.68
+    },
+    {
+     "word": " happening?",
+     "start": 46.14,
+     "end": 47.84
+    }
+   ],
+   "metrics": {
+    "motion": 0.3188500727802038,
+    "motion_p90": 0.43784570596797673,
+    "static_share": 0.0,
+    "peak_db": 4.715354919433594,
+    "level_db": -20.398950576782227
    },
    "silence": []
   }
@@ -9063,6 +10003,6 @@
    "sent_at": "2026-12-01T23:04:55.056410+00:00"
   }
  },
- "checked_n": 1229,
+ "checked_n": 1232,
  "check_errors": {}
 }
