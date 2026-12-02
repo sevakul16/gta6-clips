@@ -8282,6 +8282,108 @@
     "level_db": -35.95170974731445
    },
    "silence": []
+  },
+  "chat-2947078626-477": {
+   "id": "chat-2947078626-477",
+   "url": "https://www.twitch.tv/videos/2947078626",
+   "section": [
+    21459.679126,
+    21515.679126
+   ],
+   "kind": "chat",
+   "views": 56,
+   "title": "",
+   "vod": "2947078626",
+   "vod_t": 21459.679126,
+   "group": "ru",
+   "login": "bratishkinoff",
+   "name": "bratishkinOFF",
+   "viewers": 14214,
+   "chat_score": 2.95,
+   "found_at": "2026-12-02T20:01:55.254131+00:00",
+   "spike_at": "2026-12-02T19:51:42.679126+00:00",
+   "chat": [
+    "9x 000",
+    "6x ВО ВСЕ ТЯЖКИЕ",
+    "3x ооо",
+    "3x ОТСЫЛКА",
+    "2x 000 ͏",
+    "2x это во все тяжкие",
+    "2x там мет варят",
+    "2x Walter",
+    "2x ВО ВСЕ ТЯЖКИ",
+    "@bratishkinOFF Вов, сколько часов по внутриигровой стате наиграно уже?",
+    "багстарсы WW",
+    "во все тяжкие?",
+    "отсылка на во все тяжкие",
+    "Это отмыв",
+    "Отслыка",
+    "ебат ты клянись",
+    "рп сервера ждут не дождутся"
+   ],
+   "source": "cut from the live stream at a chat spike: 56 chatters in 15 s, 2.9x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-02T20:02:32.477260+00:00",
+   "cam": [
+    47,
+    458,
+    327,
+    230
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 66.0,
+   "words": [
+    {
+     "word": " Right",
+     "start": 4.75,
+     "end": 5.15
+    },
+    {
+     "word": " here.",
+     "start": 5.15,
+     "end": 5.43
+    },
+    {
+     "word": " I",
+     "start": 7.18,
+     "end": 7.74
+    },
+    {
+     "word": " know",
+     "start": 7.74,
+     "end": 7.94
+    },
+    {
+     "word": " you",
+     "start": 7.94,
+     "end": 8.08
+    },
+    {
+     "word": " saw",
+     "start": 8.08,
+     "end": 8.34
+    },
+    {
+     "word": " that",
+     "start": 8.34,
+     "end": 8.56
+    },
+    {
+     "word": " shit.",
+     "start": 8.56,
+     "end": 8.84
+    }
+   ],
+   "metrics": {
+    "motion": 0.5912445730824891,
+    "motion_p90": 0.7417221418234443,
+    "static_share": 0.0,
+    "peak_db": 22.938220977783203,
+    "level_db": -45.64781951904297
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -9650,6 +9752,6 @@
    "sent_at": "2026-12-02T16:15:05.682345+00:00"
   }
  },
- "checked_n": 1289,
+ "checked_n": 1290,
  "check_errors": {}
 }
