@@ -2006,6 +2006,26 @@
      "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7714741046235663649"
     }
    ]
+  },
+  "RudeBlueStapleResidentSleeper-hN6aHqGrcSgwB2Dl": {
+   "at": "2026-12-02T23:03:07.146901+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "shelf": true,
+   "login": "tminnzy",
+   "group": "en",
+   "url": "https://www.twitch.tv/tminnzy/clip/RudeBlueStapleResidentSleeper-hN6aHqGrcSgwB2Dl",
+   "kind": "clip",
+   "score": 7,
+   "caption": "\"I'm so locked in right now\" and then he pressed triangle 💀",
+   "vod": "2935827889",
+   "vod_t": 35080,
+   "hook": "Wrong button mid-flight",
+   "request_id": "465a23d35693435b9b860bf60592ab23"
   }
  },
  "rejected": {
@@ -5728,6 +5748,14 @@
    "kind": "chat",
    "vod": "2947247528",
    "vod_t": 13906.877088
+  },
+  "chat-2947100361-663": {
+   "at": "2026-12-02T23:02:58.650598+00:00",
+   "why": "no sound in the recording (56 s of 56 s are silent)",
+   "login": "missmikkaa",
+   "kind": "chat",
+   "vod": "2947100361",
+   "vod_t": 29795.178602
   }
  },
  "pending": {
@@ -9098,7 +9126,12 @@
    "cover": "tminnzy_HqGrcSgwB2Dl_cover.jpg",
    "cover_ms": 200,
    "volume": -18.1,
-   "seconds": 23.1
+   "seconds": 23.1,
+   "sent": {
+    "tiktok": "2026-12-02T23:03:07.146901+00:00",
+    "youtube": "2026-12-02T23:03:07.146901+00:00"
+   },
+   "sent_at": "2026-12-02T23:03:07.146901+00:00"
   },
   "chat-2939255332-287": {
    "artifact": "shelf-45422009074",
@@ -10056,6 +10089,6 @@
    "seconds": 28.1
   }
  },
- "checked_n": 1313,
+ "checked_n": 1314,
  "check_errors": {}
 }
