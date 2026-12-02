@@ -1942,30 +1942,6 @@
   }
  },
  "rejected": {
-  "chat-2943877411-246": {
-   "at": "2026-11-29T04:54:19.880913+00:00",
-   "why": "picture is almost static (motion 0.02)",
-   "login": "quarterjade",
-   "kind": "chat",
-   "vod": "2943877411",
-   "vod_t": 11049.180563
-  },
-  "CuteViscousWoodcockBCouch-J9fQAgl83mZ8kZTL": {
-   "at": "2026-11-29T04:54:31.387568+00:00",
-   "why": "picture is almost static (motion 0.01)",
-   "login": "buster",
-   "kind": "clip",
-   "vod": "2943497087",
-   "vod_t": 17589
-  },
-  "chat-2943877411-252": {
-   "at": "2026-11-29T04:55:45.095147+00:00",
-   "why": "picture is almost static (motion 0.02)",
-   "login": "quarterjade",
-   "kind": "chat",
-   "vod": "2943877411",
-   "vod_t": 11299.236562
-  },
   "chat-2943959037-99": {
    "at": "2026-11-29T05:17:54.920803+00:00",
    "why": "editor: no webcam in the picture",
@@ -8452,6 +8428,150 @@
     "level_db": -20.398950576782227
    },
    "silence": []
+  },
+  "chat-2946809755-98": {
+   "id": "chat-2946809755-98",
+   "url": "https://www.twitch.tv/videos/2946809755",
+   "section": [
+    4377.747061,
+    4433.747061
+   ],
+   "kind": "chat",
+   "views": 40,
+   "title": "",
+   "vod": "2946809755",
+   "vod_t": 4377.747061,
+   "group": "en",
+   "login": "fanum",
+   "name": "Fanum",
+   "viewers": 6589,
+   "chat_score": 8.0,
+   "found_at": "2026-12-02T05:04:24.603464+00:00",
+   "spike_at": "2026-12-02T04:59:16.747061+00:00",
+   "chat": [
+    "6x o",
+    "6x We back",
+    "4x f",
+    "3x Oh",
+    "2x WTF",
+    "2x Fff",
+    "not again",
+    "we goooddddddddddddd",
+    "we good",
+    "ff",
+    "Undertaker",
+    "we backkk",
+    "So wtf??",
+    "a lil prank"
+   ],
+   "source": "cut from the live stream at a chat spike: 40 chatters in 15 s, 8.0x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-02T05:04:52.396751+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 57.6,
+   "words": [
+    {
+     "word": " Do",
+     "start": 0.0,
+     "end": 0.44
+    },
+    {
+     "word": " I",
+     "start": 0.44,
+     "end": 0.52
+    },
+    {
+     "word": " leave",
+     "start": 0.52,
+     "end": 0.78
+    },
+    {
+     "word": " her?",
+     "start": 0.78,
+     "end": 0.92
+    },
+    {
+     "word": " I'm",
+     "start": 1.88,
+     "end": 2.2
+    },
+    {
+     "word": " leaving",
+     "start": 2.2,
+     "end": 2.38
+    },
+    {
+     "word": " her.",
+     "start": 2.38,
+     "end": 2.58
+    },
+    {
+     "word": " Go,",
+     "start": 15.73,
+     "end": 16.21
+    },
+    {
+     "word": " drive",
+     "start": 16.39,
+     "end": 16.55
+    },
+    {
+     "word": " the",
+     "start": 16.55,
+     "end": 16.81
+    },
+    {
+     "word": " car!",
+     "start": 16.81,
+     "end": 17.03
+    },
+    {
+     "word": " No",
+     "start": 44.76,
+     "end": 44.94
+    },
+    {
+     "word": " more",
+     "start": 44.94,
+     "end": 45.06
+    },
+    {
+     "word": " bullets!",
+     "start": 45.06,
+     "end": 45.3
+    },
+    {
+     "word": " No",
+     "start": 48.24,
+     "end": 48.4
+    },
+    {
+     "word": " more",
+     "start": 48.4,
+     "end": 48.52
+    },
+    {
+     "word": " bullets!",
+     "start": 48.52,
+     "end": 48.78
+    }
+   ],
+   "metrics": {
+    "motion": 0.2561458333333333,
+    "motion_p90": 0.4437986111111111,
+    "static_share": 0.12608695652173912,
+    "peak_db": 9.35995101928711,
+    "level_db": -21.138145446777344
+   },
+   "silence": [
+    [
+     31.6,
+     7.2
+    ]
+   ]
   }
  },
  "pool": {
@@ -10003,6 +10123,6 @@
    "sent_at": "2026-12-01T23:04:55.056410+00:00"
   }
  },
- "checked_n": 1232,
+ "checked_n": 1233,
  "check_errors": {}
 }
