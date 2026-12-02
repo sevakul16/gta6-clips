@@ -1991,7 +1991,21 @@
    "vod": "2945217067",
    "vod_t": 14879,
    "hook": "OG Vice City portal",
-   "request_id": "788a06579a804a2384071fa8dd799ca1"
+   "request_id": "788a06579a804a2384071fa8dd799ca1",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "https://www.youtube.com/watch?v=MkdFaMM3yo4",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    },
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7714741046235663649"
+    }
+   ]
   }
  },
  "rejected": {
@@ -9043,6 +9057,163 @@
     "level_db": -33.210670471191406
    },
    "silence": []
+  },
+  "chat-2947080980-220": {
+   "id": "chat-2947080980-220",
+   "url": "https://www.twitch.tv/videos/2947080980",
+   "section": [
+    9891.867497,
+    9947.867497
+   ],
+   "kind": "chat",
+   "views": 44,
+   "title": "",
+   "vod": "2947080980",
+   "vod_t": 9891.867497,
+   "group": "ru",
+   "login": "5opka",
+   "name": "5opka",
+   "viewers": 5489,
+   "chat_score": 5.5,
+   "found_at": "2026-12-02T17:00:25.433894+00:00",
+   "spike_at": "2026-12-02T16:42:52.867497+00:00",
+   "chat": [
+    "14x 0",
+    "2x speedDrool",
+    "2x +1000",
+    "2x 30",
+    "УФ",
+    "оп",
+    "ужааас",
+    "sex ͏",
+    "АХХАХАХАХ",
+    "ААХПХХПАХАХАХ",
+    "а че пятерка главный герой в гтаа 6???",
+    "л2 р2"
+   ],
+   "source": "cut from the live stream at a chat spike: 44 chatters in 15 s, 5.5x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-02T17:00:59.967555+00:00",
+   "cam": [
+    5,
+    244,
+    466,
+    328
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 65.6,
+   "words": [
+    {
+     "word": " как",
+     "start": 33.77,
+     "end": 34.69
+    },
+    {
+     "word": " всегда",
+     "start": 34.69,
+     "end": 35.61
+    },
+    {
+     "word": " бультик",
+     "start": 38.59,
+     "end": 39.01
+    },
+    {
+     "word": " не",
+     "start": 39.01,
+     "end": 39.11
+    },
+    {
+     "word": " показали",
+     "start": 39.11,
+     "end": 39.57
+    },
+    {
+     "word": " я",
+     "start": 45.34,
+     "end": 46.46
+    },
+    {
+     "word": " хочу",
+     "start": 46.46,
+     "end": 47.58
+    },
+    {
+     "word": " переключиться",
+     "start": 47.58,
+     "end": 48.52
+    },
+    {
+     "word": " короче",
+     "start": 49.84,
+     "end": 50.96
+    },
+    {
+     "word": " у",
+     "start": 50.96,
+     "end": 51.08
+    },
+    {
+     "word": " нее",
+     "start": 51.08,
+     "end": 51.24
+    },
+    {
+     "word": " появилась",
+     "start": 51.24,
+     "end": 51.8
+    },
+    {
+     "word": " какая",
+     "start": 51.8,
+     "end": 52.08
+    },
+    {
+     "word": "-то",
+     "start": 52.08,
+     "end": 52.3
+    },
+    {
+     "word": " новая",
+     "start": 52.3,
+     "end": 52.68
+    },
+    {
+     "word": " шмотка",
+     "start": 52.68,
+     "end": 53.42
+    },
+    {
+     "word": " короче",
+     "start": 60.12,
+     "end": 61.24
+    },
+    {
+     "word": " новая",
+     "start": 61.24,
+     "end": 61.66
+    },
+    {
+     "word": " богатая",
+     "start": 61.66,
+     "end": 62.22
+    },
+    {
+     "word": " шмоточка",
+     "start": 62.22,
+     "end": 63.34
+    }
+   ],
+   "metrics": {
+    "motion": 0.3125,
+    "motion_p90": 0.6640060240963855,
+    "static_share": 0.0421455938697318,
+    "peak_db": 16.738229751586914,
+    "level_db": -41.2296028137207
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -10411,6 +10582,6 @@
    "sent_at": "2026-12-02T16:15:05.682345+00:00"
   }
  },
- "checked_n": 1264,
+ "checked_n": 1265,
  "check_errors": {}
 }
