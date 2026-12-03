@@ -2092,74 +2092,24 @@
    "vod": "2936368149",
    "vod_t": 15239.744379,
    "hook": "Everyone runs away",
-   "request_id": "3d047798b2ec44adb0277340d8ef7bfc"
+   "request_id": "3d047798b2ec44adb0277340d8ef7bfc",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "https://www.youtube.com/watch?v=cjBbyTP1qfg",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    },
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7715110090331753767"
+    }
+   ]
   }
  },
  "rejected": {
-  "chat-2945223687-196": {
-   "at": "2026-11-30T16:34:00.112415+00:00",
-   "why": "editor: 5/10, Opens with a spoken ad read for a car-import service, then picks a fight with armed locals, shoots them and is killed; the punchline is a 'wrong neighbourhood' stereotype remark about the locals, pause menus break the flow; not for the channel",
-   "login": "bratishkinoff",
-   "kind": "chat",
-   "vod": "2945223687",
-   "vod_t": 8781.718982
-  },
-  "chat-2945223687-189": {
-   "at": "2026-11-30T16:34:00.113066+00:00",
-   "why": "editor: 3/10, Walk-through of a glitch for taking a locked car (grenade, character switch); explanation only, no event or payoff",
-   "login": "bratishkinoff",
-   "kind": "chat",
-   "vod": "2945223687",
-   "vod_t": 8486.710376
-  },
-  "chat-2945223687-193": {
-   "at": "2026-11-30T16:34:00.113626+00:00",
-   "why": "editor: 2/10, Registering the car in the spray shop menu and explaining a save and reload workaround over loading screens; no event",
-   "login": "bratishkinoff",
-   "kind": "chat",
-   "vod": "2945223687",
-   "vod_t": 8686.868
-  },
-  "chat-2945260000-101": {
-   "at": "2026-11-30T16:34:00.114203+00:00",
-   "why": "editor: 4/10, Night dirt-bike trial, a failed jump and an ordinary fall; very dark frames, mild reaction",
-   "login": "elajjaz",
-   "kind": "chat",
-   "vod": "2945260000",
-   "vod_t": 4525.675651
-  },
-  "chat-2945058027-735": {
-   "at": "2026-11-30T16:34:00.114743+00:00",
-   "why": "editor: 1/10, Scripted motel bedroom cutscene, dark, sexual content, and a slur is readable in an in-game phone post inside the crop",
-   "login": "ironmouse",
-   "kind": "chat",
-   "vod": "2945058027",
-   "vod_t": 33065.14505
-  },
-  "chat-2945209307-221": {
-   "at": "2026-11-30T16:34:00.115305+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2945209307",
-   "vod_t": 9947.731187
-  },
-  "chat-2945209307-213": {
-   "at": "2026-11-30T16:34:00.115940+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2945209307",
-   "vod_t": 9567.695586
-  },
-  "chat-2945139117-475": {
-   "at": "2026-11-30T16:34:00.116585+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "blackufa",
-   "kind": "chat",
-   "vod": "2945139117",
-   "vod_t": 21338.709829
-  },
   "MuddyThankfulHamburgerWOOP-32I2qIowZGpSVcd8": {
    "at": "2026-11-30T17:19:12.509616+00:00",
    "why": "editor: 3/10, Scripted vault QTE in a heist mission, the joke is an innuendo about the animation; no event",
@@ -5847,6 +5797,22 @@
    "kind": "chat",
    "vod": "2947876075",
    "vod_t": 21852.27819
+  },
+  "chat-2947876075-534": {
+   "at": "2026-12-03T16:51:06.611579+00:00",
+   "why": "no sound in the recording (15 s of 56 s are silent)",
+   "login": "peter",
+   "kind": "chat",
+   "vod": "2947876075",
+   "vod_t": 24013.549257
+  },
+  "chat-2947981807-229": {
+   "at": "2026-12-03T16:51:24.156779+00:00",
+   "why": "picture is almost static (motion 0.04)",
+   "login": "bratishkinoff",
+   "kind": "chat",
+   "vod": "2947981807",
+   "vod_t": 10274.74369
   }
  },
  "pending": {
@@ -7124,6 +7090,660 @@
     "static_share": 0.0,
     "peak_db": 6.7409820556640625,
     "level_db": -28.561382293701172
+   },
+   "silence": []
+  },
+  "chat-2947981807-225": {
+   "id": "chat-2947981807-225",
+   "url": "https://www.twitch.tv/videos/2947981807",
+   "section": [
+    10094.763061,
+    10150.763061
+   ],
+   "kind": "chat",
+   "views": 85,
+   "title": "",
+   "vod": "2947981807",
+   "vod_t": 10094.763061,
+   "group": "ru",
+   "login": "bratishkinoff",
+   "name": "bratishkinOFF",
+   "viewers": 11214,
+   "chat_score": 3.86,
+   "found_at": "2026-12-03T16:50:24.635383+00:00",
+   "spike_at": "2026-12-03T16:38:01.763061+00:00",
+   "chat": [
+    "39x 0",
+    "6x LO",
+    "4x 0 ͏",
+    "3x )",
+    "3x м",
+    "3x о",
+    "2x 000",
+    "2x opa",
+    "как в коме срут?",
+    "@y0lkt w! wow GlueTime",
+    "проспал",
+    "drakeo4Ko",
+    "вахыыахзыахзыв",
+    "Чвв",
+    "@alishhhher Что уже сделано: 1. НЛО, 2. Бигфут. 3. прицел с вышки. 4. сатана 5. ",
+    "@kyon_21 +bounce w! snejok"
+   ],
+   "source": "cut from the live stream at a chat spike: 85 chatters in 15 s, 3.9x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-03T16:50:57.664913+00:00",
+   "cam": [
+    70,
+    475,
+    302,
+    212
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 61.0,
+   "words": [
+    {
+     "word": " Да",
+     "start": 13.49,
+     "end": 13.97
+    },
+    {
+     "word": " как",
+     "start": 13.97,
+     "end": 14.09
+    },
+    {
+     "word": "-то",
+     "start": 14.09,
+     "end": 14.23
+    },
+    {
+     "word": " неправильно",
+     "start": 14.23,
+     "end": 14.79
+    },
+    {
+     "word": " у",
+     "start": 14.79,
+     "end": 14.89
+    },
+    {
+     "word": " меня",
+     "start": 14.89,
+     "end": 15.05
+    },
+    {
+     "word": " все",
+     "start": 15.05,
+     "end": 15.25
+    },
+    {
+     "word": " активировалось.",
+     "start": 15.25,
+     "end": 15.87
+    },
+    {
+     "word": " В",
+     "start": 15.97,
+     "end": 16.03
+    },
+    {
+     "word": " прошлый",
+     "start": 16.03,
+     "end": 16.27
+    },
+    {
+     "word": " раз",
+     "start": 16.27,
+     "end": 16.41
+    },
+    {
+     "word": " я",
+     "start": 16.41,
+     "end": 16.57
+    },
+    {
+     "word": " на",
+     "start": 16.57,
+     "end": 16.69
+    },
+    {
+     "word": " остров",
+     "start": 16.69,
+     "end": 17.09
+    },
+    {
+     "word": " пришел,",
+     "start": 17.09,
+     "end": 17.45
+    },
+    {
+     "word": " у",
+     "start": 17.55,
+     "end": 17.59
+    },
+    {
+     "word": " меня",
+     "start": 17.59,
+     "end": 17.75
+    },
+    {
+     "word": " активировалось.",
+     "start": 17.75,
+     "end": 18.49
+    },
+    {
+     "word": " Сейчас",
+     "start": 20.01,
+     "end": 20.41
+    },
+    {
+     "word": " я,",
+     "start": 20.41,
+     "end": 20.61
+    },
+    {
+     "word": " блять,",
+     "start": 20.63,
+     "end": 20.81
+    },
+    {
+     "word": " плыл,",
+     "start": 20.99,
+     "end": 21.31
+    },
+    {
+     "word": " у",
+     "start": 21.61,
+     "end": 21.63
+    },
+    {
+     "word": " меня",
+     "start": 21.63,
+     "end": 21.79
+    },
+    {
+     "word": " заглохло,",
+     "start": 21.79,
+     "end": 22.43
+    },
+    {
+     "word": " по",
+     "start": 22.49,
+     "end": 22.59
+    },
+    {
+     "word": "-другому",
+     "start": 22.59,
+     "end": 22.95
+    },
+    {
+     "word": " начало.",
+     "start": 22.95,
+     "end": 23.37
+    },
+    {
+     "word": " Теперь",
+     "start": 28.96,
+     "end": 29.16
+    },
+    {
+     "word": " тут",
+     "start": 29.16,
+     "end": 29.34
+    },
+    {
+     "word": " анимации",
+     "start": 29.34,
+     "end": 29.82
+    },
+    {
+     "word": " нет.",
+     "start": 29.82,
+     "end": 30.12
+    },
+    {
+     "word": " Лет",
+     "start": 30.14,
+     "end": 30.14
+    },
+    {
+     "word": " 11",
+     "start": 30.14,
+     "end": 30.14
+    },
+    {
+     "word": " лет",
+     "start": 30.14,
+     "end": 30.66
+    },
+    {
+     "word": " в",
+     "start": 30.66,
+     "end": 30.92
+    },
+    {
+     "word": " коме,",
+     "start": 30.92,
+     "end": 31.3
+    },
+    {
+     "word": " лежал,",
+     "start": 31.36,
+     "end": 31.7
+    },
+    {
+     "word": " покупал",
+     "start": 31.82,
+     "end": 32.28
+    },
+    {
+     "word": " за",
+     "start": 32.28,
+     "end": 32.56
+    },
+    {
+     "word": " 50",
+     "start": 32.56,
+     "end": 32.88
+    },
+    {
+     "word": "-е",
+     "start": 32.88,
+     "end": 33.32
+    },
+    {
+     "word": " рвиду",
+     "start": 33.32,
+     "end": 33.76
+    },
+    {
+     "word": " собоссывания,",
+     "start": 33.76,
+     "end": 34.68
+    },
+    {
+     "word": " семченко",
+     "start": 34.82,
+     "end": 35.48
+    },
+    {
+     "word": " так",
+     "start": 35.48,
+     "end": 35.8
+    },
+    {
+     "word": " и",
+     "start": 35.8,
+     "end": 36.0
+    },
+    {
+     "word": " не",
+     "start": 36.0,
+     "end": 36.12
+    },
+    {
+     "word": " получил.",
+     "start": 36.12,
+     "end": 36.78
+    },
+    {
+     "word": " Ладно,",
+     "start": 40.34,
+     "end": 40.74
+    },
+    {
+     "word": " с",
+     "start": 44.34,
+     "end": 44.54
+    },
+    {
+     "word": " возвращением.",
+     "start": 44.54,
+     "end": 45.06
+    },
+    {
+     "word": " У",
+     "start": 45.96,
+     "end": 46.1
+    },
+    {
+     "word": " нас",
+     "start": 46.1,
+     "end": 46.2
+    },
+    {
+     "word": " тут",
+     "start": 46.2,
+     "end": 46.34
+    },
+    {
+     "word": " и",
+     "start": 46.34,
+     "end": 46.5
+    },
+    {
+     "word": " свол,",
+     "start": 46.5,
+     "end": 46.68
+    },
+    {
+     "word": " он",
+     "start": 46.7,
+     "end": 46.86
+    },
+    {
+     "word": " началось.",
+     "start": 46.86,
+     "end": 47.16
+    },
+    {
+     "word": " Тут,",
+     "start": 51.47,
+     "end": 51.67
+    },
+    {
+     "word": " наверное,",
+     "start": 51.69,
+     "end": 51.81
+    },
+    {
+     "word": " не",
+     "start": 51.89,
+     "end": 51.99
+    },
+    {
+     "word": " знал,",
+     "start": 51.99,
+     "end": 52.23
+    },
+    {
+     "word": " я",
+     "start": 52.31,
+     "end": 52.35
+    },
+    {
+     "word": " тебя",
+     "start": 52.35,
+     "end": 52.47
+    },
+    {
+     "word": " просто",
+     "start": 52.47,
+     "end": 52.71
+    },
+    {
+     "word": " в",
+     "start": 52.71,
+     "end": 52.85
+    },
+    {
+     "word": " курс",
+     "start": 52.85,
+     "end": 53.03
+    },
+    {
+     "word": " делаю",
+     "start": 53.03,
+     "end": 53.33
+    },
+    {
+     "word": " в",
+     "start": 53.33,
+     "end": 53.41
+    },
+    {
+     "word": " виду.",
+     "start": 53.41,
+     "end": 53.67
+    },
+    {
+     "word": " Коронавирус",
+     "start": 54.33,
+     "end": 54.73
+    },
+    {
+     "word": " прошел.",
+     "start": 54.73,
+     "end": 55.13
+    }
+   ],
+   "metrics": {
+    "motion": 0.22042197738892488,
+    "motion_p90": 0.37419169006984954,
+    "static_share": 0.0,
+    "peak_db": 17.385391235351562,
+    "level_db": -41.02084732055664
+   },
+   "silence": []
+  },
+  "chat-2948008137-176": {
+   "id": "chat-2948008137-176",
+   "url": "https://www.twitch.tv/videos/2948008137",
+   "section": [
+    7913.739511,
+    7969.739511
+   ],
+   "kind": "chat",
+   "views": 39,
+   "title": "",
+   "vod": "2948008137",
+   "vod_t": 7913.739511,
+   "group": "en",
+   "login": "missmikkaa",
+   "name": "MissMikkaa",
+   "viewers": 5032,
+   "chat_score": 4.88,
+   "found_at": "2026-12-03T16:50:24.545146+00:00",
+   "spike_at": "2026-12-03T16:47:26.739511+00:00",
+   "chat": [
+    "12x LUL",
+    "2x LMAO",
+    "2x HAHAH",
+    "2x OMEGALUL",
+    "2x KEKW",
+    "stowaway!",
+    "clear the body",
+    "hilarious",
+    "Mikka would catch a body in the open roof hahahaha",
+    "Ha",
+    "ride along",
+    "lmao nothing to see here",
+    "Along for the ride"
+   ],
+   "source": "cut from the live stream at a chat spike: 39 chatters in 15 s, 4.9x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-03T16:51:46.230169+00:00",
+   "cam": [
+    1109,
+    423,
+    810,
+    570
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 60.0,
+   "words": [
+    {
+     "word": " This",
+     "start": 4.08,
+     "end": 4.2
+    },
+    {
+     "word": " over",
+     "start": 4.2,
+     "end": 4.46
+    },
+    {
+     "word": " with",
+     "start": 4.46,
+     "end": 4.72
+    },
+    {
+     "word": " don't",
+     "start": 4.72,
+     "end": 5.7
+    },
+    {
+     "word": " get",
+     "start": 5.7,
+     "end": 5.82
+    },
+    {
+     "word": " mad",
+     "start": 5.82,
+     "end": 6.2
+    },
+    {
+     "word": " That's",
+     "start": 9.61,
+     "end": 10.27
+    },
+    {
+     "word": " right",
+     "start": 10.27,
+     "end": 10.51
+    },
+    {
+     "word": " Prime",
+     "start": 22.88,
+     "end": 23.52
+    },
+    {
+     "word": " oh",
+     "start": 23.52,
+     "end": 24.16
+    },
+    {
+     "word": " shit.",
+     "start": 24.16,
+     "end": 24.56
+    },
+    {
+     "word": " I'm",
+     "start": 24.64,
+     "end": 24.92
+    },
+    {
+     "word": " gonna",
+     "start": 24.92,
+     "end": 25.02
+    },
+    {
+     "word": " get",
+     "start": 25.02,
+     "end": 25.18
+    },
+    {
+     "word": " the",
+     "start": 25.18,
+     "end": 25.26
+    },
+    {
+     "word": " ride",
+     "start": 25.26,
+     "end": 25.46
+    },
+    {
+     "word": " though.",
+     "start": 25.46,
+     "end": 25.76
+    },
+    {
+     "word": " Are",
+     "start": 33.36,
+     "end": 34.0
+    },
+    {
+     "word": " you",
+     "start": 34.0,
+     "end": 34.06
+    },
+    {
+     "word": " coming?",
+     "start": 34.06,
+     "end": 34.26
+    },
+    {
+     "word": " Get",
+     "start": 35.32,
+     "end": 35.7
+    },
+    {
+     "word": " in.",
+     "start": 35.7,
+     "end": 36.06
+    },
+    {
+     "word": " Oh",
+     "start": 39.48,
+     "end": 40.12
+    },
+    {
+     "word": " Excuse",
+     "start": 40.8,
+     "end": 41.22
+    },
+    {
+     "word": " me",
+     "start": 41.22,
+     "end": 41.64
+    },
+    {
+     "word": " fucking",
+     "start": 41.64,
+     "end": 41.96
+    },
+    {
+     "word": " cops.",
+     "start": 41.96,
+     "end": 42.48
+    },
+    {
+     "word": " Do",
+     "start": 42.66,
+     "end": 42.82
+    },
+    {
+     "word": " you",
+     "start": 42.82,
+     "end": 42.82
+    },
+    {
+     "word": " mind",
+     "start": 42.82,
+     "end": 43.14
+    },
+    {
+     "word": " a",
+     "start": 43.14,
+     "end": 43.76
+    },
+    {
+     "word": " little",
+     "start": 55.41,
+     "end": 56.15
+    },
+    {
+     "word": " privacy?",
+     "start": 56.15,
+     "end": 56.67
+    },
+    {
+     "word": " Geez",
+     "start": 58.05,
+     "end": 58.69
+    }
+   ],
+   "metrics": {
+    "motion": 0.5390625,
+    "motion_p90": 0.6967492816091954,
+    "static_share": 0.0,
+    "peak_db": 8.236029624938965,
+    "level_db": -23.60820770263672
    },
    "silence": []
   }
@@ -8500,6 +9120,6 @@
    "seconds": 31.3
   }
  },
- "checked_n": 1432,
+ "checked_n": 1436,
  "check_errors": {}
 }
