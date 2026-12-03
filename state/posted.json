@@ -2110,30 +2110,6 @@
   }
  },
  "rejected": {
-  "SpikyPowerfulDonutBrokeBack-AUeBammUXZ6UtIdh": {
-   "at": "2026-11-30T20:46:09.513001+00:00",
-   "why": "picture is almost static (motion 0.03)",
-   "login": "deadp47_",
-   "kind": "clip",
-   "vod": "2944214320",
-   "vod_t": 19800
-  },
-  "chat-2945301676-402": {
-   "at": "2026-11-30T20:46:58.693359+00:00",
-   "why": "streamer fills the screen, no gameplay",
-   "login": "skywhywalker",
-   "kind": "chat",
-   "vod": "2945301676",
-   "vod_t": 18084.94245
-  },
-  "chat-2945223687-575": {
-   "at": "2026-11-30T20:48:13.563063+00:00",
-   "why": "picture is almost static (motion 0.02)",
-   "login": "bratishkinoff",
-   "kind": "chat",
-   "vod": "2945223687",
-   "vod_t": 25870.062125
-  },
   "HotIronicSwanThunBeast-qil_QQf21suY241d": {
    "at": "2026-11-30T21:32:46.384244+00:00",
    "why": "editor: no webcam in the picture",
@@ -7818,6 +7794,750 @@
     "level_db": -33.17406463623047
    },
    "silence": []
+  },
+  "chat-2948219250-114": {
+   "id": "chat-2948219250-114",
+   "url": "https://www.twitch.tv/videos/2948219250",
+   "section": [
+    5131.184788,
+    5187.184788
+   ],
+   "kind": "chat",
+   "views": 44,
+   "title": "",
+   "vod": "2948219250",
+   "vod_t": 5131.184788,
+   "group": "en",
+   "login": "shroud",
+   "name": "shroud",
+   "viewers": 4268,
+   "chat_score": 7.33,
+   "found_at": "2026-12-03T20:57:07.859527+00:00",
+   "spike_at": "2026-12-03T20:43:30.184788+00:00",
+   "chat": [
+    "6x yes",
+    "4x yeah",
+    "4x do it",
+    "3x LOL",
+    "2x YEP",
+    "2x LUL",
+    "larrLul",
+    "grab",
+    "dont do it",
+    "Get in there pool boy",
+    "@col9858 shhh",
+    "do it LOL",
+    "just do it",
+    "just grab it"
+   ],
+   "source": "cut from the live stream at a chat spike: 44 chatters in 15 s, 7.3x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-03T20:57:49.686212+00:00",
+   "cam": [
+    384,
+    598,
+    386,
+    271
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 57.0,
+   "words": [
+    {
+     "word": " We",
+     "start": 5.92,
+     "end": 6.36
+    },
+    {
+     "word": " just",
+     "start": 6.36,
+     "end": 6.6
+    },
+    {
+     "word": " got",
+     "start": 6.6,
+     "end": 6.82
+    },
+    {
+     "word": " our",
+     "start": 6.82,
+     "end": 6.92
+    },
+    {
+     "word": " nails",
+     "start": 6.92,
+     "end": 7.24
+    },
+    {
+     "word": " done",
+     "start": 7.24,
+     "end": 7.66
+    },
+    {
+     "word": " bitch.",
+     "start": 7.66,
+     "end": 8.2
+    },
+    {
+     "word": " Now",
+     "start": 8.2,
+     "end": 8.64
+    },
+    {
+     "word": " close",
+     "start": 8.64,
+     "end": 8.86
+    },
+    {
+     "word": " up",
+     "start": 8.86,
+     "end": 9.04
+    },
+    {
+     "word": " on",
+     "start": 9.04,
+     "end": 9.16
+    },
+    {
+     "word": " the",
+     "start": 9.16,
+     "end": 9.3
+    },
+    {
+     "word": " fool",
+     "start": 9.3,
+     "end": 9.5
+    },
+    {
+     "word": " boy.",
+     "start": 9.5,
+     "end": 10.0
+    },
+    {
+     "word": " Yo,",
+     "start": 10.38,
+     "end": 10.58
+    },
+    {
+     "word": " why",
+     "start": 10.7,
+     "end": 10.8
+    },
+    {
+     "word": " don't",
+     "start": 10.8,
+     "end": 10.9
+    },
+    {
+     "word": " you",
+     "start": 10.9,
+     "end": 10.98
+    },
+    {
+     "word": " get",
+     "start": 10.98,
+     "end": 11.12
+    },
+    {
+     "word": " yourself",
+     "start": 11.12,
+     "end": 11.46
+    },
+    {
+     "word": " in",
+     "start": 11.46,
+     "end": 11.7
+    },
+    {
+     "word": " zoo?",
+     "start": 11.7,
+     "end": 12.02
+    },
+    {
+     "word": " Good.",
+     "start": 12.88,
+     "end": 13.32
+    },
+    {
+     "word": " And",
+     "start": 14.48,
+     "end": 14.92
+    },
+    {
+     "word": " cut.",
+     "start": 14.92,
+     "end": 15.3
+    },
+    {
+     "word": " Okay,",
+     "start": 15.62,
+     "end": 15.82
+    },
+    {
+     "word": " we're",
+     "start": 16.02,
+     "end": 16.32
+    },
+    {
+     "word": " gonna",
+     "start": 16.32,
+     "end": 16.46
+    },
+    {
+     "word": " go",
+     "start": 16.46,
+     "end": 16.62
+    },
+    {
+     "word": " directly",
+     "start": 16.62,
+     "end": 17.12
+    },
+    {
+     "word": " into",
+     "start": 17.12,
+     "end": 17.36
+    },
+    {
+     "word": " the",
+     "start": 17.36,
+     "end": 17.54
+    },
+    {
+     "word": " lotion",
+     "start": 17.54,
+     "end": 17.72
+    },
+    {
+     "word": " scene.",
+     "start": 17.72,
+     "end": 18.24
+    },
+    {
+     "word": " Fool",
+     "start": 18.72,
+     "end": 18.86
+    },
+    {
+     "word": " boy,",
+     "start": 18.86,
+     "end": 19.16
+    },
+    {
+     "word": " go",
+     "start": 19.24,
+     "end": 19.34
+    },
+    {
+     "word": " ahead",
+     "start": 19.34,
+     "end": 19.5
+    },
+    {
+     "word": " and",
+     "start": 19.5,
+     "end": 19.58
+    },
+    {
+     "word": " get",
+     "start": 19.58,
+     "end": 19.68
+    },
+    {
+     "word": " into",
+     "start": 19.68,
+     "end": 19.78
+    },
+    {
+     "word": " position.",
+     "start": 19.78,
+     "end": 20.18
+    },
+    {
+     "word": " We're",
+     "start": 20.96,
+     "end": 21.4
+    },
+    {
+     "word": " gonna",
+     "start": 21.4,
+     "end": 21.52
+    },
+    {
+     "word": " shoot",
+     "start": 21.52,
+     "end": 21.92
+    },
+    {
+     "word": " that",
+     "start": 21.92,
+     "end": 22.14
+    },
+    {
+     "word": " now.",
+     "start": 22.14,
+     "end": 22.36
+    },
+    {
+     "word": " Oh,",
+     "start": 22.7,
+     "end": 22.88
+    },
+    {
+     "word": " you",
+     "start": 23.02,
+     "end": 23.1
+    },
+    {
+     "word": " better",
+     "start": 23.1,
+     "end": 23.34
+    },
+    {
+     "word": " not.",
+     "start": 23.34,
+     "end": 23.56
+    },
+    {
+     "word": " I",
+     "start": 23.78,
+     "end": 23.82
+    },
+    {
+     "word": " got",
+     "start": 23.82,
+     "end": 24.1
+    },
+    {
+     "word": " a",
+     "start": 24.1,
+     "end": 24.22
+    },
+    {
+     "word": " date",
+     "start": 24.22,
+     "end": 24.38
+    },
+    {
+     "word": " tonight.",
+     "start": 24.38,
+     "end": 24.68
+    },
+    {
+     "word": " Sound",
+     "start": 25.18,
+     "end": 25.54
+    },
+    {
+     "word": " is",
+     "start": 25.54,
+     "end": 25.72
+    },
+    {
+     "word": " still",
+     "start": 25.72,
+     "end": 25.98
+    },
+    {
+     "word": " good.",
+     "start": 25.98,
+     "end": 26.34
+    },
+    {
+     "word": " Thanks",
+     "start": 27.46,
+     "end": 27.9
+    },
+    {
+     "word": " so",
+     "start": 27.9,
+     "end": 28.2
+    },
+    {
+     "word": " much.",
+     "start": 28.2,
+     "end": 28.44
+    },
+    {
+     "word": " Yeah,",
+     "start": 28.6,
+     "end": 28.76
+    },
+    {
+     "word": " we're",
+     "start": 28.8,
+     "end": 28.96
+    },
+    {
+     "word": " gonna",
+     "start": 28.96,
+     "end": 29.08
+    },
+    {
+     "word": " shoot",
+     "start": 29.08,
+     "end": 29.3
+    },
+    {
+     "word": " that",
+     "start": 29.3,
+     "end": 29.54
+    },
+    {
+     "word": " now.",
+     "start": 29.54,
+     "end": 29.82
+    },
+    {
+     "word": " Can",
+     "start": 29.96,
+     "end": 30.04
+    },
+    {
+     "word": " you",
+     "start": 30.04,
+     "end": 30.16
+    },
+    {
+     "word": " come",
+     "start": 30.16,
+     "end": 30.32
+    },
+    {
+     "word": " over",
+     "start": 30.32,
+     "end": 30.52
+    },
+    {
+     "word": " and",
+     "start": 30.52,
+     "end": 30.66
+    },
+    {
+     "word": " grab",
+     "start": 30.66,
+     "end": 30.78
+    },
+    {
+     "word": " the",
+     "start": 30.78,
+     "end": 30.92
+    },
+    {
+     "word": " lotion",
+     "start": 30.92,
+     "end": 31.2
+    },
+    {
+     "word": " please?",
+     "start": 31.2,
+     "end": 31.56
+    },
+    {
+     "word": " If",
+     "start": 32.58,
+     "end": 33.02
+    },
+    {
+     "word": " you",
+     "start": 33.02,
+     "end": 33.18
+    },
+    {
+     "word": " touch",
+     "start": 33.18,
+     "end": 33.4
+    },
+    {
+     "word": " that",
+     "start": 33.4,
+     "end": 33.66
+    },
+    {
+     "word": " lotion,",
+     "start": 33.66,
+     "end": 34.04
+    },
+    {
+     "word": " I",
+     "start": 34.2,
+     "end": 34.32
+    },
+    {
+     "word": " swear",
+     "start": 34.32,
+     "end": 34.62
+    },
+    {
+     "word": " to",
+     "start": 34.62,
+     "end": 34.76
+    },
+    {
+     "word": " God.",
+     "start": 34.76,
+     "end": 35.04
+    },
+    {
+     "word": " Do",
+     "start": 36.62,
+     "end": 37.06
+    },
+    {
+     "word": " I",
+     "start": 37.06,
+     "end": 37.22
+    },
+    {
+     "word": " have",
+     "start": 37.22,
+     "end": 37.46
+    },
+    {
+     "word": " to?",
+     "start": 37.46,
+     "end": 37.6
+    },
+    {
+     "word": " The",
+     "start": 38.24,
+     "end": 38.48
+    },
+    {
+     "word": " lotion.",
+     "start": 38.48,
+     "end": 38.82
+    },
+    {
+     "word": " Please",
+     "start": 39.78,
+     "end": 40.22
+    },
+    {
+     "word": " grab",
+     "start": 40.22,
+     "end": 40.52
+    },
+    {
+     "word": " the",
+     "start": 40.52,
+     "end": 40.8
+    },
+    {
+     "word": " fucking",
+     "start": 40.8,
+     "end": 40.98
+    },
+    {
+     "word": " lotion.",
+     "start": 40.98,
+     "end": 41.4
+    },
+    {
+     "word": " What?",
+     "start": 41.88,
+     "end": 42.06
+    },
+    {
+     "word": " What",
+     "start": 42.54,
+     "end": 42.78
+    },
+    {
+     "word": " are",
+     "start": 42.78,
+     "end": 42.8
+    },
+    {
+     "word": " you",
+     "start": 42.8,
+     "end": 42.94
+    },
+    {
+     "word": " doing?",
+     "start": 42.94,
+     "end": 43.18
+    },
+    {
+     "word": " I",
+     "start": 44.34,
+     "end": 44.78
+    },
+    {
+     "word": " don't",
+     "start": 44.78,
+     "end": 44.92
+    },
+    {
+     "word": " want",
+     "start": 44.92,
+     "end": 45.08
+    },
+    {
+     "word": " to",
+     "start": 45.08,
+     "end": 45.16
+    },
+    {
+     "word": " grab",
+     "start": 45.16,
+     "end": 45.32
+    },
+    {
+     "word": " the",
+     "start": 45.32,
+     "end": 45.5
+    },
+    {
+     "word": " lotion.",
+     "start": 45.5,
+     "end": 45.66
+    },
+    {
+     "word": " I",
+     "start": 45.68,
+     "end": 45.68
+    },
+    {
+     "word": " need",
+     "start": 45.68,
+     "end": 45.7
+    },
+    {
+     "word": " to",
+     "start": 45.7,
+     "end": 45.82
+    },
+    {
+     "word": " re",
+     "start": 45.82,
+     "end": 45.98
+    },
+    {
+     "word": "-up.",
+     "start": 45.98,
+     "end": 46.18
+    },
+    {
+     "word": " I'm",
+     "start": 46.58,
+     "end": 46.74
+    },
+    {
+     "word": " burning",
+     "start": 46.74,
+     "end": 46.92
+    },
+    {
+     "word": " for",
+     "start": 46.92,
+     "end": 47.12
+    },
+    {
+     "word": " real.",
+     "start": 47.12,
+     "end": 47.34
+    },
+    {
+     "word": " Not",
+     "start": 47.82,
+     "end": 48.24
+    },
+    {
+     "word": " me.",
+     "start": 48.24,
+     "end": 48.54
+    },
+    {
+     "word": " I",
+     "start": 48.76,
+     "end": 48.76
+    },
+    {
+     "word": " think",
+     "start": 48.76,
+     "end": 49.0
+    },
+    {
+     "word": " I",
+     "start": 49.0,
+     "end": 49.12
+    },
+    {
+     "word": " have",
+     "start": 49.12,
+     "end": 49.34
+    },
+    {
+     "word": " to.",
+     "start": 49.34,
+     "end": 49.5
+    },
+    {
+     "word": " Everywhere.",
+     "start": 49.74,
+     "end": 50.18
+    },
+    {
+     "word": " All",
+     "start": 51.78,
+     "end": 52.22
+    },
+    {
+     "word": " right.",
+     "start": 52.22,
+     "end": 52.66
+    },
+    {
+     "word": " Perfect.",
+     "start": 53.14,
+     "end": 53.58
+    },
+    {
+     "word": " Stand",
+     "start": 53.84,
+     "end": 54.0
+    },
+    {
+     "word": " by",
+     "start": 54.0,
+     "end": 54.22
+    },
+    {
+     "word": " Rodney.",
+     "start": 54.22,
+     "end": 54.64
+    },
+    {
+     "word": " Second",
+     "start": 54.78,
+     "end": 54.98
+    },
+    {
+     "word": " positions.",
+     "start": 54.98,
+     "end": 55.64
+    },
+    {
+     "word": " Fool",
+     "start": 56.36,
+     "end": 56.54
+    },
+    {
+     "word": " boy.",
+     "start": 56.54,
+     "end": 56.82
+    }
+   ],
+   "metrics": {
+    "motion": 0.13051146384479717,
+    "motion_p90": 0.5260288065843621,
+    "static_share": 0.01762114537444934,
+    "peak_db": 13.988697052001953,
+    "level_db": -34.87805938720703
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -9192,6 +9912,6 @@
    "seconds": 31.3
   }
  },
- "checked_n": 1461,
+ "checked_n": 1462,
  "check_errors": {}
 }
