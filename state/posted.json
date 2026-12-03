@@ -2043,38 +2043,6 @@
   }
  },
  "rejected": {
-  "chat-2944724939-617": {
-   "at": "2026-11-30T06:32:36.572180+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "penta",
-   "kind": "chat",
-   "vod": "2944724939",
-   "vod_t": 27735.873899
-  },
-  "chat-2944931492-266": {
-   "at": "2026-11-30T06:32:36.572658+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "moistcr1tikal",
-   "kind": "chat",
-   "vod": "2944931492",
-   "vod_t": 11931.144464
-  },
-  "chat-2944931492-258": {
-   "at": "2026-11-30T06:32:36.573159+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "moistcr1tikal",
-   "kind": "chat",
-   "vod": "2944931492",
-   "vod_t": 11581.401839
-  },
-  "chat-2944931492-360": {
-   "at": "2026-11-30T06:53:48.774383+00:00",
-   "why": "no sound in the recording (10 s of 56 s are silent)",
-   "login": "moistcr1tikal",
-   "kind": "chat",
-   "vod": "2944931492",
-   "vod_t": 16165.407948
-  },
   "chat-2944941080-316": {
    "at": "2026-11-30T07:16:38.964316+00:00",
    "why": "editor: 3/10, Announces killing everyone at a house, then runs over a cyclist while driving off; cruelty as the joke, and the on-screen stream chat inside the crop shows slurs.",
@@ -5858,6 +5826,14 @@
    "kind": "chat",
    "vod": "2947566275",
    "vod_t": 19822.515589
+  },
+  "chat-2947513571-577": {
+   "at": "2026-12-03T06:53:42.949522+00:00",
+   "why": "streamer fills the screen, no gameplay",
+   "login": "quarterjade",
+   "kind": "chat",
+   "vod": "2947513571",
+   "vod_t": 25945.146645
   }
  },
  "pending": {
@@ -6522,6 +6498,511 @@
     "static_share": 0.004166666666666667,
     "peak_db": 4.270381927490234,
     "level_db": -23.346050262451172
+   },
+   "silence": []
+  },
+  "chat-2947566275-497": {
+   "id": "chat-2947566275-497",
+   "url": "https://www.twitch.tv/videos/2947566275",
+   "section": [
+    22357.767119,
+    22413.767119
+   ],
+   "kind": "chat",
+   "views": 192,
+   "title": "",
+   "vod": "2947566275",
+   "vod_t": 22357.767119,
+   "group": "en",
+   "login": "supertf",
+   "name": "supertf",
+   "viewers": 6483,
+   "chat_score": 2.7,
+   "found_at": "2026-12-03T06:53:16.710713+00:00",
+   "spike_at": "2026-12-03T06:43:48.767119+00:00",
+   "chat": [
+    "27x SWIM",
+    "7x HOLD",
+    "6x SWIMMM",
+    "6x OOOO",
+    "6x LOL",
+    "6x gg",
+    "5x SWIM FOR IT",
+    "5x ???",
+    "4x BRO",
+    "4x ?????",
+    "4x ???????",
+    "4x omgBruh",
+    "LMAOOOOOO",
+    "bad ending gg",
+    "YOU FUCKING IDIOT ??????",
+    "????????????",
+    "LETS FUCKING GO!!!!",
+    "OMG",
+    "u are not real",
+    "MAN??????????"
+   ],
+   "source": "cut from the live stream at a chat spike: 192 chatters in 15 s, 2.7x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-03T06:53:58.024176+00:00",
+   "cam": [
+    109,
+    364,
+    256,
+    180
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 57.3,
+   "words": [
+    {
+     "word": " She",
+     "start": 0.27,
+     "end": 0.53
+    },
+    {
+     "word": " said",
+     "start": 0.53,
+     "end": 0.81
+    },
+    {
+     "word": " the",
+     "start": 0.81,
+     "end": 0.99
+    },
+    {
+     "word": " deal",
+     "start": 0.99,
+     "end": 1.31
+    },
+    {
+     "word": " was",
+     "start": 1.31,
+     "end": 1.45
+    },
+    {
+     "word": " only",
+     "start": 1.45,
+     "end": 1.75
+    },
+    {
+     "word": " for",
+     "start": 1.75,
+     "end": 1.99
+    },
+    {
+     "word": " me",
+     "start": 1.99,
+     "end": 2.29
+    },
+    {
+     "word": " No",
+     "start": 3.79,
+     "end": 4.39
+    },
+    {
+     "word": " way",
+     "start": 4.39,
+     "end": 4.99
+    },
+    {
+     "word": " we're",
+     "start": 4.99,
+     "end": 5.97
+    },
+    {
+     "word": " in",
+     "start": 12.5,
+     "end": 12.62
+    },
+    {
+     "word": " this",
+     "start": 12.62,
+     "end": 12.78
+    },
+    {
+     "word": " together",
+     "start": 12.78,
+     "end": 13.1
+    },
+    {
+     "word": " all",
+     "start": 13.1,
+     "end": 13.76
+    },
+    {
+     "word": " the",
+     "start": 13.76,
+     "end": 13.9
+    },
+    {
+     "word": " way",
+     "start": 13.9,
+     "end": 14.16
+    },
+    {
+     "word": " We're",
+     "start": 14.16,
+     "end": 14.98
+    },
+    {
+     "word": " not",
+     "start": 16.68,
+     "end": 16.84
+    },
+    {
+     "word": " giving",
+     "start": 16.84,
+     "end": 17.04
+    },
+    {
+     "word": " up",
+     "start": 17.04,
+     "end": 17.42
+    },
+    {
+     "word": " We're",
+     "start": 17.42,
+     "end": 18.34
+    },
+    {
+     "word": " just",
+     "start": 18.34,
+     "end": 18.46
+    },
+    {
+     "word": " gonna",
+     "start": 18.46,
+     "end": 18.58
+    },
+    {
+     "word": " keep",
+     "start": 18.58,
+     "end": 18.84
+    },
+    {
+     "word": " on",
+     "start": 18.84,
+     "end": 19.1
+    },
+    {
+     "word": " rolling,",
+     "start": 19.1,
+     "end": 19.42
+    },
+    {
+     "word": " right?",
+     "start": 19.52,
+     "end": 19.72
+    },
+    {
+     "word": " Fuck",
+     "start": 39.14,
+     "end": 39.48
+    },
+    {
+     "word": " it",
+     "start": 39.48,
+     "end": 39.68
+    },
+    {
+     "word": " Fuck",
+     "start": 40.88,
+     "end": 41.48
+    },
+    {
+     "word": " it",
+     "start": 41.48,
+     "end": 42.08
+    },
+    {
+     "word": " Fuck",
+     "start": 43.18,
+     "end": 43.78
+    },
+    {
+     "word": " it,",
+     "start": 43.78,
+     "end": 44.02
+    },
+    {
+     "word": " bro",
+     "start": 44.04,
+     "end": 44.32
+    },
+    {
+     "word": " He's",
+     "start": 45.8,
+     "end": 46.4
+    },
+    {
+     "word": " gonna",
+     "start": 46.4,
+     "end": 46.62
+    },
+    {
+     "word": " be",
+     "start": 46.62,
+     "end": 46.92
+    },
+    {
+     "word": " okay,",
+     "start": 46.92,
+     "end": 47.22
+    },
+    {
+     "word": " Jay",
+     "start": 47.4,
+     "end": 47.8
+    },
+    {
+     "word": " Just",
+     "start": 49.98,
+     "end": 50.88
+    },
+    {
+     "word": " keep",
+     "start": 50.88,
+     "end": 51.14
+    },
+    {
+     "word": " rolling",
+     "start": 51.14,
+     "end": 51.54
+    },
+    {
+     "word": " is",
+     "start": 51.54,
+     "end": 52.38
+    },
+    {
+     "word": " for",
+     "start": 52.38,
+     "end": 52.54
+    },
+    {
+     "word": " the",
+     "start": 52.54,
+     "end": 52.62
+    },
+    {
+     "word": " better",
+     "start": 52.62,
+     "end": 52.86
+    },
+    {
+     "word": " anyway,",
+     "start": 52.86,
+     "end": 53.18
+    },
+    {
+     "word": " right",
+     "start": 53.18,
+     "end": 54.0
+    },
+    {
+     "word": " just",
+     "start": 54.0,
+     "end": 54.46
+    },
+    {
+     "word": " keep",
+     "start": 54.46,
+     "end": 54.72
+    },
+    {
+     "word": " rolling",
+     "start": 54.72,
+     "end": 55.04
+    },
+    {
+     "word": " guys",
+     "start": 55.04,
+     "end": 55.4
+    }
+   ],
+   "metrics": {
+    "motion": 0.1639735193621868,
+    "motion_p90": 0.5357702164009113,
+    "static_share": 0.0043859649122807015,
+    "peak_db": 14.223102569580078,
+    "level_db": -35.14561080932617
+   },
+   "silence": []
+  },
+  "chat-2947566275-486": {
+   "id": "chat-2947566275-486",
+   "url": "https://www.twitch.tv/videos/2947566275",
+   "section": [
+    21867.109406,
+    21923.109406
+   ],
+   "kind": "chat",
+   "views": 99,
+   "title": "",
+   "vod": "2947566275",
+   "vod_t": 21867.109406,
+   "group": "en",
+   "login": "supertf",
+   "name": "supertf",
+   "viewers": 6483,
+   "chat_score": 2.61,
+   "found_at": "2026-12-03T06:53:16.800576+00:00",
+   "spike_at": "2026-12-03T06:35:38.109406+00:00",
+   "chat": [
+    "19x Cinema",
+    "10x WICKED",
+    "8x OOOO",
+    "6x Chadge",
+    "5x shhh",
+    "4x HOLD",
+    "4x ohSHIT",
+    "3x SHUT UP",
+    "2x lol",
+    "2x TruthNuke",
+    "2x shut up dono",
+    "2x shhh dono",
+    "????",
+    "WICKED SteerR",
+    "Cinema catJAM Cinema catJAM Cinema catJAM Cinema catJAM",
+    "??",
+    "supertf vs driving",
+    "cars dont fly lucia",
+    "??????????????????",
+    "KILLTHATBOY \\"
+   ],
+   "source": "cut from the live stream at a chat spike: 99 chatters in 15 s, 2.6x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-03T06:54:15.060406+00:00",
+   "cam": [
+    102,
+    356,
+    264,
+    186
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 59.9,
+   "words": [
+    {
+     "word": " the",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "word": " hell",
+     "start": 0.16,
+     "end": 0.4
+    },
+    {
+     "word": " don't",
+     "start": 3.15,
+     "end": 14.47
+    },
+    {
+     "word": " touch",
+     "start": 15.78,
+     "end": 16.06
+    },
+    {
+     "word": " the",
+     "start": 16.06,
+     "end": 16.24
+    },
+    {
+     "word": " car",
+     "start": 16.24,
+     "end": 16.56
+    },
+    {
+     "word": " casualty",
+     "start": 16.56,
+     "end": 18.5
+    },
+    {
+     "word": " oh",
+     "start": 43.68,
+     "end": 44.12
+    },
+    {
+     "word": " shut",
+     "start": 44.12,
+     "end": 44.56
+    },
+    {
+     "word": " up",
+     "start": 44.56,
+     "end": 44.8
+    },
+    {
+     "word": " what",
+     "start": 44.8,
+     "end": 46.26
+    },
+    {
+     "word": " the",
+     "start": 51.51,
+     "end": 51.73
+    },
+    {
+     "word": " hell",
+     "start": 51.73,
+     "end": 52.07
+    },
+    {
+     "word": " I'm",
+     "start": 55.62,
+     "end": 56.76
+    },
+    {
+     "word": " thinking",
+     "start": 56.76,
+     "end": 56.92
+    },
+    {
+     "word": " just",
+     "start": 56.92,
+     "end": 57.14
+    },
+    {
+     "word": " keep",
+     "start": 57.14,
+     "end": 57.3
+    },
+    {
+     "word": " your",
+     "start": 57.3,
+     "end": 57.42
+    },
+    {
+     "word": " foot",
+     "start": 57.42,
+     "end": 57.6
+    },
+    {
+     "word": " on",
+     "start": 57.6,
+     "end": 57.74
+    },
+    {
+     "word": " the",
+     "start": 57.74,
+     "end": 57.9
+    },
+    {
+     "word": " gas",
+     "start": 57.9,
+     "end": 58.06
+    }
+   ],
+   "metrics": {
+    "motion": 0.2983082304232993,
+    "motion_p90": 0.5454350774502106,
+    "static_share": 0.0,
+    "peak_db": 7.308616638183594,
+    "level_db": -27.816204071044922
    },
    "silence": []
   }
@@ -8341,6 +8822,6 @@
    "seconds": 28.1
   }
  },
- "checked_n": 1375,
+ "checked_n": 1378,
  "check_errors": {}
 }
