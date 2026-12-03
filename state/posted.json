@@ -6785,6 +6785,105 @@
     "level_db": -28.81580352783203
    },
    "silence": []
+  },
+  "chat-2947761499-544": {
+   "id": "chat-2947761499-544",
+   "url": "https://www.twitch.tv/videos/2947761499",
+   "section": [
+    24468.617338,
+    24524.617338
+   ],
+   "kind": "chat",
+   "views": 45,
+   "title": "",
+   "vod": "2947761499",
+   "vod_t": 24468.617338,
+   "group": "en",
+   "login": "ironmouse",
+   "name": "ironmouse",
+   "viewers": 7374,
+   "chat_score": 4.09,
+   "found_at": "2026-12-03T11:59:59.157860+00:00",
+   "spike_at": "2026-12-03T11:44:06.617338+00:00",
+   "chat": [
+    "5x Double tap",
+    "4x om",
+    "2x HAH",
+    "2x clappi",
+    "2x KILL",
+    "2x kill GUN",
+    "Double tap that foo",
+    "Finish him",
+    "loot the cave",
+    "No",
+    "GUN FINISH HIM",
+    "Execute him!",
+    "Double tap that mother fucker",
+    "ICANT"
+   ],
+   "source": "cut from the live stream at a chat spike: 45 chatters in 15 s, 4.1x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-03T12:00:34.141248+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 61.3,
+   "words": [
+    {
+     "word": " Right",
+     "start": 4.59,
+     "end": 5.13
+    },
+    {
+     "word": " he's",
+     "start": 5.13,
+     "end": 5.37
+    },
+    {
+     "word": " this",
+     "start": 5.37,
+     "end": 5.57
+    },
+    {
+     "word": " way.",
+     "start": 5.57,
+     "end": 5.77
+    },
+    {
+     "word": " Oh",
+     "start": 6.37,
+     "end": 6.69
+    },
+    {
+     "word": " my",
+     "start": 28.52,
+     "end": 28.84
+    },
+    {
+     "word": " god.",
+     "start": 28.84,
+     "end": 29.24
+    },
+    {
+     "word": " He's",
+     "start": 57.82,
+     "end": 58.18
+    },
+    {
+     "word": " dead",
+     "start": 58.18,
+     "end": 58.42
+    }
+   ],
+   "metrics": {
+    "motion": 0.09690972222222222,
+    "motion_p90": 0.2249791666666667,
+    "static_share": 0.08196721311475409,
+    "peak_db": 10.601036071777344,
+    "level_db": -26.886865615844727
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -8128,6 +8227,6 @@
    "seconds": 28.1
   }
  },
- "checked_n": 1402,
+ "checked_n": 1403,
  "check_errors": {}
 }
