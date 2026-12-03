@@ -2076,14 +2076,6 @@
   }
  },
  "rejected": {
-  "chat-2944941080-662": {
-   "at": "2026-11-30T10:59:28.539373+00:00",
-   "why": "picture is almost static (motion 0.03)",
-   "login": "yourragegaming",
-   "kind": "chat",
-   "vod": "2944941080",
-   "vod_t": 29751.892659
-  },
   "chat-2945031421-396": {
    "at": "2026-11-30T11:20:52.834435+00:00",
    "why": "editor: 2/10, Near mute (-49 dB); scripted apartment scene with dialogue and an embrace, no gameplay event.",
@@ -5875,6 +5867,30 @@
    "kind": "chat",
    "vod": "2947761499",
    "vod_t": 17980.76476
+  },
+  "chat-2947761499-489": {
+   "at": "2026-12-03T11:16:29.781573+00:00",
+   "why": "picture is almost static (motion 0.00)",
+   "login": "ironmouse",
+   "kind": "chat",
+   "vod": "2947761499",
+   "vod_t": 21984.026723
+  },
+  "chat-2947761499-492": {
+   "at": "2026-12-03T11:16:45.138976+00:00",
+   "why": "picture is almost static (motion 0.01)",
+   "login": "ironmouse",
+   "kind": "chat",
+   "vod": "2947761499",
+   "vod_t": 22118.796707
+  },
+  "chat-2947761499-505": {
+   "at": "2026-12-03T11:17:00.272295+00:00",
+   "why": "picture is almost static (motion 0.01)",
+   "login": "ironmouse",
+   "kind": "chat",
+   "vod": "2947761499",
+   "vod_t": 22688.837492
   }
  },
  "pending": {},
@@ -6290,34 +6306,6 @@
    "cover_ms": 200,
    "volume": -18.8,
    "seconds": 53.1
-  },
-  "RudeBlueStapleResidentSleeper-hN6aHqGrcSgwB2Dl": {
-   "artifact": "shelf-45337870919",
-   "run": "45337870919",
-   "at": "2026-11-24T06:26:51.813807+00:00",
-   "found": "2026-11-24T06:26:36.645359+00:00",
-   "login": "tminnzy",
-   "name": "Tminnzy",
-   "group": "en",
-   "kind": "clip",
-   "score": 7,
-   "url": "https://www.twitch.tv/tminnzy/clip/RudeBlueStapleResidentSleeper-hN6aHqGrcSgwB2Dl",
-   "section": null,
-   "vod": "2935827889",
-   "vod_t": 35080,
-   "title": "bro",
-   "caption": "\"I'm so locked in right now\" and then he pressed triangle 💀",
-   "hook": "Wrong button mid-flight",
-   "video": "tminnzy_HqGrcSgwB2Dl_vertical.mp4",
-   "cover": "tminnzy_HqGrcSgwB2Dl_cover.jpg",
-   "cover_ms": 200,
-   "volume": -18.1,
-   "seconds": 23.1,
-   "sent": {
-    "tiktok": "2026-12-02T23:03:07.146901+00:00",
-    "youtube": "2026-12-02T23:03:07.146901+00:00"
-   },
-   "sent_at": "2026-12-02T23:03:07.146901+00:00"
   },
   "chat-2939255332-287": {
    "artifact": "shelf-45422009074",
@@ -7247,6 +7235,6 @@
    "seconds": 28.1
   }
  },
- "checked_n": 1397,
+ "checked_n": 1400,
  "check_errors": {}
 }
