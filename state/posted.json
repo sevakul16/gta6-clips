@@ -2076,22 +2076,6 @@
   }
  },
  "rejected": {
-  "chat-2945058027-285": {
-   "at": "2026-11-30T09:52:02.750222+00:00",
-   "why": "picture is almost static (motion 0.04)",
-   "login": "ironmouse",
-   "kind": "chat",
-   "vod": "2945058027",
-   "vod_t": 12819.218248
-  },
-  "chat-2945058027-278": {
-   "at": "2026-11-30T09:52:23.612018+00:00",
-   "why": "picture is almost static (motion 0.03)",
-   "login": "ironmouse",
-   "kind": "chat",
-   "vod": "2945058027",
-   "vod_t": 12478.826987
-  },
   "chat-2945058027-295": {
    "at": "2026-11-30T10:14:56.766080+00:00",
    "why": "editor: no webcam in the picture",
@@ -8833,6 +8817,122 @@
     "level_db": -23.070396423339844
    },
    "silence": []
+  },
+  "chat-2947761499-400": {
+   "id": "chat-2947761499-400",
+   "url": "https://www.twitch.tv/videos/2947761499",
+   "section": [
+    17980.76476,
+    18036.76476
+   ],
+   "kind": "chat",
+   "views": 36,
+   "title": "",
+   "vod": "2947761499",
+   "vod_t": 17980.76476,
+   "group": "en",
+   "login": "ironmouse",
+   "name": "ironmouse",
+   "viewers": 6958,
+   "chat_score": 6.55,
+   "found_at": "2026-12-03T10:12:17.066670+00:00",
+   "spike_at": "2026-12-03T09:55:58.764760+00:00",
+   "chat": [
+    "20x om",
+    "2x om jason",
+    "2x ironmouseOMEGALUL",
+    "OMG DID IT HAPPEN",
+    "lol ͏",
+    "ICANT",
+    "no way",
+    "LMAOOOO",
+    "got em om",
+    "uhh",
+    "om ͏"
+   ],
+   "source": "cut from the live stream at a chat spike: 36 chatters in 15 s, 6.5x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-03T10:12:47.453543+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 59.6,
+   "words": [
+    {
+     "word": " really",
+     "start": 0.0,
+     "end": 0.2
+    },
+    {
+     "word": " not",
+     "start": 0.2,
+     "end": 0.4
+    },
+    {
+     "word": " this",
+     "start": 0.4,
+     "end": 0.64
+    },
+    {
+     "word": " way.",
+     "start": 0.64,
+     "end": 0.92
+    },
+    {
+     "word": " Is",
+     "start": 3.35,
+     "end": 3.55
+    },
+    {
+     "word": " that",
+     "start": 3.55,
+     "end": 3.73
+    },
+    {
+     "word": " agony?",
+     "start": 3.73,
+     "end": 4.19
+    },
+    {
+     "word": " Maybe",
+     "start": 30.8,
+     "end": 31.22
+    },
+    {
+     "word": " this",
+     "start": 31.22,
+     "end": 31.48
+    },
+    {
+     "word": " is",
+     "start": 31.48,
+     "end": 31.66
+    },
+    {
+     "word": " the",
+     "start": 31.66,
+     "end": 31.82
+    },
+    {
+     "word": " wrong",
+     "start": 31.82,
+     "end": 32.0
+    },
+    {
+     "word": " tower.",
+     "start": 32.0,
+     "end": 32.44
+    }
+   ],
+   "metrics": {
+    "motion": 0.15652777777777777,
+    "motion_p90": 0.4363888888888889,
+    "static_share": 0.09282700421940929,
+    "peak_db": 23.759056091308594,
+    "level_db": -38.246498107910156
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -10204,6 +10304,6 @@
    "seconds": 28.1
   }
  },
- "checked_n": 1396,
+ "checked_n": 1397,
  "check_errors": {}
 }
