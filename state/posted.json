@@ -2076,70 +2076,6 @@
   }
  },
  "rejected": {
-  "chat-2945139117-362": {
-   "at": "2026-11-30T15:25:50.427683+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "blackufa",
-   "kind": "chat",
-   "vod": "2945139117",
-   "vod_t": 16268.320884
-  },
-  "chat-2945139117-367": {
-   "at": "2026-11-30T15:25:50.428033+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "blackufa",
-   "kind": "chat",
-   "vod": "2945139117",
-   "vod_t": 16513.337852
-  },
-  "chat-2945209307-122": {
-   "at": "2026-11-30T15:25:50.428440+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2945209307",
-   "vod_t": 5468.192292
-  },
-  "chat-2945209307-139": {
-   "at": "2026-11-30T15:25:50.428821+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2945209307",
-   "vod_t": 6248.344565
-  },
-  "chat-2945058027-675": {
-   "at": "2026-11-30T15:25:50.429409+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "ironmouse",
-   "kind": "chat",
-   "vod": "2945058027",
-   "vod_t": 30369.417299
-  },
-  "chat-2945058027-677": {
-   "at": "2026-11-30T15:25:50.429820+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "ironmouse",
-   "kind": "chat",
-   "vod": "2945058027",
-   "vod_t": 30464.348178
-  },
-  "chat-2945234870-89": {
-   "at": "2026-11-30T15:25:50.430244+00:00",
-   "why": "editor: 3/10, Searching sidewalks for utility markings while chat backseats directions; no event or payoff",
-   "login": "ohnepixel",
-   "kind": "chat",
-   "vod": "2945234870",
-   "vod_t": 4002.701971
-  },
-  "chat-2945234870-104": {
-   "at": "2026-11-30T15:25:50.430710+00:00",
-   "why": "editor: 5/10, Pleads 'I'm friendly' then rams a police car, flees on foot and gets wasted, face in hands; an ordinary wanted-chase death spread over 45 s, the stakes are not readable without context; below the bar for a well-stocked EN shelf",
-   "login": "ohnepixel",
-   "kind": "chat",
-   "vod": "2945234870",
-   "vod_t": 4647.629328
-  },
   "PleasantHardSnakeEagleEye-4WJIULH4u70Ewt0r": {
    "at": "2026-11-30T15:48:09.873577+00:00",
    "why": "streamer fills the screen, no gameplay",
@@ -5851,6 +5787,14 @@
    "kind": "chat",
    "vod": "2947876075",
    "vod_t": 16979.848592
+  },
+  "InquisitiveFuriousChamoisPeteZarollTie-GYTSpU5I6V83EEbI": {
+   "at": "2026-12-03T15:39:53.793174+00:00",
+   "why": "picture is almost static (motion 0.01)",
+   "login": "sashagrey",
+   "kind": "clip",
+   "vod": "2946829757",
+   "vod_t": 6324
   }
  },
  "pending": {
@@ -6240,6 +6184,531 @@
     "static_share": 0.0,
     "peak_db": 7.709877014160156,
     "level_db": -29.33464241027832
+   },
+   "silence": []
+  },
+  "chat-2947981807-144": {
+   "id": "chat-2947981807-144",
+   "url": "https://www.twitch.tv/videos/2947981807",
+   "section": [
+    6458.502171,
+    6514.502171
+   ],
+   "kind": "chat",
+   "views": 55,
+   "title": "",
+   "vod": "2947981807",
+   "vod_t": 6458.502171,
+   "group": "ru",
+   "login": "bratishkinoff",
+   "name": "bratishkinOFF",
+   "viewers": 10061,
+   "chat_score": 2.62,
+   "found_at": "2026-12-03T15:39:38.346648+00:00",
+   "spike_at": "2026-12-03T15:37:25.502171+00:00",
+   "chat": [
+    "7x snejok внезапная snejok перестрелка snejok снежками snejok в чате snejok",
+    "7x and",
+    "5x 0",
+    "4x snejok внезапная snejok перестрелка snejok снежками snejok в чате snejok внезапн",
+    "4x ))",
+    "4x )",
+    "2x lookUp",
+    "busterenko",
+    "@tellor_di snejok",
+    "HM на кого же интересно..",
+    "она ответила бы тебе и почикала бы ножом",
+    "snejok внезапный обстрел снежками snejok внезапный обстрел снежками snejok внеза",
+    "хм busterenko",
+    "Люсию вообще к батарее приковать",
+    "@tellor_di привет теллор qq lick"
+   ],
+   "source": "cut from the live stream at a chat spike: 55 chatters in 15 s, 2.6x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-03T15:40:13.948287+00:00",
+   "cam": [
+    58,
+    465,
+    294,
+    206
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 65.0,
+   "words": [
+    {
+     "word": " Понимаете",
+     "start": 3.82,
+     "end": 4.5
+    },
+    {
+     "word": " в",
+     "start": 4.5,
+     "end": 4.64
+    },
+    {
+     "word": " чем",
+     "start": 4.64,
+     "end": 4.76
+    },
+    {
+     "word": " ну",
+     "start": 4.76,
+     "end": 5.08
+    },
+    {
+     "word": " реальность",
+     "start": 5.08,
+     "end": 6.02
+    },
+    {
+     "word": " какая",
+     "start": 6.02,
+     "end": 6.3
+    },
+    {
+     "word": " я",
+     "start": 6.3,
+     "end": 6.58
+    },
+    {
+     "word": " тут",
+     "start": 6.58,
+     "end": 6.72
+    },
+    {
+     "word": " котика",
+     "start": 6.72,
+     "end": 7.18
+    },
+    {
+     "word": " блять",
+     "start": 7.18,
+     "end": 7.46
+    },
+    {
+     "word": " пнул",
+     "start": 7.46,
+     "end": 7.8
+    },
+    {
+     "word": " и",
+     "start": 7.8,
+     "end": 8.62
+    },
+    {
+     "word": " она",
+     "start": 8.62,
+     "end": 8.78
+    },
+    {
+     "word": " такая",
+     "start": 8.78,
+     "end": 9.1
+    },
+    {
+     "word": " сразу",
+     "start": 9.1,
+     "end": 9.46
+    },
+    {
+     "word": " расстроилась",
+     "start": 9.46,
+     "end": 10.18
+    },
+    {
+     "word": " а",
+     "start": 10.18,
+     "end": 10.34
+    },
+    {
+     "word": " в",
+     "start": 10.34,
+     "end": 10.42
+    },
+    {
+     "word": " реальной",
+     "start": 10.42,
+     "end": 10.64
+    },
+    {
+     "word": " жизни",
+     "start": 10.64,
+     "end": 10.98
+    },
+    {
+     "word": " можно",
+     "start": 10.98,
+     "end": 11.34
+    },
+    {
+     "word": " ее",
+     "start": 11.34,
+     "end": 11.58
+    },
+    {
+     "word": " с",
+     "start": 11.58,
+     "end": 11.72
+    },
+    {
+     "word": " ноги",
+     "start": 11.72,
+     "end": 11.96
+    },
+    {
+     "word": " въебать",
+     "start": 11.96,
+     "end": 12.48
+    },
+    {
+     "word": " Ну",
+     "start": 13.02,
+     "end": 13.6
+    },
+    {
+     "word": " и",
+     "start": 13.6,
+     "end": 13.76
+    },
+    {
+     "word": " она",
+     "start": 13.76,
+     "end": 13.98
+    },
+    {
+     "word": " тебя",
+     "start": 13.98,
+     "end": 14.14
+    },
+    {
+     "word": " будет",
+     "start": 14.14,
+     "end": 14.34
+    },
+    {
+     "word": " любить",
+     "start": 14.34,
+     "end": 14.68
+    },
+    {
+     "word": " еще",
+     "start": 14.68,
+     "end": 14.92
+    },
+    {
+     "word": " всю",
+     "start": 14.92,
+     "end": 15.06
+    },
+    {
+     "word": " жизнь",
+     "start": 15.06,
+     "end": 15.3
+    },
+    {
+     "word": " понимаете",
+     "start": 15.3,
+     "end": 15.74
+    },
+    {
+     "word": " без",
+     "start": 15.74,
+     "end": 15.96
+    },
+    {
+     "word": " тебя",
+     "start": 15.96,
+     "end": 16.18
+    },
+    {
+     "word": " не",
+     "start": 16.18,
+     "end": 16.32
+    },
+    {
+     "word": " мочь",
+     "start": 16.32,
+     "end": 16.58
+    },
+    {
+     "word": " поэтому",
+     "start": 16.58,
+     "end": 17.02
+    },
+    {
+     "word": " Я",
+     "start": 18.18,
+     "end": 18.8
+    },
+    {
+     "word": " говорю",
+     "start": 18.8,
+     "end": 18.92
+    },
+    {
+     "word": " проще",
+     "start": 18.92,
+     "end": 19.32
+    },
+    {
+     "word": " блять",
+     "start": 19.32,
+     "end": 19.94
+    },
+    {
+     "word": " все",
+     "start": 19.94,
+     "end": 20.12
+    },
+    {
+     "word": " намного",
+     "start": 20.12,
+     "end": 20.48
+    },
+    {
+     "word": " снайперская",
+     "start": 21.96,
+     "end": 22.58
+    },
+    {
+     "word": " винтовка",
+     "start": 22.58,
+     "end": 23.2
+    },
+    {
+     "word": " Ну",
+     "start": 23.2,
+     "end": 24.04
+    },
+    {
+     "word": " не",
+     "start": 24.04,
+     "end": 25.24
+    },
+    {
+     "word": " факт",
+     "start": 28.64,
+     "end": 29.04
+    },
+    {
+     "word": " ну",
+     "start": 29.04,
+     "end": 29.12
+    },
+    {
+     "word": " конечно",
+     "start": 29.12,
+     "end": 29.46
+    },
+    {
+     "word": " не",
+     "start": 29.46,
+     "end": 29.68
+    },
+    {
+     "word": " факт",
+     "start": 29.68,
+     "end": 30.12
+    },
+    {
+     "word": " Но",
+     "start": 31.5,
+     "end": 32.12
+    },
+    {
+     "word": " я",
+     "start": 32.12,
+     "end": 32.26
+    },
+    {
+     "word": " уверен",
+     "start": 32.26,
+     "end": 32.6
+    },
+    {
+     "word": " что",
+     "start": 32.6,
+     "end": 32.74
+    },
+    {
+     "word": " Люсию",
+     "start": 32.74,
+     "end": 33.14
+    },
+    {
+     "word": " конкретно",
+     "start": 33.14,
+     "end": 33.72
+    },
+    {
+     "word": " можно",
+     "start": 33.72,
+     "end": 33.9
+    },
+    {
+     "word": " было",
+     "start": 33.9,
+     "end": 34.2
+    },
+    {
+     "word": " прикладывать",
+     "start": 34.2,
+     "end": 34.86
+    },
+    {
+     "word": " Я",
+     "start": 36.36,
+     "end": 36.92
+    },
+    {
+     "word": " накайфовала",
+     "start": 36.92,
+     "end": 37.48
+    },
+    {
+     "word": " бы",
+     "start": 37.48,
+     "end": 37.64
+    },
+    {
+     "word": " еще",
+     "start": 37.64,
+     "end": 37.84
+    },
+    {
+     "word": " блять",
+     "start": 37.84,
+     "end": 38.1
+    },
+    {
+     "word": " от",
+     "start": 38.1,
+     "end": 38.26
+    },
+    {
+     "word": " этого",
+     "start": 38.26,
+     "end": 38.54
+    },
+    {
+     "word": " там",
+     "start": 38.54,
+     "end": 39.46
+    },
+    {
+     "word": " харкать",
+     "start": 42.98,
+     "end": 43.38
+    },
+    {
+     "word": " на",
+     "start": 43.38,
+     "end": 43.52
+    },
+    {
+     "word": " голову",
+     "start": 43.52,
+     "end": 44.1
+    },
+    {
+     "word": " может",
+     "start": 44.1,
+     "end": 44.3
+    },
+    {
+     "word": " Ну",
+     "start": 45.62,
+     "end": 46.18
+    },
+    {
+     "word": " это",
+     "start": 46.18,
+     "end": 46.74
+    },
+    {
+     "word": " уже",
+     "start": 46.74,
+     "end": 46.88
+    },
+    {
+     "word": " отсылка",
+     "start": 46.88,
+     "end": 47.36
+    },
+    {
+     "word": " блять",
+     "start": 47.36,
+     "end": 47.7
+    },
+    {
+     "word": " это",
+     "start": 54.86,
+     "end": 55.6
+    },
+    {
+     "word": " ужасно",
+     "start": 55.6,
+     "end": 56.22
+    },
+    {
+     "word": " что",
+     "start": 56.22,
+     "end": 57.32
+    },
+    {
+     "word": " ты",
+     "start": 57.32,
+     "end": 57.48
+    },
+    {
+     "word": " говоришь",
+     "start": 57.48,
+     "end": 57.86
+    },
+    {
+     "word": " в",
+     "start": 57.86,
+     "end": 58.0
+    },
+    {
+     "word": " олоде",
+     "start": 58.0,
+     "end": 58.22
+    },
+    {
+     "word": " это",
+     "start": 58.22,
+     "end": 58.5
+    },
+    {
+     "word": " ужасно",
+     "start": 58.5,
+     "end": 59.1
+    },
+    {
+     "word": " нельзя",
+     "start": 59.1,
+     "end": 59.28
+    },
+    {
+     "word": " так",
+     "start": 59.28,
+     "end": 59.46
+    },
+    {
+     "word": " говорить",
+     "start": 59.46,
+     "end": 59.72
+    }
+   ],
+   "metrics": {
+    "motion": 0.31546080964685613,
+    "motion_p90": 0.5475308641975309,
+    "static_share": 0.03088803088803089,
+    "peak_db": 10.262052536010742,
+    "level_db": -31.653614044189453
    },
    "silence": []
   }
@@ -7611,6 +8080,6 @@
    "seconds": 31.3
   }
  },
- "checked_n": 1424,
+ "checked_n": 1426,
  "check_errors": {}
 }
