@@ -6359,6 +6359,201 @@
     "level_db": -20.470630645751953
    },
    "silence": []
+  },
+  "chat-2947761499-638": {
+   "id": "chat-2947761499-638",
+   "url": "https://www.twitch.tv/videos/2947761499",
+   "section": [
+    28669.26188,
+    28725.26188
+   ],
+   "kind": "chat",
+   "views": 39,
+   "title": "",
+   "vod": "2947761499",
+   "vod_t": 28669.26188,
+   "group": "en",
+   "login": "ironmouse",
+   "name": "ironmouse",
+   "viewers": 7489,
+   "chat_score": 4.88,
+   "found_at": "2026-12-03T13:04:04.053224+00:00",
+   "spike_at": "2026-12-03T12:54:07.261880+00:00",
+   "chat": [
+    "14x om",
+    "2x lol",
+    "You can push the car",
+    "r u ok scooter bro ?",
+    "they aint the brightests hire",
+    "he's fine right?",
+    "uuh yo gang",
+    "hold on, they'll figure it out",
+    "WHAT IS THAT",
+    "He's Austin Powersing"
+   ],
+   "source": "cut from the live stream at a chat spike: 39 chatters in 15 s, 4.9x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-03T13:04:32.115889+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 57.9,
+   "words": [
+    {
+     "word": " Focus",
+     "start": 50.45,
+     "end": 50.75
+    },
+    {
+     "word": " wrong",
+     "start": 50.75,
+     "end": 51.07
+    },
+    {
+     "word": " with",
+     "start": 51.07,
+     "end": 51.29
+    },
+    {
+     "word": " him!",
+     "start": 51.29,
+     "end": 51.45
+    }
+   ],
+   "metrics": {
+    "motion": 0.0907638888888889,
+    "motion_p90": 0.43618055555555557,
+    "static_share": 0.1774891774891775,
+    "peak_db": 20.838218688964844,
+    "level_db": -36.70658493041992
+   },
+   "silence": []
+  },
+  "chat-2947761499-633": {
+   "id": "chat-2947761499-633",
+   "url": "https://www.twitch.tv/videos/2947761499",
+   "section": [
+    28448.745415,
+    28504.745415
+   ],
+   "kind": "chat",
+   "views": 38,
+   "title": "",
+   "vod": "2947761499",
+   "vod_t": 28448.745415,
+   "group": "en",
+   "login": "ironmouse",
+   "name": "ironmouse",
+   "viewers": 7489,
+   "chat_score": 3.45,
+   "found_at": "2026-12-03T13:04:04.144694+00:00",
+   "spike_at": "2026-12-03T12:50:26.745415+00:00",
+   "chat": [
+    "23x om",
+    "2x om ͏",
+    "ouch",
+    "That's not very zen!",
+    "just a scratch",
+    "ironmouseOMEGALUL",
+    "Bruh",
+    "LOLOL",
+    "Need to go meditate again after that",
+    "Poor Json"
+   ],
+   "source": "cut from the live stream at a chat spike: 38 chatters in 15 s, 3.5x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-03T13:04:50.378158+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 57.9,
+   "words": [
+    {
+     "word": " My",
+     "start": 1.39,
+     "end": 1.91
+    },
+    {
+     "word": " focus",
+     "start": 1.91,
+     "end": 2.29
+    },
+    {
+     "word": " is",
+     "start": 2.29,
+     "end": 2.59
+    },
+    {
+     "word": " both.",
+     "start": 2.59,
+     "end": 2.97
+    },
+    {
+     "word": " I",
+     "start": 10.79,
+     "end": 11.09
+    },
+    {
+     "word": " can't",
+     "start": 11.09,
+     "end": 11.51
+    },
+    {
+     "word": " lean.",
+     "start": 11.51,
+     "end": 11.71
+    },
+    {
+     "word": " What's",
+     "start": 17.92,
+     "end": 18.48
+    },
+    {
+     "word": " this?",
+     "start": 18.48,
+     "end": 18.76
+    },
+    {
+     "word": " Oh,",
+     "start": 27.64,
+     "end": 27.92
+    },
+    {
+     "word": " babe?",
+     "start": 28.14,
+     "end": 28.28
+    },
+    {
+     "word": " I'm",
+     "start": 45.76,
+     "end": 46.52
+    },
+    {
+     "word": " sorry,",
+     "start": 46.52,
+     "end": 46.9
+    },
+    {
+     "word": " Jason.",
+     "start": 47.08,
+     "end": 47.48
+    },
+    {
+     "word": " Oh",
+     "start": 49.16,
+     "end": 49.42
+    }
+   ],
+   "metrics": {
+    "motion": 0.42354166666666665,
+    "motion_p90": 0.6156944444444444,
+    "static_share": 0.008658008658008658,
+    "peak_db": 16.88294219970703,
+    "level_db": -31.087554931640625
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -7702,6 +7897,6 @@
    "seconds": 28.1
   }
  },
- "checked_n": 1405,
+ "checked_n": 1407,
  "check_errors": {}
 }
