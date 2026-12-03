@@ -2110,22 +2110,6 @@
   }
  },
  "rejected": {
-  "WildDeliciousStarVoteNay-wqeCzYPrB53PbXMg": {
-   "at": "2026-11-30T17:42:05.257983+00:00",
-   "why": "picture is almost static (motion 0.04)",
-   "login": "ohnepixel",
-   "kind": "clip",
-   "vod": "2945234870",
-   "vod_t": 1901
-  },
-  "chat-2945323358-128": {
-   "at": "2026-11-30T17:44:03.232687+00:00",
-   "why": "picture is almost static (motion 0.03)",
-   "login": "vei",
-   "kind": "chat",
-   "vod": "2945323358",
-   "vod_t": 5739.228258
-  },
   "chat-2945223687-395": {
    "at": "2026-11-30T18:28:30.748855+00:00",
    "why": "picture is almost static (motion 0.03)",
@@ -5789,6 +5773,14 @@
    "kind": "chat",
    "vod": "2948008137",
    "vod_t": 7913.739511
+  },
+  "chat-2947981807-310": {
+   "at": "2026-12-03T17:58:08.052884+00:00",
+   "why": "picture is almost static (motion 0.02)",
+   "login": "bratishkinoff",
+   "kind": "chat",
+   "vod": "2947981807",
+   "vod_t": 13908.666125
   }
  },
  "pending": {
@@ -7320,6 +7312,181 @@
     "level_db": -26.885189056396484
    },
    "silence": []
+  },
+  "chat-2947981807-329": {
+   "id": "chat-2947981807-329",
+   "url": "https://www.twitch.tv/videos/2947981807",
+   "section": [
+    14793.372374,
+    14849.372374
+   ],
+   "kind": "chat",
+   "views": 55,
+   "title": "",
+   "vod": "2947981807",
+   "vod_t": 14793.372374,
+   "group": "ru",
+   "login": "bratishkinoff",
+   "name": "bratishkinOFF",
+   "viewers": 12329,
+   "chat_score": 3.06,
+   "found_at": "2026-12-03T17:57:38.702711+00:00",
+   "spike_at": "2026-12-03T17:56:20.372374+00:00",
+   "chat": [
+    "12x BANGER",
+    "5x dans",
+    "3x snejok внезапная snejok перестрелка snejok снежками snejok в чате snejok внезапн",
+    "2x w! dans w! dans",
+    "2x dans ͏",
+    "2x даст 2",
+    "2x алина даст",
+    "ПРИБАВЬ МУЗЫКУ",
+    "алё владос",
+    "0",
+    "snejok внезапная snejok перестрелка snejok снежками snejok в чате",
+    "vietPls",
+    "ууууууфф ЛЕГА МУЗЫКА",
+    "@CheenZ1K не бля",
+    "АЛЁНА dans"
+   ],
+   "source": "cut from the live stream at a chat spike: 55 chatters in 15 s, 3.1x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-03T17:58:39.267794+00:00",
+   "cam": [
+    75,
+    495,
+    285,
+    200
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 59.0,
+   "words": [
+    {
+     "word": " Я",
+     "start": 0.0,
+     "end": 0.2
+    },
+    {
+     "word": " надеюсь,",
+     "start": 0.2,
+     "end": 1.78
+    },
+    {
+     "word": " что",
+     "start": 1.84,
+     "end": 1.84
+    },
+    {
+     "word": " я",
+     "start": 1.84,
+     "end": 1.94
+    },
+    {
+     "word": " не",
+     "start": 1.94,
+     "end": 2.06
+    },
+    {
+     "word": " был",
+     "start": 2.06,
+     "end": 2.42
+    },
+    {
+     "word": " born",
+     "start": 2.42,
+     "end": 2.7
+    },
+    {
+     "word": " Да,",
+     "start": 2.7,
+     "end": 3.32
+    },
+    {
+     "word": " все,",
+     "start": 3.6,
+     "end": 3.74
+    },
+    {
+     "word": " я",
+     "start": 3.9,
+     "end": 4.06
+    },
+    {
+     "word": " был",
+     "start": 4.06,
+     "end": 4.16
+    },
+    {
+     "word": " born",
+     "start": 4.16,
+     "end": 4.7
+    },
+    {
+     "word": " Что",
+     "start": 5.86,
+     "end": 6.5
+    },
+    {
+     "word": " я",
+     "start": 11.88,
+     "end": 12.4
+    },
+    {
+     "word": " сказал?",
+     "start": 12.4,
+     "end": 12.62
+    },
+    {
+     "word": " На",
+     "start": 17.69,
+     "end": 18.33
+    },
+    {
+     "word": " компе.",
+     "start": 18.33,
+     "end": 18.97
+    },
+    {
+     "word": " Спотифай",
+     "start": 19.13,
+     "end": 19.73
+    },
+    {
+     "word": " через",
+     "start": 19.73,
+     "end": 19.99
+    },
+    {
+     "word": " ихопи",
+     "start": 19.99,
+     "end": 20.53
+    },
+    {
+     "word": " Он...",
+     "start": 23.86,
+     "end": 24.5
+    },
+    {
+     "word": " Алёна",
+     "start": 39.92,
+     "end": 40.7
+    },
+    {
+     "word": " Дас!",
+     "start": 40.7,
+     "end": 41.16
+    }
+   ],
+   "metrics": {
+    "motion": 0.49853309481216457,
+    "motion_p90": 0.6329302325581395,
+    "static_share": 0.01276595744680851,
+    "peak_db": 3.544431686401367,
+    "level_db": -27.390993118286133
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -8694,6 +8861,6 @@
    "seconds": 31.3
   }
  },
- "checked_n": 1440,
+ "checked_n": 1442,
  "check_errors": {}
 }
