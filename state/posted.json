@@ -2211,14 +2211,6 @@
   }
  },
  "rejected": {
-  "chat-2946297482-335": {
-   "at": "2026-12-01T21:55:50.308726+00:00",
-   "why": "picture is almost static (motion 0.03)",
-   "login": "5opka",
-   "kind": "chat",
-   "vod": "2946297482",
-   "vod_t": 15039.922352
-  },
   "CrispyGenerousLEDCoolCat-bD1qkjVJo9BqRp1M": {
    "at": "2026-12-01T22:18:25.815333+00:00",
    "why": "editor: no webcam in the picture",
@@ -6384,6 +6376,724 @@
     "level_db": -21.85896873474121
    },
    "silence": []
+  },
+  "chat-2949083224-295": {
+   "id": "chat-2949083224-295",
+   "url": "https://www.twitch.tv/videos/2949083224",
+   "section": [
+    13267.390123,
+    13323.390123
+   ],
+   "kind": "chat",
+   "views": 39,
+   "title": "",
+   "vod": "2949083224",
+   "vod_t": 13267.390123,
+   "group": "en",
+   "login": "lydiaviolet",
+   "name": "lydiaviolet",
+   "viewers": 4387,
+   "chat_score": 3.25,
+   "found_at": "2026-12-04T21:58:34.980114+00:00",
+   "spike_at": "2026-12-04T21:56:12.390123+00:00",
+   "chat": [
+    "3x LOL",
+    "3x ICANT",
+    "2x WW Viperous",
+    "2x WW",
+    "2x wideSpeedLemon",
+    "107",
+    "Welp LUL",
+    "? ͏",
+    "Classic",
+    "ICANT ͏",
+    "@cxbaob, Wasted Lydia died in GTA6 again for a total of 51 times Wasted",
+    "Wow",
+    "ahahahaha"
+   ],
+   "source": "cut from the live stream at a chat spike: 39 chatters in 15 s, 3.2x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-04T21:59:30.635494+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 63.0,
+   "words": [
+    {
+     "word": " on",
+     "start": 0.0,
+     "end": 0.2
+    },
+    {
+     "word": " the",
+     "start": 0.2,
+     "end": 0.32
+    },
+    {
+     "word": " radio.",
+     "start": 0.32,
+     "end": 0.7
+    },
+    {
+     "word": " Okay.",
+     "start": 1.54,
+     "end": 2.18
+    },
+    {
+     "word": " Man's",
+     "start": 2.76,
+     "end": 3.24
+    },
+    {
+     "word": " explaining",
+     "start": 3.24,
+     "end": 3.44
+    },
+    {
+     "word": " time",
+     "start": 3.44,
+     "end": 3.82
+    },
+    {
+     "word": " again.",
+     "start": 3.82,
+     "end": 4.14
+    },
+    {
+     "word": " Crop",
+     "start": 5.26,
+     "end": 5.9
+    },
+    {
+     "word": " duster.",
+     "start": 5.9,
+     "end": 6.54
+    },
+    {
+     "word": " Crop",
+     "start": 8.28,
+     "end": 8.92
+    },
+    {
+     "word": " duster.",
+     "start": 8.92,
+     "end": 9.54
+    },
+    {
+     "word": " Thank",
+     "start": 10.7,
+     "end": 11.34
+    },
+    {
+     "word": " you,",
+     "start": 11.34,
+     "end": 13.1
+    },
+    {
+     "word": " guys.",
+     "start": 13.36,
+     "end": 13.58
+    },
+    {
+     "word": " Thank",
+     "start": 14.18,
+     "end": 14.18
+    },
+    {
+     "word": " you",
+     "start": 14.18,
+     "end": 14.3
+    },
+    {
+     "word": " for",
+     "start": 14.3,
+     "end": 14.62
+    },
+    {
+     "word": " the",
+     "start": 14.62,
+     "end": 14.62
+    },
+    {
+     "word": " vibe.",
+     "start": 14.62,
+     "end": 15.06
+    },
+    {
+     "word": " Very",
+     "start": 15.28,
+     "end": 15.46
+    },
+    {
+     "word": " much.",
+     "start": 15.46,
+     "end": 15.78
+    },
+    {
+     "word": " Thank",
+     "start": 15.82,
+     "end": 16.34
+    },
+    {
+     "word": " you.",
+     "start": 16.34,
+     "end": 16.62
+    },
+    {
+     "word": " We",
+     "start": 18.44,
+     "end": 19.08
+    },
+    {
+     "word": " see",
+     "start": 19.08,
+     "end": 19.28
+    },
+    {
+     "word": " you.",
+     "start": 19.28,
+     "end": 19.32
+    },
+    {
+     "word": " Okay.",
+     "start": 23.34,
+     "end": 23.98
+    },
+    {
+     "word": " Right,",
+     "start": 25.58,
+     "end": 26.22
+    },
+    {
+     "word": " you",
+     "start": 26.3,
+     "end": 26.38
+    },
+    {
+     "word": " ready",
+     "start": 26.38,
+     "end": 26.52
+    },
+    {
+     "word": " to",
+     "start": 26.52,
+     "end": 26.68
+    },
+    {
+     "word": " do",
+     "start": 26.68,
+     "end": 26.8
+    },
+    {
+     "word": " some",
+     "start": 26.8,
+     "end": 26.94
+    },
+    {
+     "word": " crop",
+     "start": 26.94,
+     "end": 27.26
+    },
+    {
+     "word": " dusting?",
+     "start": 27.26,
+     "end": 27.78
+    },
+    {
+     "word": " Get",
+     "start": 27.78,
+     "end": 28.02
+    },
+    {
+     "word": " as",
+     "start": 28.02,
+     "end": 28.18
+    },
+    {
+     "word": " low",
+     "start": 28.18,
+     "end": 28.36
+    },
+    {
+     "word": " as",
+     "start": 28.36,
+     "end": 28.56
+    },
+    {
+     "word": " you",
+     "start": 28.56,
+     "end": 28.68
+    },
+    {
+     "word": " can.",
+     "start": 28.68,
+     "end": 28.96
+    },
+    {
+     "word": " I",
+     "start": 29.24,
+     "end": 29.34
+    },
+    {
+     "word": " want",
+     "start": 29.34,
+     "end": 29.48
+    },
+    {
+     "word": " to",
+     "start": 29.48,
+     "end": 29.6
+    },
+    {
+     "word": " be",
+     "start": 29.6,
+     "end": 29.74
+    },
+    {
+     "word": " able",
+     "start": 29.74,
+     "end": 29.88
+    },
+    {
+     "word": " to",
+     "start": 29.88,
+     "end": 30.0
+    },
+    {
+     "word": " touch",
+     "start": 30.0,
+     "end": 30.4
+    },
+    {
+     "word": " those",
+     "start": 30.4,
+     "end": 30.78
+    },
+    {
+     "word": " wheels.",
+     "start": 30.78,
+     "end": 31.2
+    },
+    {
+     "word": " All",
+     "start": 31.56,
+     "end": 31.94
+    },
+    {
+     "word": " right.",
+     "start": 31.94,
+     "end": 32.48
+    },
+    {
+     "word": " Get",
+     "start": 32.6,
+     "end": 32.7
+    },
+    {
+     "word": " that",
+     "start": 32.7,
+     "end": 32.9
+    },
+    {
+     "word": " baby",
+     "start": 32.9,
+     "end": 33.24
+    },
+    {
+     "word": " up",
+     "start": 33.24,
+     "end": 33.52
+    },
+    {
+     "word": " in",
+     "start": 33.52,
+     "end": 33.62
+    },
+    {
+     "word": " the",
+     "start": 33.62,
+     "end": 33.78
+    },
+    {
+     "word": " air.",
+     "start": 33.78,
+     "end": 34.14
+    },
+    {
+     "word": " Hey,",
+     "start": 36.23,
+     "end": 36.63
+    },
+    {
+     "word": " walk",
+     "start": 36.95,
+     "end": 37.11
+    },
+    {
+     "word": " where",
+     "start": 37.11,
+     "end": 37.37
+    },
+    {
+     "word": " you're",
+     "start": 37.37,
+     "end": 37.77
+    },
+    {
+     "word": " doing.",
+     "start": 37.77,
+     "end": 37.77
+    },
+    {
+     "word": " That's",
+     "start": 38.17,
+     "end": 38.45
+    },
+    {
+     "word": " 18",
+     "start": 38.45,
+     "end": 38.67
+    },
+    {
+     "word": " feet.",
+     "start": 38.67,
+     "end": 39.17
+    },
+    {
+     "word": " That",
+     "start": 39.77,
+     "end": 39.89
+    },
+    {
+     "word": " damn",
+     "start": 39.89,
+     "end": 40.11
+    },
+    {
+     "word": " thing.",
+     "start": 40.11,
+     "end": 40.37
+    },
+    {
+     "word": " Vibras!",
+     "start": 40.59,
+     "end": 40.99
+    },
+    {
+     "word": " Oh",
+     "start": 41.53,
+     "end": 41.61
+    },
+    {
+     "word": " my",
+     "start": 41.61,
+     "end": 41.73
+    },
+    {
+     "word": " gosh,",
+     "start": 41.73,
+     "end": 41.87
+    },
+    {
+     "word": " thanks",
+     "start": 42.01,
+     "end": 42.09
+    },
+    {
+     "word": " for",
+     "start": 42.09,
+     "end": 42.33
+    },
+    {
+     "word": " the",
+     "start": 42.33,
+     "end": 42.37
+    },
+    {
+     "word": " like",
+     "start": 42.37,
+     "end": 42.53
+    },
+    {
+     "word": " he",
+     "start": 42.53,
+     "end": 42.73
+    },
+    {
+     "word": " wants.",
+     "start": 42.73,
+     "end": 42.95
+    },
+    {
+     "word": " Thank",
+     "start": 43.27,
+     "end": 43.51
+    },
+    {
+     "word": " you.",
+     "start": 43.51,
+     "end": 44.01
+    },
+    {
+     "word": " Everybody",
+     "start": 44.43,
+     "end": 44.43
+    },
+    {
+     "word": " drop",
+     "start": 44.43,
+     "end": 44.65
+    },
+    {
+     "word": " on",
+     "start": 44.65,
+     "end": 44.93
+    },
+    {
+     "word": " my",
+     "start": 44.93,
+     "end": 45.09
+    },
+    {
+     "word": " position.",
+     "start": 45.09,
+     "end": 45.55
+    },
+    {
+     "word": " Okay,",
+     "start": 46.11,
+     "end": 46.51
+    },
+    {
+     "word": " in",
+     "start": 46.83,
+     "end": 46.93
+    },
+    {
+     "word": " position.",
+     "start": 46.93,
+     "end": 47.29
+    },
+    {
+     "word": " Make",
+     "start": 47.87,
+     "end": 48.07
+    },
+    {
+     "word": " your",
+     "start": 48.07,
+     "end": 48.23
+    },
+    {
+     "word": " way",
+     "start": 48.23,
+     "end": 48.53
+    },
+    {
+     "word": " on",
+     "start": 48.53,
+     "end": 48.79
+    },
+    {
+     "word": " me,",
+     "start": 48.79,
+     "end": 49.01
+    },
+    {
+     "word": " buddy.",
+     "start": 49.05,
+     "end": 49.29
+    },
+    {
+     "word": " Come",
+     "start": 49.83,
+     "end": 49.99
+    },
+    {
+     "word": " on.",
+     "start": 49.99,
+     "end": 50.13
+    },
+    {
+     "word": " Come",
+     "start": 50.17,
+     "end": 50.25
+    },
+    {
+     "word": " on.",
+     "start": 50.25,
+     "end": 50.69
+    },
+    {
+     "word": " Come",
+     "start": 50.75,
+     "end": 50.81
+    },
+    {
+     "word": " on.",
+     "start": 50.81,
+     "end": 50.99
+    },
+    {
+     "word": " Come",
+     "start": 51.09,
+     "end": 51.13
+    },
+    {
+     "word": " on.",
+     "start": 51.13,
+     "end": 51.31
+    },
+    {
+     "word": " Come",
+     "start": 51.35,
+     "end": 51.35
+    },
+    {
+     "word": " on.",
+     "start": 51.35,
+     "end": 51.35
+    },
+    {
+     "word": " Come",
+     "start": 51.47,
+     "end": 51.47
+    },
+    {
+     "word": " on.",
+     "start": 51.47,
+     "end": 51.57
+    },
+    {
+     "word": " Come",
+     "start": 51.57,
+     "end": 51.57
+    },
+    {
+     "word": " on.",
+     "start": 51.57,
+     "end": 51.65
+    },
+    {
+     "word": " Come",
+     "start": 51.69,
+     "end": 51.69
+    },
+    {
+     "word": " on.",
+     "start": 51.69,
+     "end": 51.69
+    },
+    {
+     "word": " My",
+     "start": 56.39,
+     "end": 56.79
+    },
+    {
+     "word": " bad.",
+     "start": 56.79,
+     "end": 57.09
+    },
+    {
+     "word": " My",
+     "start": 57.19,
+     "end": 57.37
+    },
+    {
+     "word": " bad,",
+     "start": 57.37,
+     "end": 57.57
+    },
+    {
+     "word": " guys.",
+     "start": 57.63,
+     "end": 57.81
+    },
+    {
+     "word": " I",
+     "start": 58.13,
+     "end": 58.13
+    },
+    {
+     "word": " just,",
+     "start": 58.13,
+     "end": 58.29
+    },
+    {
+     "word": " I",
+     "start": 58.39,
+     "end": 58.51
+    },
+    {
+     "word": " saw",
+     "start": 58.51,
+     "end": 59.03
+    },
+    {
+     "word": " three",
+     "start": 59.03,
+     "end": 59.33
+    },
+    {
+     "word": " dust",
+     "start": 59.33,
+     "end": 59.57
+    },
+    {
+     "word": " don't",
+     "start": 59.57,
+     "end": 59.71
+    },
+    {
+     "word": " count,",
+     "start": 59.71,
+     "end": 59.87
+    },
+    {
+     "word": " right?",
+     "start": 59.87,
+     "end": 59.89
+    },
+    {
+     "word": " Ice",
+     "start": 59.89,
+     "end": 60.35
+    },
+    {
+     "word": " train",
+     "start": 60.35,
+     "end": 60.47
+    },
+    {
+     "word": " choo",
+     "start": 60.47,
+     "end": 61.01
+    },
+    {
+     "word": "-choo.",
+     "start": 61.01,
+     "end": 61.41
+    },
+    {
+     "word": " Ice",
+     "start": 61.67,
+     "end": 62.37
+    },
+    {
+     "word": " train!",
+     "start": 62.37,
+     "end": 62.77
+    }
+   ],
+   "metrics": {
+    "motion": 0.3597916666666667,
+    "motion_p90": 0.6563194444444445,
+    "static_share": 0.055776892430278883,
+    "peak_db": 7.117496490478516,
+    "level_db": -24.303813934326172
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -7755,6 +8465,6 @@
    "seconds": 28.1
   }
  },
- "checked_n": 1583,
+ "checked_n": 1584,
  "check_errors": {}
 }
