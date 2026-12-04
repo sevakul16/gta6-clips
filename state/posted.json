@@ -2144,22 +2144,6 @@
   }
  },
  "rejected": {
-  "ZealousPluckyCatHoneyBadger-7y8x7hrlLCk0Mal5": {
-   "at": "2026-12-01T05:47:01.952698+00:00",
-   "why": "picture is almost static (motion 0.01)",
-   "login": "voodoosh",
-   "kind": "clip",
-   "vod": "2944544544",
-   "vod_t": 416
-  },
-  "chat-2945468772-843": {
-   "at": "2026-12-01T05:47:33.719019+00:00",
-   "why": "streamer fills the screen, no gameplay",
-   "login": "hasanabi",
-   "kind": "chat",
-   "vod": "2945468772",
-   "vod_t": 37895.74189
-  },
   "MushyRamshackleWaterFunRun-Fztfk7M2t1maMZyc": {
    "at": "2026-12-01T06:32:10.627873+00:00",
    "why": "streamer fills the screen, no gameplay",
@@ -5647,6 +5631,14 @@
    "kind": "chat",
    "vod": "2948351401",
    "vod_t": 26425.092619
+  },
+  "chat-2948351401-615": {
+   "at": "2026-12-04T05:56:59.889543+00:00",
+   "why": "picture is almost static (motion 0.03)",
+   "login": "penta",
+   "kind": "chat",
+   "vod": "2948351401",
+   "vod_t": 27655.102368
   }
  },
  "pending": {
@@ -7756,6 +7748,6 @@
    "seconds": 24.7
   }
  },
- "checked_n": 1520,
+ "checked_n": 1521,
  "check_errors": {}
 }
