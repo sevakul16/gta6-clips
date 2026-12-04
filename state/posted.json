@@ -2500,14 +2500,6 @@
   }
  },
  "rejected": {
-  "chat-2945787826-596": {
-   "at": "2026-12-01T09:10:01.353686+00:00",
-   "why": "picture is almost static (motion 0.04)",
-   "login": "supertf",
-   "kind": "chat",
-   "vod": "2945787826",
-   "vod_t": 26806.84992
-  },
   "chat-2945787826-547": {
    "at": "2026-12-01T09:22:04.715877+00:00",
    "why": "editor: 2/10, Story cutscene in a helicopter, then a fly-to-the-bridge objective. Cutscene and story spoiler, no event.",
@@ -5859,9 +5851,1012 @@
    "kind": "clip",
    "vod": "2947981807",
    "vod_t": 9694
+  },
+  "chat-2948628422-409": {
+   "at": "2026-12-04T09:10:02.965205+00:00",
+   "why": "picture is almost static (motion 0.02)",
+   "login": "maximilian_dood",
+   "kind": "chat",
+   "vod": "2948628422",
+   "vod_t": 18387.774499
   }
  },
- "pending": {},
+ "pending": {
+  "chat-2948628422-411": {
+   "id": "chat-2948628422-411",
+   "url": "https://www.twitch.tv/videos/2948628422",
+   "section": [
+    18483.158157,
+    18539.158157
+   ],
+   "kind": "chat",
+   "views": 98,
+   "title": "",
+   "vod": "2948628422",
+   "vod_t": 18483.158157,
+   "group": "en",
+   "login": "maximilian_dood",
+   "name": "Maximilian_DOOD",
+   "viewers": 6069,
+   "chat_score": 6.53,
+   "found_at": "2026-12-04T09:08:07.409824+00:00",
+   "spike_at": "2026-12-04T09:00:05.158157+00:00",
+   "chat": [
+    "22x LUL",
+    "10x LOL",
+    "3x lmao",
+    "2x Lmfao",
+    "2x LUL ͏",
+    "2x huh",
+    "2x damn",
+    "2x doodLUL",
+    "2x wtf",
+    "Why did you do that????",
+    "XD",
+    "wow that was cool",
+    "Wtf just happened?",
+    "..........",
+    "atpRtsuspectd",
+    "AND YOU GOT YOUR RYDE ME SUSPENDED?!",
+    "DAAAMN"
+   ],
+   "source": "cut from the live stream at a chat spike: 98 chatters in 15 s, 6.5x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-04T09:08:43.990354+00:00",
+   "cam": [
+    0,
+    757,
+    457,
+    322
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 59.0,
+   "words": [
+    {
+     "word": " Let's",
+     "start": 0.91,
+     "end": 1.45
+    },
+    {
+     "word": " just",
+     "start": 1.45,
+     "end": 1.49
+    },
+    {
+     "word": " do",
+     "start": 1.49,
+     "end": 1.65
+    },
+    {
+     "word": " that",
+     "start": 1.65,
+     "end": 1.93
+    },
+    {
+     "word": " get",
+     "start": 11.98,
+     "end": 12.9
+    },
+    {
+     "word": " like",
+     "start": 12.9,
+     "end": 13.06
+    },
+    {
+     "word": " extended",
+     "start": 13.06,
+     "end": 13.46
+    },
+    {
+     "word": " clips",
+     "start": 13.46,
+     "end": 13.74
+    },
+    {
+     "word": " and",
+     "start": 13.74,
+     "end": 13.94
+    },
+    {
+     "word": " stuff.",
+     "start": 13.94,
+     "end": 14.16
+    },
+    {
+     "word": " Yeah",
+     "start": 14.26,
+     "end": 14.6
+    },
+    {
+     "word": " No,",
+     "start": 15.84,
+     "end": 16.26
+    },
+    {
+     "word": " my",
+     "start": 16.3,
+     "end": 16.42
+    },
+    {
+     "word": " kids",
+     "start": 16.42,
+     "end": 16.62
+    },
+    {
+     "word": " bank",
+     "start": 16.62,
+     "end": 16.88
+    },
+    {
+     "word": " is",
+     "start": 16.88,
+     "end": 17.06
+    },
+    {
+     "word": " maxed",
+     "start": 17.06,
+     "end": 17.48
+    },
+    {
+     "word": " out.",
+     "start": 17.48,
+     "end": 17.64
+    },
+    {
+     "word": " We",
+     "start": 18.06,
+     "end": 18.48
+    },
+    {
+     "word": " maxed",
+     "start": 18.48,
+     "end": 18.74
+    },
+    {
+     "word": " that",
+     "start": 18.74,
+     "end": 18.82
+    },
+    {
+     "word": " out",
+     "start": 18.82,
+     "end": 18.92
+    },
+    {
+     "word": " a",
+     "start": 18.92,
+     "end": 19.0
+    },
+    {
+     "word": " while",
+     "start": 19.0,
+     "end": 19.18
+    },
+    {
+     "word": " ago",
+     "start": 19.18,
+     "end": 19.42
+    },
+    {
+     "word": " Press",
+     "start": 42.52,
+     "end": 42.94
+    },
+    {
+     "word": " the",
+     "start": 49.56,
+     "end": 49.98
+    },
+    {
+     "word": " button",
+     "start": 49.98,
+     "end": 50.12
+    },
+    {
+     "word": " on",
+     "start": 50.12,
+     "end": 50.24
+    },
+    {
+     "word": " accident",
+     "start": 50.24,
+     "end": 50.56
+    },
+    {
+     "word": " press",
+     "start": 50.56,
+     "end": 51.72
+    },
+    {
+     "word": " the",
+     "start": 54.15,
+     "end": 54.29
+    },
+    {
+     "word": " button",
+     "start": 54.29,
+     "end": 54.55
+    },
+    {
+     "word": " up",
+     "start": 54.55,
+     "end": 54.73
+    },
+    {
+     "word": " is",
+     "start": 54.73,
+     "end": 54.99
+    },
+    {
+     "word": " that",
+     "start": 54.99,
+     "end": 55.09
+    },
+    {
+     "word": " a",
+     "start": 55.09,
+     "end": 55.19
+    },
+    {
+     "word": " cop",
+     "start": 55.19,
+     "end": 55.41
+    },
+    {
+     "word": " coming",
+     "start": 55.41,
+     "end": 55.73
+    },
+    {
+     "word": " for",
+     "start": 55.73,
+     "end": 55.95
+    },
+    {
+     "word": " me",
+     "start": 55.95,
+     "end": 56.11
+    }
+   ],
+   "metrics": {
+    "motion": 0.15853749906345996,
+    "motion_p90": 0.36590994230913315,
+    "static_share": 0.2425531914893617,
+    "peak_db": 16.020524978637695,
+    "level_db": -39.348052978515625
+   },
+   "silence": []
+  },
+  "chat-2948628422-402": {
+   "id": "chat-2948628422-402",
+   "url": "https://www.twitch.tv/videos/2948628422",
+   "section": [
+    18077.631379,
+    18133.631379
+   ],
+   "kind": "chat",
+   "views": 35,
+   "title": "",
+   "vod": "2948628422",
+   "vod_t": 18077.631379,
+   "group": "en",
+   "login": "maximilian_dood",
+   "name": "Maximilian_DOOD",
+   "viewers": 6069,
+   "chat_score": 2.92,
+   "found_at": "2026-12-04T09:08:07.529051+00:00",
+   "spike_at": "2026-12-04T08:53:19.631379+00:00",
+   "chat": [
+    "4x LUL",
+    "flashed a gun right in front of the cops",
+    "disturbance",
+    "the police car just next to you LUL",
+    "you picked up the gun",
+    "PartyHat Happy Partner anniversary!",
+    "Tacky dress shirt 🤣🤣🤣🤣",
+    "You pulled out a gun",
+    "doodShine"
+   ],
+   "source": "cut from the live stream at a chat spike: 35 chatters in 15 s, 2.9x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-04T09:09:12.424148+00:00",
+   "cam": [
+    28,
+    746,
+    474,
+    333
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 64.0,
+   "words": [
+    {
+     "word": " Dude",
+     "start": 24.47,
+     "end": 25.31
+    },
+    {
+     "word": " you",
+     "start": 25.31,
+     "end": 26.15
+    },
+    {
+     "word": " are",
+     "start": 26.15,
+     "end": 26.25
+    },
+    {
+     "word": " not",
+     "start": 26.25,
+     "end": 26.55
+    },
+    {
+     "word": " am",
+     "start": 26.55,
+     "end": 27.69
+    },
+    {
+     "word": " I",
+     "start": 31.94,
+     "end": 32.1
+    },
+    {
+     "word": " the",
+     "start": 32.1,
+     "end": 32.24
+    },
+    {
+     "word": " disturbance",
+     "start": 32.24,
+     "end": 32.66
+    },
+    {
+     "word": " me",
+     "start": 32.66,
+     "end": 34.2
+    },
+    {
+     "word": " me",
+     "start": 45.82,
+     "end": 47.36
+    },
+    {
+     "word": " little",
+     "start": 47.36,
+     "end": 49.06
+    },
+    {
+     "word": " old",
+     "start": 49.06,
+     "end": 49.28
+    },
+    {
+     "word": " me",
+     "start": 49.28,
+     "end": 49.64
+    },
+    {
+     "word": " Randy",
+     "start": 49.64,
+     "end": 53.06
+    },
+    {
+     "word": " oh",
+     "start": 53.06,
+     "end": 55.76
+    },
+    {
+     "word": " my",
+     "start": 59.82,
+     "end": 60.8
+    },
+    {
+     "word": " god",
+     "start": 60.8,
+     "end": 60.98
+    },
+    {
+     "word": " am",
+     "start": 60.98,
+     "end": 61.14
+    },
+    {
+     "word": " I",
+     "start": 61.14,
+     "end": 61.2
+    },
+    {
+     "word": " really",
+     "start": 61.2,
+     "end": 61.5
+    },
+    {
+     "word": " hitting",
+     "start": 61.5,
+     "end": 62.2
+    },
+    {
+     "word": " this",
+     "start": 62.2,
+     "end": 62.46
+    },
+    {
+     "word": " roundabout",
+     "start": 62.46,
+     "end": 63.0
+    }
+   ],
+   "metrics": {
+    "motion": 0.3268825301204819,
+    "motion_p90": 0.5419427710843373,
+    "static_share": 0.11764705882352941,
+    "peak_db": 12.737812042236328,
+    "level_db": -32.42493438720703
+   },
+   "silence": []
+  },
+  "chat-2948628422-414": {
+   "id": "chat-2948628422-414",
+   "url": "https://www.twitch.tv/videos/2948628422",
+   "section": [
+    18592.728266,
+    18648.728266
+   ],
+   "kind": "chat",
+   "views": 41,
+   "title": "",
+   "vod": "2948628422",
+   "vod_t": 18592.728266,
+   "group": "en",
+   "login": "maximilian_dood",
+   "name": "Maximilian_DOOD",
+   "viewers": 6069,
+   "chat_score": 2.56,
+   "found_at": "2026-12-04T09:08:07.800236+00:00",
+   "spike_at": "2026-12-04T09:01:54.728266+00:00",
+   "chat": [
+    "11x LuL",
+    "3x doodLUL",
+    "2x LOL",
+    "2x NO WAY",
+    "So random",
+    "awkward ride home",
+    "Been there hahahaha",
+    "hamaKEKW",
+    "RED SUV not Red Sedan",
+    "\"wait a second, you look familiar\"",
+    "it's his twin",
+    "2020Suspicious You seem familiar.."
+   ],
+   "source": "cut from the live stream at a chat spike: 41 chatters in 15 s, 2.6x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-04T09:09:35.378252+00:00",
+   "cam": [
+    0,
+    766,
+    445,
+    313
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 59.0,
+   "words": [
+    {
+     "word": " The",
+     "start": 0.69,
+     "end": 1.17
+    },
+    {
+     "word": " game",
+     "start": 1.17,
+     "end": 1.29
+    },
+    {
+     "word": " smart",
+     "start": 1.29,
+     "end": 1.67
+    },
+    {
+     "word": " Okay,",
+     "start": 32.58,
+     "end": 33.34
+    },
+    {
+     "word": " it's",
+     "start": 33.34,
+     "end": 34.1
+    },
+    {
+     "word": " the",
+     "start": 34.1,
+     "end": 34.2
+    },
+    {
+     "word": " same",
+     "start": 34.2,
+     "end": 34.46
+    },
+    {
+     "word": " fucking",
+     "start": 34.46,
+     "end": 34.74
+    },
+    {
+     "word": " guy",
+     "start": 34.74,
+     "end": 35.22
+    },
+    {
+     "word": " It's",
+     "start": 38.5,
+     "end": 39.26
+    },
+    {
+     "word": " the",
+     "start": 39.26,
+     "end": 39.44
+    },
+    {
+     "word": " same",
+     "start": 39.44,
+     "end": 40.04
+    },
+    {
+     "word": " fucking",
+     "start": 40.04,
+     "end": 41.4
+    },
+    {
+     "word": " guy",
+     "start": 41.4,
+     "end": 42.08
+    },
+    {
+     "word": " So",
+     "start": 43.8,
+     "end": 44.56
+    },
+    {
+     "word": " funny",
+     "start": 44.56,
+     "end": 45.18
+    },
+    {
+     "word": " Fuck",
+     "start": 52.23,
+     "end": 52.99
+    },
+    {
+     "word": " pay",
+     "start": 52.99,
+     "end": 53.75
+    },
+    {
+     "word": " is",
+     "start": 53.75,
+     "end": 53.89
+    },
+    {
+     "word": " not",
+     "start": 53.89,
+     "end": 54.03
+    },
+    {
+     "word": " good",
+     "start": 54.03,
+     "end": 54.23
+    },
+    {
+     "word": " enough",
+     "start": 54.23,
+     "end": 54.43
+    },
+    {
+     "word": " for",
+     "start": 54.43,
+     "end": 54.59
+    },
+    {
+     "word": " this",
+     "start": 54.59,
+     "end": 54.69
+    },
+    {
+     "word": " much",
+     "start": 54.69,
+     "end": 54.87
+    },
+    {
+     "word": " work.",
+     "start": 54.87,
+     "end": 55.29
+    },
+    {
+     "word": " You're",
+     "start": 55.43,
+     "end": 56.19
+    },
+    {
+     "word": " cool",
+     "start": 56.19,
+     "end": 56.39
+    }
+   ],
+   "metrics": {
+    "motion": 0.24801854344250038,
+    "motion_p90": 0.47025572005383576,
+    "static_share": 0.14468085106382977,
+    "peak_db": 16.36798095703125,
+    "level_db": -36.657100677490234
+   },
+   "silence": []
+  },
+  "chat-2948628422-399": {
+   "id": "chat-2948628422-399",
+   "url": "https://www.twitch.tv/videos/2948628422",
+   "section": [
+    17927.796359,
+    17983.796359
+   ],
+   "kind": "chat",
+   "views": 35,
+   "title": "",
+   "vod": "2948628422",
+   "vod_t": 17927.796359,
+   "group": "en",
+   "login": "maximilian_dood",
+   "name": "Maximilian_DOOD",
+   "viewers": 6069,
+   "chat_score": 2.5,
+   "found_at": "2026-12-04T09:08:08.333037+00:00",
+   "spike_at": "2026-12-04T08:50:49.796359+00:00",
+   "chat": [
+    "11x LUL",
+    "2x DIOR",
+    "2x WHY ARE YOU RUNNING",
+    "you had it",
+    "hamaRUN",
+    "Why you runnin",
+    "HAHAHAHAHAHA",
+    "just shoot him",
+    "o7",
+    "doodLUL",
+    "LOL"
+   ],
+   "source": "cut from the live stream at a chat spike: 35 chatters in 15 s, 2.5x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-04T09:10:28.866455+00:00",
+   "cam": [
+    26,
+    743,
+    478,
+    336
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 64.0,
+   "words": [
+    {
+     "word": " I",
+     "start": 2.06,
+     "end": 2.06
+    },
+    {
+     "word": " was",
+     "start": 2.06,
+     "end": 2.5
+    },
+    {
+     "word": " here",
+     "start": 2.5,
+     "end": 2.68
+    },
+    {
+     "word": " all",
+     "start": 2.68,
+     "end": 2.92
+    },
+    {
+     "word": " over",
+     "start": 2.92,
+     "end": 3.32
+    },
+    {
+     "word": " Come",
+     "start": 8.82,
+     "end": 9.2
+    },
+    {
+     "word": " on",
+     "start": 9.2,
+     "end": 9.96
+    },
+    {
+     "word": " damn",
+     "start": 15.76,
+     "end": 16.84
+    },
+    {
+     "word": " it.",
+     "start": 16.84,
+     "end": 17.24
+    },
+    {
+     "word": " He's",
+     "start": 17.34,
+     "end": 18.1
+    },
+    {
+     "word": " up",
+     "start": 18.1,
+     "end": 18.36
+    },
+    {
+     "word": " that",
+     "start": 18.36,
+     "end": 18.58
+    },
+    {
+     "word": " dude's",
+     "start": 18.58,
+     "end": 18.96
+    },
+    {
+     "word": " ass,",
+     "start": 18.96,
+     "end": 19.16
+    },
+    {
+     "word": " too",
+     "start": 19.16,
+     "end": 19.68
+    },
+    {
+     "word": " Look",
+     "start": 20.96,
+     "end": 21.72
+    },
+    {
+     "word": " at",
+     "start": 21.72,
+     "end": 21.82
+    },
+    {
+     "word": " that",
+     "start": 21.82,
+     "end": 22.2
+    },
+    {
+     "word": " literally",
+     "start": 24.31,
+     "end": 25.21
+    },
+    {
+     "word": " up",
+     "start": 25.21,
+     "end": 25.65
+    },
+    {
+     "word": " that",
+     "start": 25.65,
+     "end": 25.81
+    },
+    {
+     "word": " dude's",
+     "start": 25.81,
+     "end": 26.23
+    },
+    {
+     "word": " ass",
+     "start": 26.23,
+     "end": 26.61
+    },
+    {
+     "word": " on",
+     "start": 26.61,
+     "end": 27.63
+    },
+    {
+     "word": " one",
+     "start": 31.21,
+     "end": 31.43
+    },
+    {
+     "word": " dip",
+     "start": 31.43,
+     "end": 31.95
+    },
+    {
+     "word": " shit",
+     "start": 31.95,
+     "end": 32.37
+    },
+    {
+     "word": " Bance",
+     "start": 33.63,
+     "end": 34.39
+    },
+    {
+     "word": " tracker.",
+     "start": 34.39,
+     "end": 34.71
+    },
+    {
+     "word": " Yeah.",
+     "start": 34.93,
+     "end": 35.13
+    },
+    {
+     "word": " Yeah.",
+     "start": 35.17,
+     "end": 35.39
+    },
+    {
+     "word": " Yeah.",
+     "start": 35.39,
+     "end": 35.59
+    },
+    {
+     "word": " Yeah",
+     "start": 35.59,
+     "end": 36.07
+    },
+    {
+     "word": " No",
+     "start": 36.07,
+     "end": 36.93
+    },
+    {
+     "word": " bitch.",
+     "start": 36.93,
+     "end": 38.03
+    },
+    {
+     "word": " No,",
+     "start": 38.31,
+     "end": 39.07
+    },
+    {
+     "word": " no,",
+     "start": 39.13,
+     "end": 39.27
+    },
+    {
+     "word": " no",
+     "start": 39.27,
+     "end": 39.41
+    },
+    {
+     "word": " bitch.",
+     "start": 39.41,
+     "end": 39.71
+    },
+    {
+     "word": " No",
+     "start": 39.99,
+     "end": 40.19
+    },
+    {
+     "word": " bitch.",
+     "start": 40.19,
+     "end": 40.63
+    },
+    {
+     "word": " No,",
+     "start": 41.17,
+     "end": 41.93
+    },
+    {
+     "word": " no",
+     "start": 42.19,
+     "end": 42.85
+    },
+    {
+     "word": " bitch",
+     "start": 42.85,
+     "end": 43.35
+    },
+    {
+     "word": " Where",
+     "start": 44.07,
+     "end": 44.57
+    },
+    {
+     "word": " are",
+     "start": 44.57,
+     "end": 44.69
+    },
+    {
+     "word": " you",
+     "start": 44.69,
+     "end": 44.77
+    },
+    {
+     "word": " going?",
+     "start": 44.77,
+     "end": 45.27
+    },
+    {
+     "word": " Where",
+     "start": 46.37,
+     "end": 46.51
+    },
+    {
+     "word": " are",
+     "start": 46.51,
+     "end": 46.75
+    },
+    {
+     "word": " you",
+     "start": 46.75,
+     "end": 46.89
+    },
+    {
+     "word": " going?",
+     "start": 46.89,
+     "end": 47.31
+    },
+    {
+     "word": " Damn",
+     "start": 51.05,
+     "end": 51.49
+    },
+    {
+     "word": " it",
+     "start": 51.49,
+     "end": 51.93
+    },
+    {
+     "word": " He",
+     "start": 52.87,
+     "end": 53.75
+    },
+    {
+     "word": " stopped",
+     "start": 53.75,
+     "end": 54.09
+    },
+    {
+     "word": " god",
+     "start": 54.09,
+     "end": 55.93
+    },
+    {
+     "word": " damn",
+     "start": 55.93,
+     "end": 56.25
+    },
+    {
+     "word": " no",
+     "start": 56.25,
+     "end": 56.65
+    },
+    {
+     "word": " traffic,",
+     "start": 56.65,
+     "end": 57.21
+    },
+    {
+     "word": " dude",
+     "start": 57.21,
+     "end": 57.75
+    }
+   ],
+   "metrics": {
+    "motion": 0.32298841874195744,
+    "motion_p90": 0.49478464915600634,
+    "static_share": 0.0,
+    "peak_db": 17.87520408630371,
+    "level_db": -37.192481994628906
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -7231,6 +8226,6 @@
    "seconds": 24.7
   }
  },
- "checked_n": 1524,
+ "checked_n": 1529,
  "check_errors": {}
 }
