@@ -1223,8 +1223,9 @@ def latest_shelf_review():
 
 def review_shelf(state):
     """The editor's second look at finished videos on the shelf (state/shelf_review.json, id -> {score, why,
-    drop}, written with `tools/editor.py shelf`): a new score moves a video up or down the line, the best one
-    goes out first; `drop` takes it off the shelf for good. 28.11: Vsevolod asked to look through the shelf
+    drop, caption}, written with `tools/editor.py shelf`): a new score moves a video up or down the line, the
+    best one goes out first; `drop` takes it off the shelf for good; `caption` replaces the post text (the
+    video and its cover stay as rendered). 28.11: Vsevolod asked to look through the shelf
     again before the English channel starts, its first days were judged by a looser bar and cut longer."""
     if not state["shelf"]:
         return
@@ -1248,9 +1249,14 @@ def review_shelf(state):
                                       "why": f"editor, second look at the shelf: {score if score is not None else '?'}/10, {why}",
                                       "vod": ent.get("vod"), "vod_t": ent.get("vod_t")}
             log(f"shelf: taken off {ent.get('login')} {cid[-12:]} ({ent.get('hook')}): {why[:120]}")
-        elif score is not None and score != ent.get("score"):
+            continue
+        if score is not None and score != ent.get("score"):
             log(f"shelf: {ent.get('login')} {cid[-12:]} ({ent.get('hook')}) re-rated {ent.get('score')} -> {score}")
             ent["score"] = score
+        cap = str(r.get("caption") or "").strip()[:150]     # the post text only: the cover is already rendered
+        if cap and cap != ent.get("caption"):
+            log(f"shelf: {ent.get('login')} {cid[-12:]} ({ent.get('hook')}) caption reworded: {cap}")
+            ent["caption"] = cap
 
 
 def apply_reviews(cfg, state, verdicts=None):
