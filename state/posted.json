@@ -2144,70 +2144,6 @@
   }
  },
  "rejected": {
-  "chat-2945787826-197": {
-   "at": "2026-12-01T05:25:41.252618+00:00",
-   "why": "editor: 2/10, Nightclub story mission at the DJ booth: dialogue and light controls over licensed music. Story scene, no event.",
-   "login": "supertf",
-   "kind": "chat",
-   "vod": "2945787826",
-   "vod_t": 8832.896524
-  },
-  "chat-2945787826-228": {
-   "at": "2026-12-01T05:25:41.253074+00:00",
-   "why": "editor: 1/10, Club performance cutscene with explicit song lyrics; a slur is readable in the on-screen subtitles inside the crop; suggestive dancing. Cutscene only.",
-   "login": "supertf",
-   "kind": "chat",
-   "vod": "2945787826",
-   "vod_t": 10244.096806
-  },
-  "chat-2945787826-239": {
-   "at": "2026-12-01T05:25:41.253681+00:00",
-   "why": "editor: 2/10, Dark sunset beach story cutscene with a goodbye conversation. Cutscene only, story spoiler.",
-   "login": "supertf",
-   "kind": "chat",
-   "vod": "2945787826",
-   "vod_t": 10729.110491
-  },
-  "chat-2945787826-257": {
-   "at": "2026-12-01T05:25:41.254238+00:00",
-   "why": "editor: 3/10, Drives a wrapped supercar through the city during a story phone call. No event.",
-   "login": "supertf",
-   "kind": "chat",
-   "vod": "2945787826",
-   "vod_t": 11565.788298
-  },
-  "chat-2945787826-271": {
-   "at": "2026-12-01T05:25:41.254765+00:00",
-   "why": "editor: 3/10, Dark night story mission driving a catering truck around the airport during dialogue; whatever chat reacts to is not readable in the frames. No clear event.",
-   "login": "supertf",
-   "kind": "chat",
-   "vod": "2945787826",
-   "vod_t": 12155.779047
-  },
-  "chat-2945468772-750": {
-   "at": "2026-12-01T05:25:41.255312+00:00",
-   "why": "editor: 2/10, Highway drive in a monster truck while asking chat about the point of no return. No event; fundraiser banner inside the crop.",
-   "login": "hasanabi",
-   "kind": "chat",
-   "vod": "2945468772",
-   "vod_t": 33737.088902
-  },
-  "chat-2945468772-758": {
-   "at": "2026-12-01T05:25:41.255848+00:00",
-   "why": "editor: 3/10, Wardrobe menu, then sleeping to trigger a mission and the start of a cutscene. Menu and cutscene, no event; fundraiser banner inside the crop.",
-   "login": "hasanabi",
-   "kind": "chat",
-   "vod": "2945468772",
-   "vod_t": 34087.04993
-  },
-  "chat-2945468772-760": {
-   "at": "2026-12-01T05:25:41.256399+00:00",
-   "why": "editor: 4/10, Alien mission sequence: glowing eggs, white void and a black portal. Striking visuals but a scripted sequence with almost no reaction from the streamer; fundraiser banner inside the crop.",
-   "login": "hasanabi",
-   "kind": "chat",
-   "vod": "2945468772",
-   "vod_t": 34182.084706
-  },
   "ZealousPluckyCatHoneyBadger-7y8x7hrlLCk0Mal5": {
    "at": "2026-12-01T05:47:01.952698+00:00",
    "why": "picture is almost static (motion 0.01)",
@@ -5703,6 +5639,14 @@
    "kind": "chat",
    "vod": "2948351401",
    "vod_t": 24020.382425
+  },
+  "chat-2948351401-588": {
+   "at": "2026-12-04T05:35:40.243514+00:00",
+   "why": "picture is almost static (motion 0.03)",
+   "login": "penta",
+   "kind": "chat",
+   "vod": "2948351401",
+   "vod_t": 26425.092619
   }
  },
  "pending": {
@@ -7812,6 +7756,6 @@
    "seconds": 24.7
   }
  },
- "checked_n": 1519,
+ "checked_n": 1520,
  "check_errors": {}
 }
