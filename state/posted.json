@@ -5570,7 +5570,135 @@
    "vod_t": 26615.208946
   }
  },
- "pending": {},
+ "pending": {
+  "PunchyThoughtfulHareRlyTho-UhU0FkuDI5IgQ9Gi": {
+   "id": "PunchyThoughtfulHareRlyTho-UhU0FkuDI5IgQ9Gi",
+   "vod": "2946976756",
+   "vod_t": 25676,
+   "group": "ru",
+   "views": 1005,
+   "title": "за рулем профессионал!",
+   "url": "https://www.twitch.tv/blackufa/clip/PunchyThoughtfulHareRlyTho-UhU0FkuDI5IgQ9Gi",
+   "section": null,
+   "kind": "clip",
+   "hot": true,
+   "login": "blackufa",
+   "name": "BlackUFA",
+   "source": "Twitch clip made by a viewer, 1005 views: one of the most viewed GTA 6 clips on Twitch right now, titled \"за рулем профессионал!\"",
+   "at": "2026-12-04T12:30:39.374969+00:00",
+   "cam": null,
+   "size": [
+    2560,
+    1440
+   ],
+   "dur": 23.3,
+   "words": [
+    {
+     "word": " Попутя",
+     "start": 6.54,
+     "end": 7.18
+    },
+    {
+     "word": " мы",
+     "start": 7.18,
+     "end": 7.3
+    },
+    {
+     "word": " идём.",
+     "start": 7.3,
+     "end": 7.6
+    },
+    {
+     "word": " Сейчас",
+     "start": 7.86,
+     "end": 8.04
+    },
+    {
+     "word": " я",
+     "start": 8.04,
+     "end": 8.2
+    },
+    {
+     "word": " знаю,",
+     "start": 8.2,
+     "end": 8.44
+    },
+    {
+     "word": " что",
+     "start": 8.54,
+     "end": 8.7
+    },
+    {
+     "word": " я",
+     "start": 8.7,
+     "end": 8.8
+    },
+    {
+     "word": " делаю.",
+     "start": 8.8,
+     "end": 9.56
+    },
+    {
+     "word": " Я",
+     "start": 9.72,
+     "end": 10.04
+    },
+    {
+     "word": " в",
+     "start": 10.04,
+     "end": 10.28
+    },
+    {
+     "word": " курсе,",
+     "start": 10.28,
+     "end": 10.6
+    },
+    {
+     "word": " что",
+     "start": 10.62,
+     "end": 10.78
+    },
+    {
+     "word": " я",
+     "start": 10.78,
+     "end": 10.88
+    },
+    {
+     "word": " делаю.",
+     "start": 10.88,
+     "end": 11.46
+    },
+    {
+     "word": " О,",
+     "start": 15.13,
+     "end": 15.53
+    },
+    {
+     "word": " блять!",
+     "start": 15.65,
+     "end": 15.83
+    },
+    {
+     "word": " Ничего,",
+     "start": 21.74,
+     "end": 21.96
+    },
+    {
+     "word": " ничего.",
+     "start": 22.12,
+     "end": 22.2
+    }
+   ],
+   "metrics": {
+    "motion": 0.22652777777777777,
+    "motion_p90": 0.4368541666666667,
+    "static_share": 0.0,
+    "peak_db": 4.995565414428711,
+    "level_db": -21.933029174804688
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -6909,6 +7037,6 @@
    "seconds": 24.7
   }
  },
- "checked_n": 1543,
+ "checked_n": 1544,
  "check_errors": {}
 }
