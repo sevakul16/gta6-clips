@@ -2261,7 +2261,21 @@
    "vod": "2932305259",
    "vod_t": 103855,
    "hook": "NPC tried to steal it",
-   "request_id": "dd9229bc258b4570b231a9ef0e1f6fcd"
+   "request_id": "dd9229bc258b4570b231a9ef0e1f6fcd",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "https://www.youtube.com/watch?v=3mY4VT1wiKM",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    },
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7715851127970876711"
+    }
+   ]
   }
  },
  "rejected": {
@@ -6234,6 +6248,928 @@
     "level_db": -28.24275016784668
    },
    "silence": []
+  },
+  "chat-2949851855-299": {
+   "id": "chat-2949851855-299",
+   "url": "https://www.twitch.tv/videos/2949851855",
+   "section": [
+    13420.491432,
+    13476.491432
+   ],
+   "kind": "chat",
+   "views": 41,
+   "title": "",
+   "vod": "2949851855",
+   "vod_t": 13420.491432,
+   "group": "en",
+   "login": "cohhcarnage",
+   "name": "CohhCarnage",
+   "viewers": 9414,
+   "chat_score": 3.73,
+   "found_at": "2026-12-05T16:45:54.490488+00:00",
+   "spike_at": "2026-12-05T16:38:16.491432+00:00",
+   "chat": [
+    "3x D:",
+    "2x 6969",
+    "2x WutFace",
+    "2x LUL",
+    "giant crab",
+    "huh",
+    "what in the heck",
+    "MONKA",
+    "dayKrablar",
+    "wrf cohhPanic",
+    "what a way to go",
+    "cohhNani"
+   ],
+   "source": "cut from the live stream at a chat spike: 41 chatters in 15 s, 3.7x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-05T16:46:18.568757+00:00",
+   "cam": [
+    0,
+    398,
+    361,
+    254
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.3,
+   "words": [
+    {
+     "word": " Hmm",
+     "start": 7.82,
+     "end": 8.6
+    },
+    {
+     "word": " safe",
+     "start": 22.88,
+     "end": 23.56
+    },
+    {
+     "word": " code",
+     "start": 23.56,
+     "end": 24.08
+    },
+    {
+     "word": " double",
+     "start": 24.08,
+     "end": 25.12
+    },
+    {
+     "word": " success",
+     "start": 25.12,
+     "end": 26.04
+    },
+    {
+     "word": " what",
+     "start": 26.04,
+     "end": 27.46
+    },
+    {
+     "word": " in",
+     "start": 48.48,
+     "end": 49.26
+    },
+    {
+     "word": " the",
+     "start": 49.26,
+     "end": 49.4
+    },
+    {
+     "word": " actual",
+     "start": 49.4,
+     "end": 49.84
+    },
+    {
+     "word": " hell",
+     "start": 49.84,
+     "end": 50.14
+    },
+    {
+     "word": " is",
+     "start": 50.14,
+     "end": 50.32
+    },
+    {
+     "word": " happening",
+     "start": 50.32,
+     "end": 50.62
+    }
+   ],
+   "metrics": {
+    "motion": 0.20064878262137337,
+    "motion_p90": 0.501676629246246,
+    "static_share": 0.33482142857142855,
+    "peak_db": 19.353187561035156,
+    "level_db": -41.17936325073242
+   },
+   "silence": []
+  },
+  "chat-2949851855-306": {
+   "id": "chat-2949851855-306",
+   "url": "https://www.twitch.tv/videos/2949851855",
+   "section": [
+    13755.57321,
+    13811.57321
+   ],
+   "kind": "chat",
+   "views": 36,
+   "title": "",
+   "vod": "2949851855",
+   "vod_t": 13755.57321,
+   "group": "en",
+   "login": "cohhcarnage",
+   "name": "CohhCarnage",
+   "viewers": 9414,
+   "chat_score": 2.77,
+   "found_at": "2026-12-05T16:45:54.579695+00:00",
+   "spike_at": "2026-12-05T16:43:51.573210+00:00",
+   "chat": [
+    "5x cohhTo",
+    "2x GGs",
+    "the guy made 20 grand selling mutant crab meat",
+    "cohhGV cohhCozy",
+    "wideChonk",
+    "mutandis it's what plants crave",
+    "GG sir",
+    "thanks for the stream, cohh! cohhL",
+    "bye",
+    "cohhSus"
+   ],
+   "source": "cut from the live stream at a chat spike: 36 chatters in 15 s, 2.8x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-05T16:46:40.198427+00:00",
+   "cam": [
+    0,
+    403,
+    403,
+    283
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 62.3,
+   "words": [
+    {
+     "word": " Okay,",
+     "start": 2.38,
+     "end": 2.96
+    },
+    {
+     "word": " oh",
+     "start": 3.42,
+     "end": 4.14
+    },
+    {
+     "word": " next",
+     "start": 4.14,
+     "end": 4.36
+    },
+    {
+     "word": " tab",
+     "start": 4.36,
+     "end": 4.6
+    },
+    {
+     "word": " R1",
+     "start": 4.6,
+     "end": 5.24
+    },
+    {
+     "word": " ah,",
+     "start": 5.24,
+     "end": 6.18
+    },
+    {
+     "word": " thank",
+     "start": 6.34,
+     "end": 6.56
+    },
+    {
+     "word": " you",
+     "start": 6.56,
+     "end": 6.74
+    },
+    {
+     "word": " rapid",
+     "start": 9.91,
+     "end": 10.97
+    },
+    {
+     "word": " growth",
+     "start": 10.97,
+     "end": 11.21
+    },
+    {
+     "word": " in",
+     "start": 11.21,
+     "end": 11.37
+    },
+    {
+     "word": " 33",
+     "start": 11.37,
+     "end": 11.57
+    },
+    {
+     "word": " equals",
+     "start": 11.57,
+     "end": 11.87
+    },
+    {
+     "word": " cellular",
+     "start": 11.87,
+     "end": 12.31
+    },
+    {
+     "word": " breakdown",
+     "start": 12.31,
+     "end": 12.95
+    },
+    {
+     "word": " sudden",
+     "start": 14.11,
+     "end": 14.55
+    },
+    {
+     "word": " growth",
+     "start": 14.55,
+     "end": 14.91
+    },
+    {
+     "word": " in",
+     "start": 14.91,
+     "end": 15.13
+    },
+    {
+     "word": " oh",
+     "start": 15.13,
+     "end": 15.37
+    },
+    {
+     "word": " for",
+     "start": 15.37,
+     "end": 16.05
+    },
+    {
+     "word": " Cleaves",
+     "start": 18.03,
+     "end": 18.47
+    },
+    {
+     "word": " seafood",
+     "start": 18.47,
+     "end": 18.91
+    },
+    {
+     "word": " products",
+     "start": 18.91,
+     "end": 19.71
+    },
+    {
+     "word": " oh",
+     "start": 19.71,
+     "end": 19.93
+    },
+    {
+     "word": " Mutant",
+     "start": 22.27,
+     "end": 22.71
+    },
+    {
+     "word": " this",
+     "start": 22.71,
+     "end": 23.15
+    },
+    {
+     "word": " oh",
+     "start": 23.15,
+     "end": 24.71
+    },
+    {
+     "word": " No,",
+     "start": 25.49,
+     "end": 25.93
+    },
+    {
+     "word": " it's",
+     "start": 25.93,
+     "end": 26.37
+    },
+    {
+     "word": " more",
+     "start": 26.37,
+     "end": 26.55
+    },
+    {
+     "word": " mutant",
+     "start": 26.55,
+     "end": 27.09
+    },
+    {
+     "word": " this",
+     "start": 27.09,
+     "end": 27.41
+    },
+    {
+     "word": " stuff",
+     "start": 27.41,
+     "end": 27.83
+    },
+    {
+     "word": " Is",
+     "start": 29.05,
+     "end": 29.49
+    },
+    {
+     "word": " all",
+     "start": 29.49,
+     "end": 29.81
+    },
+    {
+     "word": " of",
+     "start": 29.81,
+     "end": 29.95
+    },
+    {
+     "word": " this",
+     "start": 29.95,
+     "end": 30.09
+    },
+    {
+     "word": " gonna",
+     "start": 30.09,
+     "end": 30.23
+    },
+    {
+     "word": " be",
+     "start": 30.23,
+     "end": 30.39
+    },
+    {
+     "word": " mutant",
+     "start": 30.39,
+     "end": 30.73
+    },
+    {
+     "word": " this",
+     "start": 30.73,
+     "end": 31.03
+    },
+    {
+     "word": " is",
+     "start": 31.03,
+     "end": 31.25
+    },
+    {
+     "word": " that",
+     "start": 31.25,
+     "end": 31.45
+    },
+    {
+     "word": " what",
+     "start": 31.45,
+     "end": 31.59
+    },
+    {
+     "word": " is",
+     "start": 31.59,
+     "end": 31.79
+    },
+    {
+     "word": " that",
+     "start": 31.79,
+     "end": 31.93
+    },
+    {
+     "word": " what",
+     "start": 31.93,
+     "end": 32.03
+    },
+    {
+     "word": " the",
+     "start": 32.03,
+     "end": 32.17
+    },
+    {
+     "word": " skunk",
+     "start": 32.17,
+     "end": 32.39
+    },
+    {
+     "word": " capes",
+     "start": 32.39,
+     "end": 32.67
+    },
+    {
+     "word": " gonna",
+     "start": 32.67,
+     "end": 32.81
+    },
+    {
+     "word": " be",
+     "start": 32.81,
+     "end": 32.99
+    },
+    {
+     "word": " is",
+     "start": 32.99,
+     "end": 33.11
+    },
+    {
+     "word": " he",
+     "start": 33.11,
+     "end": 33.21
+    },
+    {
+     "word": " gonna",
+     "start": 33.21,
+     "end": 33.31
+    },
+    {
+     "word": " be",
+     "start": 33.31,
+     "end": 33.41
+    },
+    {
+     "word": " mutant",
+     "start": 33.41,
+     "end": 33.71
+    },
+    {
+     "word": " this",
+     "start": 33.71,
+     "end": 33.89
+    },
+    {
+     "word": " too",
+     "start": 33.89,
+     "end": 34.05
+    },
+    {
+     "word": " Is",
+     "start": 34.05,
+     "end": 34.19
+    },
+    {
+     "word": " it's",
+     "start": 34.19,
+     "end": 34.31
+    },
+    {
+     "word": " all",
+     "start": 34.31,
+     "end": 34.53
+    },
+    {
+     "word": " gonna",
+     "start": 34.53,
+     "end": 34.65
+    },
+    {
+     "word": " be",
+     "start": 34.65,
+     "end": 34.79
+    },
+    {
+     "word": " mutant",
+     "start": 34.79,
+     "end": 35.05
+    },
+    {
+     "word": " this",
+     "start": 35.05,
+     "end": 35.27
+    },
+    {
+     "word": " No",
+     "start": 41.81,
+     "end": 42.17
+    },
+    {
+     "word": " guys,",
+     "start": 42.17,
+     "end": 42.53
+    },
+    {
+     "word": " this",
+     "start": 42.65,
+     "end": 42.89
+    },
+    {
+     "word": " has",
+     "start": 42.89,
+     "end": 43.03
+    },
+    {
+     "word": " been",
+     "start": 43.03,
+     "end": 43.27
+    },
+    {
+     "word": " so",
+     "start": 43.27,
+     "end": 43.87
+    },
+    {
+     "word": " much",
+     "start": 43.87,
+     "end": 44.05
+    },
+    {
+     "word": " fun",
+     "start": 44.05,
+     "end": 44.29
+    },
+    {
+     "word": " Thank",
+     "start": 45.47,
+     "end": 45.83
+    },
+    {
+     "word": " you",
+     "start": 45.83,
+     "end": 45.97
+    },
+    {
+     "word": " for",
+     "start": 45.97,
+     "end": 46.01
+    },
+    {
+     "word": " hanging",
+     "start": 46.01,
+     "end": 46.13
+    },
+    {
+     "word": " out",
+     "start": 46.13,
+     "end": 46.29
+    },
+    {
+     "word": " with",
+     "start": 46.29,
+     "end": 46.39
+    },
+    {
+     "word": " me",
+     "start": 46.39,
+     "end": 46.47
+    },
+    {
+     "word": " on",
+     "start": 46.47,
+     "end": 46.55
+    },
+    {
+     "word": " this",
+     "start": 46.55,
+     "end": 46.65
+    },
+    {
+     "word": " beautiful",
+     "start": 46.65,
+     "end": 46.95
+    },
+    {
+     "word": " Saturday",
+     "start": 46.95,
+     "end": 47.27
+    },
+    {
+     "word": " morning.",
+     "start": 47.27,
+     "end": 47.53
+    },
+    {
+     "word": " I",
+     "start": 47.57,
+     "end": 47.79
+    },
+    {
+     "word": " gotta",
+     "start": 47.79,
+     "end": 47.91
+    },
+    {
+     "word": " go",
+     "start": 47.91,
+     "end": 48.11
+    },
+    {
+     "word": " I",
+     "start": 48.11,
+     "end": 48.55
+    },
+    {
+     "word": " got",
+     "start": 48.55,
+     "end": 48.63
+    },
+    {
+     "word": " some",
+     "start": 48.63,
+     "end": 48.73
+    },
+    {
+     "word": " family",
+     "start": 48.73,
+     "end": 48.95
+    },
+    {
+     "word": " stuff.",
+     "start": 48.95,
+     "end": 49.13
+    },
+    {
+     "word": " I",
+     "start": 49.19,
+     "end": 49.25
+    },
+    {
+     "word": " got",
+     "start": 49.25,
+     "end": 49.35
+    },
+    {
+     "word": " to",
+     "start": 49.35,
+     "end": 49.41
+    },
+    {
+     "word": " do",
+     "start": 49.41,
+     "end": 49.53
+    },
+    {
+     "word": " but",
+     "start": 49.53,
+     "end": 50.09
+    },
+    {
+     "word": " I",
+     "start": 50.09,
+     "end": 50.81
+    },
+    {
+     "word": " might",
+     "start": 50.81,
+     "end": 51.09
+    },
+    {
+     "word": " be",
+     "start": 51.09,
+     "end": 51.27
+    },
+    {
+     "word": " back",
+     "start": 51.27,
+     "end": 51.47
+    },
+    {
+     "word": " this",
+     "start": 51.47,
+     "end": 51.63
+    },
+    {
+     "word": " evening",
+     "start": 51.63,
+     "end": 51.85
+    },
+    {
+     "word": " I'm",
+     "start": 51.85,
+     "end": 52.03
+    },
+    {
+     "word": " hoping",
+     "start": 52.03,
+     "end": 52.19
+    },
+    {
+     "word": " to",
+     "start": 52.19,
+     "end": 52.31
+    },
+    {
+     "word": " be",
+     "start": 52.31,
+     "end": 52.37
+    },
+    {
+     "word": " back",
+     "start": 52.37,
+     "end": 52.53
+    },
+    {
+     "word": " this",
+     "start": 52.53,
+     "end": 52.71
+    },
+    {
+     "word": " evening",
+     "start": 52.71,
+     "end": 52.91
+    },
+    {
+     "word": " for",
+     "start": 52.91,
+     "end": 53.55
+    },
+    {
+     "word": " some",
+     "start": 53.55,
+     "end": 53.83
+    },
+    {
+     "word": " more",
+     "start": 53.83,
+     "end": 54.05
+    },
+    {
+     "word": " something",
+     "start": 54.05,
+     "end": 54.43
+    },
+    {
+     "word": " maybe",
+     "start": 54.43,
+     "end": 54.69
+    },
+    {
+     "word": " some",
+     "start": 54.69,
+     "end": 54.97
+    },
+    {
+     "word": " in",
+     "start": 54.97,
+     "end": 55.21
+    },
+    {
+     "word": " shrouded",
+     "start": 55.21,
+     "end": 55.79
+    },
+    {
+     "word": " Maybe",
+     "start": 56.55,
+     "end": 56.91
+    },
+    {
+     "word": " more",
+     "start": 56.91,
+     "end": 57.13
+    },
+    {
+     "word": " of",
+     "start": 57.13,
+     "end": 57.21
+    },
+    {
+     "word": " this",
+     "start": 57.21,
+     "end": 57.37
+    },
+    {
+     "word": " to",
+     "start": 57.37,
+     "end": 57.51
+    },
+    {
+     "word": " do",
+     "start": 57.51,
+     "end": 57.59
+    },
+    {
+     "word": " some",
+     "start": 57.59,
+     "end": 57.73
+    },
+    {
+     "word": " side",
+     "start": 57.73,
+     "end": 58.01
+    },
+    {
+     "word": " stuff",
+     "start": 58.01,
+     "end": 58.45
+    },
+    {
+     "word": " as",
+     "start": 58.45,
+     "end": 58.67
+    },
+    {
+     "word": " we're",
+     "start": 58.67,
+     "end": 58.83
+    },
+    {
+     "word": " gonna",
+     "start": 58.83,
+     "end": 58.89
+    },
+    {
+     "word": " get",
+     "start": 58.89,
+     "end": 59.03
+    },
+    {
+     "word": " ready",
+     "start": 59.03,
+     "end": 59.19
+    },
+    {
+     "word": " for",
+     "start": 59.19,
+     "end": 59.33
+    },
+    {
+     "word": " more",
+     "start": 59.33,
+     "end": 59.45
+    },
+    {
+     "word": " main",
+     "start": 59.45,
+     "end": 59.57
+    },
+    {
+     "word": " games",
+     "start": 59.57,
+     "end": 59.75
+    },
+    {
+     "word": " I'm",
+     "start": 59.75,
+     "end": 60.01
+    },
+    {
+     "word": " not",
+     "start": 60.01,
+     "end": 60.09
+    },
+    {
+     "word": " sure",
+     "start": 60.09,
+     "end": 60.23
+    },
+    {
+     "word": " yet,",
+     "start": 60.23,
+     "end": 60.41
+    },
+    {
+     "word": " but",
+     "start": 60.41,
+     "end": 60.71
+    },
+    {
+     "word": " got",
+     "start": 60.71,
+     "end": 61.35
+    },
+    {
+     "word": " a",
+     "start": 61.35,
+     "end": 61.45
+    },
+    {
+     "word": " lot",
+     "start": 61.45,
+     "end": 61.53
+    },
+    {
+     "word": " of",
+     "start": 61.53,
+     "end": 61.61
+    },
+    {
+     "word": " fun",
+     "start": 61.61,
+     "end": 61.73
+    },
+    {
+     "word": " coming",
+     "start": 61.73,
+     "end": 61.93
+    },
+    {
+     "word": " down",
+     "start": 61.93,
+     "end": 62.11
+    }
+   ],
+   "metrics": {
+    "motion": 0.12701107011070112,
+    "motion_p90": 0.49449446494464955,
+    "static_share": 0.45564516129032256,
+    "peak_db": 10.134603500366211,
+    "level_db": -29.723533630371094
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -7631,6 +8567,6 @@
    "seconds": 24.1
   }
  },
- "checked_n": 1684,
+ "checked_n": 1686,
  "check_errors": {}
 }
