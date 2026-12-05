@@ -1,0 +1,68 @@
+{
+ "id": "chat-2949922836-433",
+ "kind": "chat",
+ "login": "missmikkaa",
+ "name": "MissMikkaa",
+ "language": "en",
+ "source": "cut from the live stream at a chat spike: 42 chatters in 15 s, 8.4x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+ "url": "https://www.twitch.tv/videos/2949922836",
+ "section": [
+  19457.648256,
+  19513.648256
+ ],
+ "duration": 64.0,
+ "frames": "3 columns x 5 rows, left to right then top to bottom",
+ "frame_times": [
+  2.1,
+  6.4,
+  10.7,
+  14.9,
+  19.2,
+  23.5,
+  27.7,
+  32.0,
+  36.3,
+  40.6,
+  44.8,
+  49.1,
+  53.4,
+  57.6,
+  61.9
+ ],
+ "video_size": [
+  1920,
+  1080
+ ],
+ "boxes": "lime = webcam crop (top of the vertical video), yellow = gameplay crop (bottom)",
+ "cam_box": [
+  0.562,
+  0.41,
+  0.438,
+  0.547
+ ],
+ "metrics": {
+  "motion": 0.214,
+  "motion_p90": 0.488,
+  "static_share": 0.322,
+  "peak_db": 24.75,
+  "level_db": -42.03
+ },
+ "found_at": "2026-12-05T20:04:20.484937+00:00",
+ "silent_stretches": null,
+ "chat_at_spike": [
+  "4x peepoFeet",
+  "3x Lol",
+  "2x LUL",
+  "2x mikkaaFOOTSNIFFA",
+  "2x SNIFFA",
+  "OMEGALUL peepoFeet enjoyer",
+  "Lost the feet privileges NOOO",
+  "Par 2 l mikkaaKEKW",
+  "hi",
+  "XD",
+  "no more feet for you",
+  "Black guys?",
+  "Can we talk about Jason's feet?"
+ ],
+ "transcript": "[0s] there. Fine. There\n[5s] you go, Jason. Good one. Oh,\n[10s] look over there. Wait until I'm warmed up. This\n[20s] is what I would blame on the gophice for seeing that was her. Peter,\n[26s] listen. Get your feet enjoying\n[30s] self out of this chat, right?\n[35s] You can keep chatting, but stop saying feet stuff. Yeah.\n[41s] Thank you. You're not allowed\n[45s] to talk about feet anymore. It's\n[49s] prohibited. Shit.\n[61s] Block Jason's ball."
+}

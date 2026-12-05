@@ -1,0 +1,67 @@
+{
+ "id": "chat-2949922836-361",
+ "kind": "chat",
+ "login": "missmikkaa",
+ "name": "MissMikkaa",
+ "language": "en",
+ "source": "cut from the live stream at a chat spike: 35 chatters in 15 s, 3.9x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+ "url": "https://www.twitch.tv/videos/2949922836",
+ "section": [
+  16221.957481,
+  16277.957481
+ ],
+ "duration": 58.0,
+ "frames": "3 columns x 5 rows, left to right then top to bottom",
+ "frame_times": [
+  1.9,
+  5.8,
+  9.7,
+  13.5,
+  17.4,
+  21.3,
+  25.1,
+  29.0,
+  32.9,
+  36.8,
+  40.6,
+  44.5,
+  48.4,
+  52.2,
+  56.1
+ ],
+ "video_size": [
+  1920,
+  1080
+ ],
+ "boxes": "lime = webcam crop (top of the vertical video), yellow = gameplay crop (bottom)",
+ "cam_box": [
+  0.584,
+  0.395,
+  0.416,
+  0.519
+ ],
+ "metrics": {
+  "motion": 0.408,
+  "motion_p90": 0.644,
+  "static_share": 0.0,
+  "peak_db": 12.245,
+  "level_db": -24.902
+ },
+ "found_at": "2026-12-05T19:17:48.838098+00:00",
+ "silent_stretches": null,
+ "chat_at_spike": [
+  "11x o7",
+  "2x bye",
+  "2x Cinema",
+  "2x RIPBOZO",
+  "BYE B1TCH",
+  "she'll be fine",
+  "Its way too long for the landing gear to be down LUL",
+  "YUMP",
+  "weeeeeeeeee",
+  "EZ",
+  "Boob punch FTW!",
+  "no1FALL"
+ ],
+ "transcript": "[0s] Oh, oh, don't\n[8s] sleep. Oh shit. I\n[19s] like the camera angle Are we in\n[24s] the air gonna bring\n[32s] up the landing gear? Oh"
+}
