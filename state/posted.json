@@ -2245,14 +2245,6 @@
   }
  },
  "rejected": {
-  "chat-2946809755-64": {
-   "at": "2026-12-02T04:42:25.117773+00:00",
-   "why": "streamer fills the screen, no gameplay",
-   "login": "fanum",
-   "kind": "chat",
-   "vod": "2946809755",
-   "vod_t": 2839.509443
-  },
   "chat-2946378346-717": {
    "at": "2026-12-02T05:27:30.381809+00:00",
    "why": "editor: 2/10, Walk from a back room through the street to a gun shop and its ammo menu while answering chat; no event.",
@@ -5436,6 +5428,14 @@
    "kind": "chat",
    "vod": "2949284298",
    "vod_t": 19789.45243
+  },
+  "chat-2949284298-515": {
+   "at": "2026-12-05T04:44:03.102043+00:00",
+   "why": "picture is almost static (motion 0.01)",
+   "login": "penta",
+   "kind": "chat",
+   "vod": "2949284298",
+   "vod_t": 23142.042093
   }
  },
  "pending": {
@@ -7292,6 +7292,6 @@
    "sent_at": "2026-12-04T23:07:06.957418+00:00"
   }
  },
- "checked_n": 1632,
+ "checked_n": 1633,
  "check_errors": {}
 }
