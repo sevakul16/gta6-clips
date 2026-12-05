@@ -5382,6 +5382,22 @@
    "kind": "clip",
    "vod": "2948328866",
    "vod_t": 25634
+  },
+  "chat-2950175426-346": {
+   "at": "2026-12-05T22:54:38.884417+00:00",
+   "why": "picture is almost static (motion 0.02)",
+   "login": "lydiaviolet",
+   "kind": "chat",
+   "vod": "2950175426",
+   "vod_t": 15569.268824
+  },
+  "chat-2950175426-344": {
+   "at": "2026-12-05T22:54:56.291035+00:00",
+   "why": "picture is almost static (motion 0.03)",
+   "login": "lydiaviolet",
+   "kind": "chat",
+   "vod": "2950175426",
+   "vod_t": 15474.417757
   }
  },
  "pending": {},
@@ -6832,6 +6848,6 @@
    "seconds": 28.6
   }
  },
- "checked_n": 1703,
+ "checked_n": 1705,
  "check_errors": {}
 }
