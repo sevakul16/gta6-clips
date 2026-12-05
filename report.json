@@ -1,0 +1,37 @@
+[
+ {
+  "id": "chat-2949922836-433",
+  "kind": "chat",
+  "login": "missmikkaa",
+  "views": 42,
+  "url": "https://www.twitch.tv/videos/2949922836",
+  "section": [
+   19457.648256,
+   19513.648256
+  ],
+  "verdict": "pending",
+  "metrics": {
+   "motion": 0.21412742382271469,
+   "motion_p90": 0.4877931671283472,
+   "static_share": 0.3215686274509804,
+   "peak_db": 24.750104904174805,
+   "level_db": -42.03038024902344
+  }
+ },
+ {
+  "id": "SpikyFurtiveClipsmomPipeHype-hT3bdtQ9EZ-Ib1Xa",
+  "kind": "clip",
+  "login": "voodoosh",
+  "views": 1006,
+  "url": "https://www.twitch.tv/voodoosh/clip/SpikyFurtiveClipsmomPipeHype-hT3bdtQ9EZ-Ib1Xa",
+  "section": null,
+  "verdict": "pending",
+  "metrics": {
+   "motion": 0.0879921851517884,
+   "motion_p90": 0.6329576194770065,
+   "static_share": 0.19665271966527198,
+   "peak_db": 15.563194274902344,
+   "level_db": -35.050445556640625
+  }
+ }
+]
