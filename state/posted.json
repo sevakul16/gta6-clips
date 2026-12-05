@@ -5516,6 +5516,22 @@
    "kind": "chat",
    "vod": "2949455287",
    "vod_t": 31868.965833
+  },
+  "chat-2949455287-788": {
+   "at": "2026-12-05T11:15:24.171661+00:00",
+   "why": "picture is almost static (motion 0.01)",
+   "login": "ironmouse",
+   "kind": "chat",
+   "vod": "2949455287",
+   "vod_t": 35428.767989
+  },
+  "chat-2949455287-793": {
+   "at": "2026-12-05T11:15:46.698194+00:00",
+   "why": "picture is almost static (motion 0.01)",
+   "login": "ironmouse",
+   "kind": "chat",
+   "vod": "2949455287",
+   "vod_t": 35643.641118
   }
  },
  "pending": {},
@@ -6829,39 +6845,8 @@
    "cover_ms": 200,
    "volume": -18.0,
    "seconds": 24.7
-  },
-  "chat-2948916539-67": {
-   "artifact": "shelf-47372609497",
-   "run": "47372609497",
-   "at": "2026-12-04T16:30:52.758163+00:00",
-   "found": "2026-12-04T16:30:27.024693+00:00",
-   "login": "missmikkaa",
-   "name": "MissMikkaa",
-   "group": "en",
-   "kind": "chat",
-   "score": 7,
-   "url": "https://www.twitch.tv/videos/2948916539",
-   "section": [
-    2982.621263,
-    3038.621263
-   ],
-   "vod": "2948916539",
-   "vod_t": 2982.621263,
-   "title": "",
-   "caption": "Getaway by helicopter: easy, easy, easy... and it is on its side 🚁💀",
-   "hook": "Easy, easy, easy",
-   "video": "missmikkaa_948916539-67_vertical.mp4",
-   "cover": "missmikkaa_948916539-67_cover.jpg",
-   "cover_ms": 200,
-   "volume": -18.0,
-   "seconds": 28.1,
-   "sent": {
-    "tiktok": "2026-12-04T23:07:06.957418+00:00",
-    "youtube": "2026-12-04T23:07:06.957418+00:00"
-   },
-   "sent_at": "2026-12-04T23:07:06.957418+00:00"
   }
  },
- "checked_n": 1653,
+ "checked_n": 1655,
  "check_errors": {}
 }
