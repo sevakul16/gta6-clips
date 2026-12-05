@@ -2276,17 +2276,29 @@
      "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7715851127970876711"
     }
    ]
+  },
+  "chat-2950086575-102": {
+   "at": "2026-12-05T23:15:57.777616+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "shelf": true,
+   "login": "vei",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2950086575",
+   "kind": "chat",
+   "score": 6,
+   "caption": "Vei left a GTA 6 mission to pet goats. The game did not forgive it 🐐",
+   "vod": "2950086575",
+   "vod_t": 4578.408723,
+   "hook": "Oh, goats!",
+   "request_id": "e76350666da4485ead681fb06c86fa95"
   }
  },
  "rejected": {
-  "chat-2947100361-663": {
-   "at": "2026-12-02T23:02:58.650598+00:00",
-   "why": "no sound in the recording (56 s of 56 s are silent)",
-   "login": "missmikkaa",
-   "kind": "chat",
-   "vod": "2947100361",
-   "vod_t": 29795.178602
-  },
   "chat-2947320566-317": {
    "at": "2026-12-02T23:24:20.479416+00:00",
    "why": "picture is almost static (motion 0.01)",
@@ -6845,7 +6857,12 @@
    "cover": "vei_50086575-102_cover.jpg",
    "cover_ms": 200,
    "volume": -18.4,
-   "seconds": 28.6
+   "seconds": 28.6,
+   "sent": {
+    "tiktok": "2026-12-05T23:15:57.777616+00:00",
+    "youtube": "2026-12-05T23:15:57.777616+00:00"
+   },
+   "sent_at": "2026-12-05T23:15:57.777616+00:00"
   }
  },
  "checked_n": 1705,
