@@ -1,0 +1,67 @@
+{
+ "id": "chat-2951058966-170",
+ "kind": "chat",
+ "login": "missmikkaa",
+ "name": "MissMikkaa",
+ "language": "en",
+ "source": "cut from the live stream at a chat spike: 36 chatters in 15 s, 3.3x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+ "url": "https://www.twitch.tv/videos/2951058966",
+ "section": [
+  7641.037108,
+  7697.037108
+ ],
+ "duration": 57.0,
+ "frames": "3 columns x 5 rows, left to right then top to bottom",
+ "frame_times": [
+  1.9,
+  5.7,
+  9.5,
+  13.3,
+  17.1,
+  20.9,
+  24.7,
+  28.5,
+  32.3,
+  36.1,
+  39.9,
+  43.7,
+  47.5,
+  51.3,
+  55.1
+ ],
+ "video_size": [
+  1920,
+  1080
+ ],
+ "boxes": "lime = webcam crop (top of the vertical video), yellow = gameplay crop (bottom)",
+ "cam_box": [
+  0.576,
+  0.395,
+  0.424,
+  0.531
+ ],
+ "metrics": {
+  "motion": 0.235,
+  "motion_p90": 0.636,
+  "static_share": 0.009,
+  "peak_db": 14.378,
+  "level_db": -31.34
+ },
+ "found_at": "2026-12-06T16:45:53.562231+00:00",
+ "silent_stretches": null,
+ "chat_at_spike": [
+  "7x LUL",
+  "6x lol",
+  "5x kekw",
+  "2x LO",
+  "he cant lmaooooo",
+  "classicDuck",
+  "CHAD",
+  "OMEGALUL he's freaking out",
+  "Lmao",
+  "XD",
+  "Jason got creeped out KEKW",
+  "hahah :D"
+ ],
+ "transcript": "[4s] It'll save a hassle That's both Now\n[20s] wait for Jason She's like she would\n[24s] have bigger role at first. Oh Mandy Hey,\n[31s] Lou We're getting on my bike or Just still\n[35s] Jason Jason do\n[40s] you steal a person's bike?"
+}

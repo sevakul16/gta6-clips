@@ -1,0 +1,71 @@
+{
+ "id": "chat-2951058966-188",
+ "kind": "chat",
+ "login": "missmikkaa",
+ "name": "MissMikkaa",
+ "language": "en",
+ "source": "cut from the live stream at a chat spike: 50 chatters in 15 s, 5.6x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+ "url": "https://www.twitch.tv/videos/2951058966",
+ "section": [
+  8438.768423,
+  8494.768423
+ ],
+ "duration": 65.0,
+ "frames": "3 columns x 5 rows, left to right then top to bottom",
+ "frame_times": [
+  2.2,
+  6.5,
+  10.8,
+  15.2,
+  19.5,
+  23.8,
+  28.2,
+  32.5,
+  36.9,
+  41.2,
+  45.5,
+  49.9,
+  54.2,
+  58.5,
+  62.9
+ ],
+ "video_size": [
+  1920,
+  1080
+ ],
+ "boxes": "lime = webcam crop (top of the vertical video), yellow = gameplay crop (bottom)",
+ "cam_box": [
+  0.584,
+  0.396,
+  0.416,
+  0.519
+ ],
+ "metrics": {
+  "motion": 0.408,
+  "motion_p90": 0.685,
+  "static_share": 0.247,
+  "peak_db": 9.482,
+  "level_db": -28.087
+ },
+ "found_at": "2026-12-06T17:08:31.188947+00:00",
+ "silent_stretches": [
+  "57-59 s"
+ ],
+ "chat_at_spike": [
+  "7x KEKW",
+  "5x LUL",
+  "4x OMEGALUL",
+  "3x wtf",
+  "3x lol",
+  "2x o7",
+  "wow hahahaha",
+  "LO",
+  "What chapter u at?",
+  "gurl WTF?!",
+  "lulw",
+  "looked away for a second then boom",
+  "bye money",
+  "OMG"
+ ],
+ "transcript": "[2s] I can assure you that now my guns are very much loaded. Maybe\n[12s] they go easier on you on that. A good lawyer helps too. Well, I\n[16s] don't think she had a good lawyer. It's\n[21s] not really the impression you get of her situation that she can afford a\n[24s] good lawyer. Shouldn't\n[32s] kill or harm anyone. Have\n[38s] you met Nicobelik from GTS San Andreas? And Nicobelik\n[42s] is not from San Andreas. I don't think Nicobelik is in the game. I\n[49s] don't know how that happened Chat. I don't think I was\n[54s] that close. Was\n[64s] I that close Chat?"
+}
