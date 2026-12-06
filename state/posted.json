@@ -2295,26 +2295,24 @@
    "vod": "2950086575",
    "vod_t": 4578.408723,
    "hook": "Oh, goats!",
-   "request_id": "e76350666da4485ead681fb06c86fa95"
+   "request_id": "e76350666da4485ead681fb06c86fa95",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "https://www.youtube.com/watch?v=OUS6qpN-Omk",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    },
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7715962759460162855"
+    }
+   ]
   }
  },
  "rejected": {
-  "chat-2947320566-326": {
-   "at": "2026-12-02T23:46:21.417783+00:00",
-   "why": "picture is almost static (motion 0.01)",
-   "login": "hasanabi",
-   "kind": "chat",
-   "vod": "2947320566",
-   "vod_t": 14645.078925
-  },
-  "chat-2947320566-338": {
-   "at": "2026-12-02T23:47:55.729483+00:00",
-   "why": "picture is almost static (motion 0.03)",
-   "login": "hasanabi",
-   "kind": "chat",
-   "vod": "2947320566",
-   "vod_t": 15194.882281
-  },
   "chat-2947078626-773": {
    "at": "2026-12-03T00:33:11.901346+00:00",
    "why": "editor: 2/10, Daytime calm drive in a green classic coupe with talk about wheel camber after tuning, crude swearing in a passer-by subtitle, no event",
@@ -5362,6 +5360,14 @@
    "kind": "chat",
    "vod": "2950175426",
    "vod_t": 18395.838918
+  },
+  "chat-2950299745-314": {
+   "at": "2026-12-06T00:00:52.423930+00:00",
+   "why": "picture is almost static (motion 0.01)",
+   "login": "stormfall33",
+   "kind": "chat",
+   "vod": "2950299745",
+   "vod_t": 14100.693659
   }
  },
  "pending": {
@@ -6425,6 +6431,750 @@
     "static_share": 0.06072874493927125,
     "peak_db": 4.518194198608398,
     "level_db": -21.419790267944336
+   },
+   "silence": []
+  },
+  "chat-2950264581-347": {
+   "id": "chat-2950264581-347",
+   "url": "https://www.twitch.tv/videos/2950264581",
+   "section": [
+    15600.780463,
+    15656.780463
+   ],
+   "kind": "chat",
+   "views": 40,
+   "title": "",
+   "vod": "2950264581",
+   "vod_t": 15600.780463,
+   "group": "en",
+   "login": "shylily",
+   "name": "Shylily",
+   "viewers": 4170,
+   "chat_score": 8.89,
+   "found_at": "2026-12-05T23:59:08.405247+00:00",
+   "spike_at": "2026-12-05T23:42:30.780463+00:00",
+   "chat": [
+    "16x om",
+    "2x LMAOOOO",
+    "flying knee kick holy",
+    "DMN",
+    "HOLY",
+    "LMAOOOOOOOOOOOO",
+    "Holy fuck",
+    "weeee",
+    "HOLY SHIT LMAO",
+    "KICKED HIM INTO OBLIVION"
+   ],
+   "source": "cut from the live stream at a chat spike: 40 chatters in 15 s, 8.9x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-05T23:59:48.084369+00:00",
+   "cam": [
+    1376,
+    864,
+    306,
+    215
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 63.8,
+   "words": [
+    {
+     "word": " Hey",
+     "start": 0.11,
+     "end": 0.57
+    },
+    {
+     "word": " Fucking",
+     "start": 2.47,
+     "end": 3.03
+    },
+    {
+     "word": " nard",
+     "start": 3.03,
+     "end": 3.59
+    },
+    {
+     "word": " Yeah,",
+     "start": 9.95,
+     "end": 10.51
+    },
+    {
+     "word": " sorry",
+     "start": 10.51,
+     "end": 11.07
+    },
+    {
+     "word": " about",
+     "start": 11.07,
+     "end": 11.31
+    },
+    {
+     "word": " that",
+     "start": 11.31,
+     "end": 11.57
+    },
+    {
+     "word": " bro",
+     "start": 11.57,
+     "end": 12.37
+    },
+    {
+     "word": " bro",
+     "start": 12.37,
+     "end": 13.65
+    },
+    {
+     "word": " talk",
+     "start": 13.65,
+     "end": 14.13
+    },
+    {
+     "word": " to",
+     "start": 14.13,
+     "end": 14.25
+    },
+    {
+     "word": " you.",
+     "start": 14.25,
+     "end": 14.45
+    },
+    {
+     "word": " Yeah,",
+     "start": 14.45,
+     "end": 14.95
+    },
+    {
+     "word": " this",
+     "start": 14.95,
+     "end": 15.33
+    },
+    {
+     "word": " is",
+     "start": 15.33,
+     "end": 15.49
+    },
+    {
+     "word": " this",
+     "start": 15.49,
+     "end": 15.75
+    },
+    {
+     "word": " is",
+     "start": 15.75,
+     "end": 15.91
+    },
+    {
+     "word": " awful",
+     "start": 15.91,
+     "end": 16.25
+    },
+    {
+     "word": " timing,",
+     "start": 16.25,
+     "end": 16.75
+    },
+    {
+     "word": " bro",
+     "start": 16.75,
+     "end": 17.27
+    },
+    {
+     "word": " Don't",
+     "start": 17.27,
+     "end": 17.71
+    },
+    {
+     "word": " think",
+     "start": 17.71,
+     "end": 17.89
+    },
+    {
+     "word": " you",
+     "start": 17.89,
+     "end": 18.03
+    },
+    {
+     "word": " made",
+     "start": 18.03,
+     "end": 18.25
+    },
+    {
+     "word": " much",
+     "start": 18.25,
+     "end": 18.53
+    },
+    {
+     "word": " sense.",
+     "start": 18.53,
+     "end": 18.95
+    },
+    {
+     "word": " You",
+     "start": 19.17,
+     "end": 19.31
+    },
+    {
+     "word": " said",
+     "start": 19.31,
+     "end": 19.51
+    },
+    {
+     "word": " you",
+     "start": 19.51,
+     "end": 19.65
+    },
+    {
+     "word": " knew",
+     "start": 19.65,
+     "end": 19.81
+    },
+    {
+     "word": " this",
+     "start": 19.81,
+     "end": 20.09
+    },
+    {
+     "word": " is",
+     "start": 20.09,
+     "end": 20.33
+    },
+    {
+     "word": " Laurie",
+     "start": 20.33,
+     "end": 21.43
+    },
+    {
+     "word": " and",
+     "start": 21.43,
+     "end": 21.61
+    },
+    {
+     "word": " I",
+     "start": 21.61,
+     "end": 21.75
+    },
+    {
+     "word": " are",
+     "start": 21.75,
+     "end": 21.89
+    },
+    {
+     "word": " coming",
+     "start": 21.89,
+     "end": 22.11
+    },
+    {
+     "word": " back",
+     "start": 22.11,
+     "end": 22.39
+    },
+    {
+     "word": " into",
+     "start": 22.39,
+     "end": 22.67
+    },
+    {
+     "word": " town",
+     "start": 22.67,
+     "end": 23.09
+    },
+    {
+     "word": " Right,",
+     "start": 24.43,
+     "end": 24.99
+    },
+    {
+     "word": " you",
+     "start": 25.03,
+     "end": 25.25
+    },
+    {
+     "word": " couldn't",
+     "start": 25.25,
+     "end": 25.57
+    },
+    {
+     "word": " have",
+     "start": 25.57,
+     "end": 25.73
+    },
+    {
+     "word": " called",
+     "start": 25.73,
+     "end": 26.07
+    },
+    {
+     "word": " the",
+     "start": 26.07,
+     "end": 26.25
+    },
+    {
+     "word": " wife's",
+     "start": 26.25,
+     "end": 26.67
+    },
+    {
+     "word": " moment",
+     "start": 26.67,
+     "end": 26.97
+    },
+    {
+     "word": " Brian,",
+     "start": 28.09,
+     "end": 28.53
+    },
+    {
+     "word": " sorry",
+     "start": 28.75,
+     "end": 29.11
+    },
+    {
+     "word": " about",
+     "start": 29.11,
+     "end": 29.33
+    },
+    {
+     "word": " the",
+     "start": 29.33,
+     "end": 29.47
+    },
+    {
+     "word": " house.",
+     "start": 29.47,
+     "end": 29.73
+    },
+    {
+     "word": " I",
+     "start": 30.73,
+     "end": 31.17
+    },
+    {
+     "word": " don't",
+     "start": 34.4,
+     "end": 35.08
+    },
+    {
+     "word": " even",
+     "start": 35.08,
+     "end": 35.18
+    },
+    {
+     "word": " know",
+     "start": 35.18,
+     "end": 35.32
+    },
+    {
+     "word": " what",
+     "start": 35.32,
+     "end": 35.46
+    },
+    {
+     "word": " the",
+     "start": 35.46,
+     "end": 35.54
+    },
+    {
+     "word": " fuck",
+     "start": 35.54,
+     "end": 35.72
+    },
+    {
+     "word": " you",
+     "start": 35.72,
+     "end": 35.84
+    },
+    {
+     "word": " said",
+     "start": 35.84,
+     "end": 36.0
+    },
+    {
+     "word": " at",
+     "start": 36.0,
+     "end": 36.14
+    },
+    {
+     "word": " this",
+     "start": 36.14,
+     "end": 36.28
+    },
+    {
+     "word": " point",
+     "start": 36.28,
+     "end": 36.52
+    },
+    {
+     "word": " guy.",
+     "start": 36.52,
+     "end": 37.14
+    },
+    {
+     "word": " This",
+     "start": 37.14,
+     "end": 37.4
+    },
+    {
+     "word": " is",
+     "start": 37.4,
+     "end": 37.56
+    },
+    {
+     "word": " just",
+     "start": 37.56,
+     "end": 37.84
+    }
+   ],
+   "metrics": {
+    "motion": 0.08178812706626419,
+    "motion_p90": 0.5153442575822913,
+    "static_share": 0.007874015748031496,
+    "peak_db": 16.9163818359375,
+    "level_db": -29.78898048400879
+   },
+   "silence": []
+  },
+  "chat-2950264581-356": {
+   "id": "chat-2950264581-356",
+   "url": "https://www.twitch.tv/videos/2950264581",
+   "section": [
+    16015.850271,
+    16071.850271
+   ],
+   "kind": "chat",
+   "views": 47,
+   "title": "",
+   "vod": "2950264581",
+   "vod_t": 16015.850271,
+   "group": "en",
+   "login": "shylily",
+   "name": "Shylily",
+   "viewers": 4170,
+   "chat_score": 5.88,
+   "found_at": "2026-12-05T23:59:08.517470+00:00",
+   "spike_at": "2026-12-05T23:49:25.850271+00:00",
+   "chat": [
+    "12x om",
+    "2x D:",
+    "2x Nice",
+    "2x LMAO",
+    "2x LILY",
+    "2x LUL",
+    "OH MY GOD, LILY AINTNOWAY",
+    "try that for throwing something over",
+    "Poggy",
+    "BASED",
+    "Lily shyyPat",
+    "That's one way",
+    "holy shit ICANT",
+    "DESERVED LOWKEY"
+   ],
+   "source": "cut from the live stream at a chat spike: 47 chatters in 15 s, 5.9x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-06T00:00:21.066129+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 58.8,
+   "words": [
+    {
+     "word": " We're",
+     "start": 0.14,
+     "end": 0.38
+    },
+    {
+     "word": " coming",
+     "start": 0.38,
+     "end": 0.86
+    },
+    {
+     "word": " bro.",
+     "start": 0.86,
+     "end": 1.82
+    },
+    {
+     "word": " What",
+     "start": 3.58,
+     "end": 3.72
+    },
+    {
+     "word": " the",
+     "start": 3.72,
+     "end": 3.9
+    },
+    {
+     "word": " fuck",
+     "start": 3.9,
+     "end": 4.42
+    },
+    {
+     "word": " oh",
+     "start": 4.42,
+     "end": 5.5
+    },
+    {
+     "word": " shit.",
+     "start": 5.5,
+     "end": 6.24
+    },
+    {
+     "word": " Oh",
+     "start": 6.28,
+     "end": 6.44
+    },
+    {
+     "word": " shit.",
+     "start": 6.44,
+     "end": 6.58
+    },
+    {
+     "word": " Oh,",
+     "start": 6.7,
+     "end": 6.76
+    },
+    {
+     "word": " would",
+     "start": 6.84,
+     "end": 7.56
+    },
+    {
+     "word": " you",
+     "start": 7.56,
+     "end": 7.78
+    },
+    {
+     "word": " chill?",
+     "start": 7.78,
+     "end": 8.2
+    },
+    {
+     "word": " All",
+     "start": 8.98,
+     "end": 8.98
+    },
+    {
+     "word": " right?",
+     "start": 8.98,
+     "end": 9.16
+    },
+    {
+     "word": " All",
+     "start": 9.5,
+     "end": 9.64
+    },
+    {
+     "word": " right",
+     "start": 9.64,
+     "end": 9.88
+    },
+    {
+     "word": " Hey,",
+     "start": 11.06,
+     "end": 11.56
+    },
+    {
+     "word": " really",
+     "start": 11.56,
+     "end": 12.06
+    },
+    {
+     "word": " we",
+     "start": 12.06,
+     "end": 12.86
+    },
+    {
+     "word": " gotta",
+     "start": 12.86,
+     "end": 13.08
+    },
+    {
+     "word": " take",
+     "start": 13.08,
+     "end": 13.32
+    },
+    {
+     "word": " the",
+     "start": 13.32,
+     "end": 13.48
+    },
+    {
+     "word": " high",
+     "start": 13.48,
+     "end": 13.68
+    },
+    {
+     "word": " road",
+     "start": 13.68,
+     "end": 13.88
+    },
+    {
+     "word": " Yo,",
+     "start": 18.47,
+     "end": 18.97
+    },
+    {
+     "word": " what",
+     "start": 18.97,
+     "end": 19.47
+    },
+    {
+     "word": " this",
+     "start": 19.47,
+     "end": 19.93
+    },
+    {
+     "word": " one",
+     "start": 19.93,
+     "end": 20.27
+    },
+    {
+     "word": " the",
+     "start": 20.27,
+     "end": 20.47
+    },
+    {
+     "word": " fuck",
+     "start": 20.47,
+     "end": 20.65
+    },
+    {
+     "word": " are",
+     "start": 20.65,
+     "end": 20.77
+    },
+    {
+     "word": " you",
+     "start": 20.77,
+     "end": 20.83
+    },
+    {
+     "word": " guys",
+     "start": 20.83,
+     "end": 21.05
+    },
+    {
+     "word": " doing?",
+     "start": 21.05,
+     "end": 21.39
+    },
+    {
+     "word": " Guys",
+     "start": 22.95,
+     "end": 23.45
+    },
+    {
+     "word": " someone's",
+     "start": 23.45,
+     "end": 23.95
+    },
+    {
+     "word": " coming",
+     "start": 23.95,
+     "end": 24.19
+    },
+    {
+     "word": " Who",
+     "start": 25.69,
+     "end": 26.19
+    },
+    {
+     "word": " are",
+     "start": 26.19,
+     "end": 26.69
+    },
+    {
+     "word": " these",
+     "start": 26.69,
+     "end": 27.03
+    },
+    {
+     "word": " freaks?",
+     "start": 27.03,
+     "end": 27.81
+    },
+    {
+     "word": " Guys",
+     "start": 31.65,
+     "end": 32.15
+    },
+    {
+     "word": " want",
+     "start": 32.15,
+     "end": 32.37
+    },
+    {
+     "word": " to",
+     "start": 32.37,
+     "end": 32.45
+    },
+    {
+     "word": " piss",
+     "start": 32.45,
+     "end": 32.59
+    },
+    {
+     "word": " someone",
+     "start": 32.59,
+     "end": 32.91
+    },
+    {
+     "word": " off",
+     "start": 32.91,
+     "end": 33.17
+    },
+    {
+     "word": " come",
+     "start": 33.17,
+     "end": 33.37
+    },
+    {
+     "word": " piss",
+     "start": 33.37,
+     "end": 33.59
+    },
+    {
+     "word": " me",
+     "start": 33.59,
+     "end": 33.73
+    },
+    {
+     "word": " off",
+     "start": 33.73,
+     "end": 34.05
+    },
+    {
+     "word": " try",
+     "start": 34.05,
+     "end": 35.21
+    },
+    {
+     "word": " it",
+     "start": 35.21,
+     "end": 35.39
+    },
+    {
+     "word": " bitch",
+     "start": 35.39,
+     "end": 35.67
+    },
+    {
+     "word": " But",
+     "start": 55.94,
+     "end": 57.34
+    },
+    {
+     "word": " hey",
+     "start": 58.68,
+     "end": 58.7
+    }
+   ],
+   "metrics": {
+    "motion": 0.41822916666666665,
+    "motion_p90": 0.6305625000000001,
+    "static_share": 0.008547008547008548,
+    "peak_db": 13.160303115844727,
+    "level_db": -29.557907104492188
    },
    "silence": []
   }
@@ -7881,6 +8631,6 @@
    "sent_at": "2026-12-05T23:15:57.777616+00:00"
   }
  },
- "checked_n": 1709,
+ "checked_n": 1712,
  "check_errors": {}
 }
