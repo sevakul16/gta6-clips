@@ -8596,6 +8596,133 @@
     "level_db": -32.889190673828125
    },
    "silence": []
+  },
+  "chat-2951133094-464": {
+   "id": "chat-2951133094-464",
+   "url": "https://www.twitch.tv/videos/2951133094",
+   "section": [
+    20881.975754,
+    20937.975754
+   ],
+   "kind": "chat",
+   "views": 41,
+   "title": "",
+   "vod": "2951133094",
+   "vod_t": 20881.975754,
+   "group": "en",
+   "login": "vei",
+   "name": "vei",
+   "viewers": 4871,
+   "chat_score": 4.56,
+   "found_at": "2026-12-06T22:00:42.623679+00:00",
+   "spike_at": "2026-12-06T21:56:19.975754+00:00",
+   "chat": [
+    "7x headBang",
+    "5x EZ",
+    "4x om",
+    "2x LO",
+    "not even a scratch EZ",
+    "lul veiPat",
+    "like a pro",
+    "that exhaust",
+    "Headbang Silverhand",
+    "the song for this om",
+    "om I like how she knows how to drive when she wants to",
+    "Headbang HOLY"
+   ],
+   "source": "cut from the live stream at a chat spike: 41 chatters in 15 s, 4.6x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-06T22:01:27.524715+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 58.0,
+   "words": [
+    {
+     "word": " Shush,",
+     "start": 3.57,
+     "end": 4.03
+    },
+    {
+     "word": " shush,",
+     "start": 4.03,
+     "end": 4.21
+    },
+    {
+     "word": " shush,",
+     "start": 4.21,
+     "end": 4.57
+    },
+    {
+     "word": " shush,",
+     "start": 4.57,
+     "end": 5.09
+    },
+    {
+     "word": " shush,",
+     "start": 5.09,
+     "end": 5.09
+    },
+    {
+     "word": " shush.",
+     "start": 5.09,
+     "end": 5.09
+    },
+    {
+     "word": " Let",
+     "start": 15.73,
+     "end": 15.83
+    },
+    {
+     "word": " me",
+     "start": 15.83,
+     "end": 15.97
+    },
+    {
+     "word": " give",
+     "start": 15.97,
+     "end": 16.11
+    },
+    {
+     "word": " my",
+     "start": 16.11,
+     "end": 16.23
+    },
+    {
+     "word": " money",
+     "start": 16.23,
+     "end": 16.41
+    },
+    {
+     "word": " straight!",
+     "start": 16.41,
+     "end": 16.65
+    },
+    {
+     "word": " Are",
+     "start": 53.4,
+     "end": 53.54
+    },
+    {
+     "word": " those",
+     "start": 53.54,
+     "end": 53.7
+    },
+    {
+     "word": " nuts?",
+     "start": 53.7,
+     "end": 53.94
+    }
+   ],
+   "metrics": {
+    "motion": 0.5196527777777777,
+    "motion_p90": 0.6843055555555555,
+    "static_share": 0.017316017316017316,
+    "peak_db": 7.449706077575684,
+    "level_db": -21.937767028808594
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -10022,6 +10149,6 @@
    "seconds": 41.1
   }
  },
- "checked_n": 1804,
+ "checked_n": 1805,
  "check_errors": {}
 }
