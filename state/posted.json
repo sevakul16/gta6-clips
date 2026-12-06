@@ -5574,6 +5574,78 @@
     "level_db": -27.83975601196289
    },
    "silence": []
+  },
+  "chat-2950521457-292": {
+   "id": "chat-2950521457-292",
+   "url": "https://www.twitch.tv/videos/2950521457",
+   "section": [
+    13117.486409,
+    13173.486409
+   ],
+   "kind": "chat",
+   "views": 35,
+   "title": "",
+   "vod": "2950521457",
+   "vod_t": 13117.486409,
+   "group": "en",
+   "login": "fanum",
+   "name": "Fanum",
+   "viewers": 6361,
+   "chat_score": 5.83,
+   "found_at": "2026-12-06T04:00:24.878281+00:00",
+   "spike_at": "2026-12-06T03:51:11.486409+00:00",
+   "chat": [
+    "3x LOL",
+    "2x fanumLMAO",
+    "2x LMFAOOOO",
+    "2x fanumSALSA",
+    "ohhhhhhhh",
+    "whole v on fire",
+    "hahahahahhahahaha",
+    "OMGGGGG",
+    "Damnn you was doing so good",
+    "Omg",
+    "pfft",
+    "😂😂😂"
+   ],
+   "source": "cut from the live stream at a chat spike: 35 chatters in 15 s, 5.8x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-06T04:00:57.347534+00:00",
+   "cam": [
+    93,
+    464,
+    218,
+    153
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 64.0,
+   "words": [
+    {
+     "word": " What",
+     "start": 38.2,
+     "end": 38.78
+    },
+    {
+     "word": " the",
+     "start": 38.78,
+     "end": 38.98
+    },
+    {
+     "word": " fuck?",
+     "start": 38.98,
+     "end": 39.2
+    }
+   ],
+   "metrics": {
+    "motion": 0.30522145181831045,
+    "motion_p90": 0.4870100466959105,
+    "static_share": 0.0,
+    "peak_db": 9.27232837677002,
+    "level_db": -22.22026824951172
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -7028,6 +7100,6 @@
    "sent_at": "2026-12-05T23:15:57.777616+00:00"
   }
  },
- "checked_n": 1728,
+ "checked_n": 1729,
  "check_errors": {}
 }
