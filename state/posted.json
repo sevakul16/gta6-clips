@@ -5106,7 +5106,175 @@
    "vod_t": 26867.785585
   }
  },
- "pending": {},
+ "pending": {
+  "ColorfulSpineyPlumDxAbomb-TZ8RJvHDen7SkmlO": {
+   "id": "ColorfulSpineyPlumDxAbomb-TZ8RJvHDen7SkmlO",
+   "vod": "2949112237",
+   "vod_t": 5531,
+   "group": "ru",
+   "views": 1050,
+   "title": "остался мужчиной",
+   "url": "https://www.twitch.tv/egorkreed/clip/ColorfulSpineyPlumDxAbomb-TZ8RJvHDen7SkmlO",
+   "section": null,
+   "kind": "clip",
+   "hot": true,
+   "login": "egorkreed",
+   "name": "egorkreed",
+   "source": "Twitch clip made by a viewer, 1050 views: one of the most viewed GTA 6 clips on Twitch right now, titled \"остался мужчиной\"",
+   "at": "2026-12-06T09:02:11.938962+00:00",
+   "cam": [
+    20,
+    41,
+    445,
+    313
+   ],
+   "size": [
+    2560,
+    1440
+   ],
+   "dur": 27.0,
+   "words": [
+    {
+     "word": " Жей!",
+     "start": 3.84,
+     "end": 4.48
+    },
+    {
+     "word": " Алло!",
+     "start": 4.72,
+     "end": 5.14
+    },
+    {
+     "word": " Ку",
+     "start": 5.34,
+     "end": 5.52
+    },
+    {
+     "word": "-ку!",
+     "start": 5.52,
+     "end": 5.92
+    },
+    {
+     "word": " Не",
+     "start": 8.06,
+     "end": 8.52
+    },
+    {
+     "word": " указывай,",
+     "start": 8.52,
+     "end": 8.98
+    },
+    {
+     "word": " что",
+     "start": 9.0,
+     "end": 9.12
+    },
+    {
+     "word": " мне",
+     "start": 9.12,
+     "end": 9.26
+    },
+    {
+     "word": " делать,",
+     "start": 9.26,
+     "end": 9.56
+    },
+    {
+     "word": " вот",
+     "start": 9.62,
+     "end": 9.78
+    },
+    {
+     "word": " он.",
+     "start": 9.78,
+     "end": 9.94
+    },
+    {
+     "word": " Остался",
+     "start": 10.2,
+     "end": 10.74
+    },
+    {
+     "word": " мужчин.",
+     "start": 10.74,
+     "end": 11.24
+    },
+    {
+     "word": " Типа",
+     "start": 12.44,
+     "end": 13.08
+    },
+    {
+     "word": " сильный.",
+     "start": 13.08,
+     "end": 13.72
+    },
+    {
+     "word": " Типа",
+     "start": 14.94,
+     "end": 15.58
+    },
+    {
+     "word": " он,",
+     "start": 15.58,
+     "end": 15.94
+    },
+    {
+     "word": " семья,",
+     "start": 16.04,
+     "end": 16.34
+    },
+    {
+     "word": " главный.",
+     "start": 16.44,
+     "end": 17.04
+    },
+    {
+     "word": " На",
+     "start": 18.14,
+     "end": 18.78
+    },
+    {
+     "word": " нам.",
+     "start": 18.78,
+     "end": 18.92
+    },
+    {
+     "word": " Как",
+     "start": 24.7,
+     "end": 25.34
+    },
+    {
+     "word": " в",
+     "start": 25.34,
+     "end": 25.46
+    },
+    {
+     "word": " кабинет",
+     "start": 25.46,
+     "end": 25.82
+    },
+    {
+     "word": "-то",
+     "start": 25.82,
+     "end": 25.94
+    },
+    {
+     "word": " нам?",
+     "start": 25.94,
+     "end": 26.1
+    }
+   ],
+   "metrics": {
+    "motion": 0.20288594010586614,
+    "motion_p90": 0.42701762018707873,
+    "static_share": 0.009345794392523364,
+    "peak_db": 10.827845573425293,
+    "level_db": -23.5535888671875
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -6531,6 +6699,6 @@
    "sent_at": "2026-12-05T23:15:57.777616+00:00"
   }
  },
- "checked_n": 1744,
+ "checked_n": 1745,
  "check_errors": {}
 }
