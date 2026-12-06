@@ -1,0 +1,133 @@
+[
+ {
+  "id": "chat-2951133094-86",
+  "kind": "chat",
+  "login": "vei",
+  "views": 38,
+  "url": "https://www.twitch.tv/videos/2951133094",
+  "section": [
+   3831.902222,
+   3887.902222
+  ],
+  "verdict": "pending",
+  "metrics": {
+   "motion": 0.060659722222222226,
+   "motion_p90": 0.4273888888888889,
+   "static_share": 0.14347826086956522,
+   "peak_db": 13.240009307861328,
+   "level_db": -32.151432037353516
+  }
+ },
+ {
+  "id": "chat-2951058966-154",
+  "kind": "chat",
+  "login": "missmikkaa",
+  "views": 38,
+  "url": "https://www.twitch.tv/videos/2951058966",
+  "section": [
+   6901.683027,
+   6957.683027
+  ],
+  "verdict": "rejected",
+  "why": "editor: 2/10, Scripted beach encounter: a character in a bikini asks for photos of her body, crude dialogue about it in the subtitles; sexualized scripted scene, no player-driven event",
+  "metrics": {
+   "motion": 0.22684191702432047,
+   "motion_p90": 0.4363376251788269,
+   "static_share": 0.0,
+   "peak_db": 15.195455551147461,
+   "level_db": -35.3046875
+  },
+  "editor": {
+   "at": "2026-12-06T17:14:09.512142+00:00",
+   "moment_score": 2,
+   "what_happens": "Scripted beach encounter: a character in a bikini asks for photos of her body, crude dialogue about it in the subtitles; sexualized scripted scene, no player-driven event",
+   "gameplay_visible": true,
+   "gambling_ad": false,
+   "caption": ""
+  }
+ },
+ {
+  "id": "chat-2951058966-157",
+  "kind": "chat",
+  "login": "missmikkaa",
+  "views": 47,
+  "url": "https://www.twitch.tv/videos/2951058966",
+  "section": [
+   7036.254624,
+   7092.254624
+  ],
+  "verdict": "rejected",
+  "why": "editor: 2/10, Same scripted beach photo shoot: close-ups of a character in a thong through the phone camera, then seagulls swarm; the joke rests on sexualized framing",
+  "metrics": {
+   "motion": 0.15910733646548608,
+   "motion_p90": 0.9218106252258765,
+   "static_share": 0.12550607287449392,
+   "peak_db": 17.393112182617188,
+   "level_db": -33.217750549316406
+  },
+  "editor": {
+   "at": "2026-12-06T17:14:09.582824+00:00",
+   "moment_score": 2,
+   "what_happens": "Same scripted beach photo shoot: close-ups of a character in a thong through the phone camera, then seagulls swarm; the joke rests on sexualized framing",
+   "gameplay_visible": true,
+   "gambling_ad": false,
+   "caption": ""
+  }
+ },
+ {
+  "id": "chat-2951058966-170",
+  "kind": "chat",
+  "login": "missmikkaa",
+  "views": 36,
+  "url": "https://www.twitch.tv/videos/2951058966",
+  "section": [
+   7641.037108,
+   7697.037108
+  ],
+  "verdict": "rejected",
+  "why": "editor: 3/10, Motorcycle donuts on a plaza, then the character takes a cyclist bicycle while the companion comments; no clear setup or payoff",
+  "metrics": {
+   "motion": 0.23482110589085653,
+   "motion_p90": 0.6361040838453199,
+   "static_share": 0.00881057268722467,
+   "peak_db": 14.378036499023438,
+   "level_db": -31.33978271484375
+  },
+  "editor": {
+   "at": "2026-12-06T17:14:09.619680+00:00",
+   "moment_score": 3,
+   "what_happens": "Motorcycle donuts on a plaza, then the character takes a cyclist bicycle while the companion comments; no clear setup or payoff",
+   "gameplay_visible": true,
+   "gambling_ad": false,
+   "caption": ""
+  }
+ },
+ {
+  "id": "chat-2951058966-188",
+  "kind": "chat",
+  "login": "missmikkaa",
+  "views": 50,
+  "url": "https://www.twitch.tv/videos/2951058966",
+  "section": [
+   8438.768423,
+   8494.768423
+  ],
+  "verdict": "rejected",
+  "why": "editor: 4/10, Motorcycle ride with chat talk about another game, refuel at a gas station, then a sudden wasted screen with an unreadable cause; no setup, a quarter of the clip is static, black screens at the end",
+  "metrics": {
+   "motion": 0.40772532188841204,
+   "motion_p90": 0.6849606580829758,
+   "static_share": 0.2471042471042471,
+   "peak_db": 9.482215881347656,
+   "level_db": -28.08730125427246
+  },
+  "editor": {
+   "at": "2026-12-06T17:14:09.657163+00:00",
+   "moment_score": 4,
+   "what_happens": "Motorcycle ride with chat talk about another game, refuel at a gas station, then a sudden wasted screen with an unreadable cause; no setup, a quarter of the clip is static, black screens at the end",
+   "gameplay_visible": true,
+   "gambling_ad": false,
+   "caption": ""
+  }
+ }
+]
