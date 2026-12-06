@@ -5218,7 +5218,138 @@
    "vod_t": 13117.486409
   }
  },
- "pending": {},
+ "pending": {
+  "chat-2950521457-356": {
+   "id": "chat-2950521457-356",
+   "url": "https://www.twitch.tv/videos/2950521457",
+   "section": [
+    16007.8902,
+    16063.8902
+   ],
+   "kind": "chat",
+   "views": 42,
+   "title": "",
+   "vod": "2950521457",
+   "vod_t": 16007.8902,
+   "group": "en",
+   "login": "fanum",
+   "name": "Fanum",
+   "viewers": 6387,
+   "chat_score": 8.4,
+   "found_at": "2026-12-06T04:43:04.708898+00:00",
+   "spike_at": "2026-12-06T04:39:21.890200+00:00",
+   "chat": [
+    "3x omg",
+    "2x 😂",
+    "Well shit",
+    "DAMN",
+    "thats 1 way to do it",
+    "omggggg",
+    "HELLA DISTANCE",
+    "WutFace",
+    "LMAOOOOOOOO",
+    "fanumLMAO"
+   ],
+   "source": "cut from the live stream at a chat spike: 42 chatters in 15 s, 8.4x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-06T04:43:38.003611+00:00",
+   "cam": [
+    91,
+    495,
+    201,
+    141
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 65.0,
+   "words": [
+    {
+     "word": " It's",
+     "start": 8.02,
+     "end": 8.24
+    },
+    {
+     "word": " out",
+     "start": 8.24,
+     "end": 8.36
+    },
+    {
+     "word": " of",
+     "start": 8.36,
+     "end": 8.5
+    },
+    {
+     "word": " fuel!",
+     "start": 8.5,
+     "end": 8.72
+    },
+    {
+     "word": " You",
+     "start": 9.08,
+     "end": 9.4
+    },
+    {
+     "word": " should",
+     "start": 35.99,
+     "end": 36.09
+    },
+    {
+     "word": " split",
+     "start": 36.09,
+     "end": 36.43
+    },
+    {
+     "word": " up",
+     "start": 36.43,
+     "end": 36.63
+    },
+    {
+     "word": " till",
+     "start": 36.63,
+     "end": 36.79
+    },
+    {
+     "word": " this",
+     "start": 36.79,
+     "end": 37.01
+    },
+    {
+     "word": " cools",
+     "start": 37.01,
+     "end": 37.25
+    },
+    {
+     "word": " off.",
+     "start": 37.25,
+     "end": 37.65
+    },
+    {
+     "word": " Idiots,",
+     "start": 41.44,
+     "end": 41.88
+    },
+    {
+     "word": " I'm",
+     "start": 41.98,
+     "end": 42.12
+    },
+    {
+     "word": " rushing!",
+     "start": 42.12,
+     "end": 42.58
+    }
+   ],
+   "metrics": {
+    "motion": 0.4194550331780319,
+    "motion_p90": 0.6488211209939291,
+    "static_share": 0.023166023166023165,
+    "peak_db": 4.637025833129883,
+    "level_db": -24.36690330505371
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -6643,6 +6774,6 @@
    "sent_at": "2026-12-05T23:15:57.777616+00:00"
   }
  },
- "checked_n": 1729,
+ "checked_n": 1730,
  "check_errors": {}
 }
