@@ -2347,22 +2347,6 @@
   }
  },
  "rejected": {
-  "chat-2947876075-534": {
-   "at": "2026-12-03T16:51:06.611579+00:00",
-   "why": "no sound in the recording (15 s of 56 s are silent)",
-   "login": "peter",
-   "kind": "chat",
-   "vod": "2947876075",
-   "vod_t": 24013.549257
-  },
-  "chat-2947981807-229": {
-   "at": "2026-12-03T16:51:24.156779+00:00",
-   "why": "picture is almost static (motion 0.04)",
-   "login": "bratishkinoff",
-   "kind": "chat",
-   "vod": "2947981807",
-   "vod_t": 10274.74369
-  },
   "chat-2947876075-507": {
    "at": "2026-12-03T17:14:17.957077+00:00",
    "why": "editor: 4/10, Motorbike ride with the loot bags, two map menu screens, then the bike clips a sign and one bag drops. The streamer says a few words. Ordinary crash without a setup, menus in the middle. Rejected.",
@@ -6135,6 +6119,560 @@
     "level_db": -33.217750549316406
    },
    "silence": []
+  },
+  "chat-2951058966-188": {
+   "id": "chat-2951058966-188",
+   "url": "https://www.twitch.tv/videos/2951058966",
+   "section": [
+    8438.768423,
+    8494.768423
+   ],
+   "kind": "chat",
+   "views": 50,
+   "title": "",
+   "vod": "2951058966",
+   "vod_t": 8438.768423,
+   "group": "en",
+   "login": "missmikkaa",
+   "name": "MissMikkaa",
+   "viewers": 5855,
+   "chat_score": 5.56,
+   "found_at": "2026-12-06T17:07:58.740928+00:00",
+   "spike_at": "2026-12-06T16:54:05.768423+00:00",
+   "chat": [
+    "7x KEKW",
+    "5x LUL",
+    "4x OMEGALUL",
+    "3x wtf",
+    "3x lol",
+    "2x o7",
+    "wow hahahaha",
+    "LO",
+    "What chapter u at?",
+    "gurl WTF?!",
+    "lulw",
+    "looked away for a second then boom",
+    "bye money",
+    "OMG"
+   ],
+   "source": "cut from the live stream at a chat spike: 50 chatters in 15 s, 5.6x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-06T17:08:31.188947+00:00",
+   "cam": [
+    1122,
+    428,
+    798,
+    561
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 65.0,
+   "words": [
+    {
+     "word": " I",
+     "start": 1.94,
+     "end": 2.36
+    },
+    {
+     "word": " can",
+     "start": 2.36,
+     "end": 2.48
+    },
+    {
+     "word": " assure",
+     "start": 2.48,
+     "end": 2.72
+    },
+    {
+     "word": " you",
+     "start": 2.72,
+     "end": 2.88
+    },
+    {
+     "word": " that",
+     "start": 2.88,
+     "end": 2.96
+    },
+    {
+     "word": " now",
+     "start": 2.96,
+     "end": 3.12
+    },
+    {
+     "word": " my",
+     "start": 3.12,
+     "end": 3.3
+    },
+    {
+     "word": " guns",
+     "start": 3.3,
+     "end": 3.46
+    },
+    {
+     "word": " are",
+     "start": 3.46,
+     "end": 3.6
+    },
+    {
+     "word": " very",
+     "start": 3.6,
+     "end": 3.76
+    },
+    {
+     "word": " much",
+     "start": 3.76,
+     "end": 4.0
+    },
+    {
+     "word": " loaded.",
+     "start": 4.0,
+     "end": 4.28
+    },
+    {
+     "word": " Maybe",
+     "start": 11.34,
+     "end": 11.78
+    },
+    {
+     "word": " they",
+     "start": 11.78,
+     "end": 11.94
+    },
+    {
+     "word": " go",
+     "start": 11.94,
+     "end": 12.1
+    },
+    {
+     "word": " easier",
+     "start": 12.1,
+     "end": 12.3
+    },
+    {
+     "word": " on",
+     "start": 12.3,
+     "end": 13.24
+    },
+    {
+     "word": " you",
+     "start": 13.24,
+     "end": 13.36
+    },
+    {
+     "word": " on",
+     "start": 13.36,
+     "end": 13.5
+    },
+    {
+     "word": " that.",
+     "start": 13.5,
+     "end": 13.72
+    },
+    {
+     "word": " A",
+     "start": 14.12,
+     "end": 14.2
+    },
+    {
+     "word": " good",
+     "start": 14.2,
+     "end": 14.32
+    },
+    {
+     "word": " lawyer",
+     "start": 14.32,
+     "end": 14.54
+    },
+    {
+     "word": " helps",
+     "start": 14.54,
+     "end": 14.84
+    },
+    {
+     "word": " too.",
+     "start": 14.84,
+     "end": 15.06
+    },
+    {
+     "word": " Well,",
+     "start": 15.42,
+     "end": 15.56
+    },
+    {
+     "word": " I",
+     "start": 15.58,
+     "end": 15.64
+    },
+    {
+     "word": " don't",
+     "start": 15.64,
+     "end": 15.7
+    },
+    {
+     "word": " think",
+     "start": 15.7,
+     "end": 15.86
+    },
+    {
+     "word": " she",
+     "start": 15.86,
+     "end": 16.0
+    },
+    {
+     "word": " had",
+     "start": 16.0,
+     "end": 16.16
+    },
+    {
+     "word": " a",
+     "start": 16.16,
+     "end": 16.24
+    },
+    {
+     "word": " good",
+     "start": 16.24,
+     "end": 16.34
+    },
+    {
+     "word": " lawyer.",
+     "start": 16.34,
+     "end": 16.62
+    },
+    {
+     "word": " It's",
+     "start": 20.18,
+     "end": 20.62
+    },
+    {
+     "word": " not",
+     "start": 20.62,
+     "end": 20.68
+    },
+    {
+     "word": " really",
+     "start": 20.68,
+     "end": 20.88
+    },
+    {
+     "word": " the",
+     "start": 20.88,
+     "end": 21.04
+    },
+    {
+     "word": " impression",
+     "start": 21.04,
+     "end": 21.32
+    },
+    {
+     "word": " you",
+     "start": 21.32,
+     "end": 21.52
+    },
+    {
+     "word": " get",
+     "start": 21.52,
+     "end": 21.64
+    },
+    {
+     "word": " of",
+     "start": 21.64,
+     "end": 22.08
+    },
+    {
+     "word": " her",
+     "start": 22.08,
+     "end": 22.38
+    },
+    {
+     "word": " situation",
+     "start": 22.38,
+     "end": 22.88
+    },
+    {
+     "word": " that",
+     "start": 22.88,
+     "end": 23.16
+    },
+    {
+     "word": " she",
+     "start": 23.16,
+     "end": 23.28
+    },
+    {
+     "word": " can",
+     "start": 23.28,
+     "end": 23.38
+    },
+    {
+     "word": " afford",
+     "start": 23.38,
+     "end": 23.58
+    },
+    {
+     "word": " a",
+     "start": 23.58,
+     "end": 23.68
+    },
+    {
+     "word": " good",
+     "start": 23.68,
+     "end": 23.78
+    },
+    {
+     "word": " lawyer.",
+     "start": 23.78,
+     "end": 24.06
+    },
+    {
+     "word": " Shouldn't",
+     "start": 31.88,
+     "end": 32.32
+    },
+    {
+     "word": " kill",
+     "start": 32.32,
+     "end": 32.52
+    },
+    {
+     "word": " or",
+     "start": 32.52,
+     "end": 32.7
+    },
+    {
+     "word": " harm",
+     "start": 32.7,
+     "end": 32.94
+    },
+    {
+     "word": " anyone.",
+     "start": 32.94,
+     "end": 33.26
+    },
+    {
+     "word": " Have",
+     "start": 37.39,
+     "end": 37.61
+    },
+    {
+     "word": " you",
+     "start": 37.61,
+     "end": 37.73
+    },
+    {
+     "word": " met",
+     "start": 37.73,
+     "end": 37.95
+    },
+    {
+     "word": " Nicobelik",
+     "start": 37.95,
+     "end": 38.51
+    },
+    {
+     "word": " from",
+     "start": 38.51,
+     "end": 38.73
+    },
+    {
+     "word": " GTS",
+     "start": 38.73,
+     "end": 39.19
+    },
+    {
+     "word": " San",
+     "start": 39.19,
+     "end": 39.97
+    },
+    {
+     "word": " Andreas?",
+     "start": 39.97,
+     "end": 40.33
+    },
+    {
+     "word": " And",
+     "start": 41.31,
+     "end": 41.57
+    },
+    {
+     "word": " Nicobelik",
+     "start": 41.57,
+     "end": 42.03
+    },
+    {
+     "word": " is",
+     "start": 42.03,
+     "end": 42.19
+    },
+    {
+     "word": " not",
+     "start": 42.19,
+     "end": 42.35
+    },
+    {
+     "word": " from",
+     "start": 42.35,
+     "end": 42.57
+    },
+    {
+     "word": " San",
+     "start": 42.57,
+     "end": 42.73
+    },
+    {
+     "word": " Andreas.",
+     "start": 42.73,
+     "end": 43.05
+    },
+    {
+     "word": " I",
+     "start": 43.61,
+     "end": 44.05
+    },
+    {
+     "word": " don't",
+     "start": 44.05,
+     "end": 44.17
+    },
+    {
+     "word": " think",
+     "start": 44.17,
+     "end": 44.31
+    },
+    {
+     "word": " Nicobelik",
+     "start": 44.31,
+     "end": 44.81
+    },
+    {
+     "word": " is",
+     "start": 44.81,
+     "end": 44.99
+    },
+    {
+     "word": " in",
+     "start": 44.99,
+     "end": 45.13
+    },
+    {
+     "word": " the",
+     "start": 45.13,
+     "end": 45.23
+    },
+    {
+     "word": " game.",
+     "start": 45.23,
+     "end": 45.49
+    },
+    {
+     "word": " I",
+     "start": 47.19,
+     "end": 47.63
+    },
+    {
+     "word": " don't",
+     "start": 49.49,
+     "end": 49.93
+    },
+    {
+     "word": " know",
+     "start": 49.93,
+     "end": 50.03
+    },
+    {
+     "word": " how",
+     "start": 50.03,
+     "end": 50.11
+    },
+    {
+     "word": " that",
+     "start": 50.11,
+     "end": 50.19
+    },
+    {
+     "word": " happened",
+     "start": 50.19,
+     "end": 50.41
+    },
+    {
+     "word": " Chat.",
+     "start": 50.41,
+     "end": 50.65
+    },
+    {
+     "word": " I",
+     "start": 52.69,
+     "end": 53.17
+    },
+    {
+     "word": " don't",
+     "start": 53.17,
+     "end": 53.29
+    },
+    {
+     "word": " think",
+     "start": 53.29,
+     "end": 53.37
+    },
+    {
+     "word": " I",
+     "start": 53.37,
+     "end": 53.47
+    },
+    {
+     "word": " was",
+     "start": 53.47,
+     "end": 53.61
+    },
+    {
+     "word": " that",
+     "start": 53.61,
+     "end": 53.87
+    },
+    {
+     "word": " close.",
+     "start": 53.87,
+     "end": 54.27
+    },
+    {
+     "word": " Was",
+     "start": 63.35,
+     "end": 63.83
+    },
+    {
+     "word": " I",
+     "start": 63.83,
+     "end": 63.93
+    },
+    {
+     "word": " that",
+     "start": 63.93,
+     "end": 64.09
+    },
+    {
+     "word": " close",
+     "start": 64.09,
+     "end": 64.41
+    },
+    {
+     "word": " Chat?",
+     "start": 64.41,
+     "end": 64.63
+    }
+   ],
+   "metrics": {
+    "motion": 0.40772532188841204,
+    "motion_p90": 0.6849606580829758,
+    "static_share": 0.2471042471042471,
+    "peak_db": 9.482215881347656,
+    "level_db": -28.08730125427246
+   },
+   "silence": [
+    [
+     56.8,
+     2.3
+    ]
+   ]
   }
  },
  "pool": {},
@@ -7535,6 +8073,6 @@
    "sent_at": "2026-12-06T16:03:26.934019+00:00"
   }
  },
- "checked_n": 1768,
+ "checked_n": 1769,
  "check_errors": {}
 }
