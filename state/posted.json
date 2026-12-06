@@ -5307,6 +5307,134 @@
     "level_db": -37.11040496826172
    },
    "silence": []
+  },
+  "chat-2950521457-779": {
+   "id": "chat-2950521457-779",
+   "url": "https://www.twitch.tv/videos/2950521457",
+   "section": [
+    35036.739465,
+    35092.739465
+   ],
+   "kind": "chat",
+   "views": 41,
+   "title": "",
+   "vod": "2950521457",
+   "vod_t": 35036.739465,
+   "group": "en",
+   "login": "fanum",
+   "name": "Fanum",
+   "viewers": 7118,
+   "chat_score": 5.86,
+   "found_at": "2026-12-06T10:05:13.536938+00:00",
+   "spike_at": "2026-12-06T09:56:30.739465+00:00",
+   "chat": [
+    "20x CINEMA",
+    "5x YES",
+    "3x Cinemaaaaaaaaaa",
+    "3x CINEMAAA",
+    "2x cinemaaaaaa",
+    "SHE GOING FOR HER MAN",
+    "CINAMA",
+    "GO GET YA MAN",
+    "CIINEMAAA",
+    "PewPewPew",
+    "CINEMAAAAA",
+    "CINEMAA",
+    "WW cinema"
+   ],
+   "source": "cut from the live stream at a chat spike: 41 chatters in 15 s, 5.9x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-06T10:05:35.954245+00:00",
+   "cam": [
+    48,
+    441,
+    256,
+    180
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 63.1,
+   "words": [
+    {
+     "word": " Wow",
+     "start": 0.21,
+     "end": 0.89
+    },
+    {
+     "word": " go",
+     "start": 0.89,
+     "end": 1.97
+    },
+    {
+     "word": " to",
+     "start": 7.7,
+     "end": 7.9
+    },
+    {
+     "word": " the",
+     "start": 7.9,
+     "end": 8.0
+    },
+    {
+     "word": " precincts.",
+     "start": 8.0,
+     "end": 8.9
+    },
+    {
+     "word": " This",
+     "start": 32.86,
+     "end": 33.1
+    },
+    {
+     "word": " is",
+     "start": 33.1,
+     "end": 33.24
+    },
+    {
+     "word": " the",
+     "start": 33.24,
+     "end": 33.34
+    },
+    {
+     "word": " weekend",
+     "start": 33.34,
+     "end": 33.64
+    },
+    {
+     "word": " cinema",
+     "start": 33.64,
+     "end": 34.7
+    },
+    {
+     "word": " cinema",
+     "start": 45.54,
+     "end": 45.9
+    },
+    {
+     "word": " spam",
+     "start": 45.9,
+     "end": 46.26
+    },
+    {
+     "word": " cinema",
+     "start": 46.26,
+     "end": 47.1
+    },
+    {
+     "word": " spam",
+     "start": 47.1,
+     "end": 47.48
+    }
+   ],
+   "metrics": {
+    "motion": 0.35104641230068334,
+    "motion_p90": 0.5363183371298406,
+    "static_share": 0.0,
+    "peak_db": 4.603618621826172,
+    "level_db": -21.5203857421875
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -6733,6 +6861,6 @@
    "sent_at": "2026-12-05T23:15:57.777616+00:00"
   }
  },
- "checked_n": 1746,
+ "checked_n": 1747,
  "check_errors": {}
 }
