@@ -2381,22 +2381,6 @@
   }
  },
  "rejected": {
-  "chat-2948351401-638": {
-   "at": "2026-12-04T07:22:39.299672+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "penta",
-   "kind": "chat",
-   "vod": "2948351401",
-   "vod_t": 28677.052603
-  },
-  "SpotlessHonestPancakeDoggo-33ebRn6sFbEvXz50": {
-   "at": "2026-12-04T07:22:39.300022+00:00",
-   "why": "editor: 4/10, Viewer clip of a ghost easter egg at sea: a boat in thick night fog while a ghost voice speaks in game subtitles; picture is dark and murky for the whole minute, streamer sits almost silent with no reaction, no clear payoff; sponsor widgets only outside the crop",
-   "login": "bratishkinoff",
-   "kind": "clip",
-   "vod": "2947981807",
-   "vod_t": 9694
-  },
   "chat-2948628422-409": {
    "at": "2026-12-04T09:10:02.965205+00:00",
    "why": "picture is almost static (motion 0.02)",
@@ -4876,147 +4860,25 @@
    "kind": "clip",
    "vod": "2941383571",
    "vod_t": 7174
-  }
- },
- "pending": {
-  "chat-2951627916-375": {
-   "id": "chat-2951627916-375",
-   "url": "https://www.twitch.tv/videos/2951627916",
-   "section": [
-    16877.623924,
-    16933.623924
-   ],
-   "kind": "chat",
-   "views": 36,
-   "title": "",
-   "vod": "2951627916",
-   "vod_t": 16877.623924,
-   "group": "en",
+  },
+  "chat-2951627916-446": {
+   "at": "2026-12-07T07:27:14.959457+00:00",
+   "why": "picture is almost static (motion 0.01)",
    "login": "gingy",
-   "name": "Gingy",
-   "viewers": 4647,
-   "chat_score": 5.54,
-   "found_at": "2026-12-07T06:44:13.278622+00:00",
-   "spike_at": "2026-12-07T06:26:25.623924+00:00",
-   "chat": [
-    "6x KEKW",
-    "6x LOL",
-    "2x LOL ͏",
-    "2x Hahaha",
-    "Write that down",
-    "rip",
-    "Rest in pepperoni",
-    "tbpeanutWelp",
-    "perfect",
-    "trust me bro KEKW",
-    "trust me Kappa",
-    "I’m dead"
-   ],
-   "source": "cut from the live stream at a chat spike: 36 chatters in 15 s, 5.5x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
-   "at": "2026-12-07T06:44:44.779430+00:00",
-   "cam": [
-    1538,
-    808,
-    315,
-    221
-   ],
-   "size": [
-    1920,
-    1080
-   ],
-   "dur": 64.0,
-   "words": [
-    {
-     "word": " Are",
-     "start": 14.68,
-     "end": 15.4
-    },
-    {
-     "word": " you",
-     "start": 15.4,
-     "end": 15.58
-    },
-    {
-     "word": " fucking",
-     "start": 15.58,
-     "end": 16.06
-    },
-    {
-     "word": " kidding",
-     "start": 16.06,
-     "end": 16.44
-    },
-    {
-     "word": " me",
-     "start": 16.44,
-     "end": 16.78
-    },
-    {
-     "word": " right",
-     "start": 16.78,
-     "end": 16.94
-    },
-    {
-     "word": " now,",
-     "start": 16.94,
-     "end": 17.26
-    },
-    {
-     "word": " are",
-     "start": 19.54,
-     "end": 19.94
-    },
-    {
-     "word": " you",
-     "start": 19.94,
-     "end": 20.38
-    },
-    {
-     "word": " fucking",
-     "start": 20.38,
-     "end": 21.68
-    },
-    {
-     "word": " kidding",
-     "start": 21.68,
-     "end": 22.62
-    },
-    {
-     "word": " me",
-     "start": 22.62,
-     "end": 23.0
-    },
-    {
-     "word": " you",
-     "start": 23.0,
-     "end": 23.16
-    },
-    {
-     "word": " can",
-     "start": 23.16,
-     "end": 23.28
-    },
-    {
-     "word": " lose",
-     "start": 23.28,
-     "end": 23.54
-    },
-    {
-     "word": " them",
-     "start": 23.54,
-     "end": 23.72
-    }
-   ],
-   "metrics": {
-    "motion": 0.20717217541585656,
-    "motion_p90": 0.5036076906459278,
-    "static_share": 0.08627450980392157,
-    "peak_db": 6.632890701293945,
-    "level_db": -30.157997131347656
-   },
-   "silence": []
+   "kind": "chat",
+   "vod": "2951627916",
+   "vod_t": 20043.009467
+  },
+  "chat-2951627916-375": {
+   "at": "2026-12-07T07:27:15.387886+00:00",
+   "why": "editor: 4/10, Story mission police chase at dusk in a tuner car: scripted passenger lines doubt the escape, the car hits a construction barrier and flips, then a black screen. Dark frames, story mission, streamer only swears, no setup of their own",
+   "login": "gingy",
+   "kind": "chat",
+   "vod": "2951627916",
+   "vod_t": 16877.623924
   }
  },
+ "pending": {},
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -6467,6 +6329,6 @@
    "seconds": 36.1
   }
  },
- "checked_n": 1844,
+ "checked_n": 1845,
  "check_errors": {}
 }
