@@ -2381,30 +2381,6 @@
   }
  },
  "rejected": {
-  "chat-2948351401-641": {
-   "at": "2026-12-04T06:18:50.176796+00:00",
-   "why": "picture is almost static (motion 0.00)",
-   "login": "penta",
-   "kind": "chat",
-   "vod": "2948351401",
-   "vod_t": 28832.024942
-  },
-  "FurtiveSmilingFennelVoteNay-fl5_oUk_VGtitzdW": {
-   "at": "2026-12-04T06:18:50.456574+00:00",
-   "why": "editor: 1/10, Wardrobe menu bug in a dark bedroom: the character model stands fully naked in the outfit menu for several seconds. Nudity inside the crop; a second viewer clip of the same moment.",
-   "login": "bratishkinoff",
-   "kind": "clip",
-   "vod": "2947981807",
-   "vod_t": 951
-  },
-  "chat-2948351401-564": {
-   "at": "2026-12-04T06:18:50.457000+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "penta",
-   "kind": "chat",
-   "vod": "2948351401",
-   "vod_t": 25373.332324
-  },
   "chat-2948351401-638": {
    "at": "2026-12-04T07:22:39.299672+00:00",
    "why": "editor: no webcam in the picture",
@@ -4892,97 +4868,17 @@
    "kind": "chat",
    "vod": "2951627916",
    "vod_t": 8612.609343
-  }
- },
- "pending": {
+  },
   "OnerousBigIcecreamDogFace-6ubee-kuApKQR-vV": {
-   "id": "OnerousBigIcecreamDogFace-6ubee-kuApKQR-vV",
-   "vod": "2941383571",
-   "vod_t": 7174,
-   "group": "ru",
-   "views": 1006,
-   "title": "Труп на болоте, начало загадки",
-   "url": "https://www.twitch.tv/happydies/clip/OnerousBigIcecreamDogFace-6ubee-kuApKQR-vV",
-   "section": null,
-   "kind": "clip",
-   "hot": true,
+   "at": "2026-12-07T06:23:26.974189+00:00",
+   "why": "editor: no webcam in the picture",
    "login": "happydies",
-   "name": "HappyDies",
-   "source": "Twitch clip made by a viewer, 1006 views: one of the most viewed GTA 6 clips on Twitch right now, titled \"Труп на болоте, начало загадки\"",
-   "at": "2026-12-07T05:20:23.492349+00:00",
-   "cam": null,
-   "size": [
-    1920,
-    1080
-   ],
-   "dur": 18.0,
-   "words": [
-    {
-     "word": " Подожди.",
-     "start": 0.98,
-     "end": 1.54
-    },
-    {
-     "word": " Кто",
-     "start": 10.48,
-     "end": 11.24
-    },
-    {
-     "word": "-то",
-     "start": 11.24,
-     "end": 12.0
-    },
-    {
-     "word": " там?",
-     "start": 12.0,
-     "end": 12.04
-    },
-    {
-     "word": " Да.",
-     "start": 12.42,
-     "end": 13.14
-    },
-    {
-     "word": " Или",
-     "start": 13.96,
-     "end": 14.34
-    },
-    {
-     "word": " что",
-     "start": 14.34,
-     "end": 14.48
-    },
-    {
-     "word": "-то",
-     "start": 14.48,
-     "end": 14.84
-    },
-    {
-     "word": " осталось",
-     "start": 14.84,
-     "end": 14.88
-    },
-    {
-     "word": " от",
-     "start": 14.88,
-     "end": 15.02
-    },
-    {
-     "word": " них.",
-     "start": 15.02,
-     "end": 15.18
-    }
-   ],
-   "metrics": {
-    "motion": 0.4897916666666667,
-    "motion_p90": 0.7575,
-    "static_share": 0.0,
-    "peak_db": 11.549053192138672,
-    "level_db": -48.338157653808594
-   },
-   "silence": []
+   "kind": "clip",
+   "vod": "2941383571",
+   "vod_t": 7174
   }
  },
+ "pending": {},
  "pool": {},
  "no_vod": {},
  "holds": {
