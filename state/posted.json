@@ -2448,46 +2448,6 @@
   }
  },
  "rejected": {
-  "chat-2949003383-208": {
-   "at": "2026-12-04T20:31:02.289415+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "vei",
-   "kind": "chat",
-   "vod": "2949003383",
-   "vod_t": 9355.450811
-  },
-  "chat-2949003383-230": {
-   "at": "2026-12-04T20:31:02.289803+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "vei",
-   "kind": "chat",
-   "vod": "2949003383",
-   "vod_t": 10325.16891
-  },
-  "chat-2949003383-238": {
-   "at": "2026-12-04T20:31:02.290187+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "vei",
-   "kind": "chat",
-   "vod": "2949003383",
-   "vod_t": 10670.230246
-  },
-  "chat-2949003383-243": {
-   "at": "2026-12-04T20:31:02.291123+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "vei",
-   "kind": "chat",
-   "vod": "2949003383",
-   "vod_t": 10915.306199
-  },
-  "chat-2949003383-247": {
-   "at": "2026-12-04T20:31:02.291599+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "vei",
-   "kind": "chat",
-   "vod": "2949003383",
-   "vod_t": 11080.548732
-  },
   "BadSneakyGarageNerfBlueBlaster-Df7AS2BFt2A7Yz8a": {
    "at": "2026-12-04T21:15:36.623946+00:00",
    "why": "editor: 2/10, Top clip, 5162 views: photo mode zoomed on the chest of a passer-by, who then chases Jason off while the streamer says damn. The joke is ogling a woman, streamer nearly silent (-45 dB median), source has burned-in captions",
@@ -4983,43 +4943,100 @@
    "kind": "chat",
    "vod": "2952054312",
    "vod_t": 8055.207977
+  },
+  "chat-2952042851-262": {
+   "at": "2026-12-07T20:14:45.449697+00:00",
+   "why": "editor: no webcam in the picture",
+   "login": "sleduck",
+   "kind": "chat",
+   "vod": "2952042851",
+   "vod_t": 11768.679919
   }
  },
  "pending": {
-  "chat-2952042851-262": {
-   "id": "chat-2952042851-262",
-   "url": "https://www.twitch.tv/videos/2952042851",
+  "ArtsyVictoriousWaffleHeyGirl-h5ewV2SYrBPdv0GF": {
+   "id": "ArtsyVictoriousWaffleHeyGirl-h5ewV2SYrBPdv0GF",
+   "url": "https://www.twitch.tv/bratishkinoff/clip/ArtsyVictoriousWaffleHeyGirl-h5ewV2SYrBPdv0GF",
+   "section": null,
+   "kind": "clip",
+   "views": 499,
+   "title": "ДИНАСТИЯ",
+   "vod": "2952054312",
+   "vod_t": 6834,
+   "group": "ru",
+   "login": "bratishkinoff",
+   "name": "bratishkinOFF",
+   "source": "Twitch clip made by a viewer, 499 views, titled \"ДИНАСТИЯ\"",
+   "at": "2026-12-07T20:35:23.420071+00:00",
+   "cam": [
+    116,
+    790,
+    357,
+    251
+   ],
+   "size": [
+    2560,
+    1440
+   ],
+   "dur": 30.0,
+   "words": [
+    {
+     "word": " Окей,",
+     "start": 0.24,
+     "end": 0.62
+    },
+    {
+     "word": " then!",
+     "start": 0.62,
+     "end": 0.72
+    }
+   ],
+   "metrics": {
+    "motion": 0.519808694410736,
+    "motion_p90": 0.6958098365336569,
+    "static_share": 0.04201680672268908,
+    "peak_db": 3.854066848754883,
+    "level_db": -27.095897674560547
+   },
+   "silence": []
+  },
+  "chat-2952073737-311": {
+   "id": "chat-2952073737-311",
+   "url": "https://www.twitch.tv/videos/2952073737",
    "section": [
-    11768.679919,
-    11824.679919
+    13978.08449,
+    14034.08449
    ],
    "kind": "chat",
-   "views": 36,
+   "views": 44,
    "title": "",
-   "vod": "2952042851",
-   "vod_t": 11768.679919,
-   "group": "ru",
-   "login": "sleduck",
-   "name": "SleDuck",
-   "viewers": 3825,
-   "chat_score": 3.6,
-   "found_at": "2026-12-07T19:27:43.702984+00:00",
-   "spike_at": "2026-12-07T19:15:15.679919+00:00",
+   "vod": "2952073737",
+   "vod_t": 13978.08449,
+   "group": "en",
+   "login": "vei",
+   "name": "vei",
+   "viewers": 4745,
+   "chat_score": 4.0,
+   "found_at": "2026-12-07T20:34:47.405103+00:00",
+   "spike_at": "2026-12-07T20:32:35.084490+00:00",
    "chat": [
-    "7x LUL",
-    "5x sleducLaughter",
-    "3x ахахахахах",
-    "sleducGiggle",
-    "51",
-    "=)",
-    "Ахахахаха",
-    "аххахахаххаха",
-    "Kappa",
-    "51!!",
-    "Дээээ"
+    "12x LO",
+    "3x LOL",
+    "3x om",
+    "2x veiPray",
+    "2x mhm",
+    "2x TwitchConHYPE",
+    "AINTNOWAY",
+    "It is okay to kill gang members and criminals @vei",
+    "ok dude LO",
+    "LUL",
+    "wtf",
+    "extra emily pov",
+    "OL",
+    "eyes on the road"
    ],
-   "source": "cut from the live stream at a chat spike: 36 chatters in 15 s, 3.6x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
-   "at": "2026-12-07T19:28:21.826997+00:00",
+   "source": "cut from the live stream at a chat spike: 44 chatters in 15 s, 4.0x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-07T20:35:48.938509+00:00",
    "cam": null,
    "size": [
     1920,
@@ -5028,442 +5045,332 @@
    "dur": 62.4,
    "words": [
     {
-     "word": " Да",
-     "start": 5.92,
-     "end": 6.44
+     "word": " Oh",
+     "start": 1.34,
+     "end": 1.86
     },
     {
-     "word": " она",
-     "start": 6.44,
-     "end": 6.58
+     "word": " well,",
+     "start": 1.86,
+     "end": 2.04
     },
     {
-     "word": " не",
-     "start": 6.58,
-     "end": 6.74
+     "word": " we",
+     "start": 2.56,
+     "end": 2.84
     },
     {
-     "word": " шарит.",
-     "start": 6.74,
-     "end": 7.12
+     "word": " choose",
+     "start": 2.84,
+     "end": 3.0
     },
     {
-     "word": " Да",
-     "start": 8.1,
-     "end": 8.62
+     "word": " to",
+     "start": 3.0,
+     "end": 3.14
     },
     {
-     "word": " нет,",
-     "start": 8.62,
-     "end": 8.96
+     "word": " go",
+     "start": 3.14,
+     "end": 3.34
     },
     {
-     "word": " Черем,",
+     "word": " on",
+     "start": 3.34,
+     "end": 3.56
+    },
+    {
+     "word": " a",
+     "start": 3.56,
+     "end": 3.66
+    },
+    {
+     "word": " favor.",
+     "start": 3.66,
+     "end": 3.86
+    },
+    {
+     "word": " Why",
+     "start": 4.36,
+     "end": 4.52
+    },
+    {
+     "word": " do",
+     "start": 4.52,
+     "end": 4.62
+    },
+    {
+     "word": " they",
+     "start": 4.62,
+     "end": 4.76
+    },
+    {
+     "word": " talk",
+     "start": 4.76,
+     "end": 5.04
+    },
+    {
+     "word": " like",
+     "start": 5.04,
+     "end": 5.26
+    },
+    {
+     "word": " that?",
+     "start": 5.26,
+     "end": 5.54
+    },
+    {
+     "word": " But",
+     "start": 6.48,
+     "end": 6.64
+    },
+    {
+     "word": " clean",
+     "start": 6.64,
+     "end": 6.84
+    },
+    {
+     "word": " get",
+     "start": 6.84,
+     "end": 6.96
+    },
+    {
+     "word": " away",
+     "start": 6.96,
+     "end": 7.08
+    },
+    {
+     "word": " guys.",
+     "start": 7.08,
+     "end": 7.38
+    },
+    {
+     "word": " Barely",
+     "start": 8.28,
+     "end": 8.8
+    },
+    {
+     "word": " lethal,",
+     "start": 8.8,
+     "end": 9.06
+    },
+    {
+     "word": " barely",
      "start": 9.22,
-     "end": 9.46
+     "end": 9.44
     },
     {
-     "word": " мне",
-     "start": 9.58,
-     "end": 9.62
+     "word": " lethal.",
+     "start": 9.44,
+     "end": 9.76
     },
     {
-     "word": " кажется,",
-     "start": 9.62,
-     "end": 9.78
+     "word": " And",
+     "start": 15.52,
+     "end": 15.7
     },
     {
-     "word": " ты",
-     "start": 9.84,
-     "end": 9.98
+     "word": " now",
+     "start": 15.7,
+     "end": 15.82
     },
     {
-     "word": " просто",
-     "start": 9.98,
-     "end": 10.22
+     "word": " we",
+     "start": 15.82,
+     "end": 15.96
     },
     {
-     "word": " не",
-     "start": 10.22,
-     "end": 10.42
+     "word": " go",
+     "start": 15.96,
+     "end": 16.12
     },
     {
-     "word": " понимаешь,",
-     "start": 10.42,
-     "end": 11.04
+     "word": " home.",
+     "start": 16.12,
+     "end": 16.36
     },
     {
-     "word": " я",
-     "start": 11.14,
-     "end": 11.22
+     "word": " Low",
+     "start": 22.21,
+     "end": 22.47
     },
     {
-     "word": " стану",
-     "start": 11.22,
-     "end": 11.5
+     "word": " casualties",
+     "start": 22.47,
+     "end": 22.85
     },
     {
-     "word": " богатым",
-     "start": 11.5,
-     "end": 11.96
+     "word": " guys,",
+     "start": 22.85,
+     "end": 23.21
     },
     {
-     "word": " и",
-     "start": 11.96,
-     "end": 12.04
+     "word": " low",
+     "start": 23.31,
+     "end": 23.43
     },
     {
-     "word": " знаменитым,",
-     "start": 12.04,
-     "end": 12.62
+     "word": " casualties.",
+     "start": 23.43,
+     "end": 23.83
     },
     {
-     "word": " если",
-     "start": 12.64,
-     "end": 12.88
+     "word": " Just",
+     "start": 24.17,
+     "end": 24.31
     },
     {
-     "word": " я",
-     "start": 12.88,
-     "end": 13.0
+     "word": " saying",
+     "start": 24.31,
+     "end": 24.65
     },
     {
-     "word": " туда",
-     "start": 13.0,
-     "end": 13.18
+     "word": " I",
+     "start": 24.65,
+     "end": 24.91
     },
     {
-     "word": " пойду.",
-     "start": 13.18,
-     "end": 13.66
+     "word": " maybe",
+     "start": 24.91,
+     "end": 25.17
     },
     {
-     "word": " Конечно.",
-     "start": 17.56,
-     "end": 18.08
+     "word": " only",
+     "start": 25.17,
+     "end": 25.45
     },
     {
-     "word": " А",
-     "start": 18.9,
-     "end": 19.02
+     "word": " have",
+     "start": 25.45,
+     "end": 25.65
     },
     {
-     "word": " если",
-     "start": 19.02,
-     "end": 19.28
+     "word": " killed",
+     "start": 25.65,
+     "end": 25.81
     },
     {
-     "word": " еще",
-     "start": 19.28,
-     "end": 19.54
+     "word": " like",
+     "start": 25.81,
+     "end": 25.99
     },
     {
-     "word": " пароль",
-     "start": 19.54,
-     "end": 19.96
+     "word": " what?",
+     "start": 25.99,
+     "end": 26.19
     },
     {
-     "word": " от",
-     "start": 19.96,
-     "end": 20.08
+     "word": " Three",
+     "start": 27.07,
+     "end": 27.59
     },
     {
-     "word": " кошелька",
-     "start": 20.08,
-     "end": 20.54
+     "word": " people?",
+     "start": 27.59,
+     "end": 28.11
     },
     {
-     "word": " им",
-     "start": 20.54,
-     "end": 20.66
+     "word": " So",
+     "start": 28.53,
+     "end": 29.05
     },
     {
-     "word": " продиктуешь,",
-     "start": 20.66,
-     "end": 21.34
+     "word": " what?",
+     "start": 29.05,
+     "end": 29.49
     },
     {
-     "word": " сразу",
-     "start": 21.5,
-     "end": 21.98
+     "word": " Okay",
+     "start": 53.45,
+     "end": 53.77
     },
     {
-     "word": " станешь",
-     "start": 21.98,
-     "end": 22.48
+     "word": " then.",
+     "start": 53.77,
+     "end": 53.99
     },
     {
-     "word": " королем",
-     "start": 22.48,
-     "end": 22.86
+     "word": " You",
+     "start": 54.79,
+     "end": 54.99
     },
     {
-     "word": " крипты.",
-     "start": 22.86,
-     "end": 23.38
+     "word": " know",
+     "start": 54.99,
+     "end": 55.05
     },
     {
-     "word": " Не",
-     "start": 23.96,
-     "end": 24.14
+     "word": " how",
+     "start": 55.05,
+     "end": 56.21
     },
     {
-     "word": " ходи",
-     "start": 24.14,
-     "end": 24.54
+     "word": " much",
+     "start": 56.21,
+     "end": 56.37
     },
     {
-     "word": " на",
-     "start": 24.54,
-     "end": 24.68
+     "word": " I",
+     "start": 56.37,
+     "end": 56.47
     },
     {
-     "word": " эту",
-     "start": 24.68,
-     "end": 24.86
+     "word": " like",
+     "start": 56.47,
+     "end": 56.63
     },
     {
-     "word": " мутную",
-     "start": 24.86,
-     "end": 25.22
+     "word": " rent",
+     "start": 56.63,
+     "end": 56.79
     },
     {
-     "word": " вечеринку",
-     "start": 25.22,
-     "end": 25.88
+     "word": " to",
+     "start": 56.79,
+     "end": 56.93
     },
     {
-     "word": " и",
-     "start": 25.88,
-     "end": 26.1
+     "word": " be",
+     "start": 56.93,
+     "end": 57.01
     },
     {
-     "word": " ничего",
-     "start": 26.1,
-     "end": 26.62
+     "word": " paid",
+     "start": 57.01,
+     "end": 57.13
     },
     {
-     "word": " им",
-     "start": 26.62,
-     "end": 26.9
+     "word": " on",
+     "start": 57.13,
+     "end": 57.27
     },
     {
-     "word": " не",
-     "start": 26.9,
-     "end": 27.04
+     "word": " time?",
+     "start": 57.27,
+     "end": 57.51
     },
     {
-     "word": " отправляй.",
-     "start": 27.04,
-     "end": 27.66
+     "word": " Yeah,",
+     "start": 57.93,
+     "end": 58.11
     },
     {
-     "word": " Ну,",
-     "start": 28.56,
-     "end": 29.36
+     "word": " no",
+     "start": 58.17,
+     "end": 58.25
     },
     {
-     "word": " мам,",
-     "start": 29.62,
-     "end": 29.8
-    },
-    {
-     "word": " ну",
-     "start": 30.16,
-     "end": 30.3
-    },
-    {
-     "word": " я",
-     "start": 30.3,
-     "end": 30.42
-    },
-    {
-     "word": " хочу",
-     "start": 30.42,
-     "end": 30.96
-    },
-    {
-     "word": " на",
-     "start": 30.96,
-     "end": 31.24
-    },
-    {
-     "word": " криптовечеринку,",
-     "start": 31.24,
-     "end": 32.42
-    },
-    {
-     "word": " мам!",
-     "start": 32.48,
-     "end": 33.14
-    },
-    {
-     "word": " Ну",
-     "start": 37.54,
-     "end": 37.94
-    },
-    {
-     "word": " иди,",
-     "start": 37.94,
-     "end": 38.42
-    },
-    {
-     "word": " сынок,",
-     "start": 38.56,
-     "end": 38.8
-    },
-    {
-     "word": " только",
-     "start": 39.48,
-     "end": 39.76
-    },
-    {
-     "word": " кошелек",
-     "start": 39.76,
-     "end": 40.34
-    },
-    {
-     "word": " оставь",
-     "start": 40.34,
-     "end": 40.8
-    },
-    {
-     "word": " дома,",
-     "start": 40.8,
-     "end": 41.16
-    },
-    {
-     "word": " а",
-     "start": 41.52,
-     "end": 41.72
-    },
-    {
-     "word": " то",
-     "start": 41.72,
-     "end": 41.78
-    },
-    {
-     "word": " опять",
-     "start": 41.78,
-     "end": 42.12
-    },
-    {
-     "word": " принесешь",
-     "start": 42.12,
-     "end": 42.7
-    },
-    {
-     "word": " домой",
-     "start": 42.7,
-     "end": 43.08
-    },
-    {
-     "word": " знакомство",
-     "start": 43.08,
-     "end": 44.14
-    },
-    {
-     "word": " с",
-     "start": 44.14,
-     "end": 44.32
-    },
-    {
-     "word": " инвесторами",
-     "start": 44.32,
-     "end": 45.16
-    },
-    {
-     "word": " вместо",
-     "start": 45.16,
-     "end": 45.76
-    },
-    {
-     "word": " денег.",
-     "start": 45.76,
-     "end": 46.16
-    },
-    {
-     "word": " Это",
-     "start": 46.76,
-     "end": 47.38
-    },
-    {
-     "word": " что,",
-     "start": 47.38,
-     "end": 47.62
-    },
-    {
-     "word": " был",
-     "start": 47.84,
-     "end": 47.84
-    },
-    {
-     "word": " подъеб",
-     "start": 47.84,
-     "end": 48.42
-    },
-    {
-     "word": " на",
-     "start": 48.42,
-     "end": 48.64
-    },
-    {
-     "word": " тему",
-     "start": 48.64,
-     "end": 48.82
-    },
-    {
-     "word": " мандовушек?",
-     "start": 48.82,
-     "end": 49.64
-    },
-    {
-     "word": " Или",
-     "start": 54.42,
-     "end": 54.82
-    },
-    {
-     "word": " мне",
-     "start": 54.82,
-     "end": 55.5
-    },
-    {
-     "word": " показалось",
-     "start": 55.5,
-     "end": 55.94
-    },
-    {
-     "word": " ли",
-     "start": 55.94,
-     "end": 56.24
-    },
-    {
-     "word": " нет?",
-     "start": 56.24,
-     "end": 56.46
-    },
-    {
-     "word": " Что",
-     "start": 58.7,
-     "end": 59.62
-    },
-    {
-     "word": " это",
-     "start": 59.62,
-     "end": 59.86
-    },
-    {
-     "word": " такое?",
-     "start": 59.86,
-     "end": 60.24
+     "word": " problem.",
+     "start": 58.25,
+     "end": 58.49
     }
    ],
    "metrics": {
-    "motion": 0.0425,
-    "motion_p90": 0.5947777777777778,
-    "static_share": 0.18875502008032127,
-    "peak_db": 6.728542327880859,
-    "level_db": -27.48335838317871
+    "motion": 0.37340277777777775,
+    "motion_p90": 0.586875,
+    "static_share": 0.012048192771084338,
+    "peak_db": 6.2783002853393555,
+    "level_db": -21.5267333984375
    },
    "silence": []
   }
@@ -6918,6 +6825,6 @@
    "seconds": 22.1
   }
  },
- "checked_n": 1899,
+ "checked_n": 1901,
  "check_errors": {}
 }
