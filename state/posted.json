@@ -4878,7 +4878,155 @@
    "vod_t": 16877.623924
   }
  },
- "pending": {},
+ "pending": {
+  "PlacidBusyRadishDancingBaby-0ZtOO-5IDkOHz6hb": {
+   "id": "PlacidBusyRadishDancingBaby-0ZtOO-5IDkOHz6hb",
+   "vod": "2949959268",
+   "vod_t": 1681,
+   "group": "en",
+   "views": 5024,
+   "title": "classic littering",
+   "url": "https://www.twitch.tv/aryssa614/clip/PlacidBusyRadishDancingBaby-0ZtOO-5IDkOHz6hb",
+   "section": null,
+   "kind": "clip",
+   "hot": true,
+   "login": "aryssa614",
+   "name": "Aryssa614",
+   "source": "Twitch clip made by a viewer, 5024 views: one of the most viewed GTA 6 clips on Twitch right now, titled \"classic littering\"",
+   "at": "2026-12-07T08:30:36.614140+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 13.9,
+   "words": [
+    {
+     "word": " I",
+     "start": 0.11,
+     "end": 0.49
+    },
+    {
+     "word": " had",
+     "start": 0.49,
+     "end": 0.61
+    },
+    {
+     "word": " somebody",
+     "start": 0.61,
+     "end": 0.93
+    },
+    {
+     "word": " with",
+     "start": 0.93,
+     "end": 1.09
+    },
+    {
+     "word": " this",
+     "start": 1.09,
+     "end": 1.41
+    },
+    {
+     "word": " Hello",
+     "start": 3.03,
+     "end": 3.35
+    },
+    {
+     "word": " there.",
+     "start": 3.35,
+     "end": 3.63
+    },
+    {
+     "word": " Hi.",
+     "start": 3.85,
+     "end": 4.17
+    },
+    {
+     "word": " I'm",
+     "start": 4.71,
+     "end": 4.87
+    },
+    {
+     "word": " gonna",
+     "start": 4.87,
+     "end": 4.99
+    },
+    {
+     "word": " hit",
+     "start": 4.99,
+     "end": 5.19
+    },
+    {
+     "word": " you",
+     "start": 5.19,
+     "end": 5.29
+    },
+    {
+     "word": " with",
+     "start": 5.29,
+     "end": 5.45
+    },
+    {
+     "word": " nothing.",
+     "start": 5.45,
+     "end": 6.25
+    },
+    {
+     "word": " I",
+     "start": 11.11,
+     "end": 11.43
+    },
+    {
+     "word": " just",
+     "start": 11.43,
+     "end": 11.57
+    },
+    {
+     "word": " want",
+     "start": 11.57,
+     "end": 11.69
+    },
+    {
+     "word": " to",
+     "start": 11.69,
+     "end": 11.81
+    },
+    {
+     "word": " hit",
+     "start": 11.81,
+     "end": 11.93
+    },
+    {
+     "word": " you",
+     "start": 11.93,
+     "end": 12.01
+    },
+    {
+     "word": " with",
+     "start": 12.01,
+     "end": 12.11
+    },
+    {
+     "word": " a",
+     "start": 12.11,
+     "end": 12.21
+    },
+    {
+     "word": " lemonade",
+     "start": 12.21,
+     "end": 12.41
+    }
+   ],
+   "metrics": {
+    "motion": 0.45690972222222226,
+    "motion_p90": 0.6136458333333334,
+    "static_share": 0.0,
+    "peak_db": 18.49456787109375,
+    "level_db": -40.482425689697266
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -6329,6 +6477,6 @@
    "seconds": 36.1
   }
  },
- "checked_n": 1845,
+ "checked_n": 1846,
  "check_errors": {}
 }
