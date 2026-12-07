@@ -4980,6 +4980,14 @@
    "kind": "chat",
    "vod": "2951627916",
    "vod_t": 3440.669354
+  },
+  "chat-2951627916-192": {
+   "at": "2026-12-07T04:17:12.131881+00:00",
+   "why": "picture is almost static (motion 0.04)",
+   "login": "gingy",
+   "kind": "chat",
+   "vod": "2951627916",
+   "vod_t": 8612.609343
   }
  },
  "pending": {},
@@ -6354,37 +6362,6 @@
    "volume": -18.2,
    "seconds": 24.1
   },
-  "chat-2949851855-299": {
-   "artifact": "shelf-47546007164",
-   "run": "47546007164",
-   "at": "2026-12-05T17:29:21.395607+00:00",
-   "found": "2026-12-05T17:29:03.297931+00:00",
-   "login": "cohhcarnage",
-   "name": "CohhCarnage",
-   "group": "en",
-   "kind": "chat",
-   "score": 6,
-   "url": "https://www.twitch.tv/videos/2949851855",
-   "section": [
-    13420.491432,
-    13476.491432
-   ],
-   "vod": "2949851855",
-   "vod_t": 13420.491432,
-   "title": "",
-   "caption": "A giant mutant crab was hiding in this GTA 6 house. Cohh found it the hard way 🦀",
-   "hook": "Giant mutant crab",
-   "video": "cohhcarnage_49851855-299_vertical.mp4",
-   "cover": "cohhcarnage_49851855-299_cover.jpg",
-   "cover_ms": 200,
-   "volume": -18.4,
-   "seconds": 21.6,
-   "sent": {
-    "tiktok": "2026-12-06T16:03:26.934019+00:00",
-    "youtube": "2026-12-06T16:03:26.934019+00:00"
-   },
-   "sent_at": "2026-12-06T16:03:26.934019+00:00"
-  },
   "chat-2951235053-104": {
    "artifact": "shelf-47695709816",
    "run": "47695709816",
@@ -6464,6 +6441,6 @@
    "seconds": 36.1
   }
  },
- "checked_n": 1841,
+ "checked_n": 1842,
  "check_errors": {}
 }
