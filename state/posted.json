@@ -2381,14 +2381,6 @@
   }
  },
  "rejected": {
-  "chat-2948628422-592": {
-   "at": "2026-12-04T12:19:10.336818+00:00",
-   "why": "editor: no gameplay on screen",
-   "login": "maximilian_dood",
-   "kind": "chat",
-   "vod": "2948628422",
-   "vod_t": 26615.208946
-  },
   "chat-2948681327-602": {
    "at": "2026-12-04T13:12:58.931580+00:00",
    "why": "picture is almost static (motion 0.04)",
@@ -4742,7 +4734,95 @@
    "vod_t": 1681
   }
  },
- "pending": {},
+ "pending": {
+  "MushyInterestingAyeayeBleedPurple-PgyroBkZ8Cs9Zife": {
+   "id": "MushyInterestingAyeayeBleedPurple-PgyroBkZ8Cs9Zife",
+   "vod": "2941383571",
+   "vod_t": 7556,
+   "group": "ru",
+   "views": 1020,
+   "title": "Третья жертва серийника",
+   "url": "https://www.twitch.tv/happydies/clip/MushyInterestingAyeayeBleedPurple-PgyroBkZ8Cs9Zife",
+   "section": null,
+   "kind": "clip",
+   "hot": true,
+   "login": "happydies",
+   "name": "HappyDies",
+   "source": "Twitch clip made by a viewer, 1020 views: one of the most viewed GTA 6 clips on Twitch right now, titled \"Третья жертва серийника\"",
+   "at": "2026-12-07T12:20:05.016174+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 14.6,
+   "words": [
+    {
+     "word": " Давай,",
+     "start": 1.74,
+     "end": 2.3
+    },
+    {
+     "word": " Лу!",
+     "start": 2.46,
+     "end": 2.74
+    },
+    {
+     "word": " Ах!",
+     "start": 7.4,
+     "end": 7.96
+    },
+    {
+     "word": " Те,",
+     "start": 9.16,
+     "end": 9.72
+    },
+    {
+     "word": " что",
+     "start": 9.74,
+     "end": 9.9
+    },
+    {
+     "word": " вы",
+     "start": 9.9,
+     "end": 9.98
+    },
+    {
+     "word": " нашли",
+     "start": 9.98,
+     "end": 10.26
+    },
+    {
+     "word": " в",
+     "start": 10.26,
+     "end": 10.38
+    },
+    {
+     "word": " Порт",
+     "start": 10.38,
+     "end": 10.56
+    },
+    {
+     "word": "-Геохор,",
+     "start": 10.56,
+     "end": 11.04
+    },
+    {
+     "word": " да?",
+     "start": 11.14,
+     "end": 11.26
+    }
+   ],
+   "metrics": {
+    "motion": 0.2465277777777778,
+    "motion_p90": 0.646986111111111,
+    "static_share": 0.0,
+    "peak_db": 6.791301727294922,
+    "level_db": -44.002647399902344
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -6162,6 +6242,6 @@
    "seconds": 36.1
   }
  },
- "checked_n": 1846,
+ "checked_n": 1847,
  "check_errors": {}
 }
