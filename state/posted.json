@@ -4891,7 +4891,152 @@
    "vod_t": 802
   }
  },
- "pending": {},
+ "pending": {
+  "chat-2952700036-307": {
+   "id": "chat-2952700036-307",
+   "url": "https://www.twitch.tv/videos/2952700036",
+   "section": [
+    13780.611455,
+    13836.611455
+   ],
+   "kind": "chat",
+   "views": 46,
+   "title": "",
+   "vod": "2952700036",
+   "vod_t": 13780.611455,
+   "group": "en",
+   "login": "fanfan",
+   "name": "fanfan",
+   "viewers": 3114,
+   "chat_score": 4.6,
+   "found_at": "2026-12-08T10:55:10.179160+00:00",
+   "spike_at": "2026-12-08T10:39:52.611455+00:00",
+   "chat": [
+    "5x LOL",
+    "5x om",
+    "4x o",
+    "3x AAAA",
+    "2x LUL",
+    "2x LO",
+    "pepeLaugh",
+    "scan the magazine",
+    "avazurMonke",
+    "damn bro",
+    "you can use focus to check the area you got everything",
+    "Wokege mom",
+    "clip pls",
+    "sorry chat shouted"
+   ],
+   "source": "cut from the live stream at a chat spike: 46 chatters in 15 s, 4.6x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-08T10:55:37.961238+00:00",
+   "cam": [
+    0,
+    229,
+    478,
+    336
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.5,
+   "words": [
+    {
+     "word": " Right",
+     "start": 5.04,
+     "end": 5.66
+    },
+    {
+     "word": " my",
+     "start": 5.66,
+     "end": 6.26
+    },
+    {
+     "word": " friend.",
+     "start": 6.26,
+     "end": 6.78
+    },
+    {
+     "word": " Oh",
+     "start": 7.86,
+     "end": 8.78
+    },
+    {
+     "word": " My",
+     "start": 8.78,
+     "end": 8.88
+    },
+    {
+     "word": " god",
+     "start": 8.88,
+     "end": 9.06
+    },
+    {
+     "word": " warning",
+     "start": 9.06,
+     "end": 9.32
+    },
+    {
+     "word": " shots",
+     "start": 9.32,
+     "end": 9.64
+    },
+    {
+     "word": " work.",
+     "start": 9.64,
+     "end": 10.78
+    },
+    {
+     "word": " Oh,",
+     "start": 28.47,
+     "end": 29.15
+    },
+    {
+     "word": " thank",
+     "start": 34.05,
+     "end": 34.51
+    },
+    {
+     "word": " you",
+     "start": 34.51,
+     "end": 34.97
+    },
+    {
+     "word": " Yeah,",
+     "start": 35.59,
+     "end": 36.43
+    },
+    {
+     "word": " I",
+     "start": 36.53,
+     "end": 36.85
+    },
+    {
+     "word": " don't",
+     "start": 36.85,
+     "end": 37.67
+    },
+    {
+     "word": " have",
+     "start": 40.16,
+     "end": 40.26
+    },
+    {
+     "word": " any",
+     "start": 40.26,
+     "end": 40.38
+    }
+   ],
+   "metrics": {
+    "motion": 0.3358006042296072,
+    "motion_p90": 0.5897734138972809,
+    "static_share": 0.0,
+    "peak_db": 20.553674697875977,
+    "level_db": -41.0596923828125
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -6342,6 +6487,6 @@
    "seconds": 20.1
   }
  },
- "checked_n": 1965,
+ "checked_n": 1966,
  "check_errors": {}
 }
