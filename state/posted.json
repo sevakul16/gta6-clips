@@ -5001,6 +5001,22 @@
    "kind": "chat",
    "vod": "2952391742",
    "vod_t": 9226.841224
+  },
+  "chat-2952391742-290": {
+   "at": "2026-12-08T02:54:29.747337+00:00",
+   "why": "picture is almost static (motion 0.03)",
+   "login": "emiru",
+   "kind": "chat",
+   "vod": "2952391742",
+   "vod_t": 13032.021832
+  },
+  "chat-2952221040-569": {
+   "at": "2026-12-08T02:55:07.101357+00:00",
+   "why": "no sound in the recording (56 s of 56 s are silent)",
+   "login": "stormfall33",
+   "kind": "chat",
+   "vod": "2952221040",
+   "vod_t": 25600.742608
   }
  },
  "pending": {
@@ -5309,6 +5325,645 @@
     "static_share": 0.1728395061728395,
     "peak_db": 3.990385055541992,
     "level_db": -29.71584701538086
+   },
+   "silence": []
+  },
+  "chat-2952391742-276": {
+   "id": "chat-2952391742-276",
+   "url": "https://www.twitch.tv/videos/2952391742",
+   "section": [
+    12386.761166,
+    12442.761166
+   ],
+   "kind": "chat",
+   "views": 62,
+   "title": "",
+   "vod": "2952391742",
+   "vod_t": 12386.761166,
+   "group": "en",
+   "login": "emiru",
+   "name": "Emiru",
+   "viewers": 13526,
+   "chat_score": 2.76,
+   "found_at": "2026-12-08T02:54:02.914081+00:00",
+   "spike_at": "2026-12-08T02:36:14.761166+00:00",
+   "chat": [
+    "6x OOOO",
+    "5x o",
+    "5x skip",
+    "4x WOO",
+    "2x joyous",
+    "2x LOGIN2",
+    "2x PagMan",
+    "2x sheCrazy LOGIN2",
+    "agony",
+    "they released the POE 2 path notes, they are like 50k words LO",
+    "emiruNERD",
+    "what about WOW ?",
+    "WW",
+    "agony POE",
+    "Overrated, just like this",
+    "meh skip POE"
+   ],
+   "source": "cut from the live stream at a chat spike: 62 chatters in 15 s, 2.8x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-08T02:54:45.317427+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 62.2,
+   "words": [
+    {
+     "word": " Yeah,",
+     "start": 3.32,
+     "end": 3.76
+    },
+    {
+     "word": " I'm",
+     "start": 3.82,
+     "end": 3.9
+    },
+    {
+     "word": " very",
+     "start": 3.9,
+     "end": 4.06
+    },
+    {
+     "word": " excited",
+     "start": 4.06,
+     "end": 4.42
+    },
+    {
+     "word": " to",
+     "start": 4.42,
+     "end": 4.6
+    },
+    {
+     "word": " go",
+     "start": 4.6,
+     "end": 4.68
+    },
+    {
+     "word": " to",
+     "start": 4.68,
+     "end": 4.84
+    },
+    {
+     "word": " China",
+     "start": 4.84,
+     "end": 5.28
+    },
+    {
+     "word": " and",
+     "start": 5.28,
+     "end": 6.32
+    },
+    {
+     "word": " not",
+     "start": 6.32,
+     "end": 6.46
+    },
+    {
+     "word": " till",
+     "start": 6.46,
+     "end": 6.66
+    },
+    {
+     "word": " looks",
+     "start": 6.66,
+     "end": 6.88
+    },
+    {
+     "word": " like",
+     "start": 6.88,
+     "end": 7.06
+    },
+    {
+     "word": " a",
+     "start": 7.06,
+     "end": 7.16
+    },
+    {
+     "word": " beautiful",
+     "start": 7.16,
+     "end": 7.42
+    },
+    {
+     "word": " game.",
+     "start": 7.42,
+     "end": 7.92
+    },
+    {
+     "word": " I",
+     "start": 9.44,
+     "end": 9.88
+    },
+    {
+     "word": " Will",
+     "start": 9.88,
+     "end": 10.0
+    },
+    {
+     "word": " definitely",
+     "start": 10.0,
+     "end": 10.4
+    },
+    {
+     "word": " play",
+     "start": 10.4,
+     "end": 10.86
+    },
+    {
+     "word": " that",
+     "start": 10.86,
+     "end": 11.12
+    },
+    {
+     "word": " a",
+     "start": 11.12,
+     "end": 11.24
+    },
+    {
+     "word": " bit",
+     "start": 11.24,
+     "end": 11.34
+    },
+    {
+     "word": " when",
+     "start": 11.34,
+     "end": 11.48
+    },
+    {
+     "word": " it",
+     "start": 11.48,
+     "end": 11.6
+    },
+    {
+     "word": " comes",
+     "start": 11.6,
+     "end": 11.76
+    },
+    {
+     "word": " out",
+     "start": 11.76,
+     "end": 12.06
+    },
+    {
+     "word": " Exciting",
+     "start": 17.36,
+     "end": 17.8
+    },
+    {
+     "word": " I'm",
+     "start": 17.8,
+     "end": 18.24
+    },
+    {
+     "word": " kind",
+     "start": 28.87,
+     "end": 28.99
+    },
+    {
+     "word": " of",
+     "start": 28.99,
+     "end": 29.13
+    },
+    {
+     "word": " glad",
+     "start": 29.13,
+     "end": 29.33
+    },
+    {
+     "word": " honestly",
+     "start": 29.33,
+     "end": 29.67
+    },
+    {
+     "word": " because",
+     "start": 29.67,
+     "end": 29.85
+    },
+    {
+     "word": " I",
+     "start": 29.85,
+     "end": 29.99
+    },
+    {
+     "word": " was",
+     "start": 29.99,
+     "end": 30.09
+    },
+    {
+     "word": " like",
+     "start": 30.09,
+     "end": 30.21
+    },
+    {
+     "word": " man",
+     "start": 30.21,
+     "end": 30.43
+    },
+    {
+     "word": " What's",
+     "start": 30.43,
+     "end": 30.73
+    },
+    {
+     "word": " what's",
+     "start": 30.73,
+     "end": 31.01
+    },
+    {
+     "word": " happening",
+     "start": 31.01,
+     "end": 31.21
+    },
+    {
+     "word": " in",
+     "start": 31.21,
+     "end": 31.43
+    },
+    {
+     "word": " January",
+     "start": 31.43,
+     "end": 31.85
+    },
+    {
+     "word": " like",
+     "start": 31.85,
+     "end": 32.47
+    },
+    {
+     "word": " what",
+     "start": 32.47,
+     "end": 32.61
+    },
+    {
+     "word": " games",
+     "start": 32.61,
+     "end": 32.87
+    },
+    {
+     "word": " coming",
+     "start": 32.87,
+     "end": 33.11
+    },
+    {
+     "word": " out",
+     "start": 33.11,
+     "end": 33.33
+    },
+    {
+     "word": " and",
+     "start": 33.33,
+     "end": 33.47
+    },
+    {
+     "word": " realize",
+     "start": 33.47,
+     "end": 33.65
+    },
+    {
+     "word": " that",
+     "start": 33.65,
+     "end": 33.89
+    },
+    {
+     "word": " they",
+     "start": 33.89,
+     "end": 34.03
+    },
+    {
+     "word": " were",
+     "start": 34.03,
+     "end": 34.19
+    },
+    {
+     "word": " those",
+     "start": 34.19,
+     "end": 34.93
+    },
+    {
+     "word": " coming",
+     "start": 34.93,
+     "end": 35.19
+    },
+    {
+     "word": " out?",
+     "start": 35.19,
+     "end": 35.45
+    },
+    {
+     "word": " Guys",
+     "start": 36.23,
+     "end": 36.67
+    },
+    {
+     "word": " path",
+     "start": 36.67,
+     "end": 36.93
+    },
+    {
+     "word": " of",
+     "start": 36.93,
+     "end": 37.07
+    },
+    {
+     "word": " exile",
+     "start": 37.07,
+     "end": 37.39
+    },
+    {
+     "word": " to",
+     "start": 37.39,
+     "end": 37.75
+    },
+    {
+     "word": " one",
+     "start": 37.75,
+     "end": 37.99
+    },
+    {
+     "word": " Friday",
+     "start": 37.99,
+     "end": 38.49
+    },
+    {
+     "word": " Yeah",
+     "start": 40.31,
+     "end": 40.75
+    },
+    {
+     "word": " Huh,",
+     "start": 47.41,
+     "end": 48.61
+    },
+    {
+     "word": " oh",
+     "start": 51.6,
+     "end": 52.56
+    },
+    {
+     "word": " the",
+     "start": 52.56,
+     "end": 53.12
+    },
+    {
+     "word": " doors",
+     "start": 53.12,
+     "end": 53.36
+    },
+    {
+     "word": " jammed.",
+     "start": 53.36,
+     "end": 54.0
+    },
+    {
+     "word": " That's",
+     "start": 54.0,
+     "end": 54.68
+    },
+    {
+     "word": " weird.",
+     "start": 54.68,
+     "end": 54.88
+    },
+    {
+     "word": " Oh",
+     "start": 55.14,
+     "end": 55.74
+    }
+   ],
+   "metrics": {
+    "motion": 0.24538194444444444,
+    "motion_p90": 0.46554166666666663,
+    "static_share": 0.004032258064516129,
+    "peak_db": 18.01263999938965,
+    "level_db": -34.48822021484375
+   },
+   "silence": []
+  },
+  "chat-2952391742-295": {
+   "id": "chat-2952391742-295",
+   "url": "https://www.twitch.tv/videos/2952391742",
+   "section": [
+    13271.725191,
+    13327.725191
+   ],
+   "kind": "chat",
+   "views": 51,
+   "title": "",
+   "vod": "2952391742",
+   "vod_t": 13271.725191,
+   "group": "en",
+   "login": "emiru",
+   "name": "Emiru",
+   "viewers": 13526,
+   "chat_score": 2.68,
+   "found_at": "2026-12-08T02:54:03.067197+00:00",
+   "spike_at": "2026-12-08T02:50:59.725191+00:00",
+   "chat": [
+    "13x agony",
+    "2x WAJAJA",
+    "2x NOOO cuck sneeze",
+    "2x Classic cuck sneeze",
+    "2x look at a light",
+    "Classic",
+    "ha!",
+    "omgBruh i hate when it happens",
+    "o7",
+    "do it",
+    "agony that's the worst",
+    "emiruNOD",
+    "unlucky"
+   ],
+   "source": "cut from the live stream at a chat spike: 51 chatters in 15 s, 2.7x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-08T02:55:01.272627+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 57.2,
+   "words": [
+    {
+     "word": " They",
+     "start": 1.1,
+     "end": 1.7
+    },
+    {
+     "word": " know",
+     "start": 1.7,
+     "end": 2.04
+    },
+    {
+     "word": " what",
+     "start": 2.04,
+     "end": 2.34
+    },
+    {
+     "word": " I",
+     "start": 2.34,
+     "end": 2.54
+    },
+    {
+     "word": " did",
+     "start": 2.54,
+     "end": 3.02
+    },
+    {
+     "word": " And",
+     "start": 3.94,
+     "end": 4.54
+    },
+    {
+     "word": " I",
+     "start": 4.54,
+     "end": 4.68
+    },
+    {
+     "word": " took",
+     "start": 4.68,
+     "end": 4.92
+    },
+    {
+     "word": " the",
+     "start": 4.92,
+     "end": 5.16
+    },
+    {
+     "word": " wrong",
+     "start": 5.16,
+     "end": 5.56
+    },
+    {
+     "word": " exit.",
+     "start": 5.56,
+     "end": 6.2
+    },
+    {
+     "word": " Oh",
+     "start": 29.48,
+     "end": 30.08
+    },
+    {
+     "word": " god.",
+     "start": 30.08,
+     "end": 30.38
+    },
+    {
+     "word": " I",
+     "start": 32.06,
+     "end": 32.66
+    },
+    {
+     "word": " need",
+     "start": 32.66,
+     "end": 32.76
+    },
+    {
+     "word": " to",
+     "start": 32.76,
+     "end": 32.86
+    },
+    {
+     "word": " sneeze",
+     "start": 32.86,
+     "end": 33.06
+    },
+    {
+     "word": " so",
+     "start": 33.06,
+     "end": 33.4
+    },
+    {
+     "word": " bad,",
+     "start": 33.4,
+     "end": 33.66
+    },
+    {
+     "word": " but",
+     "start": 33.66,
+     "end": 33.84
+    },
+    {
+     "word": " it's",
+     "start": 33.84,
+     "end": 33.98
+    },
+    {
+     "word": " not",
+     "start": 33.98,
+     "end": 34.1
+    },
+    {
+     "word": " coming",
+     "start": 34.1,
+     "end": 34.36
+    },
+    {
+     "word": " out",
+     "start": 34.36,
+     "end": 34.86
+    },
+    {
+     "word": " It's",
+     "start": 34.86,
+     "end": 35.86
+    },
+    {
+     "word": " like",
+     "start": 43.99,
+     "end": 44.15
+    },
+    {
+     "word": " the",
+     "start": 44.15,
+     "end": 44.35
+    },
+    {
+     "word": " worst",
+     "start": 44.35,
+     "end": 44.63
+    },
+    {
+     "word": " thing",
+     "start": 44.63,
+     "end": 44.97
+    },
+    {
+     "word": " ever",
+     "start": 44.97,
+     "end": 45.41
+    },
+    {
+     "word": " Look",
+     "start": 52.7,
+     "end": 53.3
+    },
+    {
+     "word": " at",
+     "start": 53.3,
+     "end": 53.6
+    },
+    {
+     "word": " a",
+     "start": 53.6,
+     "end": 53.74
+    },
+    {
+     "word": " light",
+     "start": 53.74,
+     "end": 54.1
+    }
+   ],
+   "metrics": {
+    "motion": 0.18406250000000002,
+    "motion_p90": 0.329,
+    "static_share": 0.0,
+    "peak_db": 10.807062149047852,
+    "level_db": -28.25739288330078
    },
    "silence": []
   }
@@ -6794,6 +7449,6 @@
    "seconds": 20.1
   }
  },
- "checked_n": 1942,
+ "checked_n": 1946,
  "check_errors": {}
 }
