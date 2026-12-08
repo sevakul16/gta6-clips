@@ -2479,6 +2479,26 @@
      "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7716704260196551969"
     }
    ]
+  },
+  "chat-2952158941-439": {
+   "at": "2026-12-08T16:02:36.948320+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "shelf": true,
+   "login": "shroud",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2952158941",
+   "kind": "chat",
+   "score": 6,
+   "caption": "Shroud wanted to arrive in style. The wheelie ended face down at the gate 🚲💀",
+   "vod": "2952158941",
+   "vod_t": 19753.827044,
+   "hook": "Arrive in style",
+   "request_id": "3a83f732e3f648e7911c88bee7159c72"
   }
  },
  "rejected": {
@@ -10569,7 +10589,12 @@
    "cover": "shroud_52158941-439_cover.jpg",
    "cover_ms": 200,
    "volume": -20.4,
-   "seconds": 20.1
+   "seconds": 20.1,
+   "sent": {
+    "tiktok": "2026-12-08T16:02:36.948320+00:00",
+    "youtube": "2026-12-08T16:02:36.948320+00:00"
+   },
+   "sent_at": "2026-12-08T16:02:36.948320+00:00"
   }
  },
  "checked_n": 1992,
