@@ -1,36 +1,4 @@
 {
- "chat-2951058966-154": {
-  "at": "2026-12-06T17:14:09.512142+00:00",
-  "moment_score": 2,
-  "what_happens": "Scripted beach encounter: a character in a bikini asks for photos of her body, crude dialogue about it in the subtitles; sexualized scripted scene, no player-driven event",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
- "chat-2951058966-157": {
-  "at": "2026-12-06T17:14:09.582824+00:00",
-  "moment_score": 2,
-  "what_happens": "Same scripted beach photo shoot: close-ups of a character in a thong through the phone camera, then seagulls swarm; the joke rests on sexualized framing",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
- "chat-2951058966-170": {
-  "at": "2026-12-06T17:14:09.619680+00:00",
-  "moment_score": 3,
-  "what_happens": "Motorcycle donuts on a plaza, then the character takes a cyclist bicycle while the companion comments; no clear setup or payoff",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
- "chat-2951058966-188": {
-  "at": "2026-12-06T17:14:09.657163+00:00",
-  "moment_score": 4,
-  "what_happens": "Motorcycle ride with chat talk about another game, refuel at a gas station, then a sudden wasted screen with an unreadable cause; no setup, a quarter of the clip is static, black screens at the end",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
  "chat-2951133094-86": {
   "at": "2026-12-06T18:13:51.889053+00:00",
   "moment_score": 2,
@@ -1588,5 +1556,39 @@
   "gameplay_visible": true,
   "gambling_ad": false,
   "caption": ""
+ },
+ "chat-2952894132-153": {
+  "at": "2026-12-08T17:14:52.205581+00:00",
+  "moment_score": 4,
+  "what_happens": "Night drive in an SUV ends in a crash with the hero thrown through the windshield and Wasted; streamer laughs, but no verbal setup, dark picture and the crash itself is barely readable; ordinary crash",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2952894132-165": {
+  "at": "2026-12-08T17:14:52.260185+00:00",
+  "moment_score": 2,
+  "what_happens": "Night gas station: the hero gets into a fist fight with a passer-by and knocks her down while chat jokes about the violence; cruelty to a passer-by as the event",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2952894132-206": {
+  "at": "2026-12-08T17:14:52.324751+00:00",
+  "moment_score": 6,
+  "what_happens": "Secret: green-lit haunted mine where a ghost voice calls to join it; the hero stands at the edge of the pit, a ghost appears at the planks, the hero drops into the pit next to the glowing ghost and gets Wasted; streamer laughs, chat spike 8.1x. Free roam, no mission. Dim but readable (crop luma 30-55). Webcam sits lower than the saved box",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": "MissMikkaa stared into a haunted mine pit. The ghost stared back 👻💀",
+  "keep_start": 27.0,
+  "keep_end": 49.5,
+  "cam": [
+   0.76,
+   0.47,
+   0.24,
+   0.3
+  ],
+  "hook": "Ghost in the mine",
+  "cover_at": 41.3
  }
 }
