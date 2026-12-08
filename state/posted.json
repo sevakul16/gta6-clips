@@ -2482,30 +2482,6 @@
   }
  },
  "rejected": {
-  "chat-2949106274-733": {
-   "at": "2026-12-05T03:58:40.780358+00:00",
-   "why": "picture is almost static (motion 0.02)",
-   "login": "zackrawrr",
-   "kind": "chat",
-   "vod": "2949106274",
-   "vod_t": 32971.237553
-  },
-  "chat-2949106274-714": {
-   "at": "2026-12-05T03:59:33.873898+00:00",
-   "why": "streamer fills the screen, no gameplay",
-   "login": "zackrawrr",
-   "kind": "chat",
-   "vod": "2949106274",
-   "vod_t": 32091.724764
-  },
-  "chat-2949106274-723": {
-   "at": "2026-12-05T04:00:02.166338+00:00",
-   "why": "streamer fills the screen, no gameplay",
-   "login": "zackrawrr",
-   "kind": "chat",
-   "vod": "2949106274",
-   "vod_t": 32531.92065
-  },
   "chat-2949106274-663": {
    "at": "2026-12-05T04:22:45.732881+00:00",
    "why": "editor: no gameplay on screen",
@@ -8084,6 +8060,221 @@
     "level_db": -26.289600372314453
    },
    "silence": []
+  },
+  "chat-2952192630-711": {
+   "id": "chat-2952192630-711",
+   "url": "https://www.twitch.tv/videos/2952192630",
+   "section": [
+    31993.036399,
+    32049.036399
+   ],
+   "kind": "chat",
+   "views": 88,
+   "title": "",
+   "vod": "2952192630",
+   "vod_t": 31993.036399,
+   "group": "en",
+   "login": "hasanabi",
+   "name": "HasanAbi",
+   "viewers": 15437,
+   "chat_score": 3.14,
+   "found_at": "2026-12-08T04:01:01.653059+00:00",
+   "spike_at": "2026-12-08T03:56:49.036399+00:00",
+   "chat": [
+    "7x DinoDance",
+    "6x EZ",
+    "4x FROG",
+    "4x KatTime",
+    "4x SCUBA",
+    "3x blobDance",
+    "3x Jammies",
+    "3x Jigglin",
+    "2x catJAM",
+    "2x Glorpsi",
+    "2x KatTime CatTime KatTime CatTime",
+    "2x Ahmadmuhsin",
+    "\u0001ACTION dfireTechcat maisyCozy dondumSWave miikarRead pennymComfy\u0001",
+    "Chat is this not Penis Music",
+    "PewPewPew ClapHands",
+    "[Dance Party GIF by saregama]",
+    "leftisFrogdance",
+    "EZ they didnt expect us to have an air force",
+    "get headphones?",
+    "Byeeeeeee"
+   ],
+   "source": "cut from the live stream at a chat spike: 88 chatters in 15 s, 3.1x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-08T04:01:34.878471+00:00",
+   "cam": [
+    1511,
+    411,
+    319,
+    224
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 59.8,
+   "words": [
+    {
+     "word": " Okay,",
+     "start": 14.99,
+     "end": 15.51
+    },
+    {
+     "word": " chill",
+     "start": 15.53,
+     "end": 16.01
+    },
+    {
+     "word": " Yeah,",
+     "start": 17.65,
+     "end": 18.17
+    },
+    {
+     "word": " don't",
+     "start": 22.46,
+     "end": 22.64
+    },
+    {
+     "word": " worry,",
+     "start": 22.64,
+     "end": 22.84
+    },
+    {
+     "word": " babe,",
+     "start": 22.88,
+     "end": 23.14
+    },
+    {
+     "word": " I'll",
+     "start": 23.2,
+     "end": 23.7
+    },
+    {
+     "word": " get",
+     "start": 23.7,
+     "end": 23.82
+    },
+    {
+     "word": " us",
+     "start": 23.82,
+     "end": 23.96
+    },
+    {
+     "word": " out",
+     "start": 23.96,
+     "end": 24.16
+    },
+    {
+     "word": " of",
+     "start": 24.16,
+     "end": 24.22
+    },
+    {
+     "word": " here.",
+     "start": 24.22,
+     "end": 24.46
+    },
+    {
+     "word": " I",
+     "start": 27.75,
+     "end": 28.27
+    },
+    {
+     "word": " see",
+     "start": 28.27,
+     "end": 28.47
+    },
+    {
+     "word": " the",
+     "start": 28.47,
+     "end": 28.59
+    },
+    {
+     "word": " cops",
+     "start": 28.59,
+     "end": 28.91
+    },
+    {
+     "word": " going",
+     "start": 28.91,
+     "end": 29.29
+    },
+    {
+     "word": " over",
+     "start": 29.29,
+     "end": 29.59
+    },
+    {
+     "word": " there",
+     "start": 29.59,
+     "end": 29.91
+    },
+    {
+     "word": " Why",
+     "start": 44.18,
+     "end": 44.7
+    },
+    {
+     "word": " was",
+     "start": 52.73,
+     "end": 53.25
+    },
+    {
+     "word": " that",
+     "start": 53.25,
+     "end": 53.47
+    },
+    {
+     "word": " so",
+     "start": 53.47,
+     "end": 54.11
+    },
+    {
+     "word": " like",
+     "start": 54.11,
+     "end": 55.49
+    },
+    {
+     "word": " why",
+     "start": 55.49,
+     "end": 55.73
+    },
+    {
+     "word": " was",
+     "start": 55.73,
+     "end": 55.99
+    },
+    {
+     "word": " that",
+     "start": 55.99,
+     "end": 56.29
+    },
+    {
+     "word": " such",
+     "start": 56.29,
+     "end": 57.63
+    },
+    {
+     "word": " a",
+     "start": 57.63,
+     "end": 57.87
+    },
+    {
+     "word": " consequential",
+     "start": 57.87,
+     "end": 59.19
+    }
+   ],
+   "metrics": {
+    "motion": 0.2693971733487165,
+    "motion_p90": 0.4920103836169599,
+    "static_share": 0.05042016806722689,
+    "peak_db": 8.100276947021484,
+    "level_db": -27.549724578857422
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -9567,6 +9758,6 @@
    "seconds": 20.1
   }
  },
- "checked_n": 1954,
+ "checked_n": 1955,
  "check_errors": {}
 }
