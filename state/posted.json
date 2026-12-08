@@ -2482,22 +2482,6 @@
   }
  },
  "rejected": {
-  "chat-2949455287-788": {
-   "at": "2026-12-05T11:15:24.171661+00:00",
-   "why": "picture is almost static (motion 0.01)",
-   "login": "ironmouse",
-   "kind": "chat",
-   "vod": "2949455287",
-   "vod_t": 35428.767989
-  },
-  "chat-2949455287-793": {
-   "at": "2026-12-05T11:15:46.698194+00:00",
-   "why": "picture is almost static (motion 0.01)",
-   "login": "ironmouse",
-   "kind": "chat",
-   "vod": "2949455287",
-   "vod_t": 35643.641118
-  },
   "chat-2949455287-808": {
    "at": "2026-12-05T12:21:09.418318+00:00",
    "why": "editor: no webcam in the picture",
@@ -4889,154 +4873,17 @@
    "kind": "clip",
    "vod": "2952054312",
    "vod_t": 802
-  }
- },
- "pending": {
+  },
   "chat-2952700036-307": {
-   "id": "chat-2952700036-307",
-   "url": "https://www.twitch.tv/videos/2952700036",
-   "section": [
-    13780.611455,
-    13836.611455
-   ],
-   "kind": "chat",
-   "views": 46,
-   "title": "",
-   "vod": "2952700036",
-   "vod_t": 13780.611455,
-   "group": "en",
+   "at": "2026-12-08T11:16:32.776687+00:00",
+   "why": "editor: 3/10, Daylight plane crash site in a field: warning shots scare two people away from a truck, then the hero loots cash and drug packages and opens the weapon wheel; looting without an event or payoff",
    "login": "fanfan",
-   "name": "fanfan",
-   "viewers": 3114,
-   "chat_score": 4.6,
-   "found_at": "2026-12-08T10:55:10.179160+00:00",
-   "spike_at": "2026-12-08T10:39:52.611455+00:00",
-   "chat": [
-    "5x LOL",
-    "5x om",
-    "4x o",
-    "3x AAAA",
-    "2x LUL",
-    "2x LO",
-    "pepeLaugh",
-    "scan the magazine",
-    "avazurMonke",
-    "damn bro",
-    "you can use focus to check the area you got everything",
-    "Wokege mom",
-    "clip pls",
-    "sorry chat shouted"
-   ],
-   "source": "cut from the live stream at a chat spike: 46 chatters in 15 s, 4.6x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
-   "at": "2026-12-08T10:55:37.961238+00:00",
-   "cam": [
-    0,
-    229,
-    478,
-    336
-   ],
-   "size": [
-    1920,
-    1080
-   ],
-   "dur": 56.5,
-   "words": [
-    {
-     "word": " Right",
-     "start": 5.04,
-     "end": 5.66
-    },
-    {
-     "word": " my",
-     "start": 5.66,
-     "end": 6.26
-    },
-    {
-     "word": " friend.",
-     "start": 6.26,
-     "end": 6.78
-    },
-    {
-     "word": " Oh",
-     "start": 7.86,
-     "end": 8.78
-    },
-    {
-     "word": " My",
-     "start": 8.78,
-     "end": 8.88
-    },
-    {
-     "word": " god",
-     "start": 8.88,
-     "end": 9.06
-    },
-    {
-     "word": " warning",
-     "start": 9.06,
-     "end": 9.32
-    },
-    {
-     "word": " shots",
-     "start": 9.32,
-     "end": 9.64
-    },
-    {
-     "word": " work.",
-     "start": 9.64,
-     "end": 10.78
-    },
-    {
-     "word": " Oh,",
-     "start": 28.47,
-     "end": 29.15
-    },
-    {
-     "word": " thank",
-     "start": 34.05,
-     "end": 34.51
-    },
-    {
-     "word": " you",
-     "start": 34.51,
-     "end": 34.97
-    },
-    {
-     "word": " Yeah,",
-     "start": 35.59,
-     "end": 36.43
-    },
-    {
-     "word": " I",
-     "start": 36.53,
-     "end": 36.85
-    },
-    {
-     "word": " don't",
-     "start": 36.85,
-     "end": 37.67
-    },
-    {
-     "word": " have",
-     "start": 40.16,
-     "end": 40.26
-    },
-    {
-     "word": " any",
-     "start": 40.26,
-     "end": 40.38
-    }
-   ],
-   "metrics": {
-    "motion": 0.3358006042296072,
-    "motion_p90": 0.5897734138972809,
-    "static_share": 0.0,
-    "peak_db": 20.553674697875977,
-    "level_db": -41.0596923828125
-   },
-   "silence": []
+   "kind": "chat",
+   "vod": "2952700036",
+   "vod_t": 13780.611455
   }
  },
+ "pending": {},
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -6428,37 +6275,6 @@
    "cover_ms": 200,
    "volume": -16.4,
    "seconds": 27.6
-  },
-  "chat-2951925522-275": {
-   "artifact": "shelf-47861863308",
-   "run": "47861863308",
-   "at": "2026-12-07T16:26:09.944394+00:00",
-   "found": "2026-12-07T16:25:47.598127+00:00",
-   "login": "cohhcarnage",
-   "name": "CohhCarnage",
-   "group": "en",
-   "kind": "chat",
-   "score": 6,
-   "url": "https://www.twitch.tv/videos/2951925522",
-   "section": [
-    12373.349628,
-    12429.349628
-   ],
-   "vod": "2951925522",
-   "vod_t": 12373.349628,
-   "title": "",
-   "caption": "\"Worst criminal ever\": Cohh tries to steal a car mid-chase and gets tased 🚓💀",
-   "hook": "Worst criminal ever",
-   "video": "cohhcarnage_51925522-275_vertical.mp4",
-   "cover": "cohhcarnage_51925522-275_cover.jpg",
-   "cover_ms": 200,
-   "volume": -18.1,
-   "seconds": 22.1,
-   "sent": {
-    "tiktok": "2026-12-07T23:13:21.110420+00:00",
-    "youtube": "2026-12-07T23:13:21.110420+00:00"
-   },
-   "sent_at": "2026-12-07T23:13:21.110420+00:00"
   },
   "chat-2952158941-439": {
    "artifact": "shelf-47949227440",
