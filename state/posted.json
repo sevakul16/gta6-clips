@@ -2482,46 +2482,6 @@
   }
  },
  "rejected": {
-  "chat-2949468626-421": {
-   "at": "2026-12-05T07:19:31.977162+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "agent00",
-   "kind": "chat",
-   "vod": "2949468626",
-   "vod_t": 18928.796146
-  },
-  "chat-2949543909-274": {
-   "at": "2026-12-05T07:19:31.977803+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "flight23white",
-   "kind": "chat",
-   "vod": "2949543909",
-   "vod_t": 12317.778961
-  },
-  "chat-2949543909-297": {
-   "at": "2026-12-05T07:19:31.978282+00:00",
-   "why": "editor: 2/10, Second try at the same gate, presses the button and drives off; a slur several times in the streamers speech and no event",
-   "login": "flight23white",
-   "kind": "chat",
-   "vod": "2949543909",
-   "vod_t": 13344.897622
-  },
-  "chat-2949512999-281": {
-   "at": "2026-12-05T07:19:31.978745+00:00",
-   "why": "editor: 1/10, Story mission fight on a plane with a slur in the game dialogue and a person thrown into a jet engine; story content, dark and gory",
-   "login": "fanum",
-   "kind": "chat",
-   "vod": "2949512999",
-   "vod_t": 12646.864265
-  },
-  "chat-2949512999-358": {
-   "at": "2026-12-05T07:19:31.979581+00:00",
-   "why": "editor: 3/10, Runs along a highway, takes a car from a driver, drives through traffic with a pause menu in the middle; streamer silent and no event",
-   "login": "fanum",
-   "kind": "chat",
-   "vod": "2949512999",
-   "vod_t": 16091.683037
-  },
   "chat-2949543909-359": {
    "at": "2026-12-05T07:40:46.870666+00:00",
    "why": "picture is almost static (motion 0.02)",
@@ -4947,7 +4907,155 @@
    "vod_t": 6599
   }
  },
- "pending": {},
+ "pending": {
+  "CarelessRenownedAntelopeBuddhaBar-C_5bY42mz0bqBxL6": {
+   "id": "CarelessRenownedAntelopeBuddhaBar-C_5bY42mz0bqBxL6",
+   "vod": "2951449338",
+   "vod_t": 14462,
+   "group": "en",
+   "views": 5106,
+   "title": "Oops...",
+   "url": "https://www.twitch.tv/nyanners/clip/CarelessRenownedAntelopeBuddhaBar-C_5bY42mz0bqBxL6",
+   "section": null,
+   "kind": "clip",
+   "hot": true,
+   "login": "nyanners",
+   "name": "nyanners",
+   "source": "Twitch clip made by a viewer, 5106 views: one of the most viewed GTA 6 clips on Twitch right now, titled \"Oops...\"",
+   "at": "2026-12-08T07:29:21.720025+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 30.0,
+   "words": [
+    {
+     "word": " Be",
+     "start": 0.27,
+     "end": 0.93
+    },
+    {
+     "word": " a",
+     "start": 0.93,
+     "end": 1.25
+    },
+    {
+     "word": " member",
+     "start": 1.25,
+     "end": 1.67
+    },
+    {
+     "word": " of",
+     "start": 1.67,
+     "end": 2.01
+    },
+    {
+     "word": " Billy's",
+     "start": 2.01,
+     "end": 2.45
+    },
+    {
+     "word": " crew,",
+     "start": 2.45,
+     "end": 2.59
+    },
+    {
+     "word": " just",
+     "start": 2.69,
+     "end": 2.87
+    },
+    {
+     "word": " one",
+     "start": 2.87,
+     "end": 3.19
+    },
+    {
+     "word": " member?",
+     "start": 3.19,
+     "end": 3.57
+    },
+    {
+     "word": " Okay.",
+     "start": 4.07,
+     "end": 4.37
+    },
+    {
+     "word": " Oh",
+     "start": 5.01,
+     "end": 5.31
+    },
+    {
+     "word": " fuck.",
+     "start": 5.31,
+     "end": 5.57
+    },
+    {
+     "word": " Oh",
+     "start": 6.09,
+     "end": 6.31
+    },
+    {
+     "word": " god!",
+     "start": 6.31,
+     "end": 6.63
+    },
+    {
+     "word": " This",
+     "start": 7.55,
+     "end": 7.83
+    },
+    {
+     "word": " is",
+     "start": 7.83,
+     "end": 7.87
+    },
+    {
+     "word": " gonna",
+     "start": 7.87,
+     "end": 8.01
+    },
+    {
+     "word": " hurt",
+     "start": 8.01,
+     "end": 8.15
+    },
+    {
+     "word": " my",
+     "start": 8.15,
+     "end": 8.31
+    },
+    {
+     "word": " balls!",
+     "start": 8.31,
+     "end": 8.69
+    },
+    {
+     "word": " Was",
+     "start": 21.08,
+     "end": 21.4
+    },
+    {
+     "word": " that",
+     "start": 21.4,
+     "end": 21.62
+    },
+    {
+     "word": " Jason?",
+     "start": 21.62,
+     "end": 21.96
+    }
+   ],
+   "metrics": {
+    "motion": 0.31680555555555556,
+    "motion_p90": 0.64975,
+    "static_share": 0.12605042016806722,
+    "peak_db": 5.585348129272461,
+    "level_db": -28.235401153564453
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -6398,6 +6506,6 @@
    "seconds": 20.1
   }
  },
- "checked_n": 1963,
+ "checked_n": 1964,
  "check_errors": {}
 }
