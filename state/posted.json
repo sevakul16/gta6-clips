@@ -2498,50 +2498,24 @@
    "vod": "2952158941",
    "vod_t": 19753.827044,
    "hook": "Arrive in style",
-   "request_id": "3a83f732e3f648e7911c88bee7159c72"
+   "request_id": "3a83f732e3f648e7911c88bee7159c72",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "https://www.youtube.com/watch?v=DABlT4CawFk",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    },
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7716964328724843815"
+    }
+   ]
   }
  },
  "rejected": {
-  "SoftPlausibleSashimiImGlitch-f9V3CrZ9TYE1ki31": {
-   "at": "2026-12-05T16:24:11.819486+00:00",
-   "why": "editor: betting/casino branding in the picture",
-   "login": "voodoosh",
-   "kind": "clip",
-   "vod": "2948328866",
-   "vod_t": 21741
-  },
-  "chat-2949851855-197": {
-   "at": "2026-12-05T16:24:11.819824+00:00",
-   "why": "editor: 3/10, Rides to an abandoned store and reads a wall scrawl saying birds are a hoax in a dark room, chat jokes along. No event, mostly dark interior",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2949851855",
-   "vod_t": 8861.190319
-  },
-  "chat-2949851855-215": {
-   "at": "2026-12-05T16:24:11.820371+00:00",
-   "why": "editor: 4/10, Fast motorbike ride on a highway ends in a crash into a pickup at a construction zone. Daylight, but an ordinary crash with no setup and the streamer is silent",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2949851855",
-   "vod_t": 9645.963693
-  },
-  "chat-2949851855-235": {
-   "at": "2026-12-05T16:24:11.820761+00:00",
-   "why": "editor: 3/10, Night rooftop with party lights, rides a bike through a balloon arch and off a ledge. Nearly black picture and nearly silent",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2949851855",
-   "vod_t": 10572.925888
-  },
-  "chat-2949922836-111": {
-   "at": "2026-12-05T16:24:11.821205+00:00",
-   "why": "editor: 5/10, Bright day: jokes to a police officer about not knowing what was done wrong, rides off on a motorbike and half a minute later hits a tanker truck, wasted. The joke and the crash are not connected, last 20 s are black and loading screens",
-   "login": "missmikkaa",
-   "kind": "chat",
-   "vod": "2949922836",
-   "vod_t": 4991.968635
-  },
   "chat-2949851855-259": {
    "at": "2026-12-05T17:29:03.297157+00:00",
    "why": "editor: 3/10, Night motorbike ride under an in-game talk radio rant that is sexist satire, the crash into a pickup lands on the words game over. Funny timing, but the subtitles would be the offensive radio text and the picture is dark",
@@ -5155,6 +5129,200 @@
     "level_db": -27.7327938079834
    },
    "silence": []
+  },
+  "chat-2952894132-165": {
+   "id": "chat-2952894132-165",
+   "url": "https://www.twitch.tv/videos/2952894132",
+   "section": [
+    7402.396856,
+    7458.396856
+   ],
+   "kind": "chat",
+   "views": 35,
+   "title": "",
+   "vod": "2952894132",
+   "vod_t": 7402.396856,
+   "group": "en",
+   "login": "missmikkaa",
+   "name": "MissMikkaa",
+   "viewers": 4938,
+   "chat_score": 5.83,
+   "found_at": "2026-12-08T16:44:57.837471+00:00",
+   "spike_at": "2026-12-08T16:29:39.396856+00:00",
+   "chat": [
+    "2x O7",
+    "damn jason lmaoo",
+    "savagw",
+    "that landed",
+    "Lol",
+    "jason is so violent",
+    "half her blood flew out",
+    "she hit the o, aye",
+    "u choked her"
+   ],
+   "source": "cut from the live stream at a chat spike: 35 chatters in 15 s, 5.8x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-08T16:45:24.864016+00:00",
+   "cam": [
+    1210,
+    428,
+    709,
+    499
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 58.0,
+   "words": [
+    {
+     "word": " Don't",
+     "start": 6.28,
+     "end": 7.68
+    },
+    {
+     "word": " think",
+     "start": 7.68,
+     "end": 7.68
+    },
+    {
+     "word": " Paws",
+     "start": 8.3,
+     "end": 9.0
+    },
+    {
+     "word": " trust",
+     "start": 9.0,
+     "end": 10.34
+    },
+    {
+     "word": " you",
+     "start": 10.34,
+     "end": 10.86
+    },
+    {
+     "word": " have",
+     "start": 10.86,
+     "end": 10.94
+    },
+    {
+     "word": " the",
+     "start": 10.94,
+     "end": 11.02
+    },
+    {
+     "word": " pause",
+     "start": 11.02,
+     "end": 11.24
+    },
+    {
+     "word": " What",
+     "start": 13.0,
+     "end": 13.7
+    },
+    {
+     "word": " What",
+     "start": 16.88,
+     "end": 17.58
+    },
+    {
+     "word": " You",
+     "start": 21.82,
+     "end": 23.22
+    },
+    {
+     "word": " touched",
+     "start": 23.22,
+     "end": 23.86
+    },
+    {
+     "word": " me",
+     "start": 23.86,
+     "end": 25.24
+    },
+    {
+     "word": " Is",
+     "start": 32.58,
+     "end": 33.18
+    },
+    {
+     "word": " that",
+     "start": 33.18,
+     "end": 33.78
+    },
+    {
+     "word": " it",
+     "start": 33.78,
+     "end": 33.96
+    },
+    {
+     "word": " is",
+     "start": 33.96,
+     "end": 34.22
+    },
+    {
+     "word": " that",
+     "start": 34.22,
+     "end": 34.28
+    },
+    {
+     "word": " all",
+     "start": 34.28,
+     "end": 34.48
+    },
+    {
+     "word": " you",
+     "start": 34.48,
+     "end": 35.3
+    },
+    {
+     "word": " gotta",
+     "start": 35.3,
+     "end": 35.4
+    },
+    {
+     "word": " keep",
+     "start": 35.4,
+     "end": 35.56
+    },
+    {
+     "word": " going",
+     "start": 35.56,
+     "end": 35.84
+    },
+    {
+     "word": " she",
+     "start": 35.84,
+     "end": 36.88
+    },
+    {
+     "word": " started",
+     "start": 45.01,
+     "end": 45.41
+    },
+    {
+     "word": " it",
+     "start": 45.41,
+     "end": 45.71
+    },
+    {
+     "word": " she",
+     "start": 45.71,
+     "end": 46.51
+    },
+    {
+     "word": " started",
+     "start": 50.35,
+     "end": 50.75
+    }
+   ],
+   "metrics": {
+    "motion": 0.3048223350253807,
+    "motion_p90": 0.562098138747885,
+    "static_share": 0.06926406926406926,
+    "peak_db": 15.761920928955078,
+    "level_db": -32.752281188964844
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -6581,6 +6749,6 @@
    "sent_at": "2026-12-08T16:02:36.948320+00:00"
   }
  },
- "checked_n": 1993,
+ "checked_n": 1994,
  "check_errors": {}
 }
