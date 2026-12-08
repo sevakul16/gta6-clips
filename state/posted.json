@@ -8333,6 +8333,120 @@
     "level_db": -32.83259582519531
    },
    "silence": []
+  },
+  "chat-2952221040-516": {
+   "id": "chat-2952221040-516",
+   "url": "https://www.twitch.tv/videos/2952221040",
+   "section": [
+    23210.26619,
+    23266.26619
+   ],
+   "kind": "chat",
+   "views": 53,
+   "title": "",
+   "vod": "2952221040",
+   "vod_t": 23210.26619,
+   "group": "en",
+   "login": "stormfall33",
+   "name": "Stormfall33",
+   "viewers": 3076,
+   "chat_score": 3.79,
+   "found_at": "2026-12-08T02:10:56.896494+00:00",
+   "spike_at": "2026-12-08T02:03:39.266190+00:00",
+   "chat": [
+    "13x WICKED",
+    "5x OMEGALAUGHING",
+    "4x LMAO",
+    "2x o",
+    "2x Welp",
+    "2x LUL",
+    "HOLY",
+    "BACKFLIP D:",
+    "WICKED tricks",
+    "Dang",
+    "Ayo ball hard DinoDance",
+    "fuckin sick!",
+    "Ahahahaha xD",
+    "WICKED ͏"
+   ],
+   "source": "cut from the live stream at a chat spike: 53 chatters in 15 s, 3.8x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-08T02:11:29.466883+00:00",
+   "cam": [
+    1315,
+    488,
+    604,
+    425
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.0,
+   "words": [
+    {
+     "word": " Well,",
+     "start": 2.35,
+     "end": 2.91
+    },
+    {
+     "word": " what",
+     "start": 3.03,
+     "end": 3.41
+    },
+    {
+     "word": " a",
+     "start": 3.41,
+     "end": 3.53
+    },
+    {
+     "word": " detour",
+     "start": 3.53,
+     "end": 4.03
+    },
+    {
+     "word": " We",
+     "start": 22.72,
+     "end": 23.2
+    },
+    {
+     "word": " got",
+     "start": 23.2,
+     "end": 23.36
+    },
+    {
+     "word": " to",
+     "start": 23.36,
+     "end": 23.46
+    },
+    {
+     "word": " get",
+     "start": 23.46,
+     "end": 23.54
+    },
+    {
+     "word": " this",
+     "start": 23.54,
+     "end": 23.76
+    },
+    {
+     "word": " car",
+     "start": 23.76,
+     "end": 24.02
+    },
+    {
+     "word": " cleaned",
+     "start": 24.02,
+     "end": 24.46
+    }
+   ],
+   "metrics": {
+    "motion": 0.4015823543514745,
+    "motion_p90": 0.619563653800048,
+    "static_share": 0.09417040358744394,
+    "peak_db": 4.432365417480469,
+    "level_db": -32.31571578979492
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -9816,6 +9930,6 @@
    "seconds": 20.1
   }
  },
- "checked_n": 1940,
+ "checked_n": 1941,
  "check_errors": {}
 }
