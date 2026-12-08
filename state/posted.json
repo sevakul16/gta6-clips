@@ -2516,22 +2516,6 @@
   }
  },
  "rejected": {
-  "chat-2949851855-259": {
-   "at": "2026-12-05T17:29:03.297157+00:00",
-   "why": "editor: 3/10, Night motorbike ride under an in-game talk radio rant that is sexist satire, the crash into a pickup lands on the words game over. Funny timing, but the subtitles would be the offensive radio text and the picture is dark",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2949851855",
-   "vod_t": 11639.771601
-  },
-  "chat-2949851855-306": {
-   "at": "2026-12-05T17:29:03.297485+00:00",
-   "why": "editor: 2/10, Reads documents and a spreadsheet on an in-game computer, then the streamer says goodbye on a full screen camera. Stream ending, no event",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2949851855",
-   "vod_t": 13755.57321
-  },
   "chat-2949922836-253": {
    "at": "2026-12-05T17:50:46.952130+00:00",
    "why": "picture is almost static (motion 0.00)",
@@ -4923,543 +4907,412 @@
    "kind": "chat",
    "vod": "2952849887",
    "vod_t": 8781.299475
+  },
+  "chat-2952894132-153": {
+   "at": "2026-12-08T17:28:53.352791+00:00",
+   "why": "editor: 4/10, Night drive in an SUV ends in a crash with the hero thrown through the windshield and Wasted; streamer laughs, but no verbal setup, dark picture and the crash itself is barely readable; ordinary crash",
+   "login": "missmikkaa",
+   "kind": "chat",
+   "vod": "2952894132",
+   "vod_t": 6877.600886
+  },
+  "chat-2952894132-165": {
+   "at": "2026-12-08T17:28:53.353146+00:00",
+   "why": "editor: 2/10, Night gas station: the hero gets into a fist fight with a passer-by and knocks her down while chat jokes about the violence; cruelty to a passer-by as the event",
+   "login": "missmikkaa",
+   "kind": "chat",
+   "vod": "2952894132",
+   "vod_t": 7402.396856
   }
  },
  "pending": {
-  "chat-2952894132-153": {
-   "id": "chat-2952894132-153",
+  "chat-2952894132-221": {
+   "id": "chat-2952894132-221",
    "url": "https://www.twitch.tv/videos/2952894132",
    "section": [
-    6877.600886,
-    6933.600886
-   ],
-   "kind": "chat",
-   "views": 41,
-   "title": "",
-   "vod": "2952894132",
-   "vod_t": 6877.600886,
-   "group": "en",
-   "login": "missmikkaa",
-   "name": "MissMikkaa",
-   "viewers": 4391,
-   "chat_score": 4.56,
-   "found_at": "2026-12-08T16:23:31.748817+00:00",
-   "spike_at": "2026-12-08T16:20:54.600886+00:00",
-   "chat": [
-    "7x LUL",
-    "3x OMEGALUL",
-    "3x lol",
-    "3x kekw",
-    "2x o7",
-    "2x lmao",
-    "rip jason",
-    "Oooo",
-    "LUL nosleepBean",
-    "ggs",
-    "fallin and im",
-    "eeeeeeeeejected",
-    "Way to go Jason",
-    "wasted"
-   ],
-   "source": "cut from the live stream at a chat spike: 41 chatters in 15 s, 4.6x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
-   "at": "2026-12-08T16:24:06.385092+00:00",
-   "cam": [
-    1185,
-    441,
-    735,
-    517
-   ],
-   "size": [
-    1920,
-    1080
-   ],
-   "dur": 64.0,
-   "words": [
-    {
-     "word": " Uh",
-     "start": 9.97,
-     "end": 10.51
-    },
-    {
-     "word": "-oh",
-     "start": 10.51,
-     "end": 11.97
-    },
-    {
-     "word": " It",
-     "start": 19.62,
-     "end": 20.02
-    },
-    {
-     "word": " takes",
-     "start": 20.02,
-     "end": 20.58
-    },
-    {
-     "word": " forever",
-     "start": 20.58,
-     "end": 21.08
-    },
-    {
-     "word": " to",
-     "start": 21.08,
-     "end": 22.0
-    },
-    {
-     "word": " accelerate",
-     "start": 22.0,
-     "end": 22.62
-    },
-    {
-     "word": " with",
-     "start": 22.62,
-     "end": 22.94
-    },
-    {
-     "word": " this",
-     "start": 22.94,
-     "end": 23.12
-    },
-    {
-     "word": " car,",
-     "start": 23.12,
-     "end": 23.38
-    },
-    {
-     "word": " boom",
-     "start": 27.83,
-     "end": 29.41
-    },
-    {
-     "word": " Oh",
-     "start": 35.14,
-     "end": 35.68
-    },
-    {
-     "word": " My",
-     "start": 44.43,
-     "end": 44.83
-    },
-    {
-     "word": " bad",
-     "start": 53.31,
-     "end": 54.11
-    },
-    {
-     "word": " luck",
-     "start": 54.11,
-     "end": 54.45
-    },
-    {
-     "word": " man.",
-     "start": 54.45,
-     "end": 54.79
-    },
-    {
-     "word": " Why",
-     "start": 54.93,
-     "end": 55.33
-    },
-    {
-     "word": " are",
-     "start": 55.33,
-     "end": 55.43
-    },
-    {
-     "word": " you",
-     "start": 55.43,
-     "end": 55.53
-    },
-    {
-     "word": " not",
-     "start": 55.53,
-     "end": 55.81
-    },
-    {
-     "word": " wearing",
-     "start": 55.81,
-     "end": 56.07
-    },
-    {
-     "word": " your",
-     "start": 56.07,
-     "end": 56.27
-    },
-    {
-     "word": " belt",
-     "start": 56.27,
-     "end": 56.67
-    },
-    {
-     "word": " Jason?",
-     "start": 56.67,
-     "end": 57.09
-    },
-    {
-     "word": " Why",
-     "start": 57.79,
-     "end": 58.59
-    },
-    {
-     "word": " not",
-     "start": 58.59,
-     "end": 58.79
-    },
-    {
-     "word": " when",
-     "start": 58.79,
-     "end": 59.05
-    },
-    {
-     "word": " you",
-     "start": 59.05,
-     "end": 59.19
-    },
-    {
-     "word": " belt?",
-     "start": 59.19,
-     "end": 59.59
-    }
-   ],
-   "metrics": {
-    "motion": 0.24657299520219328,
-    "motion_p90": 0.4411583276216587,
-    "static_share": 0.06666666666666667,
-    "peak_db": 13.2083101272583,
-    "level_db": -27.7327938079834
-   },
-   "silence": []
-  },
-  "chat-2952894132-165": {
-   "id": "chat-2952894132-165",
-   "url": "https://www.twitch.tv/videos/2952894132",
-   "section": [
-    7402.396856,
-    7458.396856
+    9915.184041,
+    9971.184041
    ],
    "kind": "chat",
    "views": 35,
    "title": "",
    "vod": "2952894132",
-   "vod_t": 7402.396856,
+   "vod_t": 9915.184041,
    "group": "en",
    "login": "missmikkaa",
    "name": "MissMikkaa",
-   "viewers": 4938,
-   "chat_score": 5.83,
-   "found_at": "2026-12-08T16:44:57.837471+00:00",
-   "spike_at": "2026-12-08T16:29:39.396856+00:00",
+   "viewers": 5434,
+   "chat_score": 4.12,
+   "found_at": "2026-12-08T17:28:10.218802+00:00",
+   "spike_at": "2026-12-08T17:11:32.184041+00:00",
    "chat": [
-    "2x O7",
-    "damn jason lmaoo",
-    "savagw",
-    "that landed",
-    "Lol",
-    "jason is so violent",
-    "half her blood flew out",
-    "she hit the o, aye",
-    "u choked her"
+    "3x NICE",
+    "2x nailed it",
+    "do you have diving gear?",
+    "carma, get it?",
+    "The other truck",
+    "let's go",
+    "CarHeist",
+    "Why we can't have nice things",
+    "mission accomplished?",
+    "failed successfully"
    ],
-   "source": "cut from the live stream at a chat spike: 35 chatters in 15 s, 5.8x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
-   "at": "2026-12-08T16:45:24.864016+00:00",
+   "source": "cut from the live stream at a chat spike: 35 chatters in 15 s, 4.1x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-08T17:28:49.091939+00:00",
    "cam": [
-    1210,
-    428,
-    709,
-    499
+    1239,
+    469,
+    680,
+    478
    ],
    "size": [
     1920,
     1080
    ],
-   "dur": 58.0,
+   "dur": 61.0,
    "words": [
     {
-     "word": " Don't",
-     "start": 6.28,
-     "end": 7.68
+     "word": " Can",
+     "start": 2.42,
+     "end": 2.88
+    },
+    {
+     "word": " I",
+     "start": 2.88,
+     "end": 2.96
+    },
+    {
+     "word": " not",
+     "start": 2.96,
+     "end": 3.08
+    },
+    {
+     "word": " hook",
+     "start": 3.08,
+     "end": 3.28
+    },
+    {
+     "word": " myself",
+     "start": 3.28,
+     "end": 3.6
+    },
+    {
+     "word": " with",
+     "start": 3.6,
+     "end": 3.82
+    },
+    {
+     "word": " this?",
+     "start": 3.82,
+     "end": 4.08
+    },
+    {
+     "word": " Bruh,",
+     "start": 6.97,
+     "end": 7.41
+    },
+    {
+     "word": " I",
+     "start": 7.69,
+     "end": 7.77
+    },
+    {
+     "word": " thought",
+     "start": 7.77,
+     "end": 7.85
+    },
+    {
+     "word": " I",
+     "start": 7.85,
+     "end": 7.95
+    },
+    {
+     "word": " could",
+     "start": 7.95,
+     "end": 7.97
+    },
+    {
+     "word": " hook",
+     "start": 7.97,
+     "end": 8.23
+    },
+    {
+     "word": " Lax,",
+     "start": 12.22,
+     "end": 12.66
     },
     {
      "word": " think",
-     "start": 7.68,
-     "end": 7.68
+     "start": 12.76,
+     "end": 12.86
     },
     {
-     "word": " Paws",
-     "start": 8.3,
-     "end": 9.0
+     "word": " for",
+     "start": 12.86,
+     "end": 13.1
     },
     {
-     "word": " trust",
-     "start": 9.0,
-     "end": 10.34
+     "word": " a",
+     "start": 13.1,
+     "end": 13.18
     },
     {
-     "word": " you",
-     "start": 10.34,
-     "end": 10.86
+     "word": " day,",
+     "start": 13.18,
+     "end": 13.3
     },
     {
-     "word": " have",
-     "start": 10.86,
-     "end": 10.94
+     "word": " give",
+     "start": 13.42,
+     "end": 13.52
+    },
+    {
+     "word": " this",
+     "start": 13.52,
+     "end": 13.64
+    },
+    {
+     "word": " up",
+     "start": 13.64,
+     "end": 13.92
+    },
+    {
+     "word": " Your",
+     "start": 17.94,
+     "end": 18.38
+    },
+    {
+     "word": " winch",
+     "start": 18.38,
+     "end": 18.8
+    },
+    {
+     "word": " is",
+     "start": 18.8,
+     "end": 19.0
+    },
+    {
+     "word": " in",
+     "start": 19.0,
+     "end": 19.34
     },
     {
      "word": " the",
-     "start": 10.94,
-     "end": 11.02
+     "start": 19.34,
+     "end": 19.48
     },
     {
-     "word": " pause",
-     "start": 11.02,
-     "end": 11.24
+     "word": " way.",
+     "start": 19.48,
+     "end": 19.74
     },
     {
-     "word": " What",
-     "start": 13.0,
-     "end": 13.7
+     "word": " Oh",
+     "start": 20.5,
+     "end": 20.94
     },
     {
-     "word": " What",
-     "start": 16.88,
-     "end": 17.58
+     "word": " He",
+     "start": 25.23,
+     "end": 25.67
     },
     {
-     "word": " You",
-     "start": 21.82,
-     "end": 23.22
+     "word": " needs",
+     "start": 25.67,
+     "end": 25.81
     },
     {
-     "word": " touched",
-     "start": 23.22,
-     "end": 23.86
+     "word": " a",
+     "start": 25.81,
+     "end": 25.93
     },
     {
-     "word": " me",
-     "start": 23.86,
-     "end": 25.24
+     "word": " toe,",
+     "start": 25.93,
+     "end": 26.21
     },
     {
-     "word": " Is",
-     "start": 32.58,
-     "end": 33.18
+     "word": " not",
+     "start": 26.29,
+     "end": 26.45
     },
     {
-     "word": " that",
-     "start": 33.18,
-     "end": 33.78
+     "word": " a",
+     "start": 26.45,
+     "end": 26.55
     },
     {
-     "word": " it",
-     "start": 33.78,
-     "end": 33.96
-    },
-    {
-     "word": " is",
-     "start": 33.96,
-     "end": 34.22
-    },
-    {
-     "word": " that",
-     "start": 34.22,
-     "end": 34.28
-    },
-    {
-     "word": " all",
-     "start": 34.28,
-     "end": 34.48
-    },
-    {
-     "word": " you",
-     "start": 34.48,
-     "end": 35.3
-    },
-    {
-     "word": " gotta",
-     "start": 35.3,
-     "end": 35.4
-    },
-    {
-     "word": " keep",
-     "start": 35.4,
-     "end": 35.56
-    },
-    {
-     "word": " going",
-     "start": 35.56,
-     "end": 35.84
-    },
-    {
-     "word": " she",
-     "start": 35.84,
-     "end": 36.88
-    },
-    {
-     "word": " started",
-     "start": 45.01,
-     "end": 45.41
-    },
-    {
-     "word": " it",
-     "start": 45.41,
-     "end": 45.71
-    },
-    {
-     "word": " she",
-     "start": 45.71,
-     "end": 46.51
-    },
-    {
-     "word": " started",
-     "start": 50.35,
-     "end": 50.75
-    }
-   ],
-   "metrics": {
-    "motion": 0.3048223350253807,
-    "motion_p90": 0.562098138747885,
-    "static_share": 0.06926406926406926,
-    "peak_db": 15.761920928955078,
-    "level_db": -32.752281188964844
-   },
-   "silence": []
-  },
-  "chat-2952894132-206": {
-   "id": "chat-2952894132-206",
-   "url": "https://www.twitch.tv/videos/2952894132",
-   "section": [
-    9252.816115,
-    9308.816115
-   ],
-   "kind": "chat",
-   "views": 57,
-   "title": "",
-   "vod": "2952894132",
-   "vod_t": 9252.816115,
-   "group": "en",
-   "login": "missmikkaa",
-   "name": "MissMikkaa",
-   "viewers": 4879,
-   "chat_score": 8.14,
-   "found_at": "2026-12-08T17:06:23.112833+00:00",
-   "spike_at": "2026-12-08T17:00:29.816115+00:00",
-   "chat": [
-    "7x LUL",
-    "5x o7",
-    "4x LOL",
-    "3x OMEGALUL",
-    "3x LMAO",
-    "3x wtf",
-    "2x jump",
-    "2x KEKW",
-    "2x HOLY",
-    "2x gg",
-    "2x OMG",
-    "HOLY FUCK",
-    "damnnnnnn",
-    "HELPPPP",
-    "shoulda jumped",
-    "😂😂😂😂",
-    "SoScared",
-    "WASTED",
-    "good one"
-   ],
-   "source": "cut from the live stream at a chat spike: 57 chatters in 15 s, 8.1x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
-   "at": "2026-12-08T17:07:00.896405+00:00",
-   "cam": [
-    1147,
-    449,
-    772,
-    543
-   ],
-   "size": [
-    1920,
-    1080
-   ],
-   "dur": 59.0,
-   "words": [
-    {
-     "word": " That",
-     "start": 0.0,
-     "end": 0.1
-    },
-    {
-     "word": " thing",
-     "start": 0.1,
-     "end": 0.28
-    },
-    {
-     "word": " wears",
-     "start": 0.28,
-     "end": 0.44
-    },
-    {
-     "word": " 666",
-     "start": 0.44,
-     "end": 0.8
-    },
-    {
-     "word": " bitties.",
-     "start": 0.8,
-     "end": 1.4
-    },
-    {
-     "word": " This",
-     "start": 17.51,
-     "end": 17.85
-    },
-    {
-     "word": " is",
-     "start": 17.85,
-     "end": 17.89
-    },
-    {
-     "word": " where",
-     "start": 17.89,
-     "end": 17.99
+     "word": " hook.",
+     "start": 26.55,
+     "end": 26.89
     },
     {
      "word": " I",
-     "start": 17.99,
-     "end": 18.15
+     "start": 27.77,
+     "end": 28.21
     },
     {
-     "word": " put",
-     "start": 18.15,
-     "end": 18.27
+     "word": " don't",
+     "start": 28.21,
+     "end": 28.33
     },
     {
-     "word": " his",
-     "start": 18.27,
-     "end": 18.43
+     "word": " have",
+     "start": 28.33,
+     "end": 28.51
     },
     {
-     "word": " body.",
-     "start": 18.43,
-     "end": 18.75
+     "word": " a",
+     "start": 28.51,
+     "end": 28.65
+    },
+    {
+     "word": " friggin'",
+     "start": 28.65,
+     "end": 28.99
+    },
+    {
+     "word": " toe,",
+     "start": 29.01,
+     "end": 29.31
+    },
+    {
+     "word": " but",
+     "start": 29.43,
+     "end": 29.67
     },
     {
      "word": " I",
-     "start": 51.11,
-     "end": 51.37
+     "start": 29.67,
+     "end": 29.71
     },
     {
-     "word": " did",
-     "start": 51.37,
-     "end": 51.53
+     "word": " just",
+     "start": 29.71,
+     "end": 29.85
+    },
+    {
+     "word": " push",
+     "start": 29.85,
+     "end": 30.03
+    },
+    {
+     "word": " it",
+     "start": 30.03,
+     "end": 30.27
+    },
+    {
+     "word": " Well,",
+     "start": 41.48,
+     "end": 41.92
+    },
+    {
+     "word": " I",
+     "start": 41.96,
+     "end": 42.04
+    },
+    {
+     "word": " succeeded.",
+     "start": 42.04,
+     "end": 42.5
+    },
+    {
+     "word": " God",
+     "start": 46.9,
+     "end": 47.3
+    },
+    {
+     "word": " damn",
+     "start": 47.3,
+     "end": 47.58
     },
     {
      "word": " it.",
-     "start": 51.53,
-     "end": 51.67
+     "start": 47.58,
+     "end": 48.24
+    },
+    {
+     "word": " But",
+     "start": 54.49,
+     "end": 54.71
+    },
+    {
+     "word": " this",
+     "start": 54.71,
+     "end": 54.95
+    },
+    {
+     "word": " one",
+     "start": 54.95,
+     "end": 55.09
+    },
+    {
+     "word": " doesn't",
+     "start": 55.09,
+     "end": 55.33
+    },
+    {
+     "word": " have",
+     "start": 55.33,
+     "end": 55.51
+    },
+    {
+     "word": " any",
+     "start": 55.51,
+     "end": 55.75
+    },
+    {
+     "word": " scuba",
+     "start": 55.75,
+     "end": 56.37
+    },
+    {
+     "word": " gear.",
+     "start": 56.37,
+     "end": 56.59
+    },
+    {
+     "word": " I",
+     "start": 56.69,
+     "end": 56.73
+    },
+    {
+     "word": " need",
+     "start": 56.73,
+     "end": 56.85
+    },
+    {
+     "word": " scuba",
+     "start": 56.85,
+     "end": 57.11
+    },
+    {
+     "word": " gear",
+     "start": 57.11,
+     "end": 57.31
+    },
+    {
+     "word": " for",
+     "start": 57.31,
+     "end": 57.43
+    },
+    {
+     "word": " this",
+     "start": 57.43,
+     "end": 57.65
+    },
+    {
+     "word": " mission",
+     "start": 57.65,
+     "end": 58.53
     }
    ],
    "metrics": {
-    "motion": 0.26555652936021035,
-    "motion_p90": 0.5475021910604732,
-    "static_share": 0.3276595744680851,
-    "peak_db": 28.253307342529297,
-    "level_db": -45.79326248168945
+    "motion": 0.44884488448844884,
+    "motion_p90": 0.6570297029702971,
+    "static_share": 0.10699588477366255,
+    "peak_db": 13.076250076293945,
+    "level_db": -32.568485260009766
    },
    "silence": []
   }
@@ -6886,8 +6739,34 @@
     "youtube": "2026-12-08T16:02:36.948320+00:00"
    },
    "sent_at": "2026-12-08T16:02:36.948320+00:00"
+  },
+  "chat-2952894132-206": {
+   "artifact": "shelf-48114401852",
+   "run": "48114401852",
+   "at": "2026-12-08T17:29:15.291660+00:00",
+   "found": "2026-12-08T17:28:53.353575+00:00",
+   "login": "missmikkaa",
+   "name": "MissMikkaa",
+   "group": "en",
+   "kind": "chat",
+   "score": 6,
+   "url": "https://www.twitch.tv/videos/2952894132",
+   "section": [
+    9252.816115,
+    9308.816115
+   ],
+   "vod": "2952894132",
+   "vod_t": 9252.816115,
+   "title": "",
+   "caption": "MissMikkaa stared into a haunted mine pit. The ghost stared back 👻💀",
+   "hook": "Ghost in the mine",
+   "video": "missmikkaa_52894132-206_vertical.mp4",
+   "cover": "missmikkaa_52894132-206_cover.jpg",
+   "cover_ms": 200,
+   "volume": -18.7,
+   "seconds": 22.6
   }
  },
- "checked_n": 1995,
+ "checked_n": 1996,
  "check_errors": {}
 }
