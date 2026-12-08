@@ -5323,6 +5323,145 @@
     "level_db": -32.752281188964844
    },
    "silence": []
+  },
+  "chat-2952894132-206": {
+   "id": "chat-2952894132-206",
+   "url": "https://www.twitch.tv/videos/2952894132",
+   "section": [
+    9252.816115,
+    9308.816115
+   ],
+   "kind": "chat",
+   "views": 57,
+   "title": "",
+   "vod": "2952894132",
+   "vod_t": 9252.816115,
+   "group": "en",
+   "login": "missmikkaa",
+   "name": "MissMikkaa",
+   "viewers": 4879,
+   "chat_score": 8.14,
+   "found_at": "2026-12-08T17:06:23.112833+00:00",
+   "spike_at": "2026-12-08T17:00:29.816115+00:00",
+   "chat": [
+    "7x LUL",
+    "5x o7",
+    "4x LOL",
+    "3x OMEGALUL",
+    "3x LMAO",
+    "3x wtf",
+    "2x jump",
+    "2x KEKW",
+    "2x HOLY",
+    "2x gg",
+    "2x OMG",
+    "HOLY FUCK",
+    "damnnnnnn",
+    "HELPPPP",
+    "shoulda jumped",
+    "😂😂😂😂",
+    "SoScared",
+    "WASTED",
+    "good one"
+   ],
+   "source": "cut from the live stream at a chat spike: 57 chatters in 15 s, 8.1x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-08T17:07:00.896405+00:00",
+   "cam": [
+    1147,
+    449,
+    772,
+    543
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 59.0,
+   "words": [
+    {
+     "word": " That",
+     "start": 0.0,
+     "end": 0.1
+    },
+    {
+     "word": " thing",
+     "start": 0.1,
+     "end": 0.28
+    },
+    {
+     "word": " wears",
+     "start": 0.28,
+     "end": 0.44
+    },
+    {
+     "word": " 666",
+     "start": 0.44,
+     "end": 0.8
+    },
+    {
+     "word": " bitties.",
+     "start": 0.8,
+     "end": 1.4
+    },
+    {
+     "word": " This",
+     "start": 17.51,
+     "end": 17.85
+    },
+    {
+     "word": " is",
+     "start": 17.85,
+     "end": 17.89
+    },
+    {
+     "word": " where",
+     "start": 17.89,
+     "end": 17.99
+    },
+    {
+     "word": " I",
+     "start": 17.99,
+     "end": 18.15
+    },
+    {
+     "word": " put",
+     "start": 18.15,
+     "end": 18.27
+    },
+    {
+     "word": " his",
+     "start": 18.27,
+     "end": 18.43
+    },
+    {
+     "word": " body.",
+     "start": 18.43,
+     "end": 18.75
+    },
+    {
+     "word": " I",
+     "start": 51.11,
+     "end": 51.37
+    },
+    {
+     "word": " did",
+     "start": 51.37,
+     "end": 51.53
+    },
+    {
+     "word": " it.",
+     "start": 51.53,
+     "end": 51.67
+    }
+   ],
+   "metrics": {
+    "motion": 0.26555652936021035,
+    "motion_p90": 0.5475021910604732,
+    "static_share": 0.3276595744680851,
+    "peak_db": 28.253307342529297,
+    "level_db": -45.79326248168945
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -6749,6 +6888,6 @@
    "sent_at": "2026-12-08T16:02:36.948320+00:00"
   }
  },
- "checked_n": 1994,
+ "checked_n": 1995,
  "check_errors": {}
 }
