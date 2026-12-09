@@ -4957,6 +4957,14 @@
    "kind": "chat",
    "vod": "2953337142",
    "vod_t": 10487.062977
+  },
+  "chat-2953113394-695": {
+   "at": "2026-12-09T04:02:40.390015+00:00",
+   "why": "streamer fills the screen, no gameplay",
+   "login": "hasanabi",
+   "kind": "chat",
+   "vod": "2953113394",
+   "vod_t": 31275.920772
   }
  },
  "pending": {
@@ -10763,37 +10771,6 @@
    "volume": -16.4,
    "seconds": 27.6
   },
-  "chat-2952158941-439": {
-   "artifact": "shelf-47949227440",
-   "run": "47949227440",
-   "at": "2026-12-08T00:19:54.963500+00:00",
-   "found": "2026-12-08T00:19:40.575663+00:00",
-   "login": "shroud",
-   "name": "shroud",
-   "group": "en",
-   "kind": "chat",
-   "score": 6,
-   "url": "https://www.twitch.tv/videos/2952158941",
-   "section": [
-    19753.827044,
-    19809.827044
-   ],
-   "vod": "2952158941",
-   "vod_t": 19753.827044,
-   "title": "",
-   "caption": "Shroud wanted to arrive in style. The wheelie ended face down at the gate 🚲💀",
-   "hook": "Arrive in style",
-   "video": "shroud_52158941-439_vertical.mp4",
-   "cover": "shroud_52158941-439_cover.jpg",
-   "cover_ms": 200,
-   "volume": -20.4,
-   "seconds": 20.1,
-   "sent": {
-    "tiktok": "2026-12-08T16:02:36.948320+00:00",
-    "youtube": "2026-12-08T16:02:36.948320+00:00"
-   },
-   "sent_at": "2026-12-08T16:02:36.948320+00:00"
-  },
   "chat-2952894132-206": {
    "artifact": "shelf-48114401852",
    "run": "48114401852",
@@ -10878,6 +10855,6 @@
    "seconds": 23.6
   }
  },
- "checked_n": 2045,
+ "checked_n": 2046,
  "check_errors": {}
 }
