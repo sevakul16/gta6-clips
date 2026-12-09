@@ -4911,7 +4911,100 @@
    "vod_t": 10688.565472
   }
  },
- "pending": {},
+ "pending": {
+  "HeadstrongCarelessFungusKeepo-phapPP5kzJLOua99": {
+   "id": "HeadstrongCarelessFungusKeepo-phapPP5kzJLOua99",
+   "vod": "2952568024",
+   "vod_t": 3577,
+   "group": "en",
+   "views": 5002,
+   "title": "showering with jacket on",
+   "url": "https://www.twitch.tv/samwitch/clip/HeadstrongCarelessFungusKeepo-phapPP5kzJLOua99",
+   "section": null,
+   "kind": "clip",
+   "hot": true,
+   "login": "samwitch",
+   "name": "Samwitch",
+   "source": "Twitch clip made by a viewer, 5002 views: one of the most viewed GTA 6 clips on Twitch right now, titled \"showering with jacket on\"",
+   "at": "2026-12-09T09:12:31.252101+00:00",
+   "cam": [
+    1353,
+    203,
+    567,
+    399
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 25.3,
+   "words": [
+    {
+     "word": " Wait,",
+     "start": 0.85,
+     "end": 1.37
+    },
+    {
+     "word": " that's",
+     "start": 1.41,
+     "end": 1.63
+    },
+    {
+     "word": " our",
+     "start": 1.63,
+     "end": 1.73
+    },
+    {
+     "word": " house.",
+     "start": 1.73,
+     "end": 2.09
+    },
+    {
+     "word": " Okay.",
+     "start": 2.33,
+     "end": 2.55
+    },
+    {
+     "word": " Wait,",
+     "start": 2.81,
+     "end": 3.09
+    },
+    {
+     "word": " so",
+     "start": 3.15,
+     "end": 3.33
+    },
+    {
+     "word": " he's",
+     "start": 3.33,
+     "end": 3.57
+    },
+    {
+     "word": " in",
+     "start": 3.57,
+     "end": 3.71
+    },
+    {
+     "word": " our",
+     "start": 3.71,
+     "end": 3.87
+    },
+    {
+     "word": " house",
+     "start": 3.87,
+     "end": 4.29
+    }
+   ],
+   "metrics": {
+    "motion": 0.07311320754716981,
+    "motion_p90": 0.42705188679245293,
+    "static_share": 0.12,
+    "peak_db": 15.986133575439453,
+    "level_db": -34.206214904785156
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -6388,6 +6481,6 @@
    "seconds": 23.6
   }
  },
- "checked_n": 2048,
+ "checked_n": 2049,
  "check_errors": {}
 }
