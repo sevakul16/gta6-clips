@@ -2600,7 +2600,21 @@
    "vod": "2953814715",
    "vod_t": 7440.494854,
    "hook": "The eviction notice",
-   "request_id": "0f9dfbdd02d547118b0571352ca8a045"
+   "request_id": "0f9dfbdd02d547118b0571352ca8a045",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "https://www.youtube.com/watch?v=TH-QdLPalts",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    },
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7717445037566545191"
+    }
+   ]
   }
  },
  "rejected": {
