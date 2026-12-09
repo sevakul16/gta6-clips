@@ -2584,70 +2584,6 @@
   }
  },
  "rejected": {
-  "CoyTenderDelicataSaltBae-i8lQdxreDY67gR1z": {
-   "at": "2026-12-06T19:23:06.001443+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "cohhcarnage",
-   "kind": "clip",
-   "vod": null,
-   "vod_t": null
-  },
-  "KitschyRenownedMangetoutCurseLit-4y790nMkg3_49cOc": {
-   "at": "2026-12-06T19:23:06.001800+00:00",
-   "why": "editor: 3/10, Viewer clip: the character carries bags of food into a diner, a story hug cutscene starts and the streamer shouts asking where the burgers went; the joke is only in the speech, romantic story scene, very quiet sound",
-   "login": "dianarice",
-   "kind": "clip",
-   "vod": null,
-   "vod_t": null
-  },
-  "chat-2951058966-322": {
-   "at": "2026-12-06T19:23:06.002224+00:00",
-   "why": "editor: 2/10, Dark story cutscene with a shoot or spare choice over a kneeling character; story content, no player-driven event",
-   "login": "missmikkaa",
-   "kind": "chat",
-   "vod": "2951058966",
-   "vod_t": 14485.030883
-  },
-  "chat-2951133094-147": {
-   "at": "2026-12-06T19:23:06.002629+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "vei",
-   "kind": "chat",
-   "vod": "2951133094",
-   "vod_t": 6582.515424
-  },
-  "chat-2951133094-149": {
-   "at": "2026-12-06T19:23:06.003080+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "vei",
-   "kind": "chat",
-   "vod": "2951133094",
-   "vod_t": 6677.368783
-  },
-  "chat-2951133094-178": {
-   "at": "2026-12-06T19:23:06.003529+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "vei",
-   "kind": "chat",
-   "vod": "2951133094",
-   "vod_t": 7978.964924
-  },
-  "chat-2951133094-164": {
-   "at": "2026-12-06T19:23:06.004025+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "vei",
-   "kind": "chat",
-   "vod": "2951133094",
-   "vod_t": 7377.633232
-  },
-  "chat-2951133094-182": {
-   "at": "2026-12-06T19:23:06.004517+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "vei",
-   "kind": "chat",
-   "vod": "2951133094",
-   "vod_t": 8174.003218
-  },
   "chat-2951235053-152": {
    "at": "2026-12-06T20:29:13.600552+00:00",
    "why": "editor: no webcam in the picture",
@@ -4905,7 +4841,227 @@
    "vod_t": 13653.103918
   }
  },
- "pending": {},
+ "pending": {
+  "chat-2953814715-386": {
+   "id": "chat-2953814715-386",
+   "url": "https://www.twitch.tv/videos/2953814715",
+   "section": [
+    17350.575952,
+    17406.575952
+   ],
+   "kind": "chat",
+   "views": 42,
+   "title": "",
+   "vod": "2953814715",
+   "vod_t": 17350.575952,
+   "group": "en",
+   "login": "missmikkaa",
+   "name": "MissMikkaa",
+   "viewers": 4748,
+   "chat_score": 4.67,
+   "found_at": "2026-12-09T19:34:30.687334+00:00",
+   "spike_at": "2026-12-09T19:21:57.575952+00:00",
+   "chat": [
+    "7x o7",
+    "3x KEKW",
+    "2x oh no",
+    "2x Dead",
+    "2x LUL",
+    "2x OM",
+    "XDD",
+    "OMEGALUL ON HIS HEAD",
+    "DAMN",
+    "oof",
+    "ops",
+    "lmao",
+    "Headshot",
+    "oh shit"
+   ],
+   "source": "cut from the live stream at a chat spike: 42 chatters in 15 s, 4.7x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-09T19:34:57.078276+00:00",
+   "cam": [
+    1101,
+    440,
+    819,
+    576
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 57.0,
+   "words": [
+    {
+     "word": " Something",
+     "start": 2.0,
+     "end": 2.56
+    },
+    {
+     "word": " is",
+     "start": 2.56,
+     "end": 2.76
+    },
+    {
+     "word": " flipping",
+     "start": 2.76,
+     "end": 3.12
+    },
+    {
+     "word": " that",
+     "start": 3.12,
+     "end": 4.8
+    },
+    {
+     "word": " much",
+     "start": 4.8,
+     "end": 5.0
+    },
+    {
+     "word": " is",
+     "start": 5.0,
+     "end": 5.14
+    },
+    {
+     "word": " clear.",
+     "start": 5.14,
+     "end": 5.42
+    },
+    {
+     "word": " See",
+     "start": 6.14,
+     "end": 6.66
+    },
+    {
+     "word": " it's",
+     "start": 6.66,
+     "end": 6.92
+    },
+    {
+     "word": " going",
+     "start": 6.92,
+     "end": 7.08
+    },
+    {
+     "word": " up",
+     "start": 7.08,
+     "end": 7.34
+    },
+    {
+     "word": " there",
+     "start": 7.34,
+     "end": 7.62
+    },
+    {
+     "word": " Okay,",
+     "start": 31.64,
+     "end": 32.16
+    },
+    {
+     "word": " oh,",
+     "start": 38.11,
+     "end": 38.63
+    },
+    {
+     "word": " oh,",
+     "start": 38.63,
+     "end": 39.17
+    },
+    {
+     "word": " that's",
+     "start": 39.17,
+     "end": 39.51
+    },
+    {
+     "word": " bad.",
+     "start": 39.51,
+     "end": 39.73
+    },
+    {
+     "word": " Oh,",
+     "start": 39.89,
+     "end": 40.07
+    },
+    {
+     "word": " that's",
+     "start": 40.13,
+     "end": 40.31
+    },
+    {
+     "word": " really",
+     "start": 40.31,
+     "end": 40.45
+    },
+    {
+     "word": " bad.",
+     "start": 40.45,
+     "end": 40.75
+    },
+    {
+     "word": " Oh,",
+     "start": 40.81,
+     "end": 41.25
+    },
+    {
+     "word": " Lucia.",
+     "start": 41.39,
+     "end": 41.73
+    },
+    {
+     "word": " I'm",
+     "start": 41.97,
+     "end": 42.07
+    },
+    {
+     "word": " sorry.",
+     "start": 42.07,
+     "end": 42.41
+    },
+    {
+     "word": " Holy",
+     "start": 42.67,
+     "end": 43.19
+    },
+    {
+     "word": " shit",
+     "start": 43.19,
+     "end": 43.57
+    },
+    {
+     "word": " I",
+     "start": 49.12,
+     "end": 49.64
+    },
+    {
+     "word": " did",
+     "start": 55.3,
+     "end": 55.82
+    },
+    {
+     "word": " those",
+     "start": 55.82,
+     "end": 56.04
+    },
+    {
+     "word": " bad",
+     "start": 56.04,
+     "end": 56.3
+    }
+   ],
+   "metrics": {
+    "motion": 0.059533532988474455,
+    "motion_p90": 0.522225247300118,
+    "static_share": 0.34801762114537443,
+    "peak_db": 11.479394912719727,
+    "level_db": -25.46847915649414
+   },
+   "silence": [
+    [
+     53.0,
+     2.0
+    ]
+   ]
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -6408,6 +6564,6 @@
    "seconds": 26.1
   }
  },
- "checked_n": 2075,
+ "checked_n": 2076,
  "check_errors": {}
 }
