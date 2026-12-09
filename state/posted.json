@@ -4983,7 +4983,100 @@
    "vod_t": 32193.233427
   }
  },
- "pending": {},
+ "pending": {
+  "chat-2953493125-238": {
+   "id": "chat-2953493125-238",
+   "url": "https://www.twitch.tv/videos/2953493125",
+   "section": [
+    10688.565472,
+    10744.565472
+   ],
+   "kind": "chat",
+   "views": 37,
+   "title": "",
+   "vod": "2953493125",
+   "vod_t": 10688.565472,
+   "group": "en",
+   "login": "quarterjade",
+   "name": "QuarterJade",
+   "viewers": 3532,
+   "chat_score": 2.85,
+   "found_at": "2026-12-09T05:59:42.864658+00:00",
+   "spike_at": "2026-12-09T05:59:05.565472+00:00",
+   "chat": [
+    "5x LOL",
+    "2x CINEMA",
+    "2x LO",
+    "2x OMG",
+    "not ride or die at all",
+    "o",
+    "Aint no way LOL",
+    "This feels very familiar…",
+    "imagine john did that",
+    "L BF",
+    "good luck love you",
+    "LEFT HER?"
+   ],
+   "source": "cut from the live stream at a chat spike: 37 chatters in 15 s, 2.8x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-09T06:01:31.111617+00:00",
+   "cam": [
+    0,
+    119,
+    470,
+    331
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 63.7,
+   "words": [
+    {
+     "word": " Clumsy,",
+     "start": 4.66,
+     "end": 5.12
+    },
+    {
+     "word": " clunky,",
+     "start": 5.3,
+     "end": 5.68
+    },
+    {
+     "word": " clunky",
+     "start": 5.82,
+     "end": 6.18
+    },
+    {
+     "word": " complex.",
+     "start": 6.18,
+     "end": 6.56
+    },
+    {
+     "word": " Oh,",
+     "start": 33.47,
+     "end": 33.67
+    },
+    {
+     "word": " I'm",
+     "start": 33.69,
+     "end": 33.77
+    },
+    {
+     "word": " pale.",
+     "start": 33.77,
+     "end": 33.97
+    }
+   ],
+   "metrics": {
+    "motion": 0.47575528700906344,
+    "motion_p90": 0.665929003021148,
+    "static_share": 0.027559055118110236,
+    "peak_db": 4.105218887329102,
+    "level_db": -22.18183135986328
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -6460,6 +6553,6 @@
    "seconds": 23.6
   }
  },
- "checked_n": 2047,
+ "checked_n": 2048,
  "check_errors": {}
 }
