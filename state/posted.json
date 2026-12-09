@@ -4681,7 +4681,100 @@
    "vod_t": 18867.657816
   }
  },
- "pending": {},
+ "pending": {
+  "MoldyElegantMinkBudStar-77omBrgmkjXG723Z": {
+   "id": "MoldyElegantMinkBudStar-77omBrgmkjXG723Z",
+   "vod": "2954015089",
+   "vod_t": 2523,
+   "group": "ru",
+   "views": 1315,
+   "title": "Пасхалка на ОНО",
+   "url": "https://www.twitch.tv/happydies/clip/MoldyElegantMinkBudStar-77omBrgmkjXG723Z",
+   "section": null,
+   "kind": "clip",
+   "hot": true,
+   "login": "happydies",
+   "name": "HappyDies",
+   "source": "Twitch clip made by a viewer, 1315 views: one of the most viewed GTA 6 clips on Twitch right now, titled \"Пасхалка на ОНО\"",
+   "at": "2026-12-09T22:46:29.006937+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 42.5,
+   "words": [
+    {
+     "word": " unless",
+     "start": 0.0,
+     "end": 0.56
+    },
+    {
+     "word": " все",
+     "start": 14.02,
+     "end": 15.16
+    },
+    {
+     "word": " да",
+     "start": 16.73,
+     "end": 17.87
+    },
+    {
+     "word": " вот",
+     "start": 29.58,
+     "end": 31.1
+    },
+    {
+     "word": " такая",
+     "start": 35.26,
+     "end": 36.66
+    },
+    {
+     "word": " вот",
+     "start": 36.66,
+     "end": 37.08
+    },
+    {
+     "word": " такая",
+     "start": 37.08,
+     "end": 39.98
+    },
+    {
+     "word": " вот",
+     "start": 39.98,
+     "end": 40.16
+    },
+    {
+     "word": " небольшая",
+     "start": 40.16,
+     "end": 40.64
+    },
+    {
+     "word": " пасхалочка",
+     "start": 40.64,
+     "end": 41.22
+    },
+    {
+     "word": " на",
+     "start": 41.22,
+     "end": 41.44
+    },
+    {
+     "word": " ану",
+     "start": 41.44,
+     "end": 41.82
+    }
+   ],
+   "metrics": {
+    "motion": 0.4897222222222222,
+    "motion_p90": 0.7875,
+    "static_share": 0.029585798816568046,
+    "peak_db": 19.655847549438477,
+    "level_db": -41.86421203613281
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -6184,6 +6277,6 @@
    "seconds": 26.1
   }
  },
- "checked_n": 2078,
+ "checked_n": 2079,
  "check_errors": {}
 }
