@@ -4823,7 +4823,230 @@
    "vod_t": 6118
   }
  },
- "pending": {},
+ "pending": {
+  "GorgeousAgitatedSandwichOneHand-WOt4JuuRjP7ZM0d2": {
+   "id": "GorgeousAgitatedSandwichOneHand-WOt4JuuRjP7ZM0d2",
+   "vod": "2951929879",
+   "vod_t": 2784,
+   "group": "ru",
+   "views": 1000,
+   "title": "стилек",
+   "url": "https://www.twitch.tv/makar_fun/clip/GorgeousAgitatedSandwichOneHand-WOt4JuuRjP7ZM0d2",
+   "section": null,
+   "kind": "clip",
+   "hot": true,
+   "login": "makar_fun",
+   "name": "MAKAR_FUN",
+   "source": "Twitch clip made by a viewer, 1000 views: one of the most viewed GTA 6 clips on Twitch right now, titled \"стилек\"",
+   "at": "2026-12-09T12:52:26.733832+00:00",
+   "cam": [
+    1491,
+    124,
+    424,
+    298
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 31.5,
+   "words": [
+    {
+     "word": " привык,",
+     "start": 0.59,
+     "end": 1.19
+    },
+    {
+     "word": " привык,",
+     "start": 1.21,
+     "end": 1.49
+    },
+    {
+     "word": " привык.",
+     "start": 1.65,
+     "end": 1.75
+    },
+    {
+     "word": " Лё,",
+     "start": 1.75,
+     "end": 2.13
+    },
+    {
+     "word": " как",
+     "start": 2.27,
+     "end": 2.47
+    },
+    {
+     "word": " она",
+     "start": 2.47,
+     "end": 2.73
+    },
+    {
+     "word": " садит!",
+     "start": 2.73,
+     "end": 3.37
+    },
+    {
+     "word": " Легенда!",
+     "start": 4.15,
+     "end": 4.71
+    },
+    {
+     "word": " Это",
+     "start": 5.07,
+     "end": 5.27
+    },
+    {
+     "word": " моя",
+     "start": 5.27,
+     "end": 5.51
+    },
+    {
+     "word": " девочка.",
+     "start": 5.51,
+     "end": 6.05
+    },
+    {
+     "word": " Но",
+     "start": 7.67,
+     "end": 8.23
+    },
+    {
+     "word": " бутылки,",
+     "start": 8.23,
+     "end": 8.65
+    },
+    {
+     "word": " она",
+     "start": 8.65,
+     "end": 8.81
+    },
+    {
+     "word": " у",
+     "start": 8.81,
+     "end": 8.89
+    },
+    {
+     "word": " меня",
+     "start": 8.89,
+     "end": 9.01
+    },
+    {
+     "word": " по",
+     "start": 9.01,
+     "end": 9.17
+    },
+    {
+     "word": "-особенному",
+     "start": 9.17,
+     "end": 9.69
+    },
+    {
+     "word": " выкидывает.",
+     "start": 9.69,
+     "end": 10.27
+    },
+    {
+     "word": " Она",
+     "start": 19.6,
+     "end": 20.16
+    },
+    {
+     "word": " просто",
+     "start": 20.16,
+     "end": 20.42
+    },
+    {
+     "word": " чертовка",
+     "start": 20.42,
+     "end": 21.02
+    },
+    {
+     "word": " у",
+     "start": 21.02,
+     "end": 21.1
+    },
+    {
+     "word": " меня.",
+     "start": 21.1,
+     "end": 21.18
+    },
+    {
+     "word": " Паша,",
+     "start": 21.92,
+     "end": 22.32
+    },
+    {
+     "word": " пойдём",
+     "start": 22.5,
+     "end": 22.74
+    },
+    {
+     "word": " жать.",
+     "start": 22.74,
+     "end": 23.06
+    },
+    {
+     "word": " А",
+     "start": 25.96,
+     "end": 26.52
+    },
+    {
+     "word": " у",
+     "start": 26.52,
+     "end": 26.9
+    },
+    {
+     "word": " неё",
+     "start": 26.9,
+     "end": 27.06
+    },
+    {
+     "word": " только",
+     "start": 27.06,
+     "end": 27.26
+    },
+    {
+     "word": " стелёк.",
+     "start": 27.26,
+     "end": 27.84
+    },
+    {
+     "word": " Я",
+     "start": 29.02,
+     "end": 29.42
+    },
+    {
+     "word": " тоже",
+     "start": 29.42,
+     "end": 29.6
+    },
+    {
+     "word": " что",
+     "start": 29.6,
+     "end": 29.8
+    },
+    {
+     "word": "-то",
+     "start": 29.8,
+     "end": 29.9
+    },
+    {
+     "word": " хочу.",
+     "start": 29.9,
+     "end": 30.18
+    }
+   ],
+   "metrics": {
+    "motion": 0.4364973262032086,
+    "motion_p90": 0.7555407011289365,
+    "static_share": 0.104,
+    "peak_db": 21.30363655090332,
+    "level_db": -46.07154846191406
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -6269,6 +6492,6 @@
    "seconds": 23.6
   }
  },
- "checked_n": 2050,
+ "checked_n": 2051,
  "check_errors": {}
 }
