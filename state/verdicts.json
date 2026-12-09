@@ -1,12 +1,4 @@
 {
- "MushyInterestingAyeayeBleedPurple-PgyroBkZ8Cs9Zife": {
-  "at": "2026-12-07T13:13:16.967444+00:00",
-  "moment_score": 2,
-  "what_happens": "Viewer clip: scripted mystery scene, the hero lifts a floor panel in an abandoned shack and finds a skeleton, only game dialogue. No webcam and no avatar on the stream, scripted examine scene, no event and no streamer reaction",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
  "chat-2951925522-104": {
   "at": "2026-12-07T14:14:39.098088+00:00",
   "moment_score": 5,
@@ -1435,6 +1427,40 @@
   "what_happens": "Two streamers comment on the heroine drinking and tossing a bottle in a sandwich shop, then walking out; no gameplay event, bookmaker banner sits on the webcam frame",
   "gameplay_visible": true,
   "gambling_ad": true,
+  "caption": ""
+ },
+ "chat-2953769801-18": {
+  "at": "2026-12-09T14:14:16.226669+00:00",
+  "moment_score": 6,
+  "what_happens": "Bright day, rooftop car park: after promising a flip the streamer rides a dirt bike off a stunt ramp, the bike launches absurdly high, the rider floats in a dark sky, falls through a white glare while the streamer sings a line, and ends face down on a street; chat spiked 4.8x; kept part starts after an unrelated donation read",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": "Cohh took a rooftop stunt jump. GTA 6 sent the bike straight to heaven 🚀💀",
+  "keep_start": 29.0,
+  "keep_end": 56.0,
+  "cam": [
+   0.0,
+   0.375,
+   0.21,
+   0.2625
+  ],
+  "hook": "Straight to heaven",
+  "cover_at": 39.2
+ },
+ "chat-2953769801-21": {
+  "at": "2026-12-09T14:14:16.281861+00:00",
+  "moment_score": 4,
+  "what_happens": "Dim multi storey car park: riding a motorcycle up the levels for a quest, a small fall off the bike with a pun about it, then walking up the stairs; dark picture, minor fall, no setup",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2953769801-57": {
+  "at": "2026-12-09T14:14:16.340358+00:00",
+  "moment_score": 4,
+  "what_happens": "Daytime robbery of bikers at gunpoint with people left on the ground, takes a cash bag and a dirt bike, police chase ends with a crash and wasted; violence against passers-by is the setup, ordinary chase death, long and loose",
+  "gameplay_visible": true,
+  "gambling_ad": false,
   "caption": ""
  }
 }
