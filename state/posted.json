@@ -2550,14 +2550,6 @@
   }
  },
  "rejected": {
-  "chat-2950408272-569": {
-   "at": "2026-12-06T05:05:25.556304+00:00",
-   "why": "picture is almost static (motion 0.01)",
-   "login": "penta",
-   "kind": "chat",
-   "vod": "2950408272",
-   "vod_t": 25572.509887
-  },
   "chat-2950521457-405": {
    "at": "2026-12-06T05:27:51.112244+00:00",
    "why": "picture is almost static (motion 0.03)",
@@ -5013,190 +5005,17 @@
    "kind": "chat",
    "vod": "2953337142",
    "vod_t": 13382.875072
-  }
- },
- "pending": {
+  },
   "chat-2953113394-716": {
-   "id": "chat-2953113394-716",
-   "url": "https://www.twitch.tv/videos/2953113394",
-   "section": [
-    32193.233427,
-    32249.233427
-   ],
-   "kind": "chat",
-   "views": 115,
-   "title": "",
-   "vod": "2953113394",
-   "vod_t": 32193.233427,
-   "group": "en",
+   "at": "2026-12-09T05:17:49.735048+00:00",
+   "why": "editor: 3/10, Scripted mission in a nearly black green lit cave: scuffle with a character, the hero is killed, wasted screen; picture too dark, ordinary mission death with no verbal setup",
    "login": "hasanabi",
-   "name": "HasanAbi",
-   "viewers": 14122,
-   "chat_score": 2.56,
-   "found_at": "2026-12-09T04:23:28.785276+00:00",
-   "spike_at": "2026-12-09T04:11:15.233427+00:00",
-   "chat": [
-    "6x YES",
-    "4x KEKW",
-    "4x lmao",
-    "3x Nooo",
-    "3x OMEGALUL",
-    "3x KEKL",
-    "3x D:",
-    "3x ?",
-    "3x wtf",
-    "2x Yeah",
-    "2x BRUH",
-    "2x LOL",
-    "fbfjfhfjfj",
-    "Nice",
-    "oooh",
-    "???????????",
-    "bro are u fr",
-    "??????????????????????",
-    "?????",
-    "NOOOOOOOOOOOOOOOOOOOOO"
-   ],
-   "source": "cut from the live stream at a chat spike: 115 chatters in 15 s, 2.6x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
-   "at": "2026-12-09T04:23:53.056218+00:00",
-   "cam": [
-    1511,
-    399,
-    327,
-    230
-   ],
-   "size": [
-    1920,
-    1080
-   ],
-   "dur": 56.0,
-   "words": [
-    {
-     "word": " wait",
-     "start": 18.18,
-     "end": 18.82
-    },
-    {
-     "word": " did",
-     "start": 18.82,
-     "end": 19.14
-    },
-    {
-     "word": " he",
-     "start": 19.14,
-     "end": 19.22
-    },
-    {
-     "word": " do",
-     "start": 19.22,
-     "end": 19.8
-    },
-    {
-     "word": " you",
-     "start": 26.62,
-     "end": 26.76
-    },
-    {
-     "word": " fucking",
-     "start": 26.76,
-     "end": 27.06
-    },
-    {
-     "word": " idiot",
-     "start": 27.06,
-     "end": 27.4
-    },
-    {
-     "word": " wait",
-     "start": 27.4,
-     "end": 28.98
-    },
-    {
-     "word": " I",
-     "start": 28.98,
-     "end": 29.94
-    },
-    {
-     "word": " should",
-     "start": 29.94,
-     "end": 30.1
-    },
-    {
-     "word": " have",
-     "start": 30.1,
-     "end": 30.22
-    },
-    {
-     "word": " just",
-     "start": 30.22,
-     "end": 30.32
-    },
-    {
-     "word": " shot",
-     "start": 30.32,
-     "end": 30.64
-    },
-    {
-     "word": " him",
-     "start": 30.64,
-     "end": 30.78
-    },
-    {
-     "word": " there",
-     "start": 30.78,
-     "end": 30.96
-    },
-    {
-     "word": " right",
-     "start": 30.96,
-     "end": 31.32
-    },
-    {
-     "word": " where",
-     "start": 32.24,
-     "end": 32.88
-    },
-    {
-     "word": " are",
-     "start": 32.88,
-     "end": 33.04
-    },
-    {
-     "word": " you",
-     "start": 33.04,
-     "end": 33.18
-    },
-    {
-     "word": " wait",
-     "start": 33.18,
-     "end": 33.9
-    },
-    {
-     "word": " what",
-     "start": 48.11,
-     "end": 48.73
-    },
-    {
-     "word": " that's",
-     "start": 52.57,
-     "end": 53.79
-    },
-    {
-     "word": " incredible",
-     "start": 53.79,
-     "end": 54.25
-    }
-   ],
-   "metrics": {
-    "motion": 0.04703328509406657,
-    "motion_p90": 0.33173661360347323,
-    "static_share": 0.21973094170403587,
-    "peak_db": 8.6041259765625,
-    "level_db": -26.893932342529297
-   },
-   "silence": []
+   "kind": "chat",
+   "vod": "2953113394",
+   "vod_t": 32193.233427
   }
  },
+ "pending": {},
  "pool": {},
  "no_vod": {},
  "holds": {
