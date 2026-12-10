@@ -2634,7 +2634,21 @@
    "vod": "2954224405",
    "vod_t": 28271.432715,
    "hook": "It's a sign",
-   "request_id": "d87aeed93b2245b5a97a3cf548a64761"
+   "request_id": "d87aeed93b2245b5a97a3cf548a64761",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "https://www.youtube.com/watch?v=MUjEGRUXxm0",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    },
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7717710256540863777"
+    }
+   ]
   }
  },
  "rejected": {
@@ -4613,6 +4627,14 @@
    "kind": "chat",
    "vod": "2954681106",
    "vod_t": 8107.743724
+  },
+  "chat-2954681106-307": {
+   "at": "2026-12-10T17:00:40.032542+00:00",
+   "why": "picture is almost static (motion 0.01)",
+   "login": "cohhcarnage",
+   "kind": "chat",
+   "vod": "2954681106",
+   "vod_t": 13799.175953
   }
  },
  "pending": {
@@ -6970,6 +6992,6 @@
    "sent_at": "2026-12-10T16:17:11.152533+00:00"
   }
  },
- "checked_n": 2131,
+ "checked_n": 2132,
  "check_errors": {}
 }
