@@ -2652,62 +2652,6 @@
   }
  },
  "rejected": {
-  "chat-2952054312-53": {
-   "at": "2026-12-07T17:34:20.375490+00:00",
-   "why": "editor: 2/10, Night walk through a park, phone car delivery menu, dark parking garage, chat poll about a car; no event.",
-   "login": "bratishkinoff",
-   "kind": "chat",
-   "vod": "2952054312",
-   "vod_t": 2349.12194
-  },
-  "chat-2952054312-70": {
-   "at": "2026-12-07T17:34:20.375946+00:00",
-   "why": "editor: 2/10, Scripted date walk of the heroes into a rooftop bar lobby, raid greetings in chat; no event.",
-   "login": "bratishkinoff",
-   "kind": "chat",
-   "vod": "2952054312",
-   "vod_t": 3144.091659
-  },
-  "chat-2951925522-313": {
-   "at": "2026-12-07T17:34:20.376398+00:00",
-   "why": "editor: 3/10, Night ride to a scripted stranger encounter: a stranger asks for help loading a couch into a pickup, clip ends before any payoff; dark, no event.",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2951925522",
-   "vod_t": 14087.310301
-  },
-  "chat-2951925522-319": {
-   "at": "2026-12-07T17:34:20.376846+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2951925522",
-   "vod_t": 14341.903982
-  },
-  "chat-2951925522-330": {
-   "at": "2026-12-07T17:34:20.377328+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2951925522",
-   "vod_t": 14816.888414
-  },
-  "chat-2951925522-353": {
-   "at": "2026-12-07T17:34:20.377805+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2951925522",
-   "vod_t": 15846.399527
-  },
-  "chat-2951925522-359": {
-   "at": "2026-12-07T17:34:20.378353+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2951925522",
-   "vod_t": 16126.064353
-  },
   "chat-2951870604-594": {
    "at": "2026-12-07T17:57:31.651595+00:00",
    "why": "picture is almost static (motion 0.04)",
@@ -4659,6 +4603,22 @@
    "kind": "chat",
    "vod": "2954681106",
    "vod_t": 11084.877124
+  },
+  "KnottyWonderfulMacaroniPupper-IFiSXiI6jWixymww": {
+   "at": "2026-12-10T17:43:48.985185+00:00",
+   "why": "picture is almost static (motion 0.02)",
+   "login": "murobenzoo",
+   "kind": "clip",
+   "vod": "2953060479",
+   "vod_t": 16979
+  },
+  "chat-2954681106-354": {
+   "at": "2026-12-10T17:44:41.360976+00:00",
+   "why": "picture is almost static (motion 0.01)",
+   "login": "cohhcarnage",
+   "kind": "chat",
+   "vod": "2954681106",
+   "vod_t": 15908.331418
   }
  },
  "pending": {
@@ -4938,6 +4898,336 @@
     "static_share": 0.02092050209205021,
     "peak_db": 4.718223571777344,
     "level_db": -25.943973541259766
+   },
+   "silence": []
+  },
+  "chat-2954681106-350": {
+   "id": "chat-2954681106-350",
+   "url": "https://www.twitch.tv/videos/2954681106",
+   "section": [
+    15708.145909,
+    15764.145909
+   ],
+   "kind": "chat",
+   "views": 49,
+   "title": "",
+   "vod": "2954681106",
+   "vod_t": 15708.145909,
+   "group": "en",
+   "login": "cohhcarnage",
+   "name": "CohhCarnage",
+   "viewers": 8202,
+   "chat_score": 4.45,
+   "found_at": "2026-12-10T17:43:27.034536+00:00",
+   "spike_at": "2026-12-10T17:29:14.145909+00:00",
+   "chat": [
+    "3x LUL",
+    "2x cohhLUL",
+    "gvsynHide",
+    "Clap",
+    "remember; don't make her sell the goods alone, it chooses the cheap nearest",
+    "@CohhCarnage That's one way to aim for the bushes LUL",
+    "@TheElderNomad I'd say this is very much a GTA game I'd argue this is more GTA t",
+    "@theeldernomad i think you have frinds",
+    "BE THE BUSH cohhLUL",
+    "Where?"
+   ],
+   "source": "cut from the live stream at a chat spike: 49 chatters in 15 s, 4.5x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-10T17:44:15.706088+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 64.0,
+   "words": [
+    {
+     "word": " So",
+     "start": 5.81,
+     "end": 6.37
+    },
+    {
+     "word": " the",
+     "start": 6.37,
+     "end": 6.63
+    },
+    {
+     "word": " the",
+     "start": 6.63,
+     "end": 6.83
+    },
+    {
+     "word": " kind",
+     "start": 6.83,
+     "end": 6.97
+    },
+    {
+     "word": " of",
+     "start": 6.97,
+     "end": 7.07
+    },
+    {
+     "word": " big",
+     "start": 7.07,
+     "end": 7.19
+    },
+    {
+     "word": " thing",
+     "start": 7.19,
+     "end": 7.33
+    },
+    {
+     "word": " there",
+     "start": 7.33,
+     "end": 7.51
+    },
+    {
+     "word": " is",
+     "start": 7.51,
+     "end": 7.65
+    },
+    {
+     "word": " I",
+     "start": 7.65,
+     "end": 7.93
+    },
+    {
+     "word": " thought",
+     "start": 7.93,
+     "end": 8.17
+    },
+    {
+     "word": " I",
+     "start": 8.17,
+     "end": 8.29
+    },
+    {
+     "word": " could",
+     "start": 8.29,
+     "end": 8.43
+    },
+    {
+     "word": " send",
+     "start": 8.43,
+     "end": 8.83
+    },
+    {
+     "word": " her",
+     "start": 8.83,
+     "end": 9.13
+    },
+    {
+     "word": " to",
+     "start": 9.13,
+     "end": 10.05
+    },
+    {
+     "word": " my",
+     "start": 10.05,
+     "end": 10.23
+    },
+    {
+     "word": " bike.",
+     "start": 10.23,
+     "end": 10.65
+    },
+    {
+     "word": " I",
+     "start": 11.19,
+     "end": 11.73
+    },
+    {
+     "word": " Don't",
+     "start": 11.73,
+     "end": 12.01
+    },
+    {
+     "word": " understand",
+     "start": 12.01,
+     "end": 12.37
+    },
+    {
+     "word": " why",
+     "start": 12.37,
+     "end": 12.61
+    },
+    {
+     "word": " I",
+     "start": 12.61,
+     "end": 12.77
+    },
+    {
+     "word": " couldn't",
+     "start": 12.77,
+     "end": 13.21
+    },
+    {
+     "word": " it",
+     "start": 13.21,
+     "end": 14.07
+    },
+    {
+     "word": " only",
+     "start": 16.69,
+     "end": 17.19
+    },
+    {
+     "word": " works",
+     "start": 17.19,
+     "end": 17.55
+    },
+    {
+     "word": " with",
+     "start": 17.55,
+     "end": 17.79
+    },
+    {
+     "word": " a",
+     "start": 17.79,
+     "end": 17.91
+    },
+    {
+     "word": " car.",
+     "start": 17.91,
+     "end": 18.27
+    },
+    {
+     "word": " Okay,",
+     "start": 18.35,
+     "end": 18.71
+    },
+    {
+     "word": " so",
+     "start": 18.71,
+     "end": 18.91
+    },
+    {
+     "word": " you",
+     "start": 18.91,
+     "end": 19.11
+    },
+    {
+     "word": " can't",
+     "start": 19.11,
+     "end": 19.51
+    },
+    {
+     "word": " okay?",
+     "start": 19.51,
+     "end": 19.73
+    },
+    {
+     "word": " Well",
+     "start": 20.33,
+     "end": 20.65
+    },
+    {
+     "word": " mistakes",
+     "start": 20.65,
+     "end": 21.11
+    },
+    {
+     "word": " for",
+     "start": 21.11,
+     "end": 21.43
+    },
+    {
+     "word": " me.",
+     "start": 21.43,
+     "end": 21.61
+    },
+    {
+     "word": " All",
+     "start": 21.61,
+     "end": 22.05
+    },
+    {
+     "word": " right.",
+     "start": 22.05,
+     "end": 22.19
+    },
+    {
+     "word": " Good",
+     "start": 22.19,
+     "end": 22.31
+    },
+    {
+     "word": " to",
+     "start": 22.31,
+     "end": 22.41
+    },
+    {
+     "word": " know",
+     "start": 22.41,
+     "end": 22.99
+    },
+    {
+     "word": " Thank",
+     "start": 22.99,
+     "end": 23.81
+    },
+    {
+     "word": " you.",
+     "start": 23.81,
+     "end": 23.97
+    },
+    {
+     "word": " We're",
+     "start": 28.5,
+     "end": 29.04
+    },
+    {
+     "word": " learning",
+     "start": 29.04,
+     "end": 29.32
+    },
+    {
+     "word": " chat.",
+     "start": 29.32,
+     "end": 29.68
+    },
+    {
+     "word": " We're",
+     "start": 29.94,
+     "end": 30.0
+    },
+    {
+     "word": " learning",
+     "start": 30.0,
+     "end": 30.24
+    },
+    {
+     "word": " and",
+     "start": 30.24,
+     "end": 31.4
+    },
+    {
+     "word": " just",
+     "start": 36.84,
+     "end": 37.28
+    },
+    {
+     "word": " like",
+     "start": 37.28,
+     "end": 37.5
+    },
+    {
+     "word": " that",
+     "start": 37.5,
+     "end": 37.74
+    },
+    {
+     "word": " shot",
+     "start": 37.74,
+     "end": 38.04
+    }
+   ],
+   "metrics": {
+    "motion": 0.20743055555555556,
+    "motion_p90": 0.44499999999999995,
+    "static_share": 0.0392156862745098,
+    "peak_db": 11.652399063110352,
+    "level_db": -32.43732452392578
    },
    "silence": []
   }
@@ -6418,6 +6708,6 @@
    "sent_at": "2026-12-10T16:17:11.152533+00:00"
   }
  },
- "checked_n": 2134,
+ "checked_n": 2137,
  "check_errors": {}
 }
