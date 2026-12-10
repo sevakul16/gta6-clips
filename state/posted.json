@@ -7595,6 +7595,169 @@
     "level_db": -26.352548599243164
    },
    "silence": []
+  },
+  "chat-2954300117-568": {
+   "id": "chat-2954300117-568",
+   "url": "https://www.twitch.tv/videos/2954300117",
+   "section": [
+    25561.144715,
+    25617.144715
+   ],
+   "kind": "chat",
+   "views": 45,
+   "title": "",
+   "vod": "2954300117",
+   "vod_t": 25561.144715,
+   "group": "en",
+   "login": "ludwig",
+   "name": "Ludwig",
+   "viewers": 6111,
+   "chat_score": 4.5,
+   "found_at": "2026-12-10T08:02:56.862974+00:00",
+   "spike_at": "2026-12-10T07:51:24.144715+00:00",
+   "chat": [
+    "ur legit so bad im sorry man",
+    "U need medd",
+    "no bullet proof vest???",
+    "Drive and shoot",
+    "ggod god",
+    "No vest?",
+    "you might want to get body armor LuL",
+    "did u unbind u cover button bro?"
+   ],
+   "source": "cut from the live stream at a chat spike: 45 chatters in 15 s, 4.5x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-10T08:03:28.616338+00:00",
+   "cam": [
+    0,
+    397,
+    365,
+    257
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 57.8,
+   "words": [
+    {
+     "word": " Four",
+     "start": 1.52,
+     "end": 2.04
+    },
+    {
+     "word": " stars",
+     "start": 2.04,
+     "end": 2.18
+    },
+    {
+     "word": " fuck",
+     "start": 2.18,
+     "end": 3.18
+    },
+    {
+     "word": " me",
+     "start": 35.44,
+     "end": 35.88
+    },
+    {
+     "word": " it's",
+     "start": 35.88,
+     "end": 36.54
+    },
+    {
+     "word": " too",
+     "start": 36.54,
+     "end": 36.72
+    },
+    {
+     "word": " hard.",
+     "start": 36.72,
+     "end": 36.98
+    },
+    {
+     "word": " It's",
+     "start": 37.04,
+     "end": 37.18
+    },
+    {
+     "word": " too",
+     "start": 37.18,
+     "end": 37.36
+    },
+    {
+     "word": " hard.",
+     "start": 37.36,
+     "end": 37.62
+    },
+    {
+     "word": " It's",
+     "start": 37.66,
+     "end": 37.86
+    },
+    {
+     "word": " too",
+     "start": 37.86,
+     "end": 38.02
+    },
+    {
+     "word": " hard.",
+     "start": 38.02,
+     "end": 38.3
+    },
+    {
+     "word": " It's",
+     "start": 38.36,
+     "end": 38.54
+    },
+    {
+     "word": " too",
+     "start": 38.54,
+     "end": 38.7
+    },
+    {
+     "word": " hard.",
+     "start": 38.7,
+     "end": 39.08
+    },
+    {
+     "word": " It's",
+     "start": 39.3,
+     "end": 39.7
+    },
+    {
+     "word": " too",
+     "start": 39.7,
+     "end": 39.92
+    },
+    {
+     "word": " hard.",
+     "start": 39.92,
+     "end": 40.28
+    },
+    {
+     "word": " It's",
+     "start": 40.38,
+     "end": 40.58
+    },
+    {
+     "word": " too",
+     "start": 40.58,
+     "end": 40.74
+    },
+    {
+     "word": " hard",
+     "start": 40.74,
+     "end": 41.74
+    }
+   ],
+   "metrics": {
+    "motion": 0.31706516984983235,
+    "motion_p90": 0.5281236331826796,
+    "static_share": 0.11739130434782609,
+    "peak_db": 7.743114471435547,
+    "level_db": -28.884319305419922
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -9073,6 +9236,6 @@
    "sent_at": "2026-12-09T23:08:12.031430+00:00"
   }
  },
- "checked_n": 2105,
+ "checked_n": 2106,
  "check_errors": {}
 }
