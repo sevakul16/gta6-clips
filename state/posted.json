@@ -2618,14 +2618,6 @@
   }
  },
  "rejected": {
-  "chat-2951870604-349": {
-   "at": "2026-12-07T14:53:37.922662+00:00",
-   "why": "picture is almost static (motion 0.03)",
-   "login": "fanfan",
-   "kind": "chat",
-   "vod": "2951870604",
-   "vod_t": 15705.951947
-  },
   "chat-2951925522-207": {
    "at": "2026-12-07T15:18:13.723947+00:00",
    "why": "picture is almost static (motion 0.01)",
@@ -5252,6 +5244,221 @@
     "level_db": -28.836021423339844
    },
    "silence": []
+  },
+  "chat-2954681106-159": {
+   "id": "chat-2954681106-159",
+   "url": "https://www.twitch.tv/videos/2954681106",
+   "section": [
+    7139.903281,
+    7195.903281
+   ],
+   "kind": "chat",
+   "views": 37,
+   "title": "",
+   "vod": "2954681106",
+   "vod_t": 7139.903281,
+   "group": "en",
+   "login": "cohhcarnage",
+   "name": "CohhCarnage",
+   "viewers": 8042,
+   "chat_score": 4.11,
+   "found_at": "2026-12-10T15:10:44.011162+00:00",
+   "spike_at": "2026-12-10T15:06:25.903281+00:00",
+   "chat": [
+    "10x KEKW",
+    "2x LOL",
+    "wrap it up!",
+    "no",
+    "Suger",
+    "Jesus",
+    "What a jumpscare",
+    "good message",
+    "lepBOOMER",
+    "KEKW amazing"
+   ],
+   "source": "cut from the live stream at a chat spike: 37 chatters in 15 s, 4.1x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-10T15:11:26.398700+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.0,
+   "words": [
+    {
+     "word": " A",
+     "start": 8.3,
+     "end": 8.54
+    },
+    {
+     "word": " drone?",
+     "start": 8.54,
+     "end": 8.82
+    },
+    {
+     "word": " A",
+     "start": 9.24,
+     "end": 9.72
+    },
+    {
+     "word": " drone",
+     "start": 9.72,
+     "end": 9.92
+    },
+    {
+     "word": " thing?",
+     "start": 9.92,
+     "end": 10.1
+    },
+    {
+     "word": " Ask",
+     "start": 42.27,
+     "end": 42.27
+    },
+    {
+     "word": " your",
+     "start": 42.27,
+     "end": 42.27
+    },
+    {
+     "word": " grandparents",
+     "start": 42.27,
+     "end": 42.59
+    },
+    {
+     "word": " today",
+     "start": 42.59,
+     "end": 43.15
+    },
+    {
+     "word": " about",
+     "start": 43.15,
+     "end": 43.49
+    },
+    {
+     "word": " their",
+     "start": 43.49,
+     "end": 43.67
+    },
+    {
+     "word": " sexual",
+     "start": 43.67,
+     "end": 44.03
+    },
+    {
+     "word": " health",
+     "start": 44.03,
+     "end": 44.51
+    },
+    {
+     "word": " and",
+     "start": 44.51,
+     "end": 44.69
+    },
+    {
+     "word": " visit",
+     "start": 44.69,
+     "end": 44.87
+    },
+    {
+     "word": " leonitegov",
+     "start": 44.87,
+     "end": 45.63
+    },
+    {
+     "word": ".org",
+     "start": 45.63,
+     "end": 46.21
+    },
+    {
+     "word": " slash",
+     "start": 46.21,
+     "end": 46.47
+    },
+    {
+     "word": " STI",
+     "start": 46.47,
+     "end": 47.21
+    },
+    {
+     "word": " for",
+     "start": 47.21,
+     "end": 47.43
+    },
+    {
+     "word": " more",
+     "start": 47.43,
+     "end": 47.63
+    },
+    {
+     "word": " information",
+     "start": 47.63,
+     "end": 48.13
+    },
+    {
+     "word": " on",
+     "start": 48.13,
+     "end": 48.35
+    },
+    {
+     "word": " STI",
+     "start": 48.35,
+     "end": 48.87
+    },
+    {
+     "word": " prevention.",
+     "start": 48.87,
+     "end": 49.29
+    },
+    {
+     "word": " That",
+     "start": 50.03,
+     "end": 50.29
+    },
+    {
+     "word": " VCPD",
+     "start": 50.29,
+     "end": 51.09
+    },
+    {
+     "word": " helicopter",
+     "start": 51.09,
+     "end": 51.59
+    },
+    {
+     "word": " following",
+     "start": 51.59,
+     "end": 52.15
+    },
+    {
+     "word": " you",
+     "start": 52.15,
+     "end": 52.45
+    },
+    {
+     "word": " sets",
+     "start": 52.45,
+     "end": 53.67
+    },
+    {
+     "word": " the",
+     "start": 53.67,
+     "end": 53.99
+    },
+    {
+     "word": " mood.",
+     "start": 53.99,
+     "end": 54.39
+    }
+   ],
+   "metrics": {
+    "motion": 0.4109027777777778,
+    "motion_p90": 0.5411250000000001,
+    "static_share": 0.0,
+    "peak_db": 2.0625534057617188,
+    "level_db": -28.622875213623047
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -6725,6 +6932,6 @@
    "seconds": 25.1
   }
  },
- "checked_n": 2123,
+ "checked_n": 2124,
  "check_errors": {}
 }
