@@ -2668,7 +2668,21 @@
    "vod": "2953104888",
    "vod_t": 14418.074558,
    "hook": "The money's fine",
-   "request_id": "b8a4b079cf464b0a918aab5806c9e5ad"
+   "request_id": "b8a4b079cf464b0a918aab5806c9e5ad",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "https://www.youtube.com/watch?v=hJ8eQ0y81Ys",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    },
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7717816590766558497"
+    }
+   ]
   }
  },
  "rejected": {
