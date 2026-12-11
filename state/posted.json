@@ -2735,7 +2735,21 @@
    "vod": "2952894132",
    "vod_t": 9252.816115,
    "hook": "Ghost in the mine",
-   "request_id": "3c024ac96b7c47e288abbffebac136b3"
+   "request_id": "3c024ac96b7c47e288abbffebac136b3",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "https://www.youtube.com/watch?v=j5WdsAFjplA",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    },
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7718081356764351777"
+    }
+   ]
   }
  },
  "rejected": {
