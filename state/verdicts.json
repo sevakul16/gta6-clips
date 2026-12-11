@@ -1,36 +1,4 @@
 {
- "chat-2953896583-379": {
-  "at": "2026-12-09T22:14:08.046569+00:00",
-  "moment_score": 1,
-  "what_happens": "In-game shower scene with a naked character seen from behind while the streamer chats about washing habits. Nudity, no event.",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
- "chat-2953896583-420": {
-  "at": "2026-12-09T22:14:08.084266+00:00",
-  "moment_score": 1,
-  "what_happens": "Intermission: full-screen camera view of the streamer petting a dog and talking with chat, the game returns only in the last seconds. Not gameplay, no webcam layout.",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
- "MoldyElegantMinkBudStar-77omBrgmkjXG723Z": {
-  "at": "2026-12-09T23:13:16.862309+00:00",
-  "moment_score": 3,
-  "what_happens": "Viewer clip: an elevator full of balloons, the doors open on a clown with a machete (a horror film Easter egg), the character flinches. Striking secret, but the stream has no webcam and no avatar on screen, speech is almost absent; rejected for the missing streamer in the frame.",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
- "chat-2953896583-510": {
-  "at": "2026-12-09T23:13:16.900353+00:00",
-  "moment_score": 1,
-  "what_happens": "Browser wheel spin for a stream forfeit at the end of the stream, no game on screen.",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
  "chat-2954112390-628": {
   "at": "2026-12-10T05:13:14.740543+00:00",
   "moment_score": 2,
@@ -962,5 +930,23 @@
   "gameplay_visible": true,
   "gambling_ad": false,
   "caption": ""
+ },
+ "chat-2955824807-303": {
+  "at": "2026-12-11T23:15:13.567247+00:00",
+  "moment_score": 6,
+  "what_happens": "Random encounter at night: a stranger with a cast asks for help loading a couch into a truck, the streamer plays good Samaritan, asks chat if this is a robbery and brags about fitness, then gets clubbed from behind and dragged off; shocked gasp on the webcam. Cut ends before the long black screen. Webcam box set by hand on the head and headset (detector box is shifted left and too tall)",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": "LydiaViolet helped a stranger move a couch. It was a trap 🛋️💀",
+  "keep_start": 3.5,
+  "keep_end": 43.5,
+  "cam": [
+   0.826,
+   0.185,
+   0.174,
+   0.2175
+  ],
+  "hook": "Never help strangers",
+  "cover_at": 38.0
  }
 }
