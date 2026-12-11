@@ -2686,22 +2686,6 @@
   }
  },
  "rejected": {
-  "chat-2952221040-401": {
-   "at": "2026-12-08T00:43:03.562225+00:00",
-   "why": "picture is almost static (motion 0.02)",
-   "login": "stormfall33",
-   "kind": "chat",
-   "vod": "2952221040",
-   "vod_t": 18016.330678
-  },
-  "chat-2952265709-321": {
-   "at": "2026-12-08T00:43:26.307932+00:00",
-   "why": "picture is almost static (motion 0.01)",
-   "login": "realkatieb",
-   "kind": "chat",
-   "vod": "2952265709",
-   "vod_t": 14433.329085
-  },
   "chat-2952158941-455": {
    "at": "2026-12-08T01:26:36.191733+00:00",
    "why": "editor: no webcam in the picture",
@@ -4493,6 +4477,14 @@
    "kind": "chat",
    "vod": "2955146400",
    "vod_t": 2926.016492
+  },
+  "chat-2955068191-226": {
+   "at": "2026-12-11T00:57:51.937425+00:00",
+   "why": "picture is almost static (motion 0.01)",
+   "login": "penta",
+   "kind": "chat",
+   "vod": "2955068191",
+   "vod_t": 10133.303666
   }
  },
  "pending": {
@@ -5393,6 +5385,858 @@
     "static_share": 0.06614785992217899,
     "peak_db": 9.718456268310547,
     "level_db": -36.11494827270508
+   },
+   "silence": []
+  },
+  "chat-2954915706-473": {
+   "id": "chat-2954915706-473",
+   "url": "https://www.twitch.tv/videos/2954915706",
+   "section": [
+    21277.458514,
+    21333.458514
+   ],
+   "kind": "chat",
+   "views": 71,
+   "title": "",
+   "vod": "2954915706",
+   "vod_t": 21277.458514,
+   "group": "en",
+   "login": "shroud",
+   "name": "shroud",
+   "viewers": 6148,
+   "chat_score": 3.94,
+   "found_at": "2026-12-11T00:57:14.071445+00:00",
+   "spike_at": "2026-12-11T00:43:46.458514+00:00",
+   "chat": [
+    "12x LOL",
+    "11x D:",
+    "5x LUL",
+    "4x aww",
+    "3x LO",
+    "3x LMAO",
+    "2x yep",
+    "2x KEKW",
+    "2x D: wtf",
+    "2x wtf",
+    "KEKL",
+    "WTFF",
+    "agree LO",
+    "LOL TRUE",
+    "JESUS LMO",
+    "LMAOOO",
+    "D: LO",
+    "wow toxic"
+   ],
+   "source": "cut from the live stream at a chat spike: 71 chatters in 15 s, 3.9x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-11T00:58:13.079969+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.0,
+   "words": [
+    {
+     "word": " Full",
+     "start": 11.02,
+     "end": 11.5
+    },
+    {
+     "word": " credits",
+     "start": 11.5,
+     "end": 11.72
+    },
+    {
+     "word": " are",
+     "start": 11.72,
+     "end": 11.9
+    },
+    {
+     "word": " 90",
+     "start": 11.9,
+     "end": 12.2
+    },
+    {
+     "word": " minutes",
+     "start": 12.2,
+     "end": 12.42
+    },
+    {
+     "word": " long.",
+     "start": 12.42,
+     "end": 12.74
+    },
+    {
+     "word": " I",
+     "start": 13.04,
+     "end": 13.42
+    },
+    {
+     "word": " mean,",
+     "start": 13.42,
+     "end": 13.54
+    },
+    {
+     "word": " I'm",
+     "start": 13.58,
+     "end": 13.74
+    },
+    {
+     "word": " sure",
+     "start": 13.74,
+     "end": 13.86
+    },
+    {
+     "word": " these",
+     "start": 13.86,
+     "end": 14.0
+    },
+    {
+     "word": " little",
+     "start": 14.0,
+     "end": 14.16
+    },
+    {
+     "word": " cutscenes",
+     "start": 14.16,
+     "end": 14.58
+    },
+    {
+     "word": " end",
+     "start": 14.58,
+     "end": 14.88
+    },
+    {
+     "word": " at",
+     "start": 14.88,
+     "end": 15.02
+    },
+    {
+     "word": " some",
+     "start": 15.02,
+     "end": 15.16
+    },
+    {
+     "word": " point",
+     "start": 15.16,
+     "end": 15.5
+    },
+    {
+     "word": " Jesus",
+     "start": 16.86,
+     "end": 17.46
+    },
+    {
+     "word": " you",
+     "start": 23.26,
+     "end": 23.86
+    },
+    {
+     "word": " best",
+     "start": 23.86,
+     "end": 24.04
+    },
+    {
+     "word": " believe",
+     "start": 24.04,
+     "end": 24.28
+    },
+    {
+     "word": " on",
+     "start": 24.28,
+     "end": 24.42
+    },
+    {
+     "word": " my",
+     "start": 24.42,
+     "end": 24.56
+    },
+    {
+     "word": " PC",
+     "start": 24.56,
+     "end": 24.78
+    },
+    {
+     "word": " playthrough.",
+     "start": 24.78,
+     "end": 25.12
+    },
+    {
+     "word": " I'm",
+     "start": 25.32,
+     "end": 25.4
+    },
+    {
+     "word": " going",
+     "start": 25.4,
+     "end": 25.52
+    },
+    {
+     "word": " never",
+     "start": 25.52,
+     "end": 25.86
+    },
+    {
+     "word": " surrender",
+     "start": 25.86,
+     "end": 26.34
+    },
+    {
+     "word": " and",
+     "start": 26.34,
+     "end": 26.64
+    },
+    {
+     "word": " Gonna",
+     "start": 27.6,
+     "end": 27.8
+    },
+    {
+     "word": " blast",
+     "start": 27.8,
+     "end": 28.2
+    },
+    {
+     "word": " my",
+     "start": 28.2,
+     "end": 28.8
+    },
+    {
+     "word": " way",
+     "start": 28.8,
+     "end": 29.2
+    },
+    {
+     "word": " till",
+     "start": 29.2,
+     "end": 29.52
+    },
+    {
+     "word": " I",
+     "start": 29.52,
+     "end": 29.72
+    },
+    {
+     "word": " die",
+     "start": 29.72,
+     "end": 30.26
+    },
+    {
+     "word": " That's",
+     "start": 41.52,
+     "end": 42.06
+    },
+    {
+     "word": " one",
+     "start": 42.06,
+     "end": 42.24
+    },
+    {
+     "word": " ugly",
+     "start": 42.24,
+     "end": 42.5
+    },
+    {
+     "word": " baby",
+     "start": 42.5,
+     "end": 42.88
+    },
+    {
+     "word": " One",
+     "start": 52.36,
+     "end": 52.84
+    },
+    {
+     "word": " ugly",
+     "start": 52.84,
+     "end": 53.14
+    },
+    {
+     "word": " kid",
+     "start": 53.14,
+     "end": 53.48
+    }
+   ],
+   "metrics": {
+    "motion": 0.24541666666666667,
+    "motion_p90": 0.5141250000000002,
+    "static_share": 0.19282511210762332,
+    "peak_db": 14.148870468139648,
+    "level_db": -31.770225524902344
+   },
+   "silence": []
+  },
+  "chat-2954915706-471": {
+   "id": "chat-2954915706-471",
+   "url": "https://www.twitch.tv/videos/2954915706",
+   "section": [
+    21162.65397,
+    21218.65397
+   ],
+   "kind": "chat",
+   "views": 52,
+   "title": "",
+   "vod": "2954915706",
+   "vod_t": 21162.65397,
+   "group": "en",
+   "login": "shroud",
+   "name": "shroud",
+   "viewers": 6148,
+   "chat_score": 3.47,
+   "found_at": "2026-12-11T00:57:14.222585+00:00",
+   "spike_at": "2026-12-11T00:41:51.653970+00:00",
+   "chat": [
+    "5x Cinema",
+    "4x LUL",
+    "3x keep watching",
+    "3x gg",
+    "2x <3",
+    "2x VoteYea",
+    "2x ClapHands",
+    "2x BEST ENDING GG",
+    "watch creds",
+    "watch full credits",
+    "harddrive dead from salt water",
+    "wow that was crazy",
+    "what a fucking song on the ending",
+    "klupaJam",
+    "Goat game",
+    "W good ending"
+   ],
+   "source": "cut from the live stream at a chat spike: 52 chatters in 15 s, 3.5x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-11T00:58:36.158347+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.0,
+   "words": [
+    {
+     "word": " Awww.",
+     "start": 2.06,
+     "end": 2.5
+    },
+    {
+     "word": " What",
+     "start": 15.17,
+     "end": 15.61
+    },
+    {
+     "word": " a",
+     "start": 15.61,
+     "end": 15.71
+    },
+    {
+     "word": " good",
+     "start": 15.71,
+     "end": 15.81
+    },
+    {
+     "word": " guy.",
+     "start": 15.81,
+     "end": 16.19
+    },
+    {
+     "word": " I",
+     "start": 17.63,
+     "end": 18.07
+    },
+    {
+     "word": " mean,",
+     "start": 18.07,
+     "end": 18.15
+    },
+    {
+     "word": " that's",
+     "start": 18.23,
+     "end": 18.37
+    },
+    {
+     "word": " the",
+     "start": 18.37,
+     "end": 18.47
+    },
+    {
+     "word": " right",
+     "start": 18.47,
+     "end": 18.63
+    },
+    {
+     "word": " ending",
+     "start": 18.63,
+     "end": 18.95
+    },
+    {
+     "word": " for",
+     "start": 18.95,
+     "end": 19.21
+    },
+    {
+     "word": " sure.",
+     "start": 19.21,
+     "end": 19.49
+    },
+    {
+     "word": " 100%.",
+     "start": 20.93,
+     "end": 21.37
+    },
+    {
+     "word": " That's",
+     "start": 44.09,
+     "end": 44.53
+    },
+    {
+     "word": " for",
+     "start": 44.53,
+     "end": 44.63
+    },
+    {
+     "word": " sure",
+     "start": 44.63,
+     "end": 44.81
+    },
+    {
+     "word": " the",
+     "start": 44.81,
+     "end": 44.95
+    },
+    {
+     "word": " right",
+     "start": 44.95,
+     "end": 45.37
+    },
+    {
+     "word": " way",
+     "start": 45.37,
+     "end": 45.53
+    },
+    {
+     "word": " to",
+     "start": 45.53,
+     "end": 45.65
+    },
+    {
+     "word": " end",
+     "start": 45.65,
+     "end": 45.79
+    },
+    {
+     "word": " it",
+     "start": 45.79,
+     "end": 45.89
+    },
+    {
+     "word": " right",
+     "start": 45.89,
+     "end": 46.03
+    },
+    {
+     "word": " there.",
+     "start": 46.03,
+     "end": 46.21
+    },
+    {
+     "word": " 100%.",
+     "start": 46.49,
+     "end": 46.93
+    },
+    {
+     "word": " That",
+     "start": 46.93,
+     "end": 47.23
+    },
+    {
+     "word": " makes",
+     "start": 47.23,
+     "end": 47.41
+    },
+    {
+     "word": " sense.",
+     "start": 47.41,
+     "end": 47.67
+    }
+   ],
+   "metrics": {
+    "motion": 0.1696527777777778,
+    "motion_p90": 0.5031388888888889,
+    "static_share": 0.2600896860986547,
+    "peak_db": 15.906574249267578,
+    "level_db": -36.01783752441406
+   },
+   "silence": []
+  },
+  "chat-2954915706-476": {
+   "id": "chat-2954915706-476",
+   "url": "https://www.twitch.tv/videos/2954915706",
+   "section": [
+    21422.278848,
+    21478.278848
+   ],
+   "kind": "chat",
+   "views": 50,
+   "title": "",
+   "vod": "2954915706",
+   "vod_t": 21422.278848,
+   "group": "en",
+   "login": "shroud",
+   "name": "shroud",
+   "viewers": 6148,
+   "chat_score": 2.78,
+   "found_at": "2026-12-11T00:57:14.371283+00:00",
+   "spike_at": "2026-12-11T00:46:11.278848+00:00",
+   "chat": [
+    "13x LOL",
+    "7x CINEMA",
+    "4x LO",
+    "2x no",
+    "2x LUL",
+    "youre not my dad",
+    "LOOL",
+    "dont LO",
+    "KEKW",
+    "this is the true ending Cinema",
+    "sup lil man",
+    "Pog",
+    "🥲"
+   ],
+   "source": "cut from the live stream at a chat spike: 50 chatters in 15 s, 2.8x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-11T00:59:00.919627+00:00",
+   "cam": [
+    0,
+    591,
+    420,
+    295
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.0,
+   "words": [
+    {
+     "word": " Just",
+     "start": 42.29,
+     "end": 42.77
+    },
+    {
+     "word": " don't",
+     "start": 42.77,
+     "end": 43.25
+    },
+    {
+     "word": " take",
+     "start": 43.25,
+     "end": 43.43
+    },
+    {
+     "word": " his",
+     "start": 43.43,
+     "end": 43.65
+    },
+    {
+     "word": " hand.",
+     "start": 43.65,
+     "end": 44.11
+    },
+    {
+     "word": " You",
+     "start": 45.71,
+     "end": 46.19
+    },
+    {
+     "word": " just",
+     "start": 46.19,
+     "end": 46.41
+    },
+    {
+     "word": " don't.",
+     "start": 46.41,
+     "end": 47.41
+    },
+    {
+     "word": " You",
+     "start": 47.41,
+     "end": 47.63
+    },
+    {
+     "word": " should",
+     "start": 47.63,
+     "end": 47.73
+    },
+    {
+     "word": " walk",
+     "start": 47.73,
+     "end": 47.97
+    },
+    {
+     "word": " away.",
+     "start": 47.97,
+     "end": 48.17
+    },
+    {
+     "word": " You",
+     "start": 48.41,
+     "end": 48.41
+    },
+    {
+     "word": " leave",
+     "start": 48.41,
+     "end": 48.53
+    },
+    {
+     "word": " him",
+     "start": 48.53,
+     "end": 48.65
+    },
+    {
+     "word": " there.",
+     "start": 48.65,
+     "end": 48.87
+    },
+    {
+     "word": " Sorry,",
+     "start": 51.61,
+     "end": 52.09
+    },
+    {
+     "word": " kid.",
+     "start": 52.39,
+     "end": 52.51
+    }
+   ],
+   "metrics": {
+    "motion": 0.18614814814814815,
+    "motion_p90": 0.618,
+    "static_share": 0.14349775784753363,
+    "peak_db": 10.896181106567383,
+    "level_db": -30.74209976196289
+   },
+   "silence": []
+  },
+  "chat-2954915706-479": {
+   "id": "chat-2954915706-479",
+   "url": "https://www.twitch.tv/videos/2954915706",
+   "section": [
+    21542.244758,
+    21598.244758
+   ],
+   "kind": "chat",
+   "views": 53,
+   "title": "",
+   "vod": "2954915706",
+   "vod_t": 21542.244758,
+   "group": "en",
+   "login": "shroud",
+   "name": "shroud",
+   "viewers": 6148,
+   "chat_score": 2.52,
+   "found_at": "2026-12-11T00:57:14.506836+00:00",
+   "spike_at": "2026-12-11T00:48:11.244758+00:00",
+   "chat": [
+    "5x DLC",
+    "3x gta 7",
+    "3x LO",
+    "3x LOL",
+    "2x KEKW",
+    "2x WHAT",
+    "2x Cal DLC",
+    "what did he find?",
+    "shroudW",
+    "JeBiated]",
+    "OL",
+    "Pulp Fiction Style...",
+    "gta 7 is coming haha",
+    "DLC baby",
+    "bunch of theories w that lol"
+   ],
+   "source": "cut from the live stream at a chat spike: 53 chatters in 15 s, 2.5x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-11T00:59:31.004530+00:00",
+   "cam": [
+    31,
+    602,
+    403,
+    283
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.0,
+   "words": [
+    {
+     "word": " Huh",
+     "start": 3.15,
+     "end": 3.77
+    },
+    {
+     "word": " There's",
+     "start": 7.27,
+     "end": 7.71
+    },
+    {
+     "word": " no",
+     "start": 7.71,
+     "end": 7.85
+    },
+    {
+     "word": " way",
+     "start": 7.85,
+     "end": 8.01
+    },
+    {
+     "word": " you",
+     "start": 8.01,
+     "end": 8.13
+    },
+    {
+     "word": " just",
+     "start": 8.13,
+     "end": 8.29
+    },
+    {
+     "word": " download",
+     "start": 8.29,
+     "end": 8.63
+    },
+    {
+     "word": " the",
+     "start": 8.63,
+     "end": 8.85
+    },
+    {
+     "word": " first",
+     "start": 8.85,
+     "end": 9.03
+    },
+    {
+     "word": " thing",
+     "start": 9.03,
+     "end": 9.19
+    },
+    {
+     "word": " you",
+     "start": 9.19,
+     "end": 9.31
+    },
+    {
+     "word": " see",
+     "start": 9.31,
+     "end": 9.51
+    },
+    {
+     "word": " like,",
+     "start": 9.51,
+     "end": 9.73
+    },
+    {
+     "word": " oh",
+     "start": 9.87,
+     "end": 9.91
+    },
+    {
+     "word": " He's",
+     "start": 19.97,
+     "end": 20.41
+    },
+    {
+     "word": " living",
+     "start": 20.41,
+     "end": 20.59
+    },
+    {
+     "word": " the",
+     "start": 20.59,
+     "end": 20.71
+    },
+    {
+     "word": " life",
+     "start": 20.71,
+     "end": 20.97
+    },
+    {
+     "word": " man",
+     "start": 20.97,
+     "end": 21.53
+    },
+    {
+     "word": " Finally",
+     "start": 23.51,
+     "end": 23.95
+    },
+    {
+     "word": " here",
+     "start": 23.95,
+     "end": 24.39
+    },
+    {
+     "word": " we",
+     "start": 24.39,
+     "end": 24.83
+    },
+    {
+     "word": " go",
+     "start": 24.83,
+     "end": 25.93
+    },
+    {
+     "word": " No",
+     "start": 27.75,
+     "end": 28.19
+    },
+    {
+     "word": " That's",
+     "start": 37.12,
+     "end": 37.56
+    },
+    {
+     "word": " what",
+     "start": 37.56,
+     "end": 38.0
+    },
+    {
+     "word": " What",
+     "start": 44.74,
+     "end": 46.14
+    },
+    {
+     "word": " the",
+     "start": 46.14,
+     "end": 46.98
+    },
+    {
+     "word": " hell",
+     "start": 46.98,
+     "end": 47.22
+    },
+    {
+     "word": " was",
+     "start": 47.22,
+     "end": 47.5
+    },
+    {
+     "word": " that",
+     "start": 47.5,
+     "end": 47.78
+    },
+    {
+     "word": " what",
+     "start": 47.78,
+     "end": 50.88
+    },
+    {
+     "word": " okay",
+     "start": 50.88,
+     "end": 52.2
+    }
+   ],
+   "metrics": {
+    "motion": 0.057669616519174044,
+    "motion_p90": 0.3715929203539824,
+    "static_share": 0.4080717488789238,
+    "peak_db": 21.064369201660156,
+    "level_db": -41.5621337890625
    },
    "silence": []
   }
@@ -7104,6 +7948,6 @@
    "sent_at": "2026-12-10T16:17:11.152533+00:00"
   }
  },
- "checked_n": 2158,
+ "checked_n": 2163,
  "check_errors": {}
 }
