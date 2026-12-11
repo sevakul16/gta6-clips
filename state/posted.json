@@ -4376,6 +4376,22 @@
    "kind": "chat",
    "vod": "2955584614",
    "vod_t": 12535.255904
+  },
+  "chat-2955647170-252": {
+   "at": "2026-12-11T18:04:47.152595+00:00",
+   "why": "picture is almost static (motion 0.01)",
+   "login": "5opka",
+   "kind": "chat",
+   "vod": "2955647170",
+   "vod_t": 11334.689457
+  },
+  "chat-2955647170-241": {
+   "at": "2026-12-11T18:05:12.779579+00:00",
+   "why": "streamer fills the screen, no gameplay",
+   "login": "5opka",
+   "kind": "chat",
+   "vod": "2955647170",
+   "vod_t": 10819.717146
   }
  },
  "pending": {},
@@ -5803,6 +5819,6 @@
    "sent_at": "2026-12-11T16:17:19.557105+00:00"
   }
  },
- "checked_n": 2204,
+ "checked_n": 2206,
  "check_errors": {}
 }
