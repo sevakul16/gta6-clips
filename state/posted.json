@@ -2686,38 +2686,6 @@
   }
  },
  "rejected": {
-  "chat-2952158941-375": {
-   "at": "2026-12-08T00:19:40.576188+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "shroud",
-   "kind": "chat",
-   "vod": "2952158941",
-   "vod_t": 16876.432464
-  },
-  "chat-2952221040-302": {
-   "at": "2026-12-08T00:19:40.576594+00:00",
-   "why": "editor: 4/10, Scripted roadside encounter seen through a scope: activists release a polar bear from a truck and it mauls one of them with blood; no player-driven event, almost no streamer speech.",
-   "login": "stormfall33",
-   "kind": "chat",
-   "vod": "2952221040",
-   "vod_t": 13588.616356
-  },
-  "chat-2952221040-314": {
-   "at": "2026-12-08T00:19:40.576992+00:00",
-   "why": "editor: 2/10, Story mission cutscene: dialogue in a car at a gated villa, day to night; no gameplay event.",
-   "login": "stormfall33",
-   "kind": "chat",
-   "vod": "2952221040",
-   "vod_t": 14098.759062
-  },
-  "chat-2952221040-325": {
-   "at": "2026-12-08T00:19:40.577397+00:00",
-   "why": "editor: 2/10, Story mission sneaking through a dark blue-lit mansion with a dungeon room and shelves of oil bottles; dark, suggestive, no event.",
-   "login": "stormfall33",
-   "kind": "chat",
-   "vod": "2952221040",
-   "vod_t": 14587.90213
-  },
   "chat-2952221040-401": {
    "at": "2026-12-08T00:43:03.562225+00:00",
    "why": "picture is almost static (motion 0.02)",
@@ -4501,6 +4469,30 @@
    "kind": "clip",
    "vod": "2954609092",
    "vod_t": 18452
+  },
+  "chat-2955146400-76": {
+   "at": "2026-12-11T00:35:27.977686+00:00",
+   "why": "picture is almost static (motion 0.03)",
+   "login": "avoidingthepuddle",
+   "kind": "chat",
+   "vod": "2955146400",
+   "vod_t": 3395.925641
+  },
+  "chat-2955146400-74": {
+   "at": "2026-12-11T00:36:12.275335+00:00",
+   "why": "picture is almost static (motion 0.03)",
+   "login": "avoidingthepuddle",
+   "kind": "chat",
+   "vod": "2955146400",
+   "vod_t": 3301.133264
+  },
+  "chat-2955146400-65": {
+   "at": "2026-12-11T00:36:19.860318+00:00",
+   "why": "picture is almost static (motion 0.00)",
+   "login": "avoidingthepuddle",
+   "kind": "chat",
+   "vod": "2955146400",
+   "vod_t": 2926.016492
   }
  },
  "pending": {
@@ -4712,6 +4704,695 @@
     "static_share": 0.21585903083700442,
     "peak_db": 13.120323181152344,
     "level_db": -28.056602478027344
+   },
+   "silence": []
+  },
+  "chat-2955146400-78": {
+   "id": "chat-2955146400-78",
+   "url": "https://www.twitch.tv/videos/2955146400",
+   "section": [
+    3490.904315,
+    3546.904315
+   ],
+   "kind": "chat",
+   "views": 93,
+   "title": "",
+   "vod": "2955146400",
+   "vod_t": 3490.904315,
+   "group": "en",
+   "login": "avoidingthepuddle",
+   "name": "AvoidingThePuddle",
+   "viewers": 3091,
+   "chat_score": 4.65,
+   "found_at": "2026-12-11T00:35:00.746964+00:00",
+   "spike_at": "2026-12-11T00:32:12.904315+00:00",
+   "chat": [
+    "7x atpShh",
+    "5x ResidentSleeper",
+    "3x expedition 69",
+    "3x ai slop",
+    "2x Half Life 4",
+    "2x Returnal 2",
+    "Galactic bigot ClapHands atpBigot",
+    "YappingDuck",
+    "oversnatch 18",
+    "slop runner",
+    "gta 7",
+    "Girl uncharted?",
+    "slop wars",
+    "PogChamp"
+   ],
+   "source": "cut from the live stream at a chat spike: 93 chatters in 15 s, 4.7x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-11T00:35:53.668468+00:00",
+   "cam": [
+    509,
+    0,
+    554,
+    390
+   ],
+   "size": [
+    1280,
+    720
+   ],
+   "dur": 64.5,
+   "words": [
+    {
+     "word": " what",
+     "start": 0.0,
+     "end": 0.06
+    },
+    {
+     "word": " the",
+     "start": 0.06,
+     "end": 0.24
+    },
+    {
+     "word": " next",
+     "start": 0.24,
+     "end": 0.62
+    },
+    {
+     "word": " game",
+     "start": 0.62,
+     "end": 0.86
+    },
+    {
+     "word": " is",
+     "start": 0.86,
+     "end": 1.56
+    },
+    {
+     "word": " for",
+     "start": 1.56,
+     "end": 1.76
+    },
+    {
+     "word": " us.",
+     "start": 1.76,
+     "end": 2.06
+    },
+    {
+     "word": " Think",
+     "start": 2.24,
+     "end": 2.5
+    },
+    {
+     "word": " of",
+     "start": 2.5,
+     "end": 2.64
+    },
+    {
+     "word": " me",
+     "start": 2.64,
+     "end": 2.92
+    },
+    {
+     "word": " as",
+     "start": 2.92,
+     "end": 3.32
+    },
+    {
+     "word": " the",
+     "start": 3.32,
+     "end": 3.56
+    },
+    {
+     "word": " Lucia",
+     "start": 3.56,
+     "end": 4.16
+    },
+    {
+     "word": " to",
+     "start": 4.16,
+     "end": 4.48
+    },
+    {
+     "word": " your",
+     "start": 4.48,
+     "end": 4.58
+    },
+    {
+     "word": " Jason,",
+     "start": 4.58,
+     "end": 5.02
+    },
+    {
+     "word": " or",
+     "start": 5.32,
+     "end": 5.66
+    },
+    {
+     "word": " the",
+     "start": 5.66,
+     "end": 5.84
+    },
+    {
+     "word": " Jason",
+     "start": 5.84,
+     "end": 6.24
+    },
+    {
+     "word": " to",
+     "start": 6.24,
+     "end": 6.62
+    },
+    {
+     "word": " your",
+     "start": 6.62,
+     "end": 6.72
+    },
+    {
+     "word": " Lucia,",
+     "start": 6.72,
+     "end": 7.24
+    },
+    {
+     "word": " but",
+     "start": 7.72,
+     "end": 7.96
+    },
+    {
+     "word": " without",
+     "start": 7.96,
+     "end": 8.44
+    },
+    {
+     "word": " all",
+     "start": 8.44,
+     "end": 8.62
+    },
+    {
+     "word": " the",
+     "start": 8.62,
+     "end": 8.7
+    },
+    {
+     "word": " crime.",
+     "start": 8.7,
+     "end": 9.02
+    },
+    {
+     "word": " What",
+     "start": 9.56,
+     "end": 9.86
+    },
+    {
+     "word": " about",
+     "start": 9.86,
+     "end": 10.04
+    },
+    {
+     "word": " with",
+     "start": 10.04,
+     "end": 10.34
+    },
+    {
+     "word": " like",
+     "start": 10.34,
+     "end": 10.6
+    },
+    {
+     "word": " the,",
+     "start": 10.6,
+     "end": 10.82
+    },
+    {
+     "word": " like,",
+     "start": 10.98,
+     "end": 10.98
+    },
+    {
+     "word": " you",
+     "start": 10.98,
+     "end": 10.98
+    },
+    {
+     "word": " know.",
+     "start": 10.98,
+     "end": 10.98
+    },
+    {
+     "word": " That's",
+     "start": 10.98,
+     "end": 10.98
+    },
+    {
+     "word": " getting",
+     "start": 10.98,
+     "end": 10.98
+    },
+    {
+     "word": " started",
+     "start": 10.98,
+     "end": 11.32
+    },
+    {
+     "word": " with",
+     "start": 11.32,
+     "end": 11.72
+    },
+    {
+     "word": " our",
+     "start": 11.72,
+     "end": 11.96
+    },
+    {
+     "word": " first",
+     "start": 11.96,
+     "end": 12.5
+    },
+    {
+     "word": " world",
+     "start": 12.5,
+     "end": 13.16
+    },
+    {
+     "word": " premiere.",
+     "start": 13.16,
+     "end": 13.56
+    },
+    {
+     "word": " It's",
+     "start": 14.28,
+     "end": 14.5
+    },
+    {
+     "word": " a",
+     "start": 14.5,
+     "end": 14.5
+    },
+    {
+     "word": " stunning",
+     "start": 14.5,
+     "end": 15.14
+    },
+    {
+     "word": " new",
+     "start": 15.14,
+     "end": 15.76
+    },
+    {
+     "word": " indie",
+     "start": 15.76,
+     "end": 16.02
+    },
+    {
+     "word": " project",
+     "start": 16.02,
+     "end": 16.56
+    },
+    {
+     "word": " from",
+     "start": 16.56,
+     "end": 16.92
+    },
+    {
+     "word": " a",
+     "start": 16.92,
+     "end": 17.08
+    },
+    {
+     "word": " small",
+     "start": 17.08,
+     "end": 17.4
+    },
+    {
+     "word": " team",
+     "start": 17.4,
+     "end": 17.68
+    },
+    {
+     "word": " of",
+     "start": 17.68,
+     "end": 17.84
+    },
+    {
+     "word": " game",
+     "start": 17.84,
+     "end": 18.0
+    },
+    {
+     "word": " developers",
+     "start": 18.0,
+     "end": 18.42
+    },
+    {
+     "word": " and",
+     "start": 18.42,
+     "end": 18.74
+    },
+    {
+     "word": " architects",
+     "start": 18.74,
+     "end": 19.34
+    },
+    {
+     "word": " in",
+     "start": 19.34,
+     "end": 19.92
+    },
+    {
+     "word": " Versailles,",
+     "start": 19.92,
+     "end": 20.46
+    },
+    {
+     "word": " France.",
+     "start": 20.6,
+     "end": 20.78
+    },
+    {
+     "word": " No",
+     "start": 21.06,
+     "end": 21.28
+    },
+    {
+     "word": " other",
+     "start": 21.28,
+     "end": 21.44
+    },
+    {
+     "word": " stuff.",
+     "start": 21.44,
+     "end": 21.64
+    },
+    {
+     "word": " Thank",
+     "start": 21.82,
+     "end": 21.82
+    },
+    {
+     "word": " you.",
+     "start": 21.82,
+     "end": 21.96
+    },
+    {
+     "word": " Shh,",
+     "start": 23.32,
+     "end": 23.88
+    },
+    {
+     "word": " I'm",
+     "start": 24.1,
+     "end": 24.24
+    },
+    {
+     "word": " back.",
+     "start": 24.24,
+     "end": 24.5
+    },
+    {
+     "word": " Who",
+     "start": 26.14,
+     "end": 26.7
+    },
+    {
+     "word": " is",
+     "start": 26.7,
+     "end": 26.82
+    },
+    {
+     "word": " this?",
+     "start": 26.82,
+     "end": 27.04
+    },
+    {
+     "word": " I",
+     "start": 27.6,
+     "end": 27.68
+    },
+    {
+     "word": " mean,",
+     "start": 27.68,
+     "end": 27.8
+    },
+    {
+     "word": " what",
+     "start": 27.88,
+     "end": 28.0
+    },
+    {
+     "word": " is",
+     "start": 28.0,
+     "end": 28.14
+    },
+    {
+     "word": " this?",
+     "start": 28.14,
+     "end": 28.38
+    },
+    {
+     "word": " Where?",
+     "start": 29.2,
+     "end": 29.72
+    },
+    {
+     "word": " Hey,",
+     "start": 30.74,
+     "end": 30.8
+    },
+    {
+     "word": " thanks,",
+     "start": 30.88,
+     "end": 31.12
+    },
+    {
+     "word": " guys.",
+     "start": 31.24,
+     "end": 31.46
+    },
+    {
+     "word": " Let",
+     "start": 31.62,
+     "end": 31.72
+    },
+    {
+     "word": " me",
+     "start": 31.72,
+     "end": 31.84
+    },
+    {
+     "word": " focus,",
+     "start": 31.84,
+     "end": 32.18
+    },
+    {
+     "word": " will",
+     "start": 32.44,
+     "end": 32.62
+    },
+    {
+     "word": " you?",
+     "start": 32.62,
+     "end": 32.76
+    },
+    {
+     "word": " I",
+     "start": 33.38,
+     "end": 33.82
+    },
+    {
+     "word": " appreciate",
+     "start": 33.82,
+     "end": 34.14
+    },
+    {
+     "word": " you,",
+     "start": 34.14,
+     "end": 34.48
+    },
+    {
+     "word": " though.",
+     "start": 34.52,
+     "end": 34.64
+    },
+    {
+     "word": " Shh.",
+     "start": 35.3,
+     "end": 35.82
+    },
+    {
+     "word": " Do",
+     "start": 36.38,
+     "end": 36.5
+    },
+    {
+     "word": " you",
+     "start": 36.5,
+     "end": 36.62
+    },
+    {
+     "word": " know",
+     "start": 36.62,
+     "end": 36.7
+    },
+    {
+     "word": " what",
+     "start": 36.7,
+     "end": 36.82
+    },
+    {
+     "word": " this",
+     "start": 36.82,
+     "end": 37.02
+    },
+    {
+     "word": " is?",
+     "start": 37.02,
+     "end": 37.24
+    },
+    {
+     "word": " You",
+     "start": 40.35,
+     "end": 40.51
+    },
+    {
+     "word": " can",
+     "start": 40.51,
+     "end": 40.67
+    },
+    {
+     "word": " spoil",
+     "start": 40.67,
+     "end": 41.01
+    },
+    {
+     "word": " it.",
+     "start": 41.01,
+     "end": 41.27
+    },
+    {
+     "word": " Star",
+     "start": 43.77,
+     "end": 43.89
+    },
+    {
+     "word": " Wars?",
+     "start": 43.89,
+     "end": 44.35
+    },
+    {
+     "word": " It",
+     "start": 45.39,
+     "end": 45.67
+    },
+    {
+     "word": " looks",
+     "start": 45.67,
+     "end": 45.79
+    },
+    {
+     "word": " like",
+     "start": 45.79,
+     "end": 45.97
+    },
+    {
+     "word": " Star",
+     "start": 45.97,
+     "end": 46.27
+    },
+    {
+     "word": " Wars",
+     "start": 46.27,
+     "end": 46.59
+    },
+    {
+     "word": " from",
+     "start": 46.59,
+     "end": 46.81
+    },
+    {
+     "word": " our",
+     "start": 46.81,
+     "end": 46.97
+    },
+    {
+     "word": " outfit.",
+     "start": 46.97,
+     "end": 47.37
+    },
+    {
+     "word": " Thank",
+     "start": 48.35,
+     "end": 48.57
+    },
+    {
+     "word": " you.",
+     "start": 48.57,
+     "end": 48.93
+    },
+    {
+     "word": " Maybe",
+     "start": 50.27,
+     "end": 50.53
+    },
+    {
+     "word": " not.",
+     "start": 50.53,
+     "end": 50.85
+    },
+    {
+     "word": " Did",
+     "start": 54.61,
+     "end": 54.95
+    },
+    {
+     "word": " it",
+     "start": 54.95,
+     "end": 55.11
+    },
+    {
+     "word": " say",
+     "start": 55.11,
+     "end": 55.33
+    },
+    {
+     "word": " not",
+     "start": 55.33,
+     "end": 55.57
+    },
+    {
+     "word": " actual",
+     "start": 55.57,
+     "end": 56.01
+    },
+    {
+     "word": " gameplay?",
+     "start": 56.01,
+     "end": 56.45
+    },
+    {
+     "word": " Maybe",
+     "start": 56.87,
+     "end": 57.07
+    },
+    {
+     "word": " it",
+     "start": 57.07,
+     "end": 57.29
+    },
+    {
+     "word": " is",
+     "start": 57.29,
+     "end": 57.53
+    },
+    {
+     "word": " gameplay.",
+     "start": 57.53,
+     "end": 57.93
+    },
+    {
+     "word": " Whoa.",
+     "start": 58.31,
+     "end": 58.61
+    }
+   ],
+   "metrics": {
+    "motion": 0.1178669097538742,
+    "motion_p90": 0.3409845031905196,
+    "static_share": 0.06614785992217899,
+    "peak_db": 9.718456268310547,
+    "level_db": -36.11494827270508
    },
    "silence": []
   }
@@ -6423,6 +7104,6 @@
    "sent_at": "2026-12-10T16:17:11.152533+00:00"
   }
  },
- "checked_n": 2154,
+ "checked_n": 2158,
  "check_errors": {}
 }
