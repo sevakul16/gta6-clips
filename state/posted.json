@@ -2753,14 +2753,6 @@
   }
  },
  "rejected": {
-  "AliveDullPenguinDeIlluminati-pddIFE0NUdS82Da6": {
-   "at": "2026-12-08T18:33:17.075638+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "welovegames",
-   "kind": "clip",
-   "vod": "2951865842",
-   "vod_t": 18402
-  },
   "chat-2953161706-135": {
    "at": "2026-12-08T22:27:01.720655+00:00",
    "why": "editor: 2/10, Dark story cutscene in a meat locker where a crime boss confronts a hostage, with long pause menu stretches while the streamer talks to chat; story dialogue, no gameplay event",
@@ -4394,7 +4386,202 @@
    "vod_t": 10819.717146
   }
  },
- "pending": {},
+ "pending": {
+  "chat-2955647170-292": {
+   "id": "chat-2955647170-292",
+   "url": "https://www.twitch.tv/videos/2955647170",
+   "section": [
+    13121.417717,
+    13177.417717
+   ],
+   "kind": "chat",
+   "views": 47,
+   "title": "",
+   "vod": "2955647170",
+   "vod_t": 13121.417717,
+   "group": "ru",
+   "login": "5opka",
+   "name": "5opka",
+   "viewers": 3542,
+   "chat_score": 4.7,
+   "found_at": "2026-12-11T18:36:53.340718+00:00",
+   "spike_at": "2026-12-11T18:28:06.417717+00:00",
+   "chat": [
+    "18x 30",
+    "3x ЕБАТЬ",
+    "2x зомби",
+    "2x ого",
+    "2x красава",
+    "2x 200",
+    "АХЫФЪАЫФЪАФЫЪАХФЫА",
+    "это клип",
+    "ебланище тупорылое",
+    "scary",
+    "ну всё пизда",
+    "LO",
+    "БЛЯ КАКОЙ ЖЕ ТЫ АДУН ОТСТАЛЫЙ",
+    "НЕ ПРОБУЙ СВОЙ ТОВАР"
+   ],
+   "source": "cut from the live stream at a chat spike: 47 chatters in 15 s, 4.7x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-11T18:37:27.426611+00:00",
+   "cam": [
+    0,
+    364,
+    197,
+    138
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 57.0,
+   "words": [
+    {
+     "word": " Не",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "word": " будет",
+     "start": 0.14,
+     "end": 0.32
+    },
+    {
+     "word": " небольших",
+     "start": 0.32,
+     "end": 0.68
+    },
+    {
+     "word": " суббортов,",
+     "start": 0.68,
+     "end": 1.88
+    },
+    {
+     "word": " и",
+     "start": 2.1,
+     "end": 3.18
+    },
+    {
+     "word": " это",
+     "start": 3.18,
+     "end": 3.36
+    },
+    {
+     "word": " называется",
+     "start": 3.36,
+     "end": 3.5
+    },
+    {
+     "word": " бендафестик.",
+     "start": 3.5,
+     "end": 4.62
+    },
+    {
+     "word": " Все",
+     "start": 5.62,
+     "end": 6.16
+    },
+    {
+     "word": " они",
+     "start": 6.16,
+     "end": 6.4
+    },
+    {
+     "word": " могут",
+     "start": 6.4,
+     "end": 6.58
+    },
+    {
+     "word": " раздеваться,",
+     "start": 6.58,
+     "end": 6.98
+    },
+    {
+     "word": " но",
+     "start": 7.72,
+     "end": 8.58
+    },
+    {
+     "word": " они",
+     "start": 8.58,
+     "end": 8.78
+    },
+    {
+     "word": " лучше,",
+     "start": 8.78,
+     "end": 9.24
+    },
+    {
+     "word": " они",
+     "start": 9.44,
+     "end": 9.88
+    },
+    {
+     "word": " больше",
+     "start": 9.88,
+     "end": 10.2
+    },
+    {
+     "word": " фокусированы.",
+     "start": 10.2,
+     "end": 11.06
+    },
+    {
+     "word": " И",
+     "start": 11.3,
+     "end": 12.0
+    },
+    {
+     "word": " они",
+     "start": 12.0,
+     "end": 12.1
+    },
+    {
+     "word": " рядаются.",
+     "start": 12.1,
+     "end": 12.64
+    },
+    {
+     "word": " И",
+     "start": 13.12,
+     "end": 13.64
+    },
+    {
+     "word": " это",
+     "start": 13.64,
+     "end": 13.82
+    },
+    {
+     "word": " не",
+     "start": 13.82,
+     "end": 14.06
+    },
+    {
+     "word": " огорь!",
+     "start": 14.06,
+     "end": 14.62
+    },
+    {
+     "word": " Это",
+     "start": 15.12,
+     "end": 15.92
+    },
+    {
+     "word": " красиво!",
+     "start": 15.92,
+     "end": 17.02
+    }
+   ],
+   "metrics": {
+    "motion": 0.17575373344604114,
+    "motion_p90": 0.5406029867568329,
+    "static_share": 0.12334801762114538,
+    "peak_db": 8.382818222045898,
+    "level_db": -33.313621520996094
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -5819,6 +6006,6 @@
    "sent_at": "2026-12-11T16:17:19.557105+00:00"
   }
  },
- "checked_n": 2206,
+ "checked_n": 2207,
  "check_errors": {}
 }
