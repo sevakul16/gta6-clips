@@ -2769,26 +2769,24 @@
    "vod": "2951133094",
    "vod_t": 24414.146406,
    "hook": "Just real quick",
-   "request_id": "78a846194a6d4cefb4eb2e4ecf7a445c"
+   "request_id": "78a846194a6d4cefb4eb2e4ecf7a445c",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "https://www.youtube.com/watch?v=sdmZiKsnp0U",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    },
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7718187606286159137"
+    }
+   ]
   }
  },
  "rejected": {
-  "SparklyInnocentPlumberFeelsBadMan-ZeFgAr7LudgB2Zhd": {
-   "at": "2026-12-08T23:36:43.313203+00:00",
-   "why": "editor: betting/casino branding in the picture",
-   "login": "voodoosh",
-   "kind": "clip",
-   "vod": "2952169784",
-   "vod_t": 5722
-  },
-  "chat-2953161706-222": {
-   "at": "2026-12-08T23:36:43.313913+00:00",
-   "why": "editor: 2/10, Story mission on a cruise ship: shootout by the pool, then the heroine carries a limp guard dog on her shoulders while chat mourns the dog; animal harm inside a story mission, no clip moment",
-   "login": "joe_bartolozzi",
-   "kind": "chat",
-   "vod": "2953161706",
-   "vod_t": 9969.098528
-  },
   "chat-2953104888-350": {
    "at": "2026-12-09T00:20:14.152392+00:00",
    "why": "editor: no webcam in the picture",
