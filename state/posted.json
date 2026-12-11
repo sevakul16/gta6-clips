@@ -2750,17 +2750,29 @@
      "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7718081356764351777"
     }
    ]
+  },
+  "chat-2951133094-543": {
+   "at": "2026-12-11T23:09:39.338662+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "shelf": true,
+   "login": "vei",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2951133094",
+   "kind": "chat",
+   "score": 6,
+   "caption": "\"What if I just make 100,000 real quick?\" Then the monster truck arrived 🏁💀",
+   "vod": "2951133094",
+   "vod_t": 24414.146406,
+   "hook": "Just real quick",
+   "request_id": "78a846194a6d4cefb4eb2e4ecf7a445c"
   }
  },
  "rejected": {
-  "chat-2953161706-189": {
-   "at": "2026-12-08T22:49:19.397140+00:00",
-   "why": "streamer fills the screen, no gameplay",
-   "login": "joe_bartolozzi",
-   "kind": "chat",
-   "vod": "2953161706",
-   "vod_t": 8499.755531
-  },
   "chat-2953161706-164": {
    "at": "2026-12-08T23:13:35.524662+00:00",
    "why": "editor: 5/10, Story heist mission at sunset: after a helicopter cutscene the hero skydives toward a boat, the streamer counts down the parachute and announces a perfect landing, then splashes into the sea next to the boat and a cutscene pulls him aboard; pretty picture and a funny line, but the payoff is a mild splash with no fail state, inside a late story mission with 20 s of cutscene first",
@@ -6459,7 +6471,12 @@
    "cover": "vei_51133094-543_cover.jpg",
    "cover_ms": 200,
    "volume": -16.4,
-   "seconds": 27.6
+   "seconds": 27.6,
+   "sent": {
+    "tiktok": "2026-12-11T23:09:39.338662+00:00",
+    "youtube": "2026-12-11T23:09:39.338662+00:00"
+   },
+   "sent_at": "2026-12-11T23:09:39.338662+00:00"
   },
   "chat-2952894132-206": {
    "artifact": "shelf-48114401852",
