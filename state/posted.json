@@ -4424,6 +4424,14 @@
    "kind": "chat",
    "vod": "2955824807",
    "vod_t": 7623.055271
+  },
+  "chat-2955824807-257": {
+   "at": "2026-12-11T22:05:26.377000+00:00",
+   "why": "picture is almost static (motion 0.01)",
+   "login": "lydiaviolet",
+   "kind": "chat",
+   "vod": "2955824807",
+   "vod_t": 11553.328893
   }
  },
  "pending": {
@@ -5815,6 +5823,725 @@
     "static_share": 0.3472803347280335,
     "peak_db": 17.388973236083984,
     "level_db": -39.528778076171875
+   },
+   "silence": []
+  },
+  "chat-2955824807-271": {
+   "id": "chat-2955824807-271",
+   "url": "https://www.twitch.tv/videos/2955824807",
+   "section": [
+    12153.157697,
+    12209.157697
+   ],
+   "kind": "chat",
+   "views": 35,
+   "title": "",
+   "vod": "2955824807",
+   "vod_t": 12153.157697,
+   "group": "en",
+   "login": "lydiaviolet",
+   "name": "lydiaviolet",
+   "viewers": 4201,
+   "chat_score": 2.5,
+   "found_at": "2026-12-11T22:05:05.794698+00:00",
+   "spike_at": "2026-12-11T21:57:58.157697+00:00",
+   "chat": [
+    "8x o7",
+    "6x lol",
+    "2x o7 ͏",
+    "2x ICANT",
+    "2x damn",
+    "2x Sure",
+    "WE",
+    "we :)",
+    "surely that adds to the death counter right guys hehe",
+    "WE?????????",
+    "Pain",
+    "it was their fault",
+    "fail,son",
+    "You Stare"
+   ],
+   "source": "cut from the live stream at a chat spike: 35 chatters in 15 s, 2.5x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-11T22:05:44.583592+00:00",
+   "cam": [
+    1420,
+    167,
+    499,
+    351
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 59.0,
+   "words": [
+    {
+     "word": " Not",
+     "start": 0.0,
+     "end": 0.48
+    },
+    {
+     "word": " worth",
+     "start": 0.48,
+     "end": 0.76
+    },
+    {
+     "word": " the",
+     "start": 0.76,
+     "end": 0.92
+    },
+    {
+     "word": " risk",
+     "start": 0.92,
+     "end": 1.4
+    },
+    {
+     "word": " All",
+     "start": 2.48,
+     "end": 2.92
+    },
+    {
+     "word": " right,",
+     "start": 2.92,
+     "end": 3.36
+    },
+    {
+     "word": " I'm",
+     "start": 3.38,
+     "end": 3.46
+    },
+    {
+     "word": " back",
+     "start": 3.46,
+     "end": 3.66
+    },
+    {
+     "word": " compounds",
+     "start": 3.66,
+     "end": 4.66
+    },
+    {
+     "word": " up",
+     "start": 4.66,
+     "end": 5.08
+    },
+    {
+     "word": " on",
+     "start": 5.08,
+     "end": 5.22
+    },
+    {
+     "word": " your",
+     "start": 5.22,
+     "end": 5.34
+    },
+    {
+     "word": " right",
+     "start": 5.34,
+     "end": 5.6
+    },
+    {
+     "word": " there",
+     "start": 5.6,
+     "end": 5.9
+    },
+    {
+     "word": " I'd",
+     "start": 6.92,
+     "end": 7.36
+    },
+    {
+     "word": " go",
+     "start": 7.36,
+     "end": 7.5
+    },
+    {
+     "word": " in",
+     "start": 7.5,
+     "end": 7.64
+    },
+    {
+     "word": " quiet.",
+     "start": 7.64,
+     "end": 7.96
+    },
+    {
+     "word": " Okay,",
+     "start": 8.24,
+     "end": 8.68
+    },
+    {
+     "word": " the",
+     "start": 8.7,
+     "end": 8.82
+    },
+    {
+     "word": " trucks",
+     "start": 8.82,
+     "end": 9.04
+    },
+    {
+     "word": " parked",
+     "start": 9.04,
+     "end": 9.34
+    },
+    {
+     "word": " up",
+     "start": 9.34,
+     "end": 9.56
+    },
+    {
+     "word": " beyond",
+     "start": 9.56,
+     "end": 9.78
+    },
+    {
+     "word": " the",
+     "start": 9.78,
+     "end": 9.96
+    },
+    {
+     "word": " gate",
+     "start": 9.96,
+     "end": 10.16
+    },
+    {
+     "word": " and",
+     "start": 10.16,
+     "end": 10.32
+    },
+    {
+     "word": " it",
+     "start": 10.32,
+     "end": 10.4
+    },
+    {
+     "word": " doesn't",
+     "start": 10.4,
+     "end": 10.64
+    },
+    {
+     "word": " look",
+     "start": 10.64,
+     "end": 10.8
+    },
+    {
+     "word": " like",
+     "start": 10.8,
+     "end": 10.98
+    },
+    {
+     "word": " they've",
+     "start": 10.98,
+     "end": 11.18
+    },
+    {
+     "word": " unloaded",
+     "start": 11.18,
+     "end": 11.64
+    },
+    {
+     "word": " yet.",
+     "start": 11.64,
+     "end": 11.8
+    },
+    {
+     "word": " Cool",
+     "start": 11.86,
+     "end": 12.3
+    },
+    {
+     "word": " Cool.",
+     "start": 12.3,
+     "end": 13.02
+    },
+    {
+     "word": " Bye.",
+     "start": 18.81,
+     "end": 19.25
+    },
+    {
+     "word": " Oh",
+     "start": 20.25,
+     "end": 20.69
+    },
+    {
+     "word": " Flying",
+     "start": 20.69,
+     "end": 21.53
+    },
+    {
+     "word": " of",
+     "start": 21.53,
+     "end": 21.77
+    },
+    {
+     "word": " the",
+     "start": 21.77,
+     "end": 21.83
+    },
+    {
+     "word": " road",
+     "start": 21.83,
+     "end": 22.07
+    },
+    {
+     "word": " is",
+     "start": 22.07,
+     "end": 22.31
+    },
+    {
+     "word": " something",
+     "start": 22.31,
+     "end": 22.61
+    },
+    {
+     "word": " you",
+     "start": 22.61,
+     "end": 22.85
+    },
+    {
+     "word": " definitely",
+     "start": 22.85,
+     "end": 23.25
+    },
+    {
+     "word": " capable",
+     "start": 23.25,
+     "end": 23.75
+    },
+    {
+     "word": " of",
+     "start": 23.75,
+     "end": 24.25
+    },
+    {
+     "word": " Okay,",
+     "start": 26.35,
+     "end": 26.79
+    },
+    {
+     "word": " sorry,",
+     "start": 26.83,
+     "end": 27.25
+    },
+    {
+     "word": " I",
+     "start": 27.51,
+     "end": 27.59
+    },
+    {
+     "word": " yeah,",
+     "start": 27.59,
+     "end": 27.95
+    },
+    {
+     "word": " we",
+     "start": 27.97,
+     "end": 28.09
+    },
+    {
+     "word": " made",
+     "start": 28.09,
+     "end": 28.23
+    },
+    {
+     "word": " a",
+     "start": 28.23,
+     "end": 28.33
+    },
+    {
+     "word": " bit",
+     "start": 28.33,
+     "end": 28.41
+    },
+    {
+     "word": " of",
+     "start": 28.41,
+     "end": 28.49
+    },
+    {
+     "word": " an",
+     "start": 28.49,
+     "end": 28.57
+    },
+    {
+     "word": " entrance",
+     "start": 28.57,
+     "end": 28.79
+    },
+    {
+     "word": " that",
+     "start": 28.79,
+     "end": 29.13
+    },
+    {
+     "word": " didn't",
+     "start": 29.13,
+     "end": 29.35
+    },
+    {
+     "word": " we",
+     "start": 29.35,
+     "end": 29.53
+    },
+    {
+     "word": " um",
+     "start": 29.53,
+     "end": 30.35
+    },
+    {
+     "word": " they're",
+     "start": 30.35,
+     "end": 30.95
+    },
+    {
+     "word": " not",
+     "start": 30.95,
+     "end": 31.05
+    },
+    {
+     "word": " following",
+     "start": 31.05,
+     "end": 31.33
+    },
+    {
+     "word": " us",
+     "start": 31.33,
+     "end": 31.67
+    },
+    {
+     "word": " right",
+     "start": 31.67,
+     "end": 31.87
+    },
+    {
+     "word": " shit",
+     "start": 31.87,
+     "end": 32.51
+    },
+    {
+     "word": " They",
+     "start": 32.97,
+     "end": 33.35
+    },
+    {
+     "word": " got",
+     "start": 33.35,
+     "end": 33.53
+    },
+    {
+     "word": " the",
+     "start": 33.53,
+     "end": 33.69
+    },
+    {
+     "word": " car.",
+     "start": 33.69,
+     "end": 33.97
+    },
+    {
+     "word": " We're",
+     "start": 34.05,
+     "end": 34.39
+    },
+    {
+     "word": " done",
+     "start": 34.39,
+     "end": 34.65
+    },
+    {
+     "word": " really",
+     "start": 34.65,
+     "end": 35.23
+    },
+    {
+     "word": " failed.",
+     "start": 35.23,
+     "end": 35.79
+    },
+    {
+     "word": " What",
+     "start": 36.05,
+     "end": 36.43
+    },
+    {
+     "word": " oh",
+     "start": 36.43,
+     "end": 36.71
+    },
+    {
+     "word": " my",
+     "start": 40.42,
+     "end": 40.8
+    },
+    {
+     "word": " bad",
+     "start": 40.8,
+     "end": 41.18
+    },
+    {
+     "word": " all",
+     "start": 41.18,
+     "end": 41.56
+    },
+    {
+     "word": " because",
+     "start": 41.56,
+     "end": 41.74
+    },
+    {
+     "word": " we",
+     "start": 41.74,
+     "end": 41.9
+    },
+    {
+     "word": " crashed",
+     "start": 41.9,
+     "end": 42.32
+    },
+    {
+     "word": " it",
+     "start": 42.32,
+     "end": 42.64
+    },
+    {
+     "word": " all",
+     "start": 42.64,
+     "end": 42.83
+    },
+    {
+     "word": " Because",
+     "start": 43.86,
+     "end": 44.04
+    },
+    {
+     "word": " they",
+     "start": 44.04,
+     "end": 44.2
+    },
+    {
+     "word": " noticed",
+     "start": 44.2,
+     "end": 44.52
+    },
+    {
+     "word": " us",
+     "start": 44.52,
+     "end": 44.84
+    },
+    {
+     "word": " because",
+     "start": 44.84,
+     "end": 45.0
+    },
+    {
+     "word": " we",
+     "start": 45.0,
+     "end": 45.16
+    },
+    {
+     "word": " crashed",
+     "start": 45.16,
+     "end": 45.5
+    },
+    {
+     "word": " into",
+     "start": 45.5,
+     "end": 45.76
+    },
+    {
+     "word": " a",
+     "start": 45.76,
+     "end": 45.92
+    },
+    {
+     "word": " gosh",
+     "start": 45.92,
+     "end": 46.1
+    },
+    {
+     "word": " darn",
+     "start": 46.1,
+     "end": 46.28
+    },
+    {
+     "word": " wall,",
+     "start": 46.28,
+     "end": 46.56
+    },
+    {
+     "word": " but",
+     "start": 46.6,
+     "end": 46.78
+    },
+    {
+     "word": " I",
+     "start": 46.78,
+     "end": 47.06
+    },
+    {
+     "word": " We",
+     "start": 48.06,
+     "end": 48.44
+    },
+    {
+     "word": " we",
+     "start": 48.44,
+     "end": 48.82
+    },
+    {
+     "word": " that",
+     "start": 48.82,
+     "end": 49.02
+    },
+    {
+     "word": " was",
+     "start": 49.02,
+     "end": 49.18
+    },
+    {
+     "word": " we",
+     "start": 49.18,
+     "end": 49.34
+    },
+    {
+     "word": " that",
+     "start": 49.34,
+     "end": 49.52
+    },
+    {
+     "word": " was",
+     "start": 49.52,
+     "end": 49.66
+    },
+    {
+     "word": " we",
+     "start": 49.66,
+     "end": 49.8
+    },
+    {
+     "word": " tried",
+     "start": 49.8,
+     "end": 49.98
+    },
+    {
+     "word": " that",
+     "start": 49.98,
+     "end": 50.14
+    },
+    {
+     "word": " was",
+     "start": 50.14,
+     "end": 50.24
+    },
+    {
+     "word": " a",
+     "start": 50.24,
+     "end": 50.32
+    },
+    {
+     "word": " hundred",
+     "start": 50.32,
+     "end": 50.46
+    },
+    {
+     "word": " some",
+     "start": 50.46,
+     "end": 50.66
+    },
+    {
+     "word": " we",
+     "start": 50.66,
+     "end": 50.82
+    },
+    {
+     "word": " that",
+     "start": 50.82,
+     "end": 50.94
+    },
+    {
+     "word": " was",
+     "start": 50.94,
+     "end": 51.06
+    },
+    {
+     "word": " a",
+     "start": 51.06,
+     "end": 51.2
+    },
+    {
+     "word": " non",
+     "start": 51.2,
+     "end": 51.3
+    },
+    {
+     "word": " Yeah",
+     "start": 52.02,
+     "end": 52.4
+    },
+    {
+     "word": " Compounds",
+     "start": 55.46,
+     "end": 55.84
+    },
+    {
+     "word": " up",
+     "start": 55.84,
+     "end": 56.12
+    },
+    {
+     "word": " on",
+     "start": 56.12,
+     "end": 56.28
+    },
+    {
+     "word": " your",
+     "start": 56.28,
+     "end": 56.38
+    },
+    {
+     "word": " right",
+     "start": 56.38,
+     "end": 56.62
+    },
+    {
+     "word": " there",
+     "start": 56.62,
+     "end": 56.96
+    },
+    {
+     "word": " look",
+     "start": 56.96,
+     "end": 58.0
+    },
+    {
+     "word": " I",
+     "start": 58.0,
+     "end": 58.3
+    },
+    {
+     "word": " go",
+     "start": 58.3,
+     "end": 58.54
+    },
+    {
+     "word": " in",
+     "start": 58.54,
+     "end": 58.68
+    },
+    {
+     "word": " quiet",
+     "start": 58.68,
+     "end": 58.94
+    }
+   ],
+   "metrics": {
+    "motion": 0.31317758436402504,
+    "motion_p90": 0.6006107802717972,
+    "static_share": 0.1702127659574468,
+    "peak_db": 7.200305938720703,
+    "level_db": -25.175830841064453
    },
    "silence": []
   }
@@ -7243,6 +7970,6 @@
    "sent_at": "2026-12-11T16:17:19.557105+00:00"
   }
  },
- "checked_n": 2214,
+ "checked_n": 2216,
  "check_errors": {}
 }
