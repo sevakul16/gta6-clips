@@ -2686,14 +2686,6 @@
   }
  },
  "rejected": {
-  "CrackyEasyCamelDatSheffy-FNbV00LsCVEfuLoD": {
-   "at": "2026-12-08T06:11:39.510098+00:00",
-   "why": "picture is almost static (motion 0.00)",
-   "login": "tminnzy",
-   "kind": "clip",
-   "vod": "2952385459",
-   "vod_t": 6599
-  },
   "CarelessRenownedAntelopeBuddhaBar-C_5bY42mz0bqBxL6": {
    "at": "2026-12-08T08:13:55.454610+00:00",
    "why": "editor: no webcam in the picture",
@@ -4253,731 +4245,296 @@
    "kind": "clip",
    "vod": "2954067366",
    "vod_t": 2117
+  },
+  "chat-2955335080-206": {
+   "at": "2026-12-11T06:21:52.196342+00:00",
+   "why": "editor: 1/10, Not GTA: the streamer watches an NFL broadcast (Vikings vs Patriots on Prime) under the GTA category; third-party sports footage, no game event",
+   "login": "flight23white",
+   "kind": "chat",
+   "vod": "2955335080",
+   "vod_t": 9230.118939
   }
  },
  "pending": {
-  "chat-2955335080-206": {
-   "id": "chat-2955335080-206",
-   "url": "https://www.twitch.tv/videos/2955335080",
-   "section": [
-    9230.118939,
-    9286.118939
-   ],
-   "kind": "chat",
-   "views": 47,
-   "title": "",
-   "vod": "2955335080",
-   "vod_t": 9230.118939,
-   "group": "en",
-   "login": "flight23white",
-   "name": "Flight23white",
-   "viewers": 4455,
-   "chat_score": 5.88,
-   "found_at": "2026-12-11T05:59:28.878655+00:00",
-   "spike_at": "2026-12-11T05:55:56.118939+00:00",
-   "chat": [
-    "24x LUL",
-    "6x tehfunrunHaha",
-    "4x jankyrWww",
-    "2x tehfunrunDolph",
-    "2x YappingDuck",
-    "2x LULUncommon",
-    "2x tehfunrunHigh",
-    "tehfunrunHaha tehfunrunHeat",
-    "No emote off?",
-    "NotLikeThis",
-    "YappingDuck CurseLit YappingDuck",
-    "NotLikeThis tehfunrunHaha",
-    "tehfunrunHaha YappingDuck LULUncommon",
-    "SUBprise",
-    "tehfunrunRage tehfunrunFire tehfunrunRage"
-   ],
-   "source": "cut from the live stream at a chat spike: 47 chatters in 15 s, 5.9x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
-   "at": "2026-12-11T06:00:02.294439+00:00",
+  "ObedientGeniusClamBleedPurple-Vy_VgXHTCZ_gKZbO": {
+   "id": "ObedientGeniusClamBleedPurple-Vy_VgXHTCZ_gKZbO",
+   "vod": "2954125652",
+   "vod_t": 2770,
+   "group": "ru",
+   "views": 1011,
+   "title": "Лучшее что я видел",
+   "url": "https://www.twitch.tv/voodoosh/clip/ObedientGeniusClamBleedPurple-Vy_VgXHTCZ_gKZbO",
+   "section": null,
+   "kind": "clip",
+   "hot": true,
+   "login": "voodoosh",
+   "name": "VooDooSh",
+   "source": "Twitch clip made by a viewer, 1011 views: one of the most viewed GTA 6 clips on Twitch right now, titled \"Лучшее что я видел\"",
+   "at": "2026-12-11T06:21:44.686179+00:00",
    "cam": [
-    1052,
-    905,
-    247,
-    174
+    0,
+    679,
+    579,
+    407
    ],
    "size": [
-    1920,
-    1080
+    2560,
+    1440
    ],
-   "dur": 56.4,
+   "dur": 60.0,
    "words": [
     {
-     "word": " It's",
+     "word": " Давай",
      "start": 0.0,
-     "end": 0.34
+     "end": 0.88
     },
     {
-     "word": " under",
-     "start": 0.34,
-     "end": 1.06
+     "word": " надо,",
+     "start": 0.88,
+     "end": 1.26
     },
     {
-     "word": " pressure",
-     "start": 1.06,
-     "end": 1.52
+     "word": " Дик.",
+     "start": 1.44,
+     "end": 1.5
     },
     {
-     "word": " and",
-     "start": 1.52,
-     "end": 2.7
+     "word": " Не",
+     "start": 1.66,
+     "end": 1.98
     },
     {
-     "word": " strapped",
-     "start": 2.7,
-     "end": 3.42
+     "word": " подходь.",
+     "start": 1.98,
+     "end": 2.3
     },
     {
-     "word": " incomplete.",
-     "start": 3.42,
-     "end": 4.08
-    },
-    {
-     "word": " Good",
-     "start": 4.3,
-     "end": 4.5
-    },
-    {
-     "word": " fucking",
-     "start": 4.5,
-     "end": 4.9
-    },
-    {
-     "word": " hit,",
-     "start": 4.9,
-     "end": 5.14
-    },
-    {
-     "word": " bro.",
-     "start": 5.34,
-     "end": 5.34
-    },
-    {
-     "word": " That's",
-     "start": 5.42,
+     "word": " Так,",
+     "start": 4.92,
      "end": 5.56
     },
     {
-     "word": " clean,",
-     "start": 5.56,
-     "end": 5.8
+     "word": " давай,",
+     "start": 5.88,
+     "end": 5.88
     },
     {
-     "word": " isn't",
-     "start": 5.92,
-     "end": 5.98
+     "word": " давай,",
+     "start": 5.94,
+     "end": 6.16
     },
     {
-     "word": " it?",
-     "start": 5.98,
-     "end": 6.46
+     "word": " давай.",
+     "start": 6.16,
+     "end": 6.4
     },
     {
-     "word": " That",
-     "start": 6.46,
-     "end": 6.64
-    },
-    {
-     "word": " shit",
-     "start": 6.64,
-     "end": 6.84
-    },
-    {
-     "word": " clean.",
-     "start": 6.84,
-     "end": 7.18
-    },
-    {
-     "word": " It'd",
-     "start": 7.92,
-     "end": 8.1
-    },
-    {
-     "word": " be",
-     "start": 8.1,
-     "end": 8.2
-    },
-    {
-     "word": " like",
+     "word": " Так,",
      "start": 8.2,
-     "end": 8.46
+     "end": 8.6
     },
     {
-     "word": " that.",
-     "start": 8.46,
-     "end": 8.62
+     "word": " какой",
+     "start": 8.88,
+     "end": 9.2
     },
     {
-     "word": " I",
-     "start": 9.8,
-     "end": 10.22
+     "word": " член",
+     "start": 9.2,
+     "end": 9.52
     },
     {
-     "word": " know",
-     "start": 10.22,
+     "word": "-то",
+     "start": 9.52,
+     "end": 9.7
+    },
+    {
+     "word": " надо",
+     "start": 9.7,
+     "end": 9.86
+    },
+    {
+     "word": " взять?",
+     "start": 9.86,
+     "end": 10.16
+    },
+    {
+     "word": " Ну",
+     "start": 10.36,
      "end": 10.42
     },
     {
-     "word": " that",
+     "word": "-ка,",
      "start": 10.42,
-     "end": 10.56
+     "end": 10.54
     },
     {
-     "word": " shit",
-     "start": 10.56,
-     "end": 10.78
+     "word": " осмотреть.",
+     "start": 10.66,
+     "end": 11.22
     },
     {
-     "word": " hurt,",
-     "start": 10.78,
-     "end": 10.98
+     "word": " О,",
+     "start": 14.51,
+     "end": 14.79
     },
     {
-     "word": " bro.",
-     "start": 11.02,
-     "end": 11.18
+     "word": " попка",
+     "start": 15.55,
+     "end": 15.97
     },
     {
-     "word": " Hey,",
-     "start": 11.72,
-     "end": 11.86
+     "word": " какая",
+     "start": 15.97,
+     "end": 16.19
     },
     {
-     "word": " he",
-     "start": 12.4,
-     "end": 12.68
+     "word": "-то,",
+     "start": 16.19,
+     "end": 16.41
     },
     {
-     "word": " don't",
-     "start": 12.68,
-     "end": 12.84
+     "word": " в",
+     "start": 16.49,
+     "end": 16.55
     },
     {
-     "word": " feel",
-     "start": 12.84,
-     "end": 13.02
+     "word": " ротик.",
+     "start": 16.55,
+     "end": 16.87
     },
     {
-     "word": " it",
-     "start": 13.02,
-     "end": 13.16
+     "word": " Возьму.",
+     "start": 17.45,
+     "end": 18.09
     },
     {
-     "word": " when",
-     "start": 13.16,
-     "end": 13.24
+     "word": " Так.",
+     "start": 20.39,
+     "end": 20.83
     },
     {
-     "word": " he",
-     "start": 13.24,
-     "end": 13.32
+     "word": " Это",
+     "start": 21.99,
+     "end": 22.23
     },
     {
-     "word": " liked",
-     "start": 13.32,
-     "end": 13.5
+     "word": " хорошо.",
+     "start": 22.23,
+     "end": 22.57
     },
     {
-     "word": " 35,",
-     "start": 13.5,
-     "end": 13.86
-    },
-    {
-     "word": " but",
-     "start": 14.14,
-     "end": 14.28
-    },
-    {
-     "word": " they",
-     "start": 14.28,
-     "end": 15.34
-    },
-    {
-     "word": " got",
-     "start": 15.34,
-     "end": 15.52
-    },
-    {
-     "word": " it",
-     "start": 15.52,
-     "end": 15.64
-    },
-    {
-     "word": " back?",
-     "start": 15.64,
-     "end": 15.84
-    },
-    {
-     "word": " It",
-     "start": 17.06,
-     "end": 17.48
-    },
-    {
-     "word": " was",
-     "start": 17.48,
-     "end": 17.9
-    },
-    {
-     "word": " incomplete.",
-     "start": 17.9,
-     "end": 18.2
-    },
-    {
-     "word": " And",
-     "start": 18.86,
-     "end": 19.2
-    },
-    {
-     "word": " they",
-     "start": 19.2,
-     "end": 19.4
-    },
-    {
-     "word": " will",
-     "start": 19.4,
-     "end": 19.62
-    },
-    {
-     "word": " stop",
-     "start": 19.62,
-     "end": 20.08
-    },
-    {
-     "word": " him",
-     "start": 20.08,
-     "end": 20.5
-    },
-    {
-     "word": " up",
-     "start": 20.5,
-     "end": 20.7
-    },
-    {
-     "word": " at",
-     "start": 20.7,
-     "end": 20.82
-    },
-    {
-     "word": " the",
-     "start": 20.82,
-     "end": 20.94
-    },
-    {
-     "word": " 33.",
-     "start": 20.94,
-     "end": 21.62
-    },
-    {
-     "word": " He's",
-     "start": 21.98,
-     "end": 22.22
-    },
-    {
-     "word": " got",
-     "start": 22.22,
-     "end": 22.34
-    },
-    {
-     "word": " to",
-     "start": 22.34,
-     "end": 22.46
-    },
-    {
-     "word": " stop.",
-     "start": 22.46,
-     "end": 22.64
-    },
-    {
-     "word": " Come",
-     "start": 22.92,
-     "end": 23.0
-    },
-    {
-     "word": " on.",
-     "start": 23.0,
-     "end": 23.14
-    },
-    {
-     "word": " Bro,",
-     "start": 23.74,
-     "end": 23.94
-    },
-    {
-     "word": " under",
-     "start": 24.18,
-     "end": 24.44
-    },
-    {
-     "word": " a",
-     "start": 24.44,
-     "end": 24.6
-    },
-    {
-     "word": " minute.",
-     "start": 24.6,
-     "end": 24.82
-    },
-    {
-     "word": " Come",
-     "start": 25.1,
-     "end": 25.24
-    },
-    {
-     "word": " on,",
-     "start": 25.24,
-     "end": 25.48
-    },
-    {
-     "word": " man.",
-     "start": 25.52,
-     "end": 25.68
-    },
-    {
-     "word": " We",
-     "start": 25.76,
-     "end": 25.82
-    },
-    {
-     "word": " need",
-     "start": 25.82,
-     "end": 25.94
-    },
-    {
-     "word": " a",
-     "start": 25.94,
-     "end": 26.06
-    },
-    {
-     "word": " field",
-     "start": 26.06,
-     "end": 26.28
-    },
-    {
-     "word": " goal,",
-     "start": 26.28,
-     "end": 26.52
-    },
-    {
-     "word": " bro.",
-     "start": 26.58,
-     "end": 26.8
-    },
-    {
-     "word": " DeVito",
-     "start": 28.36,
-     "end": 28.98
-    },
-    {
-     "word": " throwing",
+     "word": " Не?",
      "start": 28.98,
-     "end": 29.6
+     "end": 29.32
     },
     {
-     "word": " bat",
-     "start": 29.6,
-     "end": 30.42
+     "word": " Сука.",
+     "start": 31.96,
+     "end": 32.6
     },
     {
-     "word": " in",
-     "start": 30.42,
-     "end": 30.74
+     "word": " Так,",
+     "start": 37.37,
+     "end": 38.01
     },
     {
-     "word": " the",
-     "start": 30.74,
-     "end": 30.92
+     "word": " а",
+     "start": 38.13,
+     "end": 38.19
     },
     {
-     "word": " air,",
-     "start": 30.92,
-     "end": 31.12
+     "word": " вот",
+     "start": 38.19,
+     "end": 38.31
     },
     {
-     "word": " intercepted",
-     "start": 31.36,
-     "end": 32.78
+     "word": " это",
+     "start": 38.31,
+     "end": 38.47
     },
     {
-     "word": " off",
-     "start": 32.78,
-     "end": 33.84
+     "word": " пиписка.",
+     "start": 38.47,
+     "end": 38.97
     },
     {
-     "word": " the",
-     "start": 33.84,
-     "end": 34.0
+     "word": " Ротик.",
+     "start": 40.19,
+     "end": 40.91
     },
     {
-     "word": " deflection.",
-     "start": 34.0,
-     "end": 34.64
+     "word": " А",
+     "start": 41.91,
+     "end": 42.63
     },
     {
-     "word": " Jacob",
-     "start": 36.0,
-     "end": 36.62
+     "word": " давай.",
+     "start": 42.63,
+     "end": 42.91
     },
     {
-     "word": " Thomas",
-     "start": 36.62,
-     "end": 37.2
+     "word": " Санину",
+     "start": 47.34,
+     "end": 47.98
     },
     {
-     "word": " a",
-     "start": 37.2,
-     "end": 37.58
+     "word": " соберись,",
+     "start": 47.98,
+     "end": 48.42
     },
     {
-     "word": " rookie",
-     "start": 37.58,
-     "end": 37.94
+     "word": " не",
+     "start": 48.48,
+     "end": 48.58
     },
     {
-     "word": " out",
-     "start": 37.94,
-     "end": 38.22
+     "word": " могу.",
+     "start": 48.58,
+     "end": 48.82
     },
     {
-     "word": " of",
-     "start": 38.22,
-     "end": 38.34
+     "word": " Это",
+     "start": 52.38,
+     "end": 52.74
     },
     {
-     "word": " James",
-     "start": 38.34,
-     "end": 38.78
+     "word": " лучшее,",
+     "start": 52.74,
+     "end": 53.16
     },
     {
-     "word": " Madison",
-     "start": 38.78,
-     "end": 39.62
+     "word": " что",
+     "start": 53.22,
+     "end": 53.34
     },
     {
-     "word": " to",
-     "start": 39.62,
-     "end": 40.16
+     "word": " я",
+     "start": 53.34,
+     "end": 53.42
     },
     {
-     "word": " allow",
-     "start": 40.16,
-     "end": 40.42
+     "word": " видел.",
+     "start": 53.42,
+     "end": 53.58
     },
     {
-     "word": " the",
-     "start": 40.42,
-     "end": 40.56
+     "word": " Мой",
+     "start": 57.7,
+     "end": 58.02
     },
     {
-     "word": " rookie",
-     "start": 40.56,
-     "end": 40.8
-    },
-    {
-     "word": " Thomas",
-     "start": 40.8,
-     "end": 41.26
-    },
-    {
-     "word": " to",
-     "start": 41.26,
-     "end": 41.52
-    },
-    {
-     "word": " go",
-     "start": 41.52,
-     "end": 41.7
-    },
-    {
-     "word": " up",
-     "start": 41.7,
-     "end": 41.82
-    },
-    {
-     "word": " in",
-     "start": 41.82,
-     "end": 42.0
-    },
-    {
-     "word": " the",
-     "start": 42.0,
-     "end": 42.08
-    },
-    {
-     "word": " air",
-     "start": 42.08,
-     "end": 42.28
-    },
-    {
-     "word": " and",
-     "start": 42.28,
-     "end": 42.72
-    },
-    {
-     "word": " come",
-     "start": 42.72,
-     "end": 42.94
-    },
-    {
-     "word": " up",
-     "start": 42.94,
-     "end": 43.18
-    },
-    {
-     "word": " with",
-     "start": 43.18,
-     "end": 43.4
-    },
-    {
-     "word": " a",
-     "start": 43.4,
-     "end": 43.5
-    },
-    {
-     "word": " turnover",
-     "start": 43.5,
-     "end": 43.8
-    },
-    {
-     "word": " that",
-     "start": 43.8,
-     "end": 44.46
-    },
-    {
-     "word": " wins",
-     "start": 44.46,
-     "end": 44.68
-    },
-    {
-     "word": " the",
-     "start": 44.68,
-     "end": 44.88
-    },
-    {
-     "word": " game.",
-     "start": 44.88,
-     "end": 45.06
-    },
-    {
-     "word": " And",
-     "start": 45.36,
-     "end": 45.54
-    },
-    {
-     "word": " Anil",
-     "start": 45.54,
-     "end": 45.84
-    },
-    {
-     "word": " Dao",
-     "start": 45.84,
-     "end": 46.24
-    },
-    {
-     "word": " will",
-     "start": 46.24,
-     "end": 46.34
-    },
-    {
-     "word": " take",
-     "start": 46.34,
-     "end": 46.46
-    },
-    {
-     "word": " everybody",
-     "start": 46.46,
-     "end": 46.98
-    },
-    {
-     "word": " to",
-     "start": 46.98,
-     "end": 48.08
-    },
-    {
-     "word": " their",
-     "start": 48.08,
-     "end": 48.2
-    },
-    {
-     "word": " respective",
-     "start": 48.2,
-     "end": 48.68
-    },
-    {
-     "word": " locker",
-     "start": 48.68,
-     "end": 49.06
-    },
-    {
-     "word": " rooms.",
-     "start": 49.06,
-     "end": 49.48
-    },
-    {
-     "word": " So",
-     "start": 50.44,
-     "end": 51.06
-    },
-    {
-     "word": " the",
-     "start": 51.06,
-     "end": 51.22
-    },
-    {
-     "word": " Minnesota",
-     "start": 51.22,
-     "end": 51.88
-    },
-    {
-     "word": " Vikings",
-     "start": 51.88,
-     "end": 52.44
-    },
-    {
-     "word": " make",
-     "start": 52.44,
-     "end": 53.66
-    },
-    {
-     "word": " it",
-     "start": 53.66,
-     "end": 53.8
-    },
-    {
-     "word": " 10",
-     "start": 53.8,
-     "end": 54.14
-    },
-    {
-     "word": " and",
-     "start": 54.14,
-     "end": 54.26
-    },
-    {
-     "word": " 3.",
-     "start": 54.26,
-     "end": 54.6
-    },
-    {
-     "word": " They",
-     "start": 55.86,
-     "end": 55.9
-    },
-    {
-     "word": " have.",
-     "start": 55.9,
-     "end": 55.92
+     "word": " агаж.",
+     "start": 58.02,
+     "end": 58.38
     }
    ],
    "metrics": {
-    "motion": 0.3904761904761905,
-    "motion_p90": 0.7215778251599146,
-    "static_share": 0.0044444444444444444,
-    "peak_db": 16.277151107788086,
-    "level_db": -32.42574691772461
+    "motion": 0.10901919928560798,
+    "motion_p90": 0.4735674951629707,
+    "static_share": 0.16317991631799164,
+    "peak_db": 22.66604232788086,
+    "level_db": -43.223167419433594
    },
    "silence": []
   }
@@ -6658,6 +6215,6 @@
    "sent_at": "2026-12-10T23:10:01.441752+00:00"
   }
  },
- "checked_n": 2166,
+ "checked_n": 2167,
  "check_errors": {}
 }
