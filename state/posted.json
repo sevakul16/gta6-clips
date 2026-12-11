@@ -2686,14 +2686,6 @@
   }
  },
  "rejected": {
-  "chat-2952158941-421": {
-   "at": "2026-12-07T23:56:30.213177+00:00",
-   "why": "picture is almost static (motion 0.00)",
-   "login": "shroud",
-   "kind": "chat",
-   "vod": "2952158941",
-   "vod_t": 18943.83994
-  },
   "chat-2952158941-375": {
    "at": "2026-12-08T00:19:40.576188+00:00",
    "why": "editor: no webcam in the picture",
@@ -4511,7 +4503,219 @@
    "vod_t": 18452
   }
  },
- "pending": {},
+ "pending": {
+  "chat-2954915706-431": {
+   "id": "chat-2954915706-431",
+   "url": "https://www.twitch.tv/videos/2954915706",
+   "section": [
+    19361.404807,
+    19417.404807
+   ],
+   "kind": "chat",
+   "views": 48,
+   "title": "",
+   "vod": "2954915706",
+   "vod_t": 19361.404807,
+   "group": "en",
+   "login": "shroud",
+   "name": "shroud",
+   "viewers": 6528,
+   "chat_score": 5.33,
+   "found_at": "2026-12-11T00:13:02.951709+00:00",
+   "spike_at": "2026-12-11T00:11:50.404807+00:00",
+   "chat": [
+    "8x LOL",
+    "5x LO",
+    "2x LUL",
+    "pro gamer",
+    "its a boss",
+    "guy has plot armor",
+    "get shit on",
+    "jesus......open your eyes KEKW",
+    "Feature not a Bug",
+    "ALTYN",
+    "he got a 2nd phase"
+   ],
+   "source": "cut from the live stream at a chat spike: 48 chatters in 15 s, 5.3x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-11T00:14:09.578992+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 57.0,
+   "words": [
+    {
+     "word": " What",
+     "start": 2.06,
+     "end": 2.64
+    },
+    {
+     "word": " the",
+     "start": 2.64,
+     "end": 2.84
+    },
+    {
+     "word": " fuck",
+     "start": 2.84,
+     "end": 3.24
+    },
+    {
+     "word": " is",
+     "start": 3.24,
+     "end": 3.4
+    },
+    {
+     "word": " this",
+     "start": 3.4,
+     "end": 3.54
+    },
+    {
+     "word": " guy",
+     "start": 3.54,
+     "end": 3.7
+    },
+    {
+     "word": " made",
+     "start": 3.7,
+     "end": 3.96
+    },
+    {
+     "word": " up?",
+     "start": 3.96,
+     "end": 4.24
+    },
+    {
+     "word": " Hello?",
+     "start": 9.34,
+     "end": 9.76
+    },
+    {
+     "word": " I'm",
+     "start": 13.92,
+     "end": 14.44
+    },
+    {
+     "word": " getting",
+     "start": 14.44,
+     "end": 14.5
+    },
+    {
+     "word": " on",
+     "start": 14.5,
+     "end": 14.64
+    },
+    {
+     "word": " that",
+     "start": 14.64,
+     "end": 14.8
+    },
+    {
+     "word": " thing.",
+     "start": 14.8,
+     "end": 14.98
+    },
+    {
+     "word": " Okay.",
+     "start": 21.48,
+     "end": 22.0
+    },
+    {
+     "word": " Never",
+     "start": 22.26,
+     "end": 22.46
+    },
+    {
+     "word": " mind",
+     "start": 22.46,
+     "end": 22.68
+    },
+    {
+     "word": " What",
+     "start": 36.38,
+     "end": 37.34
+    },
+    {
+     "word": " the",
+     "start": 37.34,
+     "end": 37.56
+    },
+    {
+     "word": " fuck?",
+     "start": 37.56,
+     "end": 37.98
+    },
+    {
+     "word": " He's",
+     "start": 39.68,
+     "end": 40.2
+    },
+    {
+     "word": " alive",
+     "start": 40.2,
+     "end": 40.64
+    },
+    {
+     "word": " Okay,",
+     "start": 45.53,
+     "end": 46.05
+    },
+    {
+     "word": " I",
+     "start": 54.69,
+     "end": 55.21
+    },
+    {
+     "word": " hit",
+     "start": 55.21,
+     "end": 55.37
+    },
+    {
+     "word": " him",
+     "start": 55.37,
+     "end": 55.47
+    },
+    {
+     "word": " in",
+     "start": 55.47,
+     "end": 55.55
+    },
+    {
+     "word": " the",
+     "start": 55.55,
+     "end": 55.67
+    },
+    {
+     "word": " head",
+     "start": 55.67,
+     "end": 55.85
+    },
+    {
+     "word": " probably",
+     "start": 55.85,
+     "end": 56.21
+    },
+    {
+     "word": " 30",
+     "start": 56.21,
+     "end": 56.61
+    },
+    {
+     "word": " times",
+     "start": 56.61,
+     "end": 56.87
+    }
+   ],
+   "metrics": {
+    "motion": 0.16826388888888888,
+    "motion_p90": 0.578513888888889,
+    "static_share": 0.21585903083700442,
+    "peak_db": 13.120323181152344,
+    "level_db": -28.056602478027344
+   },
+   "silence": []
+  }
+ },
  "pool": {
   "chat-2954988730-54": {
    "id": "chat-2954988730-54",
@@ -6219,6 +6423,6 @@
    "sent_at": "2026-12-10T16:17:11.152533+00:00"
   }
  },
- "checked_n": 2153,
+ "checked_n": 2154,
  "check_errors": {}
 }
