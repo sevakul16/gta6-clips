@@ -2837,133 +2837,20 @@
    "vod_t": 8911.470837,
    "hook": "Это мегалодон!",
    "request_id": "ebdd668deff14b3aa7288a0d8e36bed5",
-   "cand": {
-    "id": "chat-2956732571-198",
-    "url": "https://www.twitch.tv/videos/2956732571",
-    "section": [
-     8911.470837,
-     8967.470837
-    ],
-    "kind": "chat",
-    "views": 87,
-    "title": "",
-    "vod": "2956732571",
-    "vod_t": 8911.470837,
-    "group": "ru",
-    "login": "5opka",
-    "name": "5opka",
-    "viewers": 4278,
-    "chat_score": 3.48,
-    "found_at": "2026-12-12T19:03:22.123763+00:00",
-    "spike_at": "2026-12-12T18:58:59.470837+00:00",
-    "chat": [
-     "9x 0",
-     "6x ЕБАТЬ",
-     "5x мегагандон",
-     "4x speadops1",
-     "4x МЕГАГАНДОН wow",
-     "4x это кит",
-     "3x speadops",
-     "3x scary",
-     "2x ЕБАТЬ КИТ",
-     "2x это кит 30",
-     "МЕГА ГАНДОН",
-     "Зато дождь",
-     "это спермовый кит, кит спермы",
-     "кошмар",
-     "30 это кит горбатый",
-     "это кит просто чел",
-     "30",
-     "catAware"
-    ],
-    "source": "cut from the live stream at a chat spike: 87 chatters in 15 s, 3.5x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
-    "at": "2026-12-12T19:28:46.764190+00:00",
-    "cam": [
-     15,
-     264,
-     430,
-     302
-    ],
-    "size": [
-     1920,
-     1080
-    ],
-    "dur": 57.0,
-    "words": [
-     {
-      "word": " А",
-      "start": 0.0,
-      "end": 0.08
-     },
-     {
-      "word": " плохие",
-      "start": 0.08,
-      "end": 0.44
-     },
-     {
-      "word": " дела,",
-      "start": 0.44,
-      "end": 0.62
-     },
-     {
-      "word": " подписчики.",
-      "start": 0.76,
-      "end": 1.26
-     },
-     {
-      "word": " Это",
-      "start": 32.42,
-      "end": 32.86
-     },
-     {
-      "word": " мегалодон!",
-      "start": 32.86,
-      "end": 34.08
-     },
-     {
-      "word": " Это",
-      "start": 37.74,
-      "end": 38.14
-     },
-     {
-      "word": " мегалодон,",
-      "start": 38.14,
-      "end": 39.34
-     },
-     {
-      "word": " блять!",
-      "start": 39.52,
-      "end": 39.92
-     },
-     {
-      "word": " Это",
-      "start": 40.2,
-      "end": 40.28
-     },
-     {
-      "word": " мегалодон!",
-      "start": 40.28,
-      "end": 41.46
-     }
-    ],
-    "metrics": {
-     "motion": 0.3182296363089871,
-     "motion_p90": 0.4704989480012023,
-     "static_share": 0.0,
-     "peak_db": 25.972328186035156,
-     "level_db": -41.72200012207031
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "https://www.youtube.com/watch?v=Vmt9WY44tTw",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
     },
-    "silence": [],
-    "cam_src": "editor",
-    "caption": "В шторм посреди моря под героем проплыл гигантский кит 🐋😱",
-    "hook": "Это мегалодон!",
-    "cover_at": 40.0,
-    "score": 6,
-    "keep": [
-     29.5,
-     46.5
-    ]
-   }
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.viral42/video/7718501892900310311"
+    }
+   ]
   }
  },
  "rejected": {
