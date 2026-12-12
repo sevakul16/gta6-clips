@@ -4386,6 +4386,22 @@
    "kind": "chat",
    "vod": "2956009351",
    "vod_t": 22723.665406
+  },
+  "chat-2956007644-628": {
+   "at": "2026-12-12T05:51:23.732959+00:00",
+   "why": "picture is almost static (motion 0.03)",
+   "login": "penta",
+   "kind": "chat",
+   "vod": "2956007644",
+   "vod_t": 28254.504663
+  },
+  "chat-2956007644-621": {
+   "at": "2026-12-12T05:51:42.789645+00:00",
+   "why": "picture is almost static (motion 0.03)",
+   "login": "penta",
+   "kind": "chat",
+   "vod": "2956007644",
+   "vod_t": 27904.569237
   }
  },
  "pending": {},
@@ -5813,6 +5829,6 @@
    "seconds": 40.1
   }
  },
- "checked_n": 2252,
+ "checked_n": 2254,
  "check_errors": {}
 }
