@@ -2821,62 +2821,6 @@
   }
  },
  "rejected": {
-  "chat-2953814715-181": {
-   "at": "2026-12-09T17:27:11.941523+00:00",
-   "why": "editor: 5/10, Rematch of the same backyard wrestling fight: the streamer dodges the ladder dive, the wrestler pleads, the character climbs the ladder and returns the dive to win. Same gag as the fail clip that was taken; a win without a punchline and needs about 45 s.",
-   "login": "missmikkaa",
-   "kind": "chat",
-   "vod": "2953814715",
-   "vod_t": 8139.156739
-  },
-  "chat-2953769801-264": {
-   "at": "2026-12-09T17:27:11.941896+00:00",
-   "why": "editor: 2/10, Story heist mission at the airport vault: scripted hostage dialogue, a cutscene with a hacker in the terminal and then the pause menu while the streamer talks with chat. No player-driven event.",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2953769801",
-   "vod_t": 11849.255827
-  },
-  "chat-2953769801-273": {
-   "at": "2026-12-09T17:27:11.942480+00:00",
-   "why": "editor: 2/10, Story heist mission: night drive of a baggage tug across the airport with scripted dialogue. Very dark picture, nothing happens.",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2953769801",
-   "vod_t": 12254.148733
-  },
-  "chat-2953769801-286": {
-   "at": "2026-12-09T17:27:11.943043+00:00",
-   "why": "editor: 3/10, Story heist finale: scripted fist fight in an open cargo plane, the opponent falls out into the clouds. Story mission content, dark picture.",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2953769801",
-   "vod_t": 12863.189829
-  },
-  "chat-2953769801-288": {
-   "at": "2026-12-09T17:27:11.943603+00:00",
-   "why": "editor: 4/10, Story mission chase after a truck at sunrise; the pickup slides off the road into the grass and gets back, then a cutscene. Story content, a small driving slip without a payoff.",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2953769801",
-   "vod_t": 12958.897983
-  },
-  "chat-2953769801-293": {
-   "at": "2026-12-09T17:27:11.944232+00:00",
-   "why": "editor: 1/10, Story heist finale fight inside a passenger plane; the game subtitles carry a slur, the enemy is kicked out of the door. Story cutscene content.",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2953769801",
-   "vod_t": 13168.287685
-  },
-  "chat-2953769801-304": {
-   "at": "2026-12-09T17:27:11.944874+00:00",
-   "why": "editor: 2/10, Story cutscene by a hotel pool with dialogue about the deal, pause menu in the middle. No event.",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2953769801",
-   "vod_t": 13653.103918
-  },
   "chat-2953814715-386": {
    "at": "2026-12-09T20:17:16.710065+00:00",
    "why": "editor: 5/10, Daytime motorcycle ride on a highway; about 20 s of the blurred radio wheel while the streamer picks a station, then the bike clips the barrier, the rider flies off the overpass and dies, WASTED, streamer laughs. Ordinary crash without a verbal setup, long menu stretch and radio music before it; same kind as the radio-wheel crash rejected on 8.12.",
@@ -4364,6 +4308,14 @@
    "kind": "chat",
    "vod": "2956680886",
    "vod_t": 5874.956192
+  },
+  "chat-2956680886-165": {
+   "at": "2026-12-12T17:35:07.044338+00:00",
+   "why": "streamer fills the screen, no gameplay",
+   "login": "vei",
+   "kind": "chat",
+   "vod": "2956680886",
+   "vod_t": 7418.792779
   }
  },
  "pending": {
@@ -6184,6 +6136,6 @@
    "sent_at": "2026-12-12T16:09:30.002057+00:00"
   }
  },
- "checked_n": 2265,
+ "checked_n": 2266,
  "check_errors": {}
 }
