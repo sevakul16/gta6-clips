@@ -2784,33 +2784,29 @@
      "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7718187606286159137"
     }
    ]
+  },
+  "chat-2955824807-303": {
+   "at": "2026-12-12T16:09:30.002057+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "shelf": true,
+   "login": "lydiaviolet",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2955824807",
+   "kind": "chat",
+   "score": 6,
+   "caption": "LydiaViolet helped a stranger move a couch. It was a trap 🛋️💀",
+   "vod": "2955824807",
+   "vod_t": 13634.051552,
+   "hook": "Never help strangers",
+   "request_id": "d0eff41cabb14c4596538fb242cf6b71"
   }
  },
  "rejected": {
-  "chat-2953769801-228": {
-   "at": "2026-12-09T16:19:02.737879+00:00",
-   "why": "picture is almost static (motion 0.02)",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2953769801",
-   "vod_t": 10228.201316
-  },
-  "chat-2953769801-204": {
-   "at": "2026-12-09T16:19:03.212928+00:00",
-   "why": "editor: 2/10, Story mission in a night club: the character escorts a singer to the dance floor, scripted dialogue and a suggestive dance scene; streamer covers the face. Dark picture, licensed music, no player-driven event.",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2953769801",
-   "vod_t": 9157.860816
-  },
-  "chat-2953769801-211": {
-   "at": "2026-12-09T16:19:03.213269+00:00",
-   "why": "editor: 1/10, Story mission in a dark night club with a rapper performing under licensed music; the game subtitles carry a slur, then the pause menu. Cutscene content, no event.",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2953769801",
-   "vod_t": 9482.576718
-  },
   "ThankfulBumblingDurianDerp-IbyGDE8y2g3KZ3q3": {
    "at": "2026-12-09T16:41:53.277177+00:00",
    "why": "streamer fills the screen, no gameplay",
@@ -4330,6 +4326,22 @@
    "kind": "chat",
    "vod": "2956007644",
    "vod_t": 40186.663629
+  },
+  "chat-2956680886-73": {
+   "at": "2026-12-12T16:30:10.683872+00:00",
+   "why": "streamer fills the screen, no gameplay",
+   "login": "vei",
+   "kind": "chat",
+   "vod": "2956680886",
+   "vod_t": 3248.710425
+  },
+  "chat-2956680886-67": {
+   "at": "2026-12-12T16:30:37.928910+00:00",
+   "why": "streamer fills the screen, no gameplay",
+   "login": "vei",
+   "kind": "chat",
+   "vod": "2956680886",
+   "vod_t": 2989.503534
   }
  },
  "pending": {},
@@ -5723,9 +5735,14 @@
    "cover": "lydiaviolet_55824807-303_cover.jpg",
    "cover_ms": 200,
    "volume": -18.3,
-   "seconds": 40.1
+   "seconds": 40.1,
+   "sent": {
+    "tiktok": "2026-12-12T16:09:30.002057+00:00",
+    "youtube": "2026-12-12T16:09:30.002057+00:00"
+   },
+   "sent_at": "2026-12-12T16:09:30.002057+00:00"
   }
  },
- "checked_n": 2260,
+ "checked_n": 2262,
  "check_errors": {}
 }
