@@ -2803,18 +2803,24 @@
    "vod": "2955824807",
    "vod_t": 13634.051552,
    "hook": "Never help strangers",
-   "request_id": "d0eff41cabb14c4596538fb242cf6b71"
+   "request_id": "d0eff41cabb14c4596538fb242cf6b71",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "https://www.youtube.com/watch?v=GGQ1BBYxE4k",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    },
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7718450413938265383"
+    }
+   ]
   }
  },
  "rejected": {
-  "ThankfulBumblingDurianDerp-IbyGDE8y2g3KZ3q3": {
-   "at": "2026-12-09T16:41:53.277177+00:00",
-   "why": "streamer fills the screen, no gameplay",
-   "login": "murobenzoo",
-   "kind": "clip",
-   "vod": "2953060479",
-   "vod_t": 15752
-  },
   "chat-2953814715-181": {
    "at": "2026-12-09T17:27:11.941523+00:00",
    "why": "editor: 5/10, Rematch of the same backyard wrestling fight: the streamer dodges the ladder dive, the wrestler pleads, the character climbs the ladder and returns the dive to win. Same gag as the fail clip that was taken; a win without a punchline and needs about 45 s.",
@@ -4342,6 +4348,14 @@
    "kind": "chat",
    "vod": "2956680886",
    "vod_t": 2989.503534
+  },
+  "chat-2956680886-111": {
+   "at": "2026-12-12T16:52:04.124642+00:00",
+   "why": "streamer fills the screen, no gameplay",
+   "login": "vei",
+   "kind": "chat",
+   "vod": "2956680886",
+   "vod_t": 4977.532394
   }
  },
  "pending": {},
@@ -5743,6 +5757,6 @@
    "sent_at": "2026-12-12T16:09:30.002057+00:00"
   }
  },
- "checked_n": 2262,
+ "checked_n": 2263,
  "check_errors": {}
 }
