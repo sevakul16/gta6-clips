@@ -1,0 +1,177 @@
+[
+ {
+  "id": "chat-2956732571-234",
+  "kind": "chat",
+  "login": "5opka",
+  "views": 46,
+  "url": "https://www.twitch.tv/videos/2956732571",
+  "section": [
+   10524.529578,
+   10580.529578
+  ],
+  "verdict": "pending",
+  "metrics": {
+   "motion": 0.04658851818455065,
+   "motion_p90": 0.11522392545837098,
+   "static_share": 0.13580246913580246,
+   "peak_db": 24.506093978881836,
+   "level_db": -45.62132263183594
+  }
+ },
+ {
+  "id": "chat-2956732571-221",
+  "kind": "chat",
+  "login": "5opka",
+  "views": 36,
+  "url": "https://www.twitch.tv/videos/2956732571",
+  "section": [
+   9919.528341,
+   9975.528341
+  ],
+  "verdict": "pending",
+  "metrics": {
+   "motion": 0.12069716775599129,
+   "motion_p90": 0.2680174291938998,
+   "static_share": 0.04035874439461883,
+   "peak_db": 12.07713508605957,
+   "level_db": -31.96333122253418
+  }
+ },
+ {
+  "id": "chat-2956732571-198",
+  "kind": "chat",
+  "login": "5opka",
+  "views": 87,
+  "url": "https://www.twitch.tv/videos/2956732571",
+  "section": [
+   8911.470837,
+   8967.470837
+  ],
+  "verdict": "approved",
+  "score": 6,
+  "keep": [
+   29.5,
+   46.5
+  ],
+  "caption": "В шторм посреди моря под героем проплыл гигантский кит 🐋😱",
+  "metrics": {
+   "motion": 0.3182296363089871,
+   "motion_p90": 0.4704989480012023,
+   "static_share": 0.0,
+   "peak_db": 25.972328186035156,
+   "level_db": -41.72200012207031
+  },
+  "editor": {
+   "at": "2026-12-12T19:14:48.589152+00:00",
+   "moment_score": 6,
+   "what_happens": "Free roam in a storm: the hero is stranded swimming in the open sea, the streamer shouts that it is a megalodon, dives, and a giant whale glides right over the hero under water while the streamer stares in shock. Striking, readable creature moment with a clear reaction, chat at 3.5x. Cut to 17 s around the shout and the dive.",
+   "gameplay_visible": true,
+   "gambling_ad": false,
+   "caption": "В шторм посреди моря под героем проплыл гигантский кит 🐋😱",
+   "keep_start": 29.5,
+   "keep_end": 46.5,
+   "cam": [
+    0.008,
+    0.245,
+    0.224,
+    0.28
+   ],
+   "hook": "Это мегалодон!",
+   "cover_at": 40.0
+  }
+ },
+ {
+  "id": "chat-2956732571-193",
+  "kind": "chat",
+  "login": "5opka",
+  "views": 60,
+  "url": "https://www.twitch.tv/videos/2956732571",
+  "section": [
+   8676.762969,
+   8732.762969
+  ],
+  "verdict": "rejected",
+  "why": "editor: 4/10, Same sea session a few minutes earlier: the hero dives off a jet ski, a large fish appears below, the streamer panics back onto the jet ski and then keeps shooting at the creature with rifles. The chat spike is about shooting the animal, which is not taken, and the dive scare repeats the approved megalodon clip.",
+  "metrics": {
+   "motion": 0.5041872289516973,
+   "motion_p90": 0.6852848811126065,
+   "static_share": 0.00796812749003984,
+   "peak_db": 16.046323776245117,
+   "level_db": -36.73655319213867
+  },
+  "editor": {
+   "at": "2026-12-12T19:14:48.630358+00:00",
+   "moment_score": 4,
+   "what_happens": "Same sea session a few minutes earlier: the hero dives off a jet ski, a large fish appears below, the streamer panics back onto the jet ski and then keeps shooting at the creature with rifles. The chat spike is about shooting the animal, which is not taken, and the dive scare repeats the approved megalodon clip.",
+   "gameplay_visible": true,
+   "gambling_ad": false,
+   "caption": ""
+  }
+ },
+ {
+  "id": "TriangularSuccessfulOwlBrainSlug-0F_iTD0ORmPMJMgl",
+  "kind": "clip",
+  "login": "voodoosh",
+  "views": 1036,
+  "url": "https://www.twitch.tv/voodoosh/clip/TriangularSuccessfulOwlBrainSlug-0F_iTD0ORmPMJMgl",
+  "section": null,
+  "verdict": "rejected",
+  "why": "editor: betting/casino branding in the picture",
+  "metrics": {
+   "motion": 0.029611829944547134,
+   "motion_p90": 0.3207024029574861,
+   "static_share": 0.47674418604651164,
+   "peak_db": 8.384628295898438,
+   "level_db": -28.267993927001953
+  },
+  "editor": {
+   "at": "2026-12-12T19:14:48.698506+00:00",
+   "moment_score": 2,
+   "what_happens": "Viewer clip of a story ending: the hero is shot at night, death screen, then black screens while the streamer says it is the bad ending. Story finale, mostly black, bookmaker branding on the stream.",
+   "gameplay_visible": true,
+   "gambling_ad": true,
+   "caption": ""
+  }
+ },
+ {
+  "id": "chat-2956680886-250",
+  "kind": "chat",
+  "login": "vei",
+  "views": 46,
+  "url": "https://www.twitch.tv/videos/2956680886",
+  "section": [
+   11232.090814,
+   11288.090814
+  ],
+  "verdict": "rejected",
+  "why": "editor: no gameplay on screen",
+  "metrics": {
+   "motion": 0.171875,
+   "motion_p90": 0.4295555555555559,
+   "static_share": 0.04484304932735426,
+   "peak_db": 6.274559020996094,
+   "level_db": -23.0012149810791
+  },
+  "editor": {
+   "at": "2026-12-12T19:14:48.747229+00:00",
+   "moment_score": 1,
+   "what_happens": "The streamer closes the game through the pause menu and console home screen and says goodbye on the ending screen. No gameplay.",
+   "gameplay_visible": false,
+   "gambling_ad": false,
+   "caption": ""
+  }
+ },
+ {
+  "id": "chat-2956732571-198",
+  "kind": "chat",
+  "login": "5opka",
+  "views": 87,
+  "url": "https://www.twitch.tv/videos/2956732571",
+  "section": [
+   8911.470837,
+   8967.470837
+  ],
+  "verdict": "posted",
+  "caption": "В шторм посреди моря под героем проплыл гигантский кит 🐋😱 🎥 twitch.tv/5opka #gta6 #гта6 #гта #стрим #твич #gaming"
+ }
+]
