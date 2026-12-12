@@ -5274,6 +5274,169 @@
     "level_db": -40.85319519042969
    },
    "silence": []
+  },
+  "chat-2956007644-699": {
+   "id": "chat-2956007644-699",
+   "url": "https://www.twitch.tv/videos/2956007644",
+   "section": [
+    31439.792274,
+    31495.792274
+   ],
+   "kind": "chat",
+   "views": 35,
+   "title": "",
+   "vod": "2956007644",
+   "vod_t": 31439.792274,
+   "group": "en",
+   "login": "penta",
+   "name": "PENTA",
+   "viewers": 2089,
+   "chat_score": 2.5,
+   "found_at": "2026-12-12T06:56:06.977780+00:00",
+   "spike_at": "2026-12-12T06:41:49.792274+00:00",
+   "chat": [
+    "4x OOOO",
+    "3x om",
+    "2x LUL",
+    "2x LOL",
+    "2x W",
+    "GG",
+    "LETSGO",
+    "Yesssdd",
+    "BOOM",
+    "10K SUBS OOOO",
+    "Nice",
+    "wooooooooo",
+    "OMEGALUOL"
+   ],
+   "source": "cut from the live stream at a chat spike: 35 chatters in 15 s, 2.5x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-12T06:56:33.450802+00:00",
+   "cam": [
+    1281,
+    0,
+    638,
+    449
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 59.3,
+   "words": [
+    {
+     "word": " Fucking",
+     "start": 0.14,
+     "end": 0.58
+    },
+    {
+     "word": " money,",
+     "start": 0.58,
+     "end": 0.96
+    },
+    {
+     "word": " that's",
+     "start": 0.96,
+     "end": 2.16
+    },
+    {
+     "word": " my",
+     "start": 47.76,
+     "end": 47.92
+    },
+    {
+     "word": " baby",
+     "start": 47.92,
+     "end": 48.3
+    },
+    {
+     "word": " dude.",
+     "start": 48.3,
+     "end": 49.42
+    },
+    {
+     "word": " Mr.",
+     "start": 51.77,
+     "end": 52.37
+    },
+    {
+     "word": " Old",
+     "start": 52.55,
+     "end": 52.85
+    },
+    {
+     "word": " Shadow",
+     "start": 52.85,
+     "end": 53.27
+    },
+    {
+     "word": " 10k",
+     "start": 53.27,
+     "end": 54.59
+    },
+    {
+     "word": " pump",
+     "start": 54.59,
+     "end": 55.29
+    },
+    {
+     "word": " Says",
+     "start": 55.91,
+     "end": 56.51
+    },
+    {
+     "word": " pet",
+     "start": 56.51,
+     "end": 56.85
+    },
+    {
+     "word": " to",
+     "start": 56.85,
+     "end": 57.01
+    },
+    {
+     "word": " heart.",
+     "start": 57.01,
+     "end": 57.25
+    },
+    {
+     "word": " Thank",
+     "start": 57.27,
+     "end": 57.73
+    },
+    {
+     "word": " you,",
+     "start": 57.73,
+     "end": 57.87
+    },
+    {
+     "word": " man.",
+     "start": 57.89,
+     "end": 57.99
+    },
+    {
+     "word": " There's",
+     "start": 58.05,
+     "end": 58.21
+    },
+    {
+     "word": " no",
+     "start": 58.21,
+     "end": 58.35
+    },
+    {
+     "word": " words",
+     "start": 58.35,
+     "end": 58.65
+    }
+   ],
+   "metrics": {
+    "motion": 0.437115322319404,
+    "motion_p90": 0.7126660187884677,
+    "static_share": 0.2966101694915254,
+    "peak_db": 14.881397247314453,
+    "level_db": -33.37681579589844
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -6700,6 +6863,6 @@
    "seconds": 40.1
   }
  },
- "checked_n": 2257,
+ "checked_n": 2258,
  "check_errors": {}
 }
