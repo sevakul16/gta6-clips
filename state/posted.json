@@ -2787,22 +2787,6 @@
   }
  },
  "rejected": {
-  "chat-2953161706-347": {
-   "at": "2026-12-09T00:44:20.506516+00:00",
-   "why": "picture is almost static (motion 0.01)",
-   "login": "joe_bartolozzi",
-   "kind": "chat",
-   "vod": "2953161706",
-   "vod_t": 15573.374094
-  },
-  "chat-2953161706-349": {
-   "at": "2026-12-09T00:44:32.688557+00:00",
-   "why": "picture is almost static (motion 0.02)",
-   "login": "joe_bartolozzi",
-   "kind": "chat",
-   "vod": "2953161706",
-   "vod_t": 15668.117231
-  },
   "chat-2953104888-408": {
    "at": "2026-12-09T01:27:32.174844+00:00",
    "why": "editor: no webcam in the picture",
@@ -4354,6 +4338,14 @@
    "kind": "chat",
    "vod": "2955894298",
    "vod_t": 13251.726955
+  },
+  "chat-2956020853-224": {
+   "at": "2026-12-12T01:03:38.433223+00:00",
+   "why": "streamer fills the screen, no gameplay",
+   "login": "erobb221",
+   "kind": "chat",
+   "vod": "2956020853",
+   "vod_t": 10072.66756
   }
  },
  "pending": {
@@ -8957,6 +8949,6 @@
    "seconds": 40.1
   }
  },
- "checked_n": 2229,
+ "checked_n": 2230,
  "check_errors": {}
 }
