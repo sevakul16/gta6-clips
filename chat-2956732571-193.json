@@ -1,0 +1,68 @@
+{
+ "id": "chat-2956732571-193",
+ "kind": "chat",
+ "login": "5opka",
+ "name": "5opka",
+ "language": "ru",
+ "source": "cut from the live stream at a chat spike: 60 chatters in 15 s, 2.6x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+ "url": "https://www.twitch.tv/videos/2956732571",
+ "section": [
+  8676.762969,
+  8732.762969
+ ],
+ "duration": 63.0,
+ "frames": "3 columns x 5 rows, left to right then top to bottom",
+ "frame_times": [
+  2.1,
+  6.3,
+  10.5,
+  14.7,
+  18.9,
+  23.1,
+  27.3,
+  31.5,
+  35.7,
+  39.9,
+  44.1,
+  48.3,
+  52.5,
+  56.7,
+  60.9
+ ],
+ "video_size": [
+  1920,
+  1080
+ ],
+ "boxes": "lime = webcam crop (top of the vertical video), yellow = gameplay crop (bottom)",
+ "cam_box": [
+  0.011,
+  0.239,
+  0.232,
+  0.29
+ ],
+ "metrics": {
+  "motion": 0.504,
+  "motion_p90": 0.685,
+  "static_share": 0.008,
+  "peak_db": 16.046,
+  "level_db": -36.737
+ },
+ "found_at": "2026-12-12T19:05:07.447406+00:00",
+ "silent_stretches": null,
+ "chat_at_spike": [
+  "10x 30",
+  "5x 13 лет",
+  "2x scary",
+  "2x Ваще похуй",
+  "2x ей похуй",
+  "это тоже по РП ?",
+  "сучара неуязвимая",
+  "агатак",
+  "Как же ей похуй",
+  "10 процентов урона",
+  "Мегагандончик приплыл",
+  "scary 13 предупредительных",
+  "глуши гранантой"
+ ],
+ "transcript": "[2s] Бля, я так не хочу нырять, но так интересно. Бля,\n[7s] вот это самое страшное, когда внизу нахуй нихуи. Ой, бля -ать. Ой,\n[12s] бля -ать! Иди\n[20s] нахуй, сука! Нет,\n[24s] не слезай, дебил! Залезь просто! Ты\n[50s] чёрт."
+}

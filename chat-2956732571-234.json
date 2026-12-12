@@ -1,0 +1,65 @@
+{
+ "id": "chat-2956732571-234",
+ "kind": "chat",
+ "login": "5opka",
+ "name": "5opka",
+ "language": "ru",
+ "source": "cut from the live stream at a chat spike: 46 chatters in 15 s, 3.5x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+ "url": "https://www.twitch.tv/videos/2956732571",
+ "section": [
+  10524.529578,
+  10580.529578
+ ],
+ "duration": 61.0,
+ "frames": "3 columns x 5 rows, left to right then top to bottom",
+ "frame_times": [
+  2.0,
+  6.1,
+  10.2,
+  14.2,
+  18.3,
+  22.4,
+  26.4,
+  30.5,
+  34.6,
+  38.7,
+  42.7,
+  46.8,
+  50.9,
+  54.9,
+  59.0
+ ],
+ "video_size": [
+  1920,
+  1080
+ ],
+ "boxes": "lime = webcam crop (top of the vertical video), yellow = gameplay crop (bottom)",
+ "cam_box": [
+  0.0,
+  0.225,
+  0.243,
+  0.304
+ ],
+ "metrics": {
+  "motion": 0.047,
+  "motion_p90": 0.115,
+  "static_share": 0.136,
+  "peak_db": 24.506,
+  "level_db": -45.621
+ },
+ "found_at": "2026-12-12T19:28:15.867807+00:00",
+ "silent_stretches": null,
+ "chat_at_spike": [
+  "21x 30",
+  "2x Еблан",
+  "здорово попка",
+  "Старый зачем ты в океан плывешь там же между проливами надо",
+  "@NightFuri13 пасхалку с собакой сделать",
+  ".....",
+  "Пхпххпхппхпх",
+  "Просто пиздец",
+  "сегодня без собак",
+  "30 блядь"
+ ],
+ "transcript": "[13s] Сожми меня, акула, блять. Нет,\n[33s] мне этот чёт же пяти не говорил, блять! Мне говорил, блять! Отправляю...\n[40s] А, да, действительно, он мне это и сказал."
+}

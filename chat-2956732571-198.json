@@ -1,0 +1,73 @@
+{
+ "id": "chat-2956732571-198",
+ "kind": "chat",
+ "login": "5opka",
+ "name": "5opka",
+ "language": "ru",
+ "source": "cut from the live stream at a chat spike: 87 chatters in 15 s, 3.5x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+ "url": "https://www.twitch.tv/videos/2956732571",
+ "section": [
+  8911.470837,
+  8967.470837
+ ],
+ "duration": 57.0,
+ "frames": "3 columns x 5 rows, left to right then top to bottom",
+ "frame_times": [
+  1.9,
+  5.7,
+  9.5,
+  13.3,
+  17.1,
+  20.9,
+  24.7,
+  28.5,
+  32.3,
+  36.1,
+  39.9,
+  43.7,
+  47.5,
+  51.3,
+  55.1
+ ],
+ "video_size": [
+  1920,
+  1080
+ ],
+ "boxes": "lime = webcam crop (top of the vertical video), yellow = gameplay crop (bottom)",
+ "cam_box": [
+  0.0,
+  0.227,
+  0.243,
+  0.304
+ ],
+ "metrics": {
+  "motion": 0.318,
+  "motion_p90": 0.47,
+  "static_share": 0.0,
+  "peak_db": 25.972,
+  "level_db": -41.722
+ },
+ "found_at": "2026-12-12T19:04:27.465534+00:00",
+ "silent_stretches": null,
+ "chat_at_spike": [
+  "9x 0",
+  "6x ЕБАТЬ",
+  "5x мегагандон",
+  "4x speadops1",
+  "4x МЕГАГАНДОН wow",
+  "4x это кит",
+  "3x speadops",
+  "3x scary",
+  "2x ЕБАТЬ КИТ",
+  "2x это кит 30",
+  "МЕГА ГАНДОН",
+  "Зато дождь",
+  "это спермовый кит, кит спермы",
+  "кошмар",
+  "30 это кит горбатый",
+  "это кит просто чел",
+  "30",
+  "catAware"
+ ],
+ "transcript": "[0s] А плохие дела, подписчики. Это\n[33s] мегалодон! Это\n[38s] мегалодон, блять! Это мегалодон!"
+}

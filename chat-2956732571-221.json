@@ -1,0 +1,66 @@
+{
+ "id": "chat-2956732571-221",
+ "kind": "chat",
+ "login": "5opka",
+ "name": "5opka",
+ "language": "ru",
+ "source": "cut from the live stream at a chat spike: 36 chatters in 15 s, 2.8x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+ "url": "https://www.twitch.tv/videos/2956732571",
+ "section": [
+  9919.528341,
+  9975.528341
+ ],
+ "duration": 56.0,
+ "frames": "3 columns x 5 rows, left to right then top to bottom",
+ "frame_times": [
+  1.9,
+  5.6,
+  9.3,
+  13.1,
+  16.8,
+  20.5,
+  24.3,
+  28.0,
+  31.7,
+  35.5,
+  39.2,
+  42.9,
+  46.7,
+  50.4,
+  54.1
+ ],
+ "video_size": [
+  1920,
+  1080
+ ],
+ "boxes": "lime = webcam crop (top of the vertical video), yellow = gameplay crop (bottom)",
+ "cam_box": [
+  0.002,
+  0.269,
+  0.183,
+  0.23
+ ],
+ "metrics": {
+  "motion": 0.121,
+  "motion_p90": 0.268,
+  "static_share": 0.04,
+  "peak_db": 12.077,
+  "level_db": -31.963
+ },
+ "found_at": "2026-12-12T19:28:42.363221+00:00",
+ "silent_stretches": null,
+ "chat_at_spike": [
+  "8x )))",
+  "2x )",
+  "2x ))",
+  "@real100711 через 15 мин",
+  "Скам на балы?",
+  "СОСЕДИ ВЫЛОМАЛИ ДВЕРЬ И ОПУСТОШИЛИ ХОЛОДИЛЬНИК!! РАСКРЫТ секрет энергии и бодрос",
+  "@5opka бомбить кие",
+  "Надеюсь нет, ня",
+  "не так далеко надо",
+  "Вот бы гта на скаме PLEASE",
+  "42"
+ ],
+ "transcript": "[14s] Да, так, от Чи или\n[18s] от Ки, вы сказали, да? От Ки, просто вот сюда\n[23s] куда -то, да? Капиашка\n[40s] будет лойку не выключать. Вдруг, да, побеги. Бам\n[46s] -бам -бам, а ты думаешь, на что я надеюсь?"
+}
