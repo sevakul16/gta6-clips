@@ -5832,6 +5832,210 @@
     "level_db": -27.833860397338867
    },
    "silence": []
+  },
+  "chat-2956009351-308": {
+   "id": "chat-2956009351-308",
+   "url": "https://www.twitch.tv/videos/2956009351",
+   "section": [
+    13854.384784,
+    13910.384784
+   ],
+   "kind": "chat",
+   "views": 58,
+   "title": "",
+   "vod": "2956009351",
+   "vod_t": 13854.384784,
+   "group": "en",
+   "login": "yourragegaming",
+   "name": "yourragegaming",
+   "viewers": 9695,
+   "chat_score": 4.14,
+   "found_at": "2026-12-12T02:08:28.274319+00:00",
+   "spike_at": "2026-12-12T01:50:40.384784+00:00",
+   "chat": [
+    "14x SHOOT IT",
+    "4x shoot the boxes",
+    "3x Shoot boxes",
+    "3x blow it up",
+    "2x mmm",
+    "2x KEKW",
+    "2x pfft",
+    "2x LOL",
+    "2x shoot da boxes",
+    "2x SHOOT",
+    "2x shoot them",
+    "Kick it",
+    "BLOW IT UPP",
+    "shoot or melee",
+    "DROOLER",
+    "WW lick",
+    "shooti it",
+    "melee the box",
+    "u can kick them"
+   ],
+   "source": "cut from the live stream at a chat spike: 58 chatters in 15 s, 4.1x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-12T02:08:53.735080+00:00",
+   "cam": [
+    1264,
+    618,
+    655,
+    461
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 65.7,
+   "words": [
+    {
+     "word": " I've",
+     "start": 3.02,
+     "end": 3.6
+    },
+    {
+     "word": " been",
+     "start": 3.6,
+     "end": 3.66
+    },
+    {
+     "word": " driving",
+     "start": 3.66,
+     "end": 3.98
+    },
+    {
+     "word": " recently",
+     "start": 3.98,
+     "end": 4.44
+    },
+    {
+     "word": " crazy",
+     "start": 4.44,
+     "end": 5.5
+    },
+    {
+     "word": " I",
+     "start": 25.63,
+     "end": 26.87
+    },
+    {
+     "word": " take",
+     "start": 33.43,
+     "end": 42.05
+    },
+    {
+     "word": " this",
+     "start": 42.05,
+     "end": 42.27
+    },
+    {
+     "word": " shit.",
+     "start": 42.27,
+     "end": 42.53
+    },
+    {
+     "word": " I",
+     "start": 42.65,
+     "end": 43.69
+    },
+    {
+     "word": " want",
+     "start": 43.69,
+     "end": 43.85
+    },
+    {
+     "word": " it.",
+     "start": 43.85,
+     "end": 44.61
+    },
+    {
+     "word": " I",
+     "start": 44.93,
+     "end": 45.97
+    },
+    {
+     "word": " want",
+     "start": 45.97,
+     "end": 46.13
+    },
+    {
+     "word": " it.",
+     "start": 46.13,
+     "end": 46.49
+    },
+    {
+     "word": " I",
+     "start": 48.42,
+     "end": 49.46
+    },
+    {
+     "word": " want",
+     "start": 49.46,
+     "end": 49.66
+    },
+    {
+     "word": " it.",
+     "start": 49.66,
+     "end": 50.08
+    },
+    {
+     "word": " I",
+     "start": 52.25,
+     "end": 52.85
+    },
+    {
+     "word": " need",
+     "start": 52.85,
+     "end": 52.95
+    },
+    {
+     "word": " cassettes",
+     "start": 52.95,
+     "end": 53.55
+    },
+    {
+     "word": " Oh,",
+     "start": 53.55,
+     "end": 54.99
+    },
+    {
+     "word": " please",
+     "start": 57.57,
+     "end": 61.15
+    },
+    {
+     "word": " come",
+     "start": 61.15,
+     "end": 62.01
+    },
+    {
+     "word": " in",
+     "start": 62.01,
+     "end": 62.69
+    },
+    {
+     "word": " please",
+     "start": 62.69,
+     "end": 64.35
+    },
+    {
+     "word": " come",
+     "start": 64.35,
+     "end": 64.53
+    },
+    {
+     "word": " in",
+     "start": 64.53,
+     "end": 64.67
+    }
+   ],
+   "metrics": {
+    "motion": 0.3916360669114647,
+    "motion_p90": 0.575764993880049,
+    "static_share": 0.003816793893129771,
+    "peak_db": 5.684629440307617,
+    "level_db": -27.119781494140625
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -7289,6 +7493,6 @@
    "seconds": 40.1
   }
  },
- "checked_n": 2237,
+ "checked_n": 2238,
  "check_errors": {}
 }
