@@ -2904,34 +2904,24 @@
    "vod": "2957027031",
    "vod_t": 7368.401166,
    "hook": "Y'all need help?",
-   "request_id": "e0cbc7bff7284dd9a07d2c151474da86"
+   "request_id": "e0cbc7bff7284dd9a07d2c151474da86",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "https://www.youtube.com/watch?v=2VwDe79gNYI",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    },
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7718821226990341409"
+    }
+   ]
   }
  },
  "rejected": {
-  "chat-2954681106-249": {
-   "at": "2026-12-10T16:16:59.460916+00:00",
-   "why": "picture is almost static (motion 0.01)",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2954681106",
-   "vod_t": 11204.70776
-  },
-  "chat-2954681106-176": {
-   "at": "2026-12-10T16:16:59.685163+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2954681106",
-   "vod_t": 7917.491855
-  },
-  "chat-2954681106-181": {
-   "at": "2026-12-10T16:16:59.685563+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2954681106",
-   "vod_t": 8107.743724
-  },
   "chat-2954681106-307": {
    "at": "2026-12-10T17:00:40.032542+00:00",
    "why": "picture is almost static (motion 0.01)",
