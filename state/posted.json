@@ -2922,30 +2922,6 @@
   }
  },
  "rejected": {
-  "chat-2954988730-10": {
-   "at": "2026-12-10T21:22:21.461313+00:00",
-   "why": "editor: 1/10, Story mission at night: tranquilizer shots from a helicopter, nearly black picture, the streamer rages at missing. The streamer says on stream that any clip of this moment will get copyright strikes. Never take this moment.",
-   "login": "5opka",
-   "kind": "chat",
-   "vod": "2954988730",
-   "vod_t": 423.94326
-  },
-  "chat-2954988730-40": {
-   "at": "2026-12-10T21:22:21.461558+00:00",
-   "why": "editor: 4/10, Rooftop encounter: an NPC behind a locked door pushes an NFT painting for 20000, the streamer refuses, jumps off with a parachute and the console crashes to an error screen; chat laughs. The payoff is a static error screen and the dialogue is scripted. Not taken.",
-   "login": "5opka",
-   "kind": "chat",
-   "vod": "2954988730",
-   "vod_t": 1789.27901
-  },
-  "chat-2954915706-138": {
-   "at": "2026-12-10T21:22:21.461861+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "shroud",
-   "kind": "chat",
-   "vod": "2954915706",
-   "vod_t": 6207.031344
-  },
   "WonderfulImportantDragonflyTBTacoRight-CWTsC6y6flyr8fMb": {
    "at": "2026-12-10T23:31:01.543165+00:00",
    "why": "editor: no webcam in the picture",
@@ -4691,7 +4667,135 @@
    "vod_t": 12395.377282
   }
  },
- "pending": {},
+ "pending": {
+  "chat-2957768421-352": {
+   "id": "chat-2957768421-352",
+   "url": "https://www.twitch.tv/videos/2957768421",
+   "section": [
+    15814.279704,
+    15870.279704
+   ],
+   "kind": "chat",
+   "views": 35,
+   "title": "",
+   "vod": "2957768421",
+   "vod_t": 15814.279704,
+   "group": "ru",
+   "login": "5opka",
+   "name": "5opka",
+   "viewers": 3589,
+   "chat_score": 4.38,
+   "found_at": "2026-12-13T21:37:24.790028+00:00",
+   "spike_at": "2026-12-13T21:20:31.279704+00:00",
+   "chat": [
+    "14x 30",
+    "2x LO",
+    "2x АЫФХ",
+    "2x 30 ͏",
+    "ХВАХХАХАХА0А",
+    "ЗАЗАЗАЗАЗАЗАХАА",
+    "ХАВХАХВАХВАХВАХВАХ",
+    "Аххахахахахахахахахахахах",
+    "Не ну это уже не совпадение, он просто не развивается",
+    "Идеальное ограбление",
+    "он уже привык",
+    "ты не успеешь 30"
+   ],
+   "source": "cut from the live stream at a chat spike: 35 chatters in 15 s, 4.4x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-13T21:37:59.664646+00:00",
+   "cam": [
+    0,
+    240,
+    466,
+    328
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 60.0,
+   "words": [
+    {
+     "word": " Я",
+     "start": 0.18,
+     "end": 1.22
+    },
+    {
+     "word": " отсюда",
+     "start": 1.22,
+     "end": 1.54
+    },
+    {
+     "word": " газануть",
+     "start": 1.54,
+     "end": 2.4
+    },
+    {
+     "word": " нахуй",
+     "start": 2.4,
+     "end": 2.74
+    },
+    {
+     "word": " сразу",
+     "start": 2.74,
+     "end": 3.18
+    },
+    {
+     "word": " Блять",
+     "start": 35.23,
+     "end": 35.91
+    },
+    {
+     "word": " Да",
+     "start": 35.91,
+     "end": 36.95
+    },
+    {
+     "word": " я",
+     "start": 43.48,
+     "end": 43.68
+    },
+    {
+     "word": " не",
+     "start": 43.68,
+     "end": 43.92
+    },
+    {
+     "word": " это",
+     "start": 43.92,
+     "end": 44.26
+    },
+    {
+     "word": " хочу",
+     "start": 44.26,
+     "end": 44.54
+    },
+    {
+     "word": " сделать,",
+     "start": 44.54,
+     "end": 45.34
+    },
+    {
+     "word": " да",
+     "start": 45.62,
+     "end": 45.7
+    },
+    {
+     "word": " блять",
+     "start": 45.7,
+     "end": 46.28
+    }
+   ],
+   "metrics": {
+    "motion": 0.5086414186955215,
+    "motion_p90": 0.7371806432221221,
+    "static_share": 0.0041841004184100415,
+    "peak_db": 15.138751983642578,
+    "level_db": -34.75188064575195
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -6064,6 +6168,6 @@
    "sent_at": "2026-12-13T16:08:20.001839+00:00"
   }
  },
- "checked_n": 2371,
+ "checked_n": 2372,
  "check_errors": {}
 }
