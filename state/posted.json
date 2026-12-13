@@ -2888,38 +2888,6 @@
   }
  },
  "rejected": {
-  "chat-2954224405-606": {
-   "at": "2026-12-10T06:53:24.133377+00:00",
-   "why": "picture is almost static (motion 0.01)",
-   "login": "squeex",
-   "kind": "chat",
-   "vod": "2954224405",
-   "vod_t": 27253.216654
-  },
-  "chat-2954300117-485": {
-   "at": "2026-12-10T06:54:28.985805+00:00",
-   "why": "streamer fills the screen, no gameplay",
-   "login": "ludwig",
-   "kind": "chat",
-   "vod": "2954300117",
-   "vod_t": 21811.216023
-  },
-  "chat-2954224405-594": {
-   "at": "2026-12-10T06:54:53.227943+00:00",
-   "why": "picture is almost static (motion 0.00)",
-   "login": "squeex",
-   "kind": "chat",
-   "vod": "2954224405",
-   "vod_t": 26693.29114
-  },
-  "chat-2954300117-482": {
-   "at": "2026-12-10T06:55:21.342777+00:00",
-   "why": "streamer fills the screen, no gameplay",
-   "login": "ludwig",
-   "kind": "chat",
-   "vod": "2954300117",
-   "vod_t": 21651.318605
-  },
   "chat-2954300117-457": {
    "at": "2026-12-10T07:19:15.659715+00:00",
    "why": "editor: 2/10, Swim to a boat and a boat ride while reading out a viewer unban request; chat drama talk, no event",
@@ -4647,6 +4615,14 @@
    "kind": "chat",
    "vod": "2957258545",
    "vod_t": 13472.392957
+  },
+  "chat-2957328304-228": {
+   "at": "2026-12-13T06:59:59.674777+00:00",
+   "why": "streamer fills the screen, no gameplay",
+   "login": "maximilian_dood",
+   "kind": "chat",
+   "vod": "2957328304",
+   "vod_t": 10220.715284
   }
  },
  "pending": {
@@ -8045,6 +8021,6 @@
    "seconds": 37.6
   }
  },
- "checked_n": 2318,
+ "checked_n": 2319,
  "check_errors": {}
 }
