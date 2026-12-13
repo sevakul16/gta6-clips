@@ -2922,46 +2922,6 @@
   }
  },
  "rejected": {
-  "chat-2954681106-332": {
-   "at": "2026-12-10T18:28:49.793314+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2954681106",
-   "vod_t": 14939.448509
-  },
-  "chat-2954681106-323": {
-   "at": "2026-12-10T18:28:49.793614+00:00",
-   "why": "editor: 5/10, Daytime police chase: the supercar starts smoking, catches fire, the streamer says I literally cant get out, it explodes, wasted. Bright and readable but 46 s of silent driving first, no setup, clip ends right at the wasted screen with no reaction, and the shelf already holds two unsent burning car explosions. Not taken.",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2954681106",
-   "vod_t": 14524.250887
-  },
-  "chat-2954681106-350": {
-   "at": "2026-12-10T18:28:49.793885+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2954681106",
-   "vod_t": 15708.145909
-  },
-  "chat-2954681106-387": {
-   "at": "2026-12-10T18:28:49.794132+00:00",
-   "why": "editor: 1/10, Story cutscene: a tortured bloodied character asks to be shot, then the pause menu. Story spoiler and gore, no gameplay.",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2954681106",
-   "vod_t": 17397.813057
-  },
-  "chat-2954681106-389": {
-   "at": "2026-12-10T18:28:49.794384+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2954681106",
-   "vod_t": 17492.972236
-  },
   "chat-2954681106-415": {
    "at": "2026-12-10T19:13:56.767452+00:00",
    "why": "editor: 2/10, Story mission: cutscene dialogue by the water, then a walk to the car under a police radio bulletin. Story content, no player-driven event.",
@@ -4673,133 +4633,41 @@
    "kind": "chat",
    "vod": "2957741391",
    "vod_t": 5339.16706
-  }
- },
- "pending": {
-  "chat-2957741391-100": {
-   "id": "chat-2957741391-100",
-   "url": "https://www.twitch.tv/videos/2957741391",
-   "section": [
-    4480.250789,
-    4536.250789
-   ],
-   "kind": "chat",
-   "views": 39,
-   "title": "",
-   "vod": "2957741391",
-   "vod_t": 4480.250789,
-   "group": "en",
+  },
+  "chat-2957741391-159": {
+   "at": "2026-12-13T18:32:23.566896+00:00",
+   "why": "streamer fills the screen, no gameplay",
    "login": "vei",
-   "name": "vei",
-   "viewers": 3872,
-   "chat_score": 3.55,
-   "found_at": "2026-12-13T17:48:14.236231+00:00",
-   "spike_at": "2026-12-13T17:38:46.250789+00:00",
-   "chat": [
-    "8x LO",
-    "5x om",
-    "4x NOOOOOO",
-    "2x LMAO",
-    "2x LMAOOOOOOOOOO",
-    "PEPW PEEEEEEEEEEEEP",
-    "Vei Torreto",
-    "LMAOOOOOOOOOO ͏",
-    "and now the crashing o7",
-    "Classic",
-    "SO BALD",
-    "50% to go lock in",
-    "here comes the choke"
-   ],
-   "source": "cut from the live stream at a chat spike: 39 chatters in 15 s, 3.5x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
-   "at": "2026-12-13T17:48:47.292691+00:00",
-   "cam": null,
-   "size": [
-    1920,
-    1080
-   ],
-   "dur": 56.0,
-   "words": [
-    {
-     "word": " You",
-     "start": 10.45,
-     "end": 10.57
-    },
-    {
-     "word": " don't",
-     "start": 10.57,
-     "end": 10.85
-    },
-    {
-     "word": " swear",
-     "start": 10.85,
-     "end": 11.03
-    },
-    {
-     "word": " it.",
-     "start": 11.03,
-     "end": 11.25
-    },
-    {
-     "word": " 50",
-     "start": 36.61,
-     "end": 36.95
-    },
-    {
-     "word": " circles.",
-     "start": 36.95,
-     "end": 37.33
-    },
-    {
-     "word": " We're",
-     "start": 37.83,
-     "end": 38.31
-    },
-    {
-     "word": " on",
-     "start": 38.31,
-     "end": 38.39
-    },
-    {
-     "word": " the",
-     "start": 38.39,
-     "end": 38.49
-    },
-    {
-     "word": " car,",
-     "start": 38.49,
-     "end": 38.73
-    },
-    {
-     "word": " but",
-     "start": 38.93,
-     "end": 38.99
-    },
-    {
-     "word": " we're",
-     "start": 38.99,
-     "end": 39.31
-    },
-    {
-     "word": " actually",
-     "start": 39.31,
-     "end": 39.49
-    },
-    {
-     "word": " drips.",
-     "start": 39.49,
-     "end": 39.79
-    }
-   ],
-   "metrics": {
-    "motion": 0.48097222222222225,
-    "motion_p90": 0.6606388888888889,
-    "static_share": 0.0,
-    "peak_db": 2.794480323791504,
-    "level_db": -16.699989318847656
-   },
-   "silence": []
+   "kind": "chat",
+   "vod": "2957741391",
+   "vod_t": 7121.659132
+  },
+  "chat-2957741391-167": {
+   "at": "2026-12-13T18:32:47.701819+00:00",
+   "why": "streamer fills the screen, no gameplay",
+   "login": "vei",
+   "kind": "chat",
+   "vod": "2957741391",
+   "vod_t": 7516.649402
+  },
+  "chat-2957741391-148": {
+   "at": "2026-12-13T18:33:13.032825+00:00",
+   "why": "streamer fills the screen, no gameplay",
+   "login": "vei",
+   "kind": "chat",
+   "vod": "2957741391",
+   "vod_t": 6641.366783
+  },
+  "chat-2957741391-100": {
+   "at": "2026-12-13T18:33:13.358953+00:00",
+   "why": "editor: no webcam in the picture",
+   "login": "vei",
+   "kind": "chat",
+   "vod": "2957741391",
+   "vod_t": 4480.250789
   }
  },
+ "pending": {},
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -6172,6 +6040,6 @@
    "sent_at": "2026-12-13T16:08:20.001839+00:00"
   }
  },
- "checked_n": 2358,
+ "checked_n": 2361,
  "check_errors": {}
 }
