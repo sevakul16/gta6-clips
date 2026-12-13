@@ -7253,6 +7253,160 @@
     "level_db": -29.880367279052734
    },
    "silence": []
+  },
+  "chat-2957328304-310": {
+   "id": "chat-2957328304-310",
+   "url": "https://www.twitch.tv/videos/2957328304",
+   "section": [
+    13938.472438,
+    13994.472438
+   ],
+   "kind": "chat",
+   "views": 51,
+   "title": "",
+   "vod": "2957328304",
+   "vod_t": 13938.472438,
+   "group": "en",
+   "login": "maximilian_dood",
+   "name": "Maximilian_DOOD",
+   "viewers": 7047,
+   "chat_score": 6.38,
+   "found_at": "2026-12-13T08:06:00.861572+00:00",
+   "spike_at": "2026-12-13T07:58:57.472438+00:00",
+   "chat": [
+    "15x Bro",
+    "15x LUL",
+    "8x lol",
+    "2x BROOOO",
+    "2x doodLUL",
+    "2x LUL ͏",
+    "lmao",
+    "I loved that",
+    "BRO LUL",
+    "XDDDDDDDDD",
+    "That's cute. oathSile",
+    "looooool",
+    "DOOD",
+    "LUL these 2 man"
+   ],
+   "source": "cut from the live stream at a chat spike: 51 chatters in 15 s, 6.4x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-13T08:06:28.516153+00:00",
+   "cam": [
+    27,
+    783,
+    407,
+    286
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 64.0,
+   "words": [
+    {
+     "word": " Small",
+     "start": 1.01,
+     "end": 1.77
+    },
+    {
+     "word": " upgrade?",
+     "start": 1.77,
+     "end": 2.21
+    },
+    {
+     "word": " Yeah.",
+     "start": 2.47,
+     "end": 2.63
+    },
+    {
+     "word": " Then",
+     "start": 2.99,
+     "end": 3.15
+    },
+    {
+     "word": " we",
+     "start": 3.15,
+     "end": 3.23
+    },
+    {
+     "word": " can",
+     "start": 3.23,
+     "end": 3.33
+    },
+    {
+     "word": " just",
+     "start": 3.33,
+     "end": 3.47
+    },
+    {
+     "word": " freely",
+     "start": 3.47,
+     "end": 3.85
+    },
+    {
+     "word": " rob.",
+     "start": 3.85,
+     "end": 4.35
+    },
+    {
+     "word": " Robbly",
+     "start": 7.14,
+     "end": 7.86
+    },
+    {
+     "word": " free?",
+     "start": 7.86,
+     "end": 8.12
+    },
+    {
+     "word": " Bro",
+     "start": 60.09,
+     "end": 60.85
+    },
+    {
+     "word": " bro",
+     "start": 60.85,
+     "end": 61.59
+    },
+    {
+     "word": " bro",
+     "start": 61.59,
+     "end": 61.59
+    },
+    {
+     "word": " bro",
+     "start": 61.59,
+     "end": 61.59
+    },
+    {
+     "word": " bro",
+     "start": 61.59,
+     "end": 61.87
+    },
+    {
+     "word": " bro",
+     "start": 61.87,
+     "end": 62.29
+    },
+    {
+     "word": " bro",
+     "start": 62.29,
+     "end": 62.63
+    },
+    {
+     "word": " bro",
+     "start": 62.63,
+     "end": 62.85
+    }
+   ],
+   "metrics": {
+    "motion": 0.15053604436229207,
+    "motion_p90": 0.5125767097966727,
+    "static_share": 0.19607843137254902,
+    "peak_db": 19.99703598022461,
+    "level_db": -40.9282112121582
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -8653,6 +8807,6 @@
    "seconds": 37.6
   }
  },
- "checked_n": 2327,
+ "checked_n": 2328,
  "check_errors": {}
 }
