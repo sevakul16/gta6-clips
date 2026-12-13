@@ -4671,6 +4671,22 @@
    "kind": "chat",
    "vod": "2957258545",
    "vod_t": 1887.795159
+  },
+  "chat-2957258545-101": {
+   "at": "2026-12-13T03:47:09.929956+00:00",
+   "why": "picture is almost static (motion 0.03)",
+   "login": "flight23white",
+   "kind": "chat",
+   "vod": "2957258545",
+   "vod_t": 4538.744741
+  },
+  "chat-2957258545-81": {
+   "at": "2026-12-13T03:48:00.728721+00:00",
+   "why": "streamer fills the screen, no gameplay",
+   "login": "flight23white",
+   "kind": "chat",
+   "vod": "2957258545",
+   "vod_t": 3643.884534
   }
  },
  "pending": {
@@ -5449,6 +5465,130 @@
     "static_share": 0.18333333333333332,
     "peak_db": 11.653755187988281,
     "level_db": -35.72372817993164
+   },
+   "silence": []
+  },
+  "chat-2957057731-411": {
+   "id": "chat-2957057731-411",
+   "url": "https://www.twitch.tv/videos/2957057731",
+   "section": [
+    18471.941067,
+    18527.941067
+   ],
+   "kind": "chat",
+   "views": 40,
+   "title": "",
+   "vod": "2957057731",
+   "vod_t": 18471.941067,
+   "group": "en",
+   "login": "fanum",
+   "name": "Fanum",
+   "viewers": 8903,
+   "chat_score": 4.44,
+   "found_at": "2026-12-13T03:46:02.561071+00:00",
+   "spike_at": "2026-12-13T03:30:59.941067+00:00",
+   "chat": [
+    "11x W",
+    "7x WW",
+    "3x W ͏",
+    "2x Tuff",
+    "2x FLEEEEEEEEEEET",
+    "2x BANG",
+    "lmfaooooo",
+    "THATS MY TRUCJJJ",
+    "BANGGGGGGGGGGGGGGGG",
+    "www",
+    "SpeedL fanumLIT SpeedR",
+    "WW WWWWW",
+    "jajajajajajajajaj",
+    "🔥🔥🔥"
+   ],
+   "source": "cut from the live stream at a chat spike: 40 chatters in 15 s, 4.4x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-13T03:47:32.641404+00:00",
+   "cam": [
+    58,
+    428,
+    365,
+    257
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 61.7,
+   "words": [
+    {
+     "word": " I",
+     "start": 37.74,
+     "end": 37.92
+    },
+    {
+     "word": " am",
+     "start": 37.92,
+     "end": 38.04
+    },
+    {
+     "word": " Jason",
+     "start": 38.04,
+     "end": 38.48
+    },
+    {
+     "word": " and",
+     "start": 38.48,
+     "end": 39.64
+    },
+    {
+     "word": " that",
+     "start": 39.64,
+     "end": 39.86
+    },
+    {
+     "word": " concludes",
+     "start": 39.86,
+     "end": 40.18
+    },
+    {
+     "word": " our",
+     "start": 40.18,
+     "end": 40.58
+    },
+    {
+     "word": " episode",
+     "start": 40.58,
+     "end": 41.02
+    },
+    {
+     "word": " one",
+     "start": 41.02,
+     "end": 41.56
+    },
+    {
+     "word": " of",
+     "start": 41.56,
+     "end": 42.6
+    },
+    {
+     "word": " That's",
+     "start": 42.6,
+     "end": 43.02
+    },
+    {
+     "word": " My",
+     "start": 43.02,
+     "end": 43.24
+    },
+    {
+     "word": " Truck.",
+     "start": 43.24,
+     "end": 43.74
+    }
+   ],
+   "metrics": {
+    "motion": 0.23649736533957844,
+    "motion_p90": 0.37693940281030447,
+    "static_share": 0.07723577235772358,
+    "peak_db": 20.123685836791992,
+    "level_db": -30.86655044555664
    },
    "silence": []
   }
@@ -6882,6 +7022,6 @@
    "seconds": 37.6
   }
  },
- "checked_n": 2309,
+ "checked_n": 2312,
  "check_errors": {}
 }
