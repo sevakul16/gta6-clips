@@ -2938,34 +2938,24 @@
    "vod": "2949851855",
    "vod_t": 9410.519387,
    "hook": "Now gimme the rest",
-   "request_id": "39dfccabf82f4af6a7e12fb3d396fb1b"
+   "request_id": "39dfccabf82f4af6a7e12fb3d396fb1b",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "https://www.youtube.com/watch?v=UfYG6iWIHYo",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    },
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7718927843979218215"
+    }
+   ]
   }
  },
  "rejected": {
-  "WonderfulImportantDragonflyTBTacoRight-CWTsC6y6flyr8fMb": {
-   "at": "2026-12-10T23:31:01.543165+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "zoreee",
-   "kind": "clip",
-   "vod": "2947515960",
-   "vod_t": 20560
-  },
-  "chat-2954915706-288": {
-   "at": "2026-12-10T23:31:01.543414+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "shroud",
-   "kind": "chat",
-   "vod": "2954915706",
-   "vod_t": 12944.856653
-  },
-  "KnottyPlayfulPizzaRitzMitz-4dnl0PJzIJN9Jlxo": {
-   "at": "2026-12-10T23:31:01.543641+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "blackufa",
-   "kind": "clip",
-   "vod": "2954609092",
-   "vod_t": 18452
-  },
   "chat-2955146400-76": {
    "at": "2026-12-11T00:35:27.977686+00:00",
    "why": "picture is almost static (motion 0.03)",
