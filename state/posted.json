@@ -2922,22 +2922,6 @@
   }
  },
  "rejected": {
-  "KnottyWonderfulMacaroniPupper-IFiSXiI6jWixymww": {
-   "at": "2026-12-10T17:43:48.985185+00:00",
-   "why": "picture is almost static (motion 0.02)",
-   "login": "murobenzoo",
-   "kind": "clip",
-   "vod": "2953060479",
-   "vod_t": 16979
-  },
-  "chat-2954681106-354": {
-   "at": "2026-12-10T17:44:41.360976+00:00",
-   "why": "picture is almost static (motion 0.01)",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2954681106",
-   "vod_t": 15908.331418
-  },
   "chat-2954681106-332": {
    "at": "2026-12-10T18:28:49.793314+00:00",
    "why": "editor: no webcam in the picture",
@@ -4665,9 +4649,141 @@
    "kind": "chat",
    "vod": "2957741391",
    "vod_t": 2676.056168
+  },
+  "chat-2957741391-102": {
+   "at": "2026-12-13T17:49:12.746605+00:00",
+   "why": "streamer fills the screen, no gameplay",
+   "login": "vei",
+   "kind": "chat",
+   "vod": "2957741391",
+   "vod_t": 4590.160315
   }
  },
- "pending": {},
+ "pending": {
+  "chat-2957741391-100": {
+   "id": "chat-2957741391-100",
+   "url": "https://www.twitch.tv/videos/2957741391",
+   "section": [
+    4480.250789,
+    4536.250789
+   ],
+   "kind": "chat",
+   "views": 39,
+   "title": "",
+   "vod": "2957741391",
+   "vod_t": 4480.250789,
+   "group": "en",
+   "login": "vei",
+   "name": "vei",
+   "viewers": 3872,
+   "chat_score": 3.55,
+   "found_at": "2026-12-13T17:48:14.236231+00:00",
+   "spike_at": "2026-12-13T17:38:46.250789+00:00",
+   "chat": [
+    "8x LO",
+    "5x om",
+    "4x NOOOOOO",
+    "2x LMAO",
+    "2x LMAOOOOOOOOOO",
+    "PEPW PEEEEEEEEEEEEP",
+    "Vei Torreto",
+    "LMAOOOOOOOOOO ͏",
+    "and now the crashing o7",
+    "Classic",
+    "SO BALD",
+    "50% to go lock in",
+    "here comes the choke"
+   ],
+   "source": "cut from the live stream at a chat spike: 39 chatters in 15 s, 3.5x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-13T17:48:47.292691+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.0,
+   "words": [
+    {
+     "word": " You",
+     "start": 10.45,
+     "end": 10.57
+    },
+    {
+     "word": " don't",
+     "start": 10.57,
+     "end": 10.85
+    },
+    {
+     "word": " swear",
+     "start": 10.85,
+     "end": 11.03
+    },
+    {
+     "word": " it.",
+     "start": 11.03,
+     "end": 11.25
+    },
+    {
+     "word": " 50",
+     "start": 36.61,
+     "end": 36.95
+    },
+    {
+     "word": " circles.",
+     "start": 36.95,
+     "end": 37.33
+    },
+    {
+     "word": " We're",
+     "start": 37.83,
+     "end": 38.31
+    },
+    {
+     "word": " on",
+     "start": 38.31,
+     "end": 38.39
+    },
+    {
+     "word": " the",
+     "start": 38.39,
+     "end": 38.49
+    },
+    {
+     "word": " car,",
+     "start": 38.49,
+     "end": 38.73
+    },
+    {
+     "word": " but",
+     "start": 38.93,
+     "end": 38.99
+    },
+    {
+     "word": " we're",
+     "start": 38.99,
+     "end": 39.31
+    },
+    {
+     "word": " actually",
+     "start": 39.31,
+     "end": 39.49
+    },
+    {
+     "word": " drips.",
+     "start": 39.49,
+     "end": 39.79
+    }
+   ],
+   "metrics": {
+    "motion": 0.48097222222222225,
+    "motion_p90": 0.6606388888888889,
+    "static_share": 0.0,
+    "peak_db": 2.794480323791504,
+    "level_db": -16.699989318847656
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -6040,6 +6156,6 @@
    "sent_at": "2026-12-13T16:08:20.001839+00:00"
   }
  },
- "checked_n": 2354,
+ "checked_n": 2356,
  "check_errors": {}
 }
