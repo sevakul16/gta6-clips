@@ -2885,6 +2885,26 @@
      "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7718556434748771623"
     }
    ]
+  },
+  "chat-2957027031-164": {
+   "at": "2026-12-13T16:08:20.001839+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "shelf": true,
+   "login": "erobb221",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2957027031",
+   "kind": "chat",
+   "score": 6,
+   "caption": "Erobb offered to help push a stuck van, then opened the back door 🐅😱",
+   "vod": "2957027031",
+   "vod_t": 7368.401166,
+   "hook": "Y'all need help?",
+   "request_id": "e0cbc7bff7284dd9a07d2c151474da86"
   }
  },
  "rejected": {
@@ -6030,7 +6050,12 @@
    "cover": "erobb221_57027031-164_cover.jpg",
    "cover_ms": 200,
    "volume": -21.3,
-   "seconds": 37.6
+   "seconds": 37.6,
+   "sent": {
+    "tiktok": "2026-12-13T16:08:20.001839+00:00",
+    "youtube": "2026-12-13T16:08:20.001839+00:00"
+   },
+   "sent_at": "2026-12-13T16:08:20.001839+00:00"
   }
  },
  "checked_n": 2351,
