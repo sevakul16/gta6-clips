@@ -2922,38 +2922,6 @@
   }
  },
  "rejected": {
-  "chat-2954681106-307": {
-   "at": "2026-12-10T17:00:40.032542+00:00",
-   "why": "picture is almost static (motion 0.01)",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2954681106",
-   "vod_t": 13799.175953
-  },
-  "chat-2954609092-482": {
-   "at": "2026-12-10T17:22:30.225711+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "blackufa",
-   "kind": "chat",
-   "vod": "2954609092",
-   "vod_t": 21686.912973
-  },
-  "chat-2954681106-238": {
-   "at": "2026-12-10T17:22:30.226244+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2954681106",
-   "vod_t": 10684.653715
-  },
-  "chat-2954681106-247": {
-   "at": "2026-12-10T17:22:30.226641+00:00",
-   "why": "editor: 2/10, Story phone call during a motorcycle ride and a question to chat about the chapter ending; story talk, no event",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2954681106",
-   "vod_t": 11084.877124
-  },
   "KnottyWonderfulMacaroniPupper-IFiSXiI6jWixymww": {
    "at": "2026-12-10T17:43:48.985185+00:00",
    "why": "picture is almost static (motion 0.02)",
@@ -4681,6 +4649,22 @@
    "kind": "clip",
    "vod": "2955893242",
    "vod_t": 22931
+  },
+  "chat-2957741391-81": {
+   "at": "2026-12-13T17:27:04.417617+00:00",
+   "why": "streamer fills the screen, no gameplay",
+   "login": "vei",
+   "kind": "chat",
+   "vod": "2957741391",
+   "vod_t": 3631.368772
+  },
+  "chat-2957741391-60": {
+   "at": "2026-12-13T17:27:30.231022+00:00",
+   "why": "streamer fills the screen, no gameplay",
+   "login": "vei",
+   "kind": "chat",
+   "vod": "2957741391",
+   "vod_t": 2676.056168
   }
  },
  "pending": {},
@@ -6056,6 +6040,6 @@
    "sent_at": "2026-12-13T16:08:20.001839+00:00"
   }
  },
- "checked_n": 2352,
+ "checked_n": 2354,
  "check_errors": {}
 }
