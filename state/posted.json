@@ -2956,14 +2956,6 @@
   }
  },
  "rejected": {
-  "chat-2955068191-226": {
-   "at": "2026-12-11T00:57:51.937425+00:00",
-   "why": "picture is almost static (motion 0.01)",
-   "login": "penta",
-   "kind": "chat",
-   "vod": "2955068191",
-   "vod_t": 10133.303666
-  },
   "chat-2954915706-431": {
    "at": "2026-12-11T01:21:30.234560+00:00",
    "why": "editor: no webcam in the picture",
@@ -4659,6 +4651,14 @@
    "kind": "chat",
    "vod": "2957768421",
    "vod_t": 15814.279704
+  },
+  "chat-2958016217-273": {
+   "at": "2026-12-14T01:08:18.931126+00:00",
+   "why": "picture is almost static (motion 0.03)",
+   "login": "cinna",
+   "kind": "chat",
+   "vod": "2958016217",
+   "vod_t": 12279.884616
   }
  },
  "pending": {},
@@ -6039,6 +6039,6 @@
    "sent_at": "2026-12-13T16:08:20.001839+00:00"
   }
  },
- "checked_n": 2372,
+ "checked_n": 2373,
  "check_errors": {}
 }
