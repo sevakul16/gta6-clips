@@ -8334,6 +8334,165 @@
     "level_db": -42.642234802246094
    },
    "silence": []
+  },
+  "chat-2958016217-518": {
+   "id": "chat-2958016217-518",
+   "url": "https://www.twitch.tv/videos/2958016217",
+   "section": [
+    23270.394425,
+    23326.394425
+   ],
+   "kind": "chat",
+   "views": 93,
+   "title": "",
+   "vod": "2958016217",
+   "vod_t": 23270.394425,
+   "group": "en",
+   "login": "cinna",
+   "name": "Cinna",
+   "viewers": 4951,
+   "chat_score": 5.17,
+   "found_at": "2026-12-14T04:07:14.243463+00:00",
+   "spike_at": "2026-12-14T03:58:26.394425+00:00",
+   "chat": [
+    "24x LOL",
+    "15x LMAO",
+    "11x HAH",
+    "6x LMAOOOOOOOOOO",
+    "3x LMAOOO",
+    "3x LUL",
+    "2x pfft",
+    "2x LOL ͏",
+    "2x LMAOOOOOOOOOOOOOOOOO",
+    "2x LMAOOOOOOOOOO 󠀀",
+    "2x skill issue",
+    "Mijo 😂😂😂😂😂",
+    "Like you ass",
+    "Haha wtf",
+    "You turn better when you press X on a turn",
+    "good Game Physics",
+    "Smh",
+    "cinna you can’t do any better",
+    "LMAOOOOOOOOOOOOOOOO"
+   ],
+   "source": "cut from the live stream at a chat spike: 93 chatters in 15 s, 5.2x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-14T04:07:39.130254+00:00",
+   "cam": [
+    99,
+    22,
+    302,
+    212
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 59.9,
+   "words": [
+    {
+     "word": " Now",
+     "start": 2.48,
+     "end": 2.98
+    },
+    {
+     "word": " we",
+     "start": 2.98,
+     "end": 3.14
+    },
+    {
+     "word": " see",
+     "start": 3.14,
+     "end": 3.28
+    },
+    {
+     "word": " her",
+     "start": 3.28,
+     "end": 3.54
+    },
+    {
+     "word": " don't",
+     "start": 14.07,
+     "end": 15.01
+    },
+    {
+     "word": " fucking",
+     "start": 15.01,
+     "end": 15.23
+    },
+    {
+     "word": " do",
+     "start": 15.23,
+     "end": 15.49
+    },
+    {
+     "word": " it",
+     "start": 15.49,
+     "end": 15.85
+    },
+    {
+     "word": " Like",
+     "start": 39.68,
+     "end": 40.04
+    },
+    {
+     "word": " I",
+     "start": 41.86,
+     "end": 42.58
+    },
+    {
+     "word": " guess",
+     "start": 42.58,
+     "end": 43.56
+    },
+    {
+     "word": " like",
+     "start": 43.56,
+     "end": 44.52
+    },
+    {
+     "word": " I",
+     "start": 44.52,
+     "end": 44.72
+    },
+    {
+     "word": " guess",
+     "start": 44.72,
+     "end": 45.28
+    },
+    {
+     "word": " like",
+     "start": 45.28,
+     "end": 45.64
+    },
+    {
+     "word": " what",
+     "start": 45.64,
+     "end": 45.82
+    },
+    {
+     "word": " the",
+     "start": 45.82,
+     "end": 45.98
+    },
+    {
+     "word": " fuck",
+     "start": 45.98,
+     "end": 46.34
+    },
+    {
+     "word": " is",
+     "start": 46.34,
+     "end": 46.52
+    }
+   ],
+   "metrics": {
+    "motion": 0.45616999856177187,
+    "motion_p90": 0.6179131310225803,
+    "static_share": 0.02100840336134454,
+    "peak_db": 5.1737518310546875,
+    "level_db": -33.26914978027344
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -9739,6 +9898,6 @@
    "seconds": 26.6
   }
  },
- "checked_n": 2396,
+ "checked_n": 2397,
  "check_errors": {}
 }
