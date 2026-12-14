@@ -2956,54 +2956,6 @@
   }
  },
  "rejected": {
-  "SavageImpossibleSaladOSkomodo-HHi2ric23mvV66rG": {
-   "at": "2026-12-11T14:27:09.712158+00:00",
-   "why": "editor: 2/10, The streamer beats a passer-by to the ground with a shovel, blood on the shovel; cruelty to a passer-by as the whole event; drawn avatar instead of a webcam on a RU stream",
-   "login": "dmitry_bale",
-   "kind": "clip",
-   "vod": "2953720732",
-   "vod_t": 9581
-  },
-  "chat-2955584614-39": {
-   "at": "2026-12-11T14:27:09.712648+00:00",
-   "why": "editor: 2/10, Dark night-vision story mission in a tunnel, then the pause menu while the streamer asks chat about non-lethal rounds; no event",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2955584614",
-   "vod_t": 1739.169782
-  },
-  "chat-2955584614-57": {
-   "at": "2026-12-11T14:27:09.713107+00:00",
-   "why": "editor: 2/10, Story mission walk through a dark building with scripted dialogue while the streamer talks about being banned on another platform; no event",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2955584614",
-   "vod_t": 2561.513933
-  },
-  "chat-2955584614-60": {
-   "at": "2026-12-11T14:27:09.713522+00:00",
-   "why": "editor: 2/10, Story mission walk in a dark penthouse to a scripted scene with a man in a pool; scripted dialogue, no player event",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2955584614",
-   "vod_t": 2661.454532
-  },
-  "chat-2955584614-62": {
-   "at": "2026-12-11T14:27:09.713907+00:00",
-   "why": "editor: 2/10, Story cutscene with a returning character from an older game (spoiler), a man in a towel, pause menu at the start; no gameplay",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2955584614",
-   "vod_t": 2776.781128
-  },
-  "chat-2955584614-66": {
-   "at": "2026-12-11T14:27:09.714307+00:00",
-   "why": "editor: 2/10, Dark story cutscene: a man begs at gunpoint and is shot in the hand; scripted, no gameplay, spoiler",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2955584614",
-   "vod_t": 2966.702317
-  },
   "chat-2955584614-92": {
    "at": "2026-12-11T15:33:09.407036+00:00",
    "why": "editor: 4/10, Story mission: timed drive to a hospital with a man whose wife is in labor, then FAILED You caused a disturbance; the cause is not readable on the frames, near-silent reaction, mission fail without a setup",
@@ -4813,7 +4765,511 @@
    "vod_t": 11757.597144
   }
  },
- "pending": {},
+ "pending": {
+  "chat-2958453940-317": {
+   "id": "chat-2958453940-317",
+   "url": "https://www.twitch.tv/videos/2958453940",
+   "section": [
+    14262.675872,
+    14318.675872
+   ],
+   "kind": "chat",
+   "views": 40,
+   "title": "",
+   "vod": "2958453940",
+   "vod_t": 14262.675872,
+   "group": "en",
+   "login": "peter",
+   "name": "Peter",
+   "viewers": 5717,
+   "chat_score": 4.44,
+   "found_at": "2026-12-14T14:34:52.648650+00:00",
+   "spike_at": "2026-12-14T14:31:34.675872+00:00",
+   "chat": [
+    "15x om",
+    "3x LUL",
+    "2x KEKL",
+    "2x LMAO",
+    "premierHAHAHA premierPeMan premierHAHAHA premierPeMan",
+    "CEASE",
+    "arielleWiggle",
+    "fallout new vegas vibe",
+    "Hahahahaha",
+    "???",
+    "LOL",
+    "AINTNOWAY"
+   ],
+   "source": "cut from the live stream at a chat spike: 40 chatters in 15 s, 4.4x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-14T14:35:26.868730+00:00",
+   "cam": [
+    1434,
+    693,
+    441,
+    310
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 59.0,
+   "words": [
+    {
+     "word": " Okay",
+     "start": 23.44,
+     "end": 24.02
+    }
+   ],
+   "metrics": {
+    "motion": 0.2805443397637207,
+    "motion_p90": 0.7046807237924331,
+    "static_share": 0.05531914893617021,
+    "peak_db": 18.22953987121582,
+    "level_db": -37.514373779296875
+   },
+   "silence": [
+    [
+     54.6,
+     1.9
+    ]
+   ]
+  },
+  "chat-2958453940-309": {
+   "id": "chat-2958453940-309",
+   "url": "https://www.twitch.tv/videos/2958453940",
+   "section": [
+    13867.97888,
+    13923.97888
+   ],
+   "kind": "chat",
+   "views": 38,
+   "title": "",
+   "vod": "2958453940",
+   "vod_t": 13867.97888,
+   "group": "en",
+   "login": "peter",
+   "name": "Peter",
+   "viewers": 5717,
+   "chat_score": 4.22,
+   "found_at": "2026-12-14T14:34:52.822473+00:00",
+   "spike_at": "2026-12-14T14:24:59.978880+00:00",
+   "chat": [
+    "10x o7",
+    "5x om",
+    "2x lol",
+    "i thought he looks more like rocket",
+    "LMAOOO",
+    "premierL",
+    "premierWait ads are incoming. Endure.",
+    "wait what D:",
+    "oh my god",
+    "Grandma nooooo",
+    "XD"
+   ],
+   "source": "cut from the live stream at a chat spike: 38 chatters in 15 s, 4.2x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-14T14:36:47.803711+00:00",
+   "cam": [
+    1473,
+    689,
+    415,
+    292
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 64.0,
+   "words": [
+    {
+     "word": " He",
+     "start": 0.0,
+     "end": 0.42
+    },
+    {
+     "word": " thinks",
+     "start": 0.42,
+     "end": 0.76
+    },
+    {
+     "word": " that",
+     "start": 0.76,
+     "end": 1.04
+    },
+    {
+     "word": " women",
+     "start": 1.04,
+     "end": 1.28
+    },
+    {
+     "word": " shouldn't",
+     "start": 1.28,
+     "end": 1.64
+    },
+    {
+     "word": " dress",
+     "start": 1.64,
+     "end": 1.94
+    },
+    {
+     "word": " nice?",
+     "start": 1.94,
+     "end": 2.36
+    },
+    {
+     "word": " I",
+     "start": 3.78,
+     "end": 4.34
+    },
+    {
+     "word": " thought",
+     "start": 4.34,
+     "end": 4.48
+    },
+    {
+     "word": " she",
+     "start": 4.48,
+     "end": 4.64
+    },
+    {
+     "word": " looked",
+     "start": 4.64,
+     "end": 4.8
+    },
+    {
+     "word": " great.",
+     "start": 4.8,
+     "end": 5.1
+    },
+    {
+     "word": " I",
+     "start": 9.9,
+     "end": 10.42
+    },
+    {
+     "word": " like",
+     "start": 10.42,
+     "end": 10.62
+    },
+    {
+     "word": " that",
+     "start": 10.62,
+     "end": 10.8
+    },
+    {
+     "word": " dress.",
+     "start": 10.8,
+     "end": 11.1
+    },
+    {
+     "word": " I",
+     "start": 11.34,
+     "end": 11.44
+    },
+    {
+     "word": " think",
+     "start": 11.44,
+     "end": 11.58
+    },
+    {
+     "word": " it's",
+     "start": 11.58,
+     "end": 11.74
+    },
+    {
+     "word": " cute.",
+     "start": 11.74,
+     "end": 12.02
+    },
+    {
+     "word": " Hallelujah!",
+     "start": 16.46,
+     "end": 17.02
+    },
+    {
+     "word": " Okay.",
+     "start": 25.37,
+     "end": 25.67
+    },
+    {
+     "word": " Peter,",
+     "start": 27.51,
+     "end": 28.07
+    },
+    {
+     "word": " FYI",
+     "start": 28.07,
+     "end": 28.63
+    },
+    {
+     "word": " I",
+     "start": 28.63,
+     "end": 28.89
+    },
+    {
+     "word": " can't...",
+     "start": 28.89,
+     "end": 29.53
+    },
+    {
+     "word": " care",
+     "start": 30.39,
+     "end": 30.95
+    },
+    {
+     "word": " or",
+     "start": 30.95,
+     "end": 31.51
+    },
+    {
+     "word": " read",
+     "start": 31.51,
+     "end": 31.77
+    },
+    {
+     "word": " lips",
+     "start": 31.77,
+     "end": 32.01
+    },
+    {
+     "word": " because",
+     "start": 32.01,
+     "end": 32.27
+    },
+    {
+     "word": " I'm",
+     "start": 32.27,
+     "end": 32.53
+    },
+    {
+     "word": " deaf",
+     "start": 32.53,
+     "end": 32.71
+    },
+    {
+     "word": " but",
+     "start": 32.71,
+     "end": 32.89
+    },
+    {
+     "word": " I",
+     "start": 32.89,
+     "end": 33.01
+    },
+    {
+     "word": " love",
+     "start": 33.01,
+     "end": 33.15
+    },
+    {
+     "word": " GTA",
+     "start": 33.15,
+     "end": 33.49
+    },
+    {
+     "word": " 6.",
+     "start": 33.49,
+     "end": 34.15
+    },
+    {
+     "word": " By",
+     "start": 34.85,
+     "end": 35.29
+    },
+    {
+     "word": " the",
+     "start": 35.29,
+     "end": 35.39
+    },
+    {
+     "word": " way",
+     "start": 35.39,
+     "end": 35.57
+    },
+    {
+     "word": " you",
+     "start": 35.57,
+     "end": 35.97
+    },
+    {
+     "word": " look",
+     "start": 35.97,
+     "end": 36.23
+    },
+    {
+     "word": " just",
+     "start": 36.23,
+     "end": 36.53
+    },
+    {
+     "word": " like",
+     "start": 36.53,
+     "end": 36.77
+    },
+    {
+     "word": " Star",
+     "start": 36.77,
+     "end": 37.07
+    },
+    {
+     "word": " Lord,",
+     "start": 37.07,
+     "end": 37.31
+    },
+    {
+     "word": " Peter",
+     "start": 37.49,
+     "end": 37.63
+    },
+    {
+     "word": " Quill",
+     "start": 37.63,
+     "end": 37.95
+    },
+    {
+     "word": " from",
+     "start": 37.95,
+     "end": 38.13
+    },
+    {
+     "word": " Guardians",
+     "start": 38.13,
+     "end": 38.45
+    },
+    {
+     "word": " of",
+     "start": 38.45,
+     "end": 38.67
+    },
+    {
+     "word": " the",
+     "start": 38.67,
+     "end": 38.71
+    },
+    {
+     "word": " Galaxy.",
+     "start": 38.71,
+     "end": 39.11
+    },
+    {
+     "word": " You",
+     "start": 39.41,
+     "end": 39.51
+    },
+    {
+     "word": " look",
+     "start": 39.51,
+     "end": 39.67
+    },
+    {
+     "word": " so",
+     "start": 39.67,
+     "end": 39.93
+    },
+    {
+     "word": " similar.",
+     "start": 39.93,
+     "end": 40.35
+    },
+    {
+     "word": " really",
+     "start": 40.35,
+     "end": 41.37
+    },
+    {
+     "word": " I",
+     "start": 41.37,
+     "end": 41.89
+    },
+    {
+     "word": " look",
+     "start": 41.89,
+     "end": 42.11
+    },
+    {
+     "word": " like",
+     "start": 42.11,
+     "end": 42.31
+    },
+    {
+     "word": " I",
+     "start": 42.31,
+     "end": 42.71
+    },
+    {
+     "word": " mean",
+     "start": 42.71,
+     "end": 42.89
+    },
+    {
+     "word": " in",
+     "start": 42.89,
+     "end": 43.65
+    },
+    {
+     "word": " the",
+     "start": 43.65,
+     "end": 43.83
+    },
+    {
+     "word": " movie",
+     "start": 43.83,
+     "end": 44.13
+    },
+    {
+     "word": " no",
+     "start": 44.13,
+     "end": 45.05
+    },
+    {
+     "word": " we're",
+     "start": 61.94,
+     "end": 62.26
+    },
+    {
+     "word": " here",
+     "start": 62.26,
+     "end": 62.44
+    },
+    {
+     "word": " we're",
+     "start": 62.44,
+     "end": 62.7
+    },
+    {
+     "word": " here",
+     "start": 62.7,
+     "end": 62.88
+    },
+    {
+     "word": " we're",
+     "start": 62.88,
+     "end": 63.4
+    },
+    {
+     "word": " here",
+     "start": 63.4,
+     "end": 63.4
+    },
+    {
+     "word": " we're",
+     "start": 63.4,
+     "end": 63.64
+    },
+    {
+     "word": " here",
+     "start": 63.64,
+     "end": 63.8
+    }
+   ],
+   "metrics": {
+    "motion": 0.1811111111111111,
+    "motion_p90": 0.5170814814814815,
+    "static_share": 0.027450980392156862,
+    "peak_db": 15.538982391357422,
+    "level_db": -31.841432571411133
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -6155,6 +6611,6 @@
    "seconds": 26.6
   }
  },
- "checked_n": 2421,
+ "checked_n": 2423,
  "check_errors": {}
 }
