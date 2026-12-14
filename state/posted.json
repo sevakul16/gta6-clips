@@ -2972,7 +2972,21 @@
    "vod": "2958016217",
    "vod_t": 14599.243393,
    "hook": "I'm driving perfectly fine",
-   "request_id": "b5b27763e27940fcb00407c251dcea00"
+   "request_id": "b5b27763e27940fcb00407c251dcea00",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "https://www.youtube.com/watch?v=eqhY02Mgjyc",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    },
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7719190942598565159"
+    }
+   ]
   }
  },
  "rejected": {
