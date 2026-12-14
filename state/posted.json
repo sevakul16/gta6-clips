@@ -2976,62 +2976,6 @@
   }
  },
  "rejected": {
-  "chat-2955584614-245": {
-   "at": "2026-12-11T16:17:12.586021+00:00",
-   "why": "picture is almost static (motion 0.01)",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2955584614",
-   "vod_t": 10999.724634
-  },
-  "chat-2955584614-179": {
-   "at": "2026-12-11T16:17:12.867526+00:00",
-   "why": "editor: 2/10, Dark story mission: stealth in a warehouse ends in a scripted alarm, the streamer opens the pause menu and asks chat if that was supposed to happen; no player event",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2955584614",
-   "vod_t": 8057.72946
-  },
-  "chat-2955584614-190": {
-   "at": "2026-12-11T16:17:12.867973+00:00",
-   "why": "editor: 2/10, Nearly black story cutscene at the docks with a scripted last stand of a side character; spoiler, no gameplay",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2955584614",
-   "vod_t": 8532.163843
-  },
-  "chat-2955584614-193": {
-   "at": "2026-12-11T16:17:12.868557+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2955584614",
-   "vod_t": 8667.372421
-  },
-  "chat-2955584614-211": {
-   "at": "2026-12-11T16:17:12.869066+00:00",
-   "why": "editor: 2/10, End of a story mission: romantic dialogue, then the couple walks hand in hand onto a penthouse terrace and looks at the view; no event",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2955584614",
-   "vod_t": 9470.760201
-  },
-  "chat-2955584614-215": {
-   "at": "2026-12-11T16:17:12.869544+00:00",
-   "why": "editor: 2/10, The heroine walks into a lobby and rides an elevator while the streamer asks chat whether the next mission is the last; no event",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2955584614",
-   "vod_t": 9651.522164
-  },
-  "chat-2955584614-225": {
-   "at": "2026-12-11T16:17:12.870197+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "cohhcarnage",
-   "kind": "chat",
-   "vod": "2955584614",
-   "vod_t": 10095.755914
-  },
   "chat-2955584614-279": {
    "at": "2026-12-11T17:22:10.880179+00:00",
    "why": "editor: no webcam in the picture",
@@ -4775,250 +4719,17 @@
    "kind": "chat",
    "vod": "2958453940",
    "vod_t": 15107.806878
-  }
- },
- "pending": {
-  "chat-2958453940-373": {
-   "id": "chat-2958453940-373",
-   "url": "https://www.twitch.tv/videos/2958453940",
-   "section": [
-    16761.491889,
-    16817.491889
-   ],
-   "kind": "chat",
-   "views": 35,
-   "title": "",
-   "vod": "2958453940",
-   "vod_t": 16761.491889,
-   "group": "en",
-   "login": "peter",
-   "name": "Peter",
-   "viewers": 4767,
-   "chat_score": 5.0,
-   "found_at": "2026-12-14T15:19:55.976394+00:00",
-   "spike_at": "2026-12-14T15:13:13.491889+00:00",
-   "chat": [
-    "6x om",
-    "4x WICKED",
-    "2x sick",
-    "2x LOL",
-    "donuts! WICKED",
-    "less throttle",
-    "om ͏",
-    "all gas, zero control",
-    "JoyAsteroid",
-    "om Time to Hit Everything!!!",
-    "stop slamming the throttle ICANT",
-    "LUL"
-   ],
-   "source": "cut from the live stream at a chat spike: 35 chatters in 15 s, 5.0x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
-   "at": "2026-12-14T15:20:19.372626+00:00",
-   "cam": [
-    1465,
-    715,
-    386,
-    271
-   ],
-   "size": [
-    1920,
-    1080
-   ],
-   "dur": 57.0,
-   "words": [
-    {
-     "word": " The",
-     "start": 0.14,
-     "end": 1.3
-    },
-    {
-     "word": " 32",
-     "start": 55.0,
-     "end": 55.38
-    },
-    {
-     "word": "-Hoz",
-     "start": 55.38,
-     "end": 55.78
-    },
-    {
-     "word": " Slayer",
-     "start": 55.78,
-     "end": 56.12
-    }
-   ],
-   "metrics": {
-    "motion": 0.5342445620223398,
-    "motion_p90": 0.7132716049382716,
-    "static_share": 0.0,
-    "peak_db": 4.23776912689209,
-    "level_db": -16.549528121948242
-   },
-   "silence": []
   },
-  "chat-2958453940-396": {
-   "id": "chat-2958453940-396",
-   "url": "https://www.twitch.tv/videos/2958453940",
-   "section": [
-    17811.167781,
-    17867.167781
-   ],
-   "kind": "chat",
-   "views": 44,
-   "title": "",
-   "vod": "2958453940",
-   "vod_t": 17811.167781,
-   "group": "en",
+  "chat-2958453940-373": {
+   "at": "2026-12-14T16:24:08.122713+00:00",
+   "why": "editor: 3/10, Hot rod drive through the city: clips a rail crossing barrier, spins donuts and squeezes past traffic; no speech and no setup, ordinary driving mishaps under constant loud sound",
    "login": "peter",
-   "name": "Peter",
-   "viewers": 4489,
-   "chat_score": 7.33,
-   "found_at": "2026-12-14T15:41:16.389649+00:00",
-   "spike_at": "2026-12-14T15:30:43.167781+00:00",
-   "chat": [
-    "15x om",
-    "8x Cinema",
-    "3x Classic",
-    "3x KEKW",
-    "2x HOLD",
-    "HAHAHA",
-    "HAHAHHA",
-    "Wow",
-    "beautiful",
-    "LMFAO",
-    "KEKL",
-    "ahahahah",
-    "LO"
-   ],
-   "source": "cut from the live stream at a chat spike: 44 chatters in 15 s, 7.3x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
-   "at": "2026-12-14T15:41:50.001233+00:00",
-   "cam": null,
-   "size": [
-    1920,
-    1080
-   ],
-   "dur": 57.0,
-   "words": [
-    {
-     "word": " One",
-     "start": 2.96,
-     "end": 3.64
-    },
-    {
-     "word": " more",
-     "start": 3.64,
-     "end": 3.88
-    },
-    {
-     "word": " jump",
-     "start": 3.88,
-     "end": 4.3
-    },
-    {
-     "word": " one",
-     "start": 4.3,
-     "end": 4.72
-    },
-    {
-     "word": " more",
-     "start": 4.72,
-     "end": 4.98
-    },
-    {
-     "word": " jump",
-     "start": 4.98,
-     "end": 5.44
-    },
-    {
-     "word": " I",
-     "start": 5.44,
-     "end": 6.3
-    },
-    {
-     "word": " can",
-     "start": 6.3,
-     "end": 6.64
-    },
-    {
-     "word": " make",
-     "start": 6.64,
-     "end": 7.1
-    },
-    {
-     "word": " this",
-     "start": 7.1,
-     "end": 7.66
-    },
-    {
-     "word": " jump",
-     "start": 7.66,
-     "end": 8.3
-    },
-    {
-     "word": " so",
-     "start": 8.3,
-     "end": 9.3
-    },
-    {
-     "word": " weak.",
-     "start": 12.82,
-     "end": 13.2
-    },
-    {
-     "word": " It's",
-     "start": 13.28,
-     "end": 13.62
-    },
-    {
-     "word": " so",
-     "start": 13.62,
-     "end": 13.86
-    },
-    {
-     "word": " weak.",
-     "start": 13.86,
-     "end": 14.16
-    },
-    {
-     "word": " Okay.",
-     "start": 14.26,
-     "end": 14.64
-    },
-    {
-     "word": " Hold",
-     "start": 14.68,
-     "end": 14.84
-    },
-    {
-     "word": " on",
-     "start": 14.84,
-     "end": 15.04
-    },
-    {
-     "word": " hold",
-     "start": 15.04,
-     "end": 15.24
-    },
-    {
-     "word": " on",
-     "start": 15.24,
-     "end": 15.48
-    },
-    {
-     "word": " watch",
-     "start": 15.48,
-     "end": 15.78
-    }
-   ],
-   "metrics": {
-    "motion": 0.2715972222222222,
-    "motion_p90": 0.5476944444444445,
-    "static_share": 0.14977973568281938,
-    "peak_db": 5.132033348083496,
-    "level_db": -20.774024963378906
-   },
-   "silence": []
+   "kind": "chat",
+   "vod": "2958453940",
+   "vod_t": 16761.491889
   }
  },
+ "pending": {},
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -6363,6 +6074,32 @@
     "youtube": "2026-12-14T16:03:05.123908+00:00"
    },
    "sent_at": "2026-12-14T16:03:05.123908+00:00"
+  },
+  "chat-2958453940-396": {
+   "artifact": "shelf-49329663684",
+   "run": "49329663684",
+   "at": "2026-12-14T16:24:33.812190+00:00",
+   "found": "2026-12-14T16:24:08.122982+00:00",
+   "login": "peter",
+   "name": "Peter",
+   "group": "en",
+   "kind": "chat",
+   "score": 6,
+   "url": "https://www.twitch.tv/videos/2958453940",
+   "section": [
+    17811.167781,
+    17867.167781
+   ],
+   "vod": "2958453940",
+   "vod_t": 17811.167781,
+   "title": "",
+   "caption": "\"Hold on, hold on, watch.\" Peter and the dirt bike took separate flights 🏍️💀",
+   "hook": "Hold on, watch",
+   "video": "peter_58453940-396_vertical.mp4",
+   "cover": "peter_58453940-396_cover.jpg",
+   "cover_ms": 200,
+   "volume": -18.8,
+   "seconds": 34.6
   }
  },
  "checked_n": 2427,
