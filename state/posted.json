@@ -2953,6 +2953,26 @@
      "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7718927843979218215"
     }
    ]
+  },
+  "chat-2958016217-325": {
+   "at": "2026-12-14T16:03:05.123908+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "shelf": true,
+   "login": "cinna",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2958016217",
+   "kind": "chat",
+   "score": 6,
+   "caption": "Cinna: \"I'm driving perfectly fine.\" Seconds later, GTA 6 disagreed 🚙💥",
+   "vod": "2958016217",
+   "vod_t": 14599.243393,
+   "hook": "I'm driving perfectly fine",
+   "request_id": "b5b27763e27940fcb00407c251dcea00"
   }
  },
  "rejected": {
@@ -6337,7 +6357,12 @@
    "cover": "cinna_58016217-325_cover.jpg",
    "cover_ms": 200,
    "volume": -18.1,
-   "seconds": 26.6
+   "seconds": 26.6,
+   "sent": {
+    "tiktok": "2026-12-14T16:03:05.123908+00:00",
+    "youtube": "2026-12-14T16:03:05.123908+00:00"
+   },
+   "sent_at": "2026-12-14T16:03:05.123908+00:00"
   }
  },
  "checked_n": 2427,
