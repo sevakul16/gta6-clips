@@ -3040,7 +3040,21 @@
    "vod": "2959291183",
    "vod_t": 6508.794499,
    "hook": "Later, losers",
-   "request_id": "c3d9a5062f8b4e5e8edce2030463107b"
+   "request_id": "c3d9a5062f8b4e5e8edce2030463107b",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "https://www.youtube.com/watch?v=um3J-0bjAbg",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    },
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7719562055849610529"
+    }
+   ]
   }
  },
  "rejected": {
