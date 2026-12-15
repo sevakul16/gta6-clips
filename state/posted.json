@@ -3024,14 +3024,6 @@
   }
  },
  "rejected": {
-  "chat-2956009351-370": {
-   "at": "2026-12-12T02:54:11.716804+00:00",
-   "why": "picture is almost static (motion 0.02)",
-   "login": "yourragegaming",
-   "kind": "chat",
-   "vod": "2956009351",
-   "vod_t": 16629.516598
-  },
   "chat-2956009351-350": {
    "at": "2026-12-12T03:17:45.714707+00:00",
    "why": "editor: no webcam in the picture",
@@ -4761,7 +4753,231 @@
    "vod_t": 7101.287018
   }
  },
- "pending": {},
+ "pending": {
+  "chat-2958766842-611": {
+   "id": "chat-2958766842-611",
+   "url": "https://www.twitch.tv/videos/2958766842",
+   "section": [
+    27483.689175,
+    27539.689175
+   ],
+   "kind": "chat",
+   "views": 110,
+   "title": "",
+   "vod": "2958766842",
+   "vod_t": 27483.689175,
+   "group": "en",
+   "login": "hasanabi",
+   "name": "HasanAbi",
+   "viewers": 15786,
+   "chat_score": 2.97,
+   "found_at": "2026-12-15T02:53:56.291637+00:00",
+   "spike_at": "2026-12-15T02:41:08.689175+00:00",
+   "chat": [
+    "18x MONKA",
+    "12x Ohhh",
+    "3x KatTime",
+    "2x Jammies",
+    "2x WOW",
+    "is he okay?",
+    "yo",
+    "what is happening here man",
+    "some kinda cursed manosphere fyre festival",
+    "Midsommar vibes",
+    "Penis music",
+    "monkaS",
+    "KEKWS"
+   ],
+   "source": "cut from the live stream at a chat spike: 110 chatters in 15 s, 3.0x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-15T02:54:21.883963+00:00",
+   "cam": [
+    1481,
+    414,
+    336,
+    236
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 62.1,
+   "words": [
+    {
+     "word": " the",
+     "start": 1.26,
+     "end": 2.0
+    },
+    {
+     "word": " engine",
+     "start": 2.0,
+     "end": 2.38
+    },
+    {
+     "word": " is",
+     "start": 2.38,
+     "end": 2.64
+    },
+    {
+     "word": " busted",
+     "start": 2.64,
+     "end": 3.24
+    },
+    {
+     "word": " max",
+     "start": 4.81,
+     "end": 6.13
+    },
+    {
+     "word": " man",
+     "start": 6.13,
+     "end": 6.55
+    },
+    {
+     "word": " hours",
+     "start": 6.55,
+     "end": 7.03
+    },
+    {
+     "word": " push",
+     "start": 7.03,
+     "end": 8.31
+    },
+    {
+     "word": " the",
+     "start": 13.14,
+     "end": 13.34
+    },
+    {
+     "word": " brotherhood",
+     "start": 13.34,
+     "end": 14.04
+    },
+    {
+     "word": " push",
+     "start": 14.04,
+     "end": 15.06
+    },
+    {
+     "word": " the",
+     "start": 15.06,
+     "end": 15.24
+    },
+    {
+     "word": " boundaries",
+     "start": 15.24,
+     "end": 15.64
+    },
+    {
+     "word": " of",
+     "start": 15.64,
+     "end": 15.86
+    },
+    {
+     "word": " brotherhood",
+     "start": 15.86,
+     "end": 16.52
+    },
+    {
+     "word": " okay",
+     "start": 28.52,
+     "end": 29.48
+    },
+    {
+     "word": " someone",
+     "start": 29.48,
+     "end": 30.62
+    },
+    {
+     "word": " here",
+     "start": 31.9,
+     "end": 32.16
+    },
+    {
+     "word": " was",
+     "start": 32.16,
+     "end": 32.32
+    },
+    {
+     "word": " having",
+     "start": 32.32,
+     "end": 32.56
+    },
+    {
+     "word": " a",
+     "start": 32.56,
+     "end": 32.72
+    },
+    {
+     "word": " good",
+     "start": 32.72,
+     "end": 32.8
+    },
+    {
+     "word": " time",
+     "start": 32.8,
+     "end": 33.24
+    },
+    {
+     "word": " oh",
+     "start": 33.24,
+     "end": 34.1
+    },
+    {
+     "word": " my",
+     "start": 39.35,
+     "end": 41.81
+    },
+    {
+     "word": " god",
+     "start": 41.81,
+     "end": 42.39
+    },
+    {
+     "word": " oh",
+     "start": 42.39,
+     "end": 43.71
+    },
+    {
+     "word": " my",
+     "start": 45.5,
+     "end": 45.8
+    },
+    {
+     "word": " fucking",
+     "start": 45.8,
+     "end": 46.4
+    },
+    {
+     "word": " lordy",
+     "start": 46.4,
+     "end": 47.42
+    },
+    {
+     "word": " what",
+     "start": 47.42,
+     "end": 47.8
+    },
+    {
+     "word": " the",
+     "start": 47.8,
+     "end": 48.1
+    },
+    {
+     "word": " fuck",
+     "start": 48.1,
+     "end": 48.62
+    }
+   ],
+   "metrics": {
+    "motion": 0.49053730693930825,
+    "motion_p90": 0.7180625045319411,
+    "static_share": 0.09716599190283401,
+    "peak_db": 8.097665786743164,
+    "level_db": -25.736305236816406
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -6139,6 +6355,6 @@
    "sent_at": "2026-12-14T23:15:24.754644+00:00"
   }
  },
- "checked_n": 2459,
+ "checked_n": 2460,
  "check_errors": {}
 }
