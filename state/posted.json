@@ -3024,30 +3024,6 @@
   }
  },
  "rejected": {
-  "chat-2956009351-350": {
-   "at": "2026-12-12T03:17:45.714707+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "yourragegaming",
-   "kind": "chat",
-   "vod": "2956009351",
-   "vod_t": 15710.36995
-  },
-  "chat-2956009351-386": {
-   "at": "2026-12-12T03:17:45.715346+00:00",
-   "why": "editor: 2/10, Story cutscene with two characters at a golf cart, then a slow golf cart drive and the map screen. No event",
-   "login": "yourragegaming",
-   "kind": "chat",
-   "vod": "2956009351",
-   "vod_t": 17364.835341
-  },
-  "chat-2956009351-388": {
-   "at": "2026-12-12T03:17:45.715885+00:00",
-   "why": "editor: 1/10, Random event with a burning car hit by a truck, the streamer loses the reward; the streamer says a racial slur and the chat overlay shows one too. Not taken",
-   "login": "yourragegaming",
-   "kind": "chat",
-   "vod": "2956009351",
-   "vod_t": 17459.537946
-  },
   "chat-2956009351-405": {
    "at": "2026-12-12T04:24:15.726687+00:00",
    "why": "editor: no webcam in the picture",
@@ -4759,6 +4735,14 @@
    "kind": "chat",
    "vod": "2958766842",
    "vod_t": 27483.689175
+  },
+  "chat-2958766842-685": {
+   "at": "2026-12-15T03:38:53.575402+00:00",
+   "why": "streamer fills the screen, no gameplay",
+   "login": "hasanabi",
+   "kind": "chat",
+   "vod": "2958766842",
+   "vod_t": 30804.548473
   }
  },
  "pending": {
@@ -5526,6 +5510,883 @@
     "static_share": 0.14893617021276595,
     "peak_db": 10.974395751953125,
     "level_db": -27.67306137084961
+   },
+   "silence": []
+  },
+  "chat-2958766842-669": {
+   "id": "chat-2958766842-669",
+   "url": "https://www.twitch.tv/videos/2958766842",
+   "section": [
+    30099.692335,
+    30155.692335
+   ],
+   "kind": "chat",
+   "views": 132,
+   "title": "",
+   "vod": "2958766842",
+   "vod_t": 30099.692335,
+   "group": "en",
+   "login": "hasanabi",
+   "name": "HasanAbi",
+   "viewers": 13701,
+   "chat_score": 3.0,
+   "found_at": "2026-12-15T03:37:32.461146+00:00",
+   "spike_at": "2026-12-15T03:24:44.692335+00:00",
+   "chat": [
+    "18x KEKW",
+    "7x Salute",
+    "5x COOKED",
+    "5x OMEGALUL",
+    "4x o7",
+    "3x LMAO",
+    "3x KEKL",
+    "2x ROFL",
+    "2x D:",
+    "2x HeliHeist",
+    "2x Omg",
+    "2x MONKA",
+    "HE BROKE YO SHIOJT",
+    "THE HELICOPTER WAS PAID",
+    "????",
+    "the heli's roto is fucked dawg",
+    "Not helping things guys",
+    "we're fine we're fine",
+    "that's what she said",
+    "GET out"
+   ],
+   "source": "cut from the live stream at a chat spike: 132 chatters in 15 s, 3.0x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-15T03:39:13.452685+00:00",
+   "cam": [
+    1468,
+    398,
+    348,
+    245
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.1,
+   "words": [
+    {
+     "word": " Guys,",
+     "start": 2.96,
+     "end": 3.5
+    },
+    {
+     "word": " calm",
+     "start": 3.56,
+     "end": 3.7
+    },
+    {
+     "word": " down.",
+     "start": 3.7,
+     "end": 3.88
+    },
+    {
+     "word": " Don't",
+     "start": 3.94,
+     "end": 4.12
+    },
+    {
+     "word": " do",
+     "start": 4.12,
+     "end": 4.24
+    },
+    {
+     "word": " it.",
+     "start": 4.24,
+     "end": 4.36
+    },
+    {
+     "word": " Don't",
+     "start": 4.38,
+     "end": 4.52
+    },
+    {
+     "word": " do",
+     "start": 4.52,
+     "end": 4.64
+    },
+    {
+     "word": " it.",
+     "start": 4.64,
+     "end": 4.76
+    },
+    {
+     "word": " Don't",
+     "start": 4.78,
+     "end": 4.9
+    },
+    {
+     "word": " do",
+     "start": 4.9,
+     "end": 5.04
+    },
+    {
+     "word": " it.",
+     "start": 5.04,
+     "end": 5.2
+    },
+    {
+     "word": " Don't",
+     "start": 5.22,
+     "end": 5.36
+    },
+    {
+     "word": " do",
+     "start": 5.36,
+     "end": 5.5
+    },
+    {
+     "word": " it.",
+     "start": 5.5,
+     "end": 5.64
+    },
+    {
+     "word": " Don't",
+     "start": 5.68,
+     "end": 5.8
+    },
+    {
+     "word": " do",
+     "start": 5.8,
+     "end": 5.92
+    },
+    {
+     "word": " it",
+     "start": 5.92,
+     "end": 6.04
+    },
+    {
+     "word": " I",
+     "start": 6.04,
+     "end": 6.14
+    },
+    {
+     "word": " swear",
+     "start": 6.14,
+     "end": 6.34
+    },
+    {
+     "word": " it",
+     "start": 6.34,
+     "end": 6.48
+    },
+    {
+     "word": " wasn't",
+     "start": 6.48,
+     "end": 6.74
+    },
+    {
+     "word": " me",
+     "start": 6.74,
+     "end": 6.88
+    },
+    {
+     "word": " wasn't",
+     "start": 6.88,
+     "end": 7.12
+    },
+    {
+     "word": " me",
+     "start": 7.12,
+     "end": 7.24
+    },
+    {
+     "word": " wasn't",
+     "start": 7.24,
+     "end": 7.44
+    },
+    {
+     "word": " me",
+     "start": 7.44,
+     "end": 7.84
+    },
+    {
+     "word": " wasn't",
+     "start": 7.84,
+     "end": 8.04
+    },
+    {
+     "word": " me",
+     "start": 8.04,
+     "end": 8.08
+    },
+    {
+     "word": " wasn't",
+     "start": 8.08,
+     "end": 8.08
+    },
+    {
+     "word": " me",
+     "start": 8.08,
+     "end": 8.24
+    },
+    {
+     "word": " with",
+     "start": 10.57,
+     "end": 10.93
+    },
+    {
+     "word": " my",
+     "start": 10.93,
+     "end": 11.09
+    },
+    {
+     "word": " helicopter",
+     "start": 11.09,
+     "end": 11.49
+    },
+    {
+     "word": " Time",
+     "start": 15.44,
+     "end": 15.8
+    },
+    {
+     "word": " to",
+     "start": 15.8,
+     "end": 15.92
+    },
+    {
+     "word": " engage",
+     "start": 15.92,
+     "end": 16.22
+    },
+    {
+     "word": " in",
+     "start": 16.22,
+     "end": 16.38
+    },
+    {
+     "word": " evasive",
+     "start": 16.38,
+     "end": 16.7
+    },
+    {
+     "word": " maneuvering",
+     "start": 16.7,
+     "end": 17.28
+    },
+    {
+     "word": " with",
+     "start": 17.28,
+     "end": 17.44
+    },
+    {
+     "word": " my",
+     "start": 17.44,
+     "end": 17.68
+    },
+    {
+     "word": " With",
+     "start": 20.32,
+     "end": 20.68
+    },
+    {
+     "word": " my",
+     "start": 20.68,
+     "end": 20.84
+    },
+    {
+     "word": " aircraft.",
+     "start": 20.84,
+     "end": 21.22
+    },
+    {
+     "word": " Oh,",
+     "start": 21.68,
+     "end": 22.04
+    },
+    {
+     "word": " chill",
+     "start": 27.34,
+     "end": 27.44
+    },
+    {
+     "word": " chill",
+     "start": 27.44,
+     "end": 28.1
+    },
+    {
+     "word": " chill",
+     "start": 28.1,
+     "end": 28.42
+    },
+    {
+     "word": " chill",
+     "start": 28.42,
+     "end": 28.66
+    },
+    {
+     "word": " Okay,",
+     "start": 33.46,
+     "end": 33.82
+    },
+    {
+     "word": " calm",
+     "start": 35.26,
+     "end": 35.62
+    },
+    {
+     "word": " down",
+     "start": 35.62,
+     "end": 35.84
+    },
+    {
+     "word": " guys",
+     "start": 35.84,
+     "end": 36.14
+    },
+    {
+     "word": " calm",
+     "start": 36.14,
+     "end": 36.4
+    },
+    {
+     "word": " down",
+     "start": 36.4,
+     "end": 36.9
+    },
+    {
+     "word": " Okay,",
+     "start": 38.08,
+     "end": 38.44
+    },
+    {
+     "word": " stop",
+     "start": 38.44,
+     "end": 38.8
+    },
+    {
+     "word": " shooting",
+     "start": 38.8,
+     "end": 39.24
+    },
+    {
+     "word": " Why",
+     "start": 42.62,
+     "end": 42.98
+    },
+    {
+     "word": " is",
+     "start": 42.98,
+     "end": 43.34
+    },
+    {
+     "word": " it",
+     "start": 43.34,
+     "end": 43.46
+    },
+    {
+     "word": " taking",
+     "start": 43.46,
+     "end": 43.66
+    },
+    {
+     "word": " so",
+     "start": 43.66,
+     "end": 43.9
+    },
+    {
+     "word": " long",
+     "start": 43.9,
+     "end": 44.14
+    },
+    {
+     "word": " to",
+     "start": 44.14,
+     "end": 44.28
+    },
+    {
+     "word": " get",
+     "start": 44.28,
+     "end": 44.42
+    },
+    {
+     "word": " up?",
+     "start": 44.42,
+     "end": 44.74
+    },
+    {
+     "word": " Oh",
+     "start": 46.76,
+     "end": 47.06
+    },
+    {
+     "word": " Work",
+     "start": 50.88,
+     "end": 51.2
+    }
+   ],
+   "metrics": {
+    "motion": 0.48467683369644154,
+    "motion_p90": 0.6852578068264343,
+    "static_share": 0.02242152466367713,
+    "peak_db": 6.1273603439331055,
+    "level_db": -19.591062545776367
+   },
+   "silence": []
+  },
+  "chat-2958766842-683": {
+   "id": "chat-2958766842-683",
+   "url": "https://www.twitch.tv/videos/2958766842",
+   "section": [
+    30709.799416,
+    30765.799416
+   ],
+   "kind": "chat",
+   "views": 66,
+   "title": "",
+   "vod": "2958766842",
+   "vod_t": 30709.799416,
+   "group": "en",
+   "login": "hasanabi",
+   "name": "HasanAbi",
+   "viewers": 13701,
+   "chat_score": 2.87,
+   "found_at": "2026-12-15T03:37:32.549930+00:00",
+   "spike_at": "2026-12-15T03:34:54.799416+00:00",
+   "chat": [
+    "24x OOOO",
+    "6x yes",
+    "4x LETSGO",
+    "2x Pog",
+    "2x ooo",
+    "2x Nice",
+    "I meant they disappeared from five seconds ago i have no object permanence",
+    "HELL YEA",
+    "do ittt",
+    "PLEASE",
+    "yay gaming",
+    "2?",
+    "Pog what",
+    "WWWW"
+   ],
+   "source": "cut from the live stream at a chat spike: 66 chatters in 15 s, 2.9x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-15T03:39:32.288377+00:00",
+   "cam": [
+    1474,
+    419,
+    319,
+    224
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.1,
+   "words": [
+    {
+     "word": " Check",
+     "start": 9.87,
+     "end": 10.37
+    },
+    {
+     "word": " the",
+     "start": 10.37,
+     "end": 10.55
+    },
+    {
+     "word": " camera",
+     "start": 10.55,
+     "end": 11.03
+    },
+    {
+     "word": " What",
+     "start": 13.56,
+     "end": 14.04
+    },
+    {
+     "word": " fucking",
+     "start": 14.04,
+     "end": 14.38
+    },
+    {
+     "word": " camera",
+     "start": 14.38,
+     "end": 14.74
+    },
+    {
+     "word": " what",
+     "start": 14.74,
+     "end": 14.94
+    },
+    {
+     "word": " are",
+     "start": 14.94,
+     "end": 15.04
+    },
+    {
+     "word": " you",
+     "start": 15.04,
+     "end": 15.04
+    },
+    {
+     "word": " talking",
+     "start": 15.04,
+     "end": 15.2
+    },
+    {
+     "word": " about?",
+     "start": 15.2,
+     "end": 15.54
+    },
+    {
+     "word": " I",
+     "start": 26.54,
+     "end": 26.96
+    },
+    {
+     "word": " was",
+     "start": 26.96,
+     "end": 27.1
+    },
+    {
+     "word": " planning",
+     "start": 27.1,
+     "end": 27.36
+    },
+    {
+     "word": " where",
+     "start": 27.36,
+     "end": 27.6
+    },
+    {
+     "word": " the",
+     "start": 27.6,
+     "end": 27.74
+    },
+    {
+     "word": " bags",
+     "start": 27.74,
+     "end": 27.98
+    },
+    {
+     "word": " go",
+     "start": 27.98,
+     "end": 28.14
+    },
+    {
+     "word": " you",
+     "start": 28.14,
+     "end": 28.26
+    },
+    {
+     "word": " put",
+     "start": 28.26,
+     "end": 28.44
+    },
+    {
+     "word": " them",
+     "start": 28.44,
+     "end": 28.54
+    },
+    {
+     "word": " in",
+     "start": 28.54,
+     "end": 28.6
+    },
+    {
+     "word": " the",
+     "start": 28.6,
+     "end": 28.7
+    },
+    {
+     "word": " stash",
+     "start": 28.7,
+     "end": 28.96
+    },
+    {
+     "word": " bag",
+     "start": 28.96,
+     "end": 29.2
+    },
+    {
+     "word": " And",
+     "start": 29.2,
+     "end": 29.38
+    },
+    {
+     "word": " then",
+     "start": 29.38,
+     "end": 29.52
+    },
+    {
+     "word": " someone",
+     "start": 29.52,
+     "end": 29.76
+    },
+    {
+     "word": " picks",
+     "start": 29.76,
+     "end": 30.0
+    },
+    {
+     "word": " it",
+     "start": 30.0,
+     "end": 30.14
+    },
+    {
+     "word": " up,",
+     "start": 30.14,
+     "end": 30.32
+    },
+    {
+     "word": " and",
+     "start": 30.32,
+     "end": 31.22
+    },
+    {
+     "word": " then",
+     "start": 31.22,
+     "end": 31.34
+    },
+    {
+     "word": " you",
+     "start": 31.34,
+     "end": 31.42
+    },
+    {
+     "word": " get",
+     "start": 31.42,
+     "end": 31.54
+    },
+    {
+     "word": " paid",
+     "start": 31.54,
+     "end": 31.7
+    },
+    {
+     "word": " after",
+     "start": 31.7,
+     "end": 32.0
+    },
+    {
+     "word": " I",
+     "start": 32.0,
+     "end": 32.76
+    },
+    {
+     "word": " was",
+     "start": 32.76,
+     "end": 32.92
+    },
+    {
+     "word": " thinking",
+     "start": 32.92,
+     "end": 33.2
+    },
+    {
+     "word": " about",
+     "start": 33.2,
+     "end": 33.7
+    },
+    {
+     "word": " um",
+     "start": 34.94,
+     "end": 35.42
+    },
+    {
+     "word": " I",
+     "start": 38.16,
+     "end": 38.64
+    },
+    {
+     "word": " was",
+     "start": 38.64,
+     "end": 38.98
+    },
+    {
+     "word": " uh",
+     "start": 38.98,
+     "end": 39.44
+    },
+    {
+     "word": " thinking",
+     "start": 39.44,
+     "end": 39.9
+    },
+    {
+     "word": " about",
+     "start": 39.9,
+     "end": 40.16
+    },
+    {
+     "word": " playing",
+     "start": 40.16,
+     "end": 40.5
+    },
+    {
+     "word": " red",
+     "start": 40.5,
+     "end": 41.08
+    },
+    {
+     "word": " dead",
+     "start": 41.08,
+     "end": 41.38
+    },
+    {
+     "word": " again",
+     "start": 41.38,
+     "end": 42.04
+    },
+    {
+     "word": " because",
+     "start": 42.04,
+     "end": 42.92
+    },
+    {
+     "word": " this",
+     "start": 53.7,
+     "end": 53.94
+    },
+    {
+     "word": " game",
+     "start": 53.94,
+     "end": 54.18
+    },
+    {
+     "word": " is",
+     "start": 54.18,
+     "end": 54.38
+    },
+    {
+     "word": " like",
+     "start": 54.38,
+     "end": 54.62
+    },
+    {
+     "word": " got",
+     "start": 54.62,
+     "end": 54.88
+    },
+    {
+     "word": " me",
+     "start": 54.88,
+     "end": 55.14
+    }
+   ],
+   "metrics": {
+    "motion": 0.28916184971098263,
+    "motion_p90": 0.7066184971098266,
+    "static_share": 0.06726457399103139,
+    "peak_db": 21.742137908935547,
+    "level_db": -39.76182174682617
+   },
+   "silence": []
+  },
+  "chat-2958766842-663": {
+   "id": "chat-2958766842-663",
+   "url": "https://www.twitch.tv/videos/2958766842",
+   "section": [
+    29815.019551,
+    29871.019551
+   ],
+   "kind": "chat",
+   "views": 79,
+   "title": "",
+   "vod": "2958766842",
+   "vod_t": 29815.019551,
+   "group": "en",
+   "login": "hasanabi",
+   "name": "HasanAbi",
+   "viewers": 13701,
+   "chat_score": 2.55,
+   "found_at": "2026-12-15T03:37:32.634557+00:00",
+   "spike_at": "2026-12-15T03:20:00.019551+00:00",
+   "chat": [
+    "24x D:",
+    "10x MWORD",
+    "3x KEKW",
+    "3x LOL",
+    "2x Bedge",
+    "best mask you've had so far",
+    "FD:",
+    "loot",
+    "LOLLLLLLL",
+    "D: but she’s hot",
+    "Sneak",
+    "ServalBop",
+    "AYYYYOOOOOOO"
+   ],
+   "source": "cut from the live stream at a chat spike: 79 chatters in 15 s, 2.5x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-15T03:39:50.921471+00:00",
+   "cam": [
+    1464,
+    396,
+    344,
+    242
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.1,
+   "words": [
+    {
+     "word": " Let's",
+     "start": 0.56,
+     "end": 0.9
+    },
+    {
+     "word": " see.",
+     "start": 0.9,
+     "end": 1.08
+    },
+    {
+     "word": " Let's",
+     "start": 1.4,
+     "end": 1.52
+    },
+    {
+     "word": " see",
+     "start": 1.52,
+     "end": 1.58
+    },
+    {
+     "word": " what",
+     "start": 1.58,
+     "end": 1.72
+    },
+    {
+     "word": " we",
+     "start": 1.72,
+     "end": 1.84
+    },
+    {
+     "word": " got",
+     "start": 1.84,
+     "end": 2.0
+    },
+    {
+     "word": " here.",
+     "start": 2.0,
+     "end": 2.22
+    },
+    {
+     "word": " We'll",
+     "start": 19.52,
+     "end": 19.66
+    },
+    {
+     "word": " up",
+     "start": 19.66,
+     "end": 19.8
+    },
+    {
+     "word": " here.",
+     "start": 19.8,
+     "end": 20.0
+    }
+   ],
+   "metrics": {
+    "motion": 0.47146689870205205,
+    "motion_p90": 0.7679501123921398,
+    "static_share": 0.07174887892376682,
+    "peak_db": 5.283046722412109,
+    "level_db": -29.279067993164062
    },
    "silence": []
   }
@@ -6907,6 +7768,6 @@
    "sent_at": "2026-12-14T23:15:24.754644+00:00"
   }
  },
- "checked_n": 2462,
+ "checked_n": 2466,
  "check_errors": {}
 }
