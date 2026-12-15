@@ -4729,7 +4729,123 @@
    "vod_t": 13710.528026
   }
  },
- "pending": {},
+ "pending": {
+  "chat-2959291183-319": {
+   "id": "chat-2959291183-319",
+   "url": "https://www.twitch.tv/videos/2959291183",
+   "section": [
+    14332.387337,
+    14388.387337
+   ],
+   "kind": "chat",
+   "views": 42,
+   "title": "",
+   "vod": "2959291183",
+   "vod_t": 14332.387337,
+   "group": "en",
+   "login": "peter",
+   "name": "Peter",
+   "viewers": 3911,
+   "chat_score": 14.0,
+   "found_at": "2026-12-15T11:46:58.548141+00:00",
+   "spike_at": "2026-12-15T11:39:45.387337+00:00",
+   "chat": [
+    "16x om",
+    "3x o7",
+    "3x om ͏",
+    "2x Clap",
+    "2x LOL",
+    "2x clappi",
+    "2x Cinema",
+    "7Cinema",
+    "Clap2",
+    "LMAOOOOOOOOO",
+    "so close",
+    "VINCEROOOOOO Cinema",
+    "close enough",
+    "KEKL",
+    "too slow om"
+   ],
+   "source": "cut from the live stream at a chat spike: 42 chatters in 15 s, 14.0x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-15T11:47:29.373559+00:00",
+   "cam": [
+    1446,
+    680,
+    466,
+    328
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 58.0,
+   "words": [
+    {
+     "word": " Yeah,",
+     "start": 0.4,
+     "end": 1.18
+    },
+    {
+     "word": " hold",
+     "start": 1.18,
+     "end": 2.3
+    },
+    {
+     "word": " on",
+     "start": 10.01,
+     "end": 10.15
+    },
+    {
+     "word": " a",
+     "start": 10.15,
+     "end": 10.25
+    },
+    {
+     "word": " minute",
+     "start": 10.25,
+     "end": 10.65
+    },
+    {
+     "word": " Okay,",
+     "start": 12.43,
+     "end": 13.27
+    },
+    {
+     "word": " are",
+     "start": 14.61,
+     "end": 14.79
+    },
+    {
+     "word": " you",
+     "start": 14.79,
+     "end": 14.87
+    },
+    {
+     "word": " guys",
+     "start": 14.87,
+     "end": 15.03
+    },
+    {
+     "word": " ready?",
+     "start": 15.03,
+     "end": 15.37
+    },
+    {
+     "word": " Okay?",
+     "start": 21.02,
+     "end": 21.56
+    }
+   ],
+   "metrics": {
+    "motion": 0.4151057401812689,
+    "motion_p90": 0.6079305135951661,
+    "static_share": 0.05194805194805195,
+    "peak_db": 6.063385963439941,
+    "level_db": -21.96924591064453
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -6071,6 +6187,6 @@
    "seconds": 33.6
   }
  },
- "checked_n": 2478,
+ "checked_n": 2479,
  "check_errors": {}
 }
