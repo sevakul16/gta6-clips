@@ -4751,66 +4751,17 @@
    "kind": "chat",
    "vod": "2959291183",
    "vod_t": 17972.013613
-  }
- },
- "pending": {
+  },
   "chat-2959291183-487": {
-   "id": "chat-2959291183-487",
-   "url": "https://www.twitch.tv/videos/2959291183",
-   "section": [
-    21873.310955,
-    21929.310955
-   ],
-   "kind": "chat",
-   "views": 35,
-   "title": "",
-   "vod": "2959291183",
-   "vod_t": 21873.310955,
-   "group": "en",
+   "at": "2026-12-15T14:16:00.941565+00:00",
+   "why": "editor: 5/10, Daytime armored truck robbery, hero rides off on a motorcycle and the dye pack in the stolen cash detonates, screen and hero turn pink. Striking effect but the streamer says nothing in the whole clip (no speech recognised), a song plays throughout per chat, and the first 20 s are a routine robbery with crude game lines",
    "login": "peter",
-   "name": "Peter",
-   "viewers": 3608,
-   "chat_score": 5.0,
-   "found_at": "2026-12-15T13:54:18.997023+00:00",
-   "spike_at": "2026-12-15T13:45:26.310955+00:00",
-   "chat": [
-    "4x om",
-    "2x LUL",
-    "2x o",
-    "2x o7",
-    "nickyj2Brothernod marked bills",
-    "Classic",
-    "YOU DYED",
-    "dye packs o7",
-    "inked",
-    "YOOOOO that was so cool",
-    "premierClown",
-    "again yo, get dyed"
-   ],
-   "source": "cut from the live stream at a chat spike: 35 chatters in 15 s, 5.0x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
-   "at": "2026-12-15T13:54:45.989230+00:00",
-   "cam": [
-    1491,
-    678,
-    428,
-    301
-   ],
-   "size": [
-    1920,
-    1080
-   ],
-   "dur": 59.0,
-   "words": [],
-   "metrics": {
-    "motion": 0.428475935828877,
-    "motion_p90": 0.6297534165181223,
-    "static_share": 0.02553191489361702,
-    "peak_db": 7.109779357910156,
-    "level_db": -23.7117977142334
-   },
-   "silence": []
+   "kind": "chat",
+   "vod": "2959291183",
+   "vod_t": 21873.310955
   }
  },
+ "pending": {},
  "pool": {},
  "no_vod": {},
  "holds": {
