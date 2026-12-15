@@ -4775,6 +4775,22 @@
    "kind": "chat",
    "vod": "2959291183",
    "vod_t": 24354.320176
+  },
+  "chat-2959291183-623": {
+   "at": "2026-12-15T15:41:13.664319+00:00",
+   "why": "picture is almost static (motion 0.03)",
+   "login": "peter",
+   "kind": "chat",
+   "vod": "2959291183",
+   "vod_t": 28035.168388
+  },
+  "chat-2959291183-626": {
+   "at": "2026-12-15T15:41:16.671296+00:00",
+   "why": "no sound in the recording (21 s of 57 s are silent)",
+   "login": "peter",
+   "kind": "chat",
+   "vod": "2959291183",
+   "vod_t": 28130.857807
   }
  },
  "pending": {},
@@ -6119,6 +6135,6 @@
    "seconds": 33.6
   }
  },
- "checked_n": 2484,
+ "checked_n": 2486,
  "check_errors": {}
 }
