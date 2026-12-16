@@ -3142,7 +3142,21 @@
    "vod": "2947950974",
    "vod_t": 2680.077173,
    "hook": "Rain feels fake",
-   "request_id": "449e62f223b548aab030a6066168d41d"
+   "request_id": "449e62f223b548aab030a6066168d41d",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "https://www.youtube.com/watch?v=P59P4NXMhL0",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    },
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7720043123811814689"
+    }
+   ]
   }
  },
  "rejected": {
@@ -5410,6 +5424,831 @@
     "level_db": -24.330026626586914
    },
    "silence": []
+  },
+  "chat-2960542420-399": {
+   "id": "chat-2960542420-399",
+   "url": "https://www.twitch.tv/videos/2960542420",
+   "section": [
+    17922.521109,
+    17978.521109
+   ],
+   "kind": "chat",
+   "views": 39,
+   "title": "",
+   "vod": "2960542420",
+   "vod_t": 17922.521109,
+   "group": "en",
+   "login": "lydiaviolet",
+   "name": "lydiaviolet",
+   "viewers": 4218,
+   "chat_score": 4.33,
+   "found_at": "2026-12-16T23:52:47.213080+00:00",
+   "spike_at": "2026-12-16T23:37:23.521109+00:00",
+   "chat": [
+    "8x o7",
+    "4x NOOO",
+    "2x lydiavBoat peepoCheer lydiavBoat peepoCheer lydiavBoat peepoCheer lydiavBoat pee",
+    "2x D:",
+    "2x LOL",
+    "2x Wasted",
+    "GETTEM THIS TIME",
+    "Lu NOOO",
+    "EAR DRUMS BURSTED",
+    "damn",
+    "not bad",
+    "lydiavDed",
+    "REEEE",
+    "he said there are weapnos in the back seat"
+   ],
+   "source": "cut from the live stream at a chat spike: 39 chatters in 15 s, 4.3x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-16T23:53:45.171979+00:00",
+   "cam": [
+    1512,
+    182,
+    407,
+    286
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 59.0,
+   "words": [
+    {
+     "word": " And",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "word": " he's",
+     "start": 0.24,
+     "end": 0.48
+    },
+    {
+     "word": " on",
+     "start": 0.48,
+     "end": 0.58
+    },
+    {
+     "word": " the",
+     "start": 0.58,
+     "end": 0.76
+    },
+    {
+     "word": " green",
+     "start": 0.76,
+     "end": 1.48
+    },
+    {
+     "word": " drop",
+     "start": 1.48,
+     "end": 2.12
+    },
+    {
+     "word": " them",
+     "start": 2.12,
+     "end": 2.32
+    },
+    {
+     "word": " a",
+     "start": 2.32,
+     "end": 2.46
+    },
+    {
+     "word": " bit",
+     "start": 2.46,
+     "end": 2.62
+    },
+    {
+     "word": " you",
+     "start": 2.62,
+     "end": 3.08
+    },
+    {
+     "word": " two",
+     "start": 3.08,
+     "end": 3.38
+    },
+    {
+     "word": " lose",
+     "start": 3.38,
+     "end": 3.8
+    },
+    {
+     "word": " them",
+     "start": 3.8,
+     "end": 4.1
+    },
+    {
+     "word": " and",
+     "start": 4.1,
+     "end": 4.32
+    },
+    {
+     "word": " meet",
+     "start": 4.32,
+     "end": 4.48
+    },
+    {
+     "word": " a",
+     "start": 4.48,
+     "end": 4.62
+    },
+    {
+     "word": " thing",
+     "start": 4.62,
+     "end": 4.87
+    },
+    {
+     "word": " I",
+     "start": 5.34,
+     "end": 5.52
+    },
+    {
+     "word": " think",
+     "start": 5.52,
+     "end": 5.78
+    },
+    {
+     "word": " we",
+     "start": 5.78,
+     "end": 5.92
+    },
+    {
+     "word": " have",
+     "start": 5.92,
+     "end": 6.04
+    },
+    {
+     "word": " a",
+     "start": 6.04,
+     "end": 6.12
+    },
+    {
+     "word": " problem.",
+     "start": 6.12,
+     "end": 6.48
+    },
+    {
+     "word": " Yep",
+     "start": 6.66,
+     "end": 7.16
+    },
+    {
+     "word": " Look",
+     "start": 15.15,
+     "end": 15.65
+    },
+    {
+     "word": " at",
+     "start": 15.65,
+     "end": 16.15
+    },
+    {
+     "word": " that.",
+     "start": 16.15,
+     "end": 16.67
+    },
+    {
+     "word": " Is",
+     "start": 17.55,
+     "end": 18.05
+    },
+    {
+     "word": " there",
+     "start": 18.05,
+     "end": 18.17
+    },
+    {
+     "word": " any",
+     "start": 18.17,
+     "end": 18.31
+    },
+    {
+     "word": " point",
+     "start": 18.31,
+     "end": 18.53
+    },
+    {
+     "word": " shooting",
+     "start": 18.53,
+     "end": 18.87
+    },
+    {
+     "word": " the",
+     "start": 18.87,
+     "end": 19.07
+    },
+    {
+     "word": " helicopter?",
+     "start": 19.07,
+     "end": 19.39
+    },
+    {
+     "word": " Hi",
+     "start": 23.79,
+     "end": 24.29
+    },
+    {
+     "word": " Hi",
+     "start": 32.91,
+     "end": 33.55
+    },
+    {
+     "word": " I",
+     "start": 33.55,
+     "end": 33.71
+    },
+    {
+     "word": " miss",
+     "start": 38.12,
+     "end": 40.54
+    },
+    {
+     "word": " our",
+     "start": 46.91,
+     "end": 47.13
+    },
+    {
+     "word": " yummy",
+     "start": 47.13,
+     "end": 47.35
+    },
+    {
+     "word": " guns",
+     "start": 47.35,
+     "end": 47.83
+    },
+    {
+     "word": " Are",
+     "start": 49.09,
+     "end": 49.73
+    },
+    {
+     "word": " you",
+     "start": 49.73,
+     "end": 50.37
+    },
+    {
+     "word": " playing",
+     "start": 50.37,
+     "end": 50.57
+    },
+    {
+     "word": " this",
+     "start": 50.57,
+     "end": 50.71
+    },
+    {
+     "word": " whole",
+     "start": 50.71,
+     "end": 50.83
+    },
+    {
+     "word": " game",
+     "start": 50.83,
+     "end": 51.01
+    },
+    {
+     "word": " with",
+     "start": 51.01,
+     "end": 51.11
+    },
+    {
+     "word": " a",
+     "start": 51.11,
+     "end": 51.19
+    },
+    {
+     "word": " pistol?",
+     "start": 51.19,
+     "end": 51.51
+    },
+    {
+     "word": " Well",
+     "start": 51.77,
+     "end": 51.91
+    },
+    {
+     "word": " sometimes",
+     "start": 51.91,
+     "end": 52.99
+    },
+    {
+     "word": " we",
+     "start": 52.99,
+     "end": 53.37
+    },
+    {
+     "word": " buy",
+     "start": 53.37,
+     "end": 53.59
+    },
+    {
+     "word": " weapons",
+     "start": 53.59,
+     "end": 54.09
+    },
+    {
+     "word": " Sometimes",
+     "start": 55.81,
+     "end": 56.13
+    },
+    {
+     "word": " we",
+     "start": 56.13,
+     "end": 56.77
+    },
+    {
+     "word": " potentially",
+     "start": 56.77,
+     "end": 57.15
+    },
+    {
+     "word": " lose",
+     "start": 57.15,
+     "end": 57.85
+    }
+   ],
+   "metrics": {
+    "motion": 0.2704059040590406,
+    "motion_p90": 0.5556457564575645,
+    "static_share": 0.10638297872340426,
+    "peak_db": 5.6583404541015625,
+    "level_db": -23.464187622070312
+   },
+   "silence": []
+  },
+  "chat-2960542420-405": {
+   "id": "chat-2960542420-405",
+   "url": "https://www.twitch.tv/videos/2960542420",
+   "section": [
+    18217.518738,
+    18273.518738
+   ],
+   "kind": "chat",
+   "views": 39,
+   "title": "",
+   "vod": "2960542420",
+   "vod_t": 18217.518738,
+   "group": "en",
+   "login": "lydiaviolet",
+   "name": "lydiaviolet",
+   "viewers": 4218,
+   "chat_score": 3.0,
+   "found_at": "2026-12-16T23:52:47.336932+00:00",
+   "spike_at": "2026-12-16T23:42:18.518738+00:00",
+   "chat": [
+    "8x WW",
+    "2x when a covid grade student with crone witch hands gets a hold of a controller WA",
+    "2x LOL",
+    "do nothing won",
+    "WHAAT",
+    "WW ͏",
+    "WELLLL INNNNN",
+    "EZ Clap FIRST TRY",
+    "you luck",
+    "holyy",
+    "WW LYDIA"
+   ],
+   "source": "cut from the live stream at a chat spike: 39 chatters in 15 s, 3.0x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-16T23:54:18.056857+00:00",
+   "cam": [
+    1516,
+    174,
+    403,
+    283
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 64.0,
+   "words": [
+    {
+     "word": " Go",
+     "start": 3.8,
+     "end": 4.32
+    },
+    {
+     "word": " to",
+     "start": 4.32,
+     "end": 4.58
+    },
+    {
+     "word": " the",
+     "start": 4.58,
+     "end": 4.68
+    },
+    {
+     "word": " race",
+     "start": 4.68,
+     "end": 4.92
+    },
+    {
+     "word": " bridge.",
+     "start": 4.92,
+     "end": 5.18
+    },
+    {
+     "word": " Rose",
+     "start": 5.26,
+     "end": 5.26
+    },
+    {
+     "word": " not",
+     "start": 5.26,
+     "end": 5.4
+    },
+    {
+     "word": " dying.",
+     "start": 5.4,
+     "end": 5.7
+    },
+    {
+     "word": " Rose",
+     "start": 5.88,
+     "end": 6.16
+    },
+    {
+     "word": " not",
+     "start": 6.16,
+     "end": 6.44
+    },
+    {
+     "word": " dying.",
+     "start": 6.44,
+     "end": 6.68
+    },
+    {
+     "word": " Am",
+     "start": 6.84,
+     "end": 7.0
+    },
+    {
+     "word": " I",
+     "start": 7.0,
+     "end": 7.12
+    },
+    {
+     "word": " tripping?",
+     "start": 7.12,
+     "end": 7.56
+    },
+    {
+     "word": " Okay,",
+     "start": 9.46,
+     "end": 9.98
+    },
+    {
+     "word": " yes",
+     "start": 10.08,
+     "end": 10.24
+    },
+    {
+     "word": " I",
+     "start": 10.24,
+     "end": 10.38
+    },
+    {
+     "word": " did.",
+     "start": 10.38,
+     "end": 10.5
+    },
+    {
+     "word": " Just",
+     "start": 10.82,
+     "end": 10.82
+    },
+    {
+     "word": " use",
+     "start": 10.82,
+     "end": 11.82
+    },
+    {
+     "word": " my",
+     "start": 11.82,
+     "end": 12.44
+    },
+    {
+     "word": " fist.",
+     "start": 12.44,
+     "end": 12.94
+    },
+    {
+     "word": " Okay,",
+     "start": 13.26,
+     "end": 13.38
+    },
+    {
+     "word": " why",
+     "start": 13.46,
+     "end": 13.6
+    },
+    {
+     "word": " can't",
+     "start": 13.6,
+     "end": 13.82
+    },
+    {
+     "word": " I",
+     "start": 13.82,
+     "end": 13.92
+    },
+    {
+     "word": " open?",
+     "start": 13.92,
+     "end": 14.18
+    },
+    {
+     "word": " It's",
+     "start": 15.94,
+     "end": 16.2
+    },
+    {
+     "word": " over.",
+     "start": 16.2,
+     "end": 16.3
+    },
+    {
+     "word": " It's",
+     "start": 16.62,
+     "end": 16.8
+    },
+    {
+     "word": " over.",
+     "start": 16.8,
+     "end": 16.96
+    },
+    {
+     "word": " It's",
+     "start": 17.24,
+     "end": 17.44
+    },
+    {
+     "word": " over.",
+     "start": 17.44,
+     "end": 17.58
+    },
+    {
+     "word": " It's",
+     "start": 18.42,
+     "end": 18.62
+    },
+    {
+     "word": " over.",
+     "start": 18.62,
+     "end": 18.74
+    },
+    {
+     "word": " It's",
+     "start": 18.96,
+     "end": 19.34
+    },
+    {
+     "word": " over.",
+     "start": 19.34,
+     "end": 19.46
+    },
+    {
+     "word": " It's",
+     "start": 19.68,
+     "end": 19.82
+    },
+    {
+     "word": " over.",
+     "start": 19.82,
+     "end": 19.84
+    },
+    {
+     "word": " It's",
+     "start": 20.18,
+     "end": 20.4
+    },
+    {
+     "word": " not",
+     "start": 20.4,
+     "end": 20.82
+    },
+    {
+     "word": " over.",
+     "start": 20.82,
+     "end": 21.44
+    },
+    {
+     "word": " Minigun.",
+     "start": 29.02,
+     "end": 29.54
+    },
+    {
+     "word": " Minigun.",
+     "start": 29.8,
+     "end": 30.18
+    },
+    {
+     "word": " Why",
+     "start": 31.1,
+     "end": 31.44
+    },
+    {
+     "word": " are",
+     "start": 31.44,
+     "end": 31.6
+    },
+    {
+     "word": " you",
+     "start": 31.6,
+     "end": 31.76
+    },
+    {
+     "word": " stop?",
+     "start": 31.76,
+     "end": 32.2
+    },
+    {
+     "word": " Close",
+     "start": 33.88,
+     "end": 34.4
+    },
+    {
+     "word": " the",
+     "start": 34.4,
+     "end": 34.92
+    },
+    {
+     "word": " bridge.",
+     "start": 34.92,
+     "end": 35.28
+    },
+    {
+     "word": " What's",
+     "start": 35.28,
+     "end": 36.08
+    },
+    {
+     "word": " going",
+     "start": 36.08,
+     "end": 36.26
+    },
+    {
+     "word": " on?",
+     "start": 36.26,
+     "end": 36.72
+    },
+    {
+     "word": " Come",
+     "start": 38.54,
+     "end": 39.12
+    },
+    {
+     "word": " on.",
+     "start": 39.12,
+     "end": 39.7
+    },
+    {
+     "word": " What?",
+     "start": 39.7,
+     "end": 40.0
+    },
+    {
+     "word": " That's",
+     "start": 45.32,
+     "end": 45.9
+    },
+    {
+     "word": " how",
+     "start": 45.9,
+     "end": 45.98
+    },
+    {
+     "word": " we",
+     "start": 45.98,
+     "end": 46.14
+    },
+    {
+     "word": " do",
+     "start": 46.14,
+     "end": 46.32
+    },
+    {
+     "word": " it.",
+     "start": 46.32,
+     "end": 46.44
+    },
+    {
+     "word": " It",
+     "start": 46.5,
+     "end": 46.78
+    },
+    {
+     "word": " worked.",
+     "start": 48.48,
+     "end": 49.72
+    },
+    {
+     "word": " It",
+     "start": 50.86,
+     "end": 50.9
+    },
+    {
+     "word": " worked.",
+     "start": 50.9,
+     "end": 51.26
+    },
+    {
+     "word": " Double",
+     "start": 53.48,
+     "end": 53.68
+    },
+    {
+     "word": " you.",
+     "start": 53.68,
+     "end": 54.08
+    },
+    {
+     "word": " Easy.",
+     "start": 55.12,
+     "end": 55.7
+    },
+    {
+     "word": " Chat",
+     "start": 58.56,
+     "end": 59.14
+    },
+    {
+     "word": " you're",
+     "start": 59.14,
+     "end": 59.72
+    },
+    {
+     "word": " the",
+     "start": 59.72,
+     "end": 59.8
+    },
+    {
+     "word": " real",
+     "start": 59.8,
+     "end": 60.06
+    },
+    {
+     "word": " ones",
+     "start": 60.06,
+     "end": 60.26
+    },
+    {
+     "word": " that",
+     "start": 60.26,
+     "end": 60.46
+    },
+    {
+     "word": " didn't",
+     "start": 60.46,
+     "end": 60.84
+    },
+    {
+     "word": " leave.",
+     "start": 60.84,
+     "end": 60.98
+    },
+    {
+     "word": " I",
+     "start": 61.58,
+     "end": 61.66
+    },
+    {
+     "word": " love",
+     "start": 61.66,
+     "end": 61.88
+    },
+    {
+     "word": " you",
+     "start": 61.88,
+     "end": 62.04
+    },
+    {
+     "word": " guys.",
+     "start": 62.04,
+     "end": 62.22
+    },
+    {
+     "word": " Double",
+     "start": 62.78,
+     "end": 63.36
+    },
+    {
+     "word": " you.",
+     "start": 63.36,
+     "end": 63.58
+    }
+   ],
+   "metrics": {
+    "motion": 0.24191881918819189,
+    "motion_p90": 0.4816678966789668,
+    "static_share": 0.058823529411764705,
+    "peak_db": 3.996335983276367,
+    "level_db": -21.838600158691406
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -6737,6 +7576,6 @@
    "seconds": 21.6
   }
  },
- "checked_n": 2594,
+ "checked_n": 2596,
  "check_errors": {}
 }
