@@ -4577,7 +4577,180 @@
    "vod_t": 28586.416009
   }
  },
- "pending": {},
+ "pending": {
+  "ExpensiveAdventurousSandpiperOptimizePrime-xsEhrQtWuA_V0zbD": {
+   "id": "ExpensiveAdventurousSandpiperOptimizePrime-xsEhrQtWuA_V0zbD",
+   "vod": "2960397903",
+   "vod_t": 12027,
+   "group": "ru",
+   "views": 1004,
+   "title": "магазин фигня",
+   "url": "https://www.twitch.tv/lru_rose/clip/ExpensiveAdventurousSandpiperOptimizePrime-xsEhrQtWuA_V0zbD",
+   "section": null,
+   "kind": "clip",
+   "hot": true,
+   "login": "lru_rose",
+   "name": "LRU_ROSE",
+   "source": "Twitch clip made by a viewer, 1004 views: one of the most viewed GTA 6 clips on Twitch right now, titled \"магазин фигня\"",
+   "at": "2026-12-17T15:16:07.637679+00:00",
+   "cam": null,
+   "size": [
+    2560,
+    1440
+   ],
+   "dur": 30.0,
+   "words": [
+    {
+     "word": " Всё!",
+     "start": 1.49,
+     "end": 2.33
+    },
+    {
+     "word": " Это",
+     "start": 4.99,
+     "end": 5.83
+    },
+    {
+     "word": " всё!",
+     "start": 5.83,
+     "end": 6.31
+    },
+    {
+     "word": " В",
+     "start": 6.95,
+     "end": 7.15
+    },
+    {
+     "word": " вашем",
+     "start": 7.15,
+     "end": 7.51
+    },
+    {
+     "word": " магазине",
+     "start": 7.51,
+     "end": 8.19
+    },
+    {
+     "word": " он!",
+     "start": 8.19,
+     "end": 8.53
+    },
+    {
+     "word": " Он",
+     "start": 8.67,
+     "end": 8.81
+    },
+    {
+     "word": " какой",
+     "start": 8.81,
+     "end": 9.15
+    },
+    {
+     "word": " крутой!",
+     "start": 9.15,
+     "end": 9.71
+    },
+    {
+     "word": " 7",
+     "start": 9.83,
+     "end": 9.99
+    },
+    {
+     "word": " баксов!",
+     "start": 9.99,
+     "end": 10.41
+    },
+    {
+     "word": " Ты",
+     "start": 11.39,
+     "end": 11.69
+    },
+    {
+     "word": " меня",
+     "start": 11.69,
+     "end": 11.93
+    },
+    {
+     "word": " стебёшь?",
+     "start": 11.93,
+     "end": 12.61
+    },
+    {
+     "word": " Да",
+     "start": 15.32,
+     "end": 16.16
+    },
+    {
+     "word": " я",
+     "start": 16.16,
+     "end": 16.3
+    },
+    {
+     "word": " не",
+     "start": 16.3,
+     "end": 16.46
+    },
+    {
+     "word": " верю.",
+     "start": 16.46,
+     "end": 16.86
+    },
+    {
+     "word": " Всё,",
+     "start": 18.14,
+     "end": 18.98
+    },
+    {
+     "word": " побезналу",
+     "start": 19.08,
+     "end": 19.7
+    },
+    {
+     "word": " что",
+     "start": 19.7,
+     "end": 19.9
+    },
+    {
+     "word": " ли?",
+     "start": 19.9,
+     "end": 20.14
+    },
+    {
+     "word": " Вы...",
+     "start": 21.72,
+     "end": 22.56
+    },
+    {
+     "word": " Ваш",
+     "start": 25.08,
+     "end": 25.44
+    },
+    {
+     "word": " магазин",
+     "start": 25.44,
+     "end": 25.9
+    },
+    {
+     "word": " полный",
+     "start": 25.9,
+     "end": 26.32
+    },
+    {
+     "word": " охуйник.",
+     "start": 26.32,
+     "end": 26.58
+    }
+   ],
+   "metrics": {
+    "motion": 0.2902777777777778,
+    "motion_p90": 0.5477916666666667,
+    "static_share": 0.0,
+    "peak_db": 41.016204833984375,
+    "level_db": -52.19340515136719
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -5844,6 +6017,6 @@
    "seconds": 21.6
   }
  },
- "checked_n": 2602,
+ "checked_n": 2603,
  "check_errors": {}
 }
