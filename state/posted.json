@@ -3176,7 +3176,21 @@
    "vod": "2960443448",
    "vod_t": 22292.508615,
    "hook": "Scooter launch glitch",
-   "request_id": "0f920236e2324d798d2c41ac8fcfee9c"
+   "request_id": "0f920236e2324d798d2c41ac8fcfee9c",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "https://www.youtube.com/watch?v=it2hkrwsZZA",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    },
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7720303724299603233"
+    }
+   ]
   }
  },
  "rejected": {
