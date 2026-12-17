@@ -3157,6 +3157,26 @@
      "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7720043123811814689"
     }
    ]
+  },
+  "chat-2960443448-496": {
+   "at": "2026-12-17T16:01:12.293776+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "shelf": true,
+   "login": "jerma985",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2960443448",
+   "kind": "chat",
+   "score": 6,
+   "caption": "Jerma tries the scooter glitch and gets launched over the whole city",
+   "vod": "2960443448",
+   "vod_t": 22292.508615,
+   "hook": "Scooter launch glitch",
+   "request_id": "0f920236e2324d798d2c41ac8fcfee9c"
   }
  },
  "rejected": {
@@ -5990,7 +6010,12 @@
    "cover": "jerma985_60443448-496_cover.jpg",
    "cover_ms": 200,
    "volume": -19.5,
-   "seconds": 21.6
+   "seconds": 21.6,
+   "sent": {
+    "tiktok": "2026-12-17T16:01:12.293776+00:00",
+    "youtube": "2026-12-17T16:01:12.293776+00:00"
+   },
+   "sent_at": "2026-12-17T16:01:12.293776+00:00"
   }
  },
  "checked_n": 2603,
