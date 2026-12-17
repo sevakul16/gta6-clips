@@ -1,60 +1,4 @@
 {
- "chat-2959628773-312": {
-  "at": "2026-12-15T23:13:33.356719+00:00",
-  "moment_score": 2,
-  "what_happens": "Story cutscene: a house tour with scripted dialogue about a pizza oven in the yard. No gameplay event, streamer only watches",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
- "chat-2959628773-314": {
-  "at": "2026-12-15T23:13:33.395766+00:00",
-  "moment_score": 2,
-  "what_happens": "Story cutscene: gang standoff in the yard with crude scripted insults, then a mission shootout starts. Scripted story content with no player-driven event",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
- "chat-2959628773-322": {
-  "at": "2026-12-15T23:13:33.434478+00:00",
-  "moment_score": 2,
-  "what_happens": "Story mission: hero runs into a house and a scripted hostage scene with the mother at gunpoint plays out. Scripted story drama with violence, no player-driven gag",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
- "chat-2959628773-349": {
-  "at": "2026-12-15T23:13:33.472290+00:00",
-  "moment_score": 2,
-  "what_happens": "Story mission scene in a stash house: scripted argument, a character is shot, weapon wheel, then outside by the car. Scripted story violence with crude lines, no player-driven event",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
- "chat-2959663584-292": {
-  "at": "2026-12-15T23:13:33.513201+00:00",
-  "moment_score": 3,
-  "what_happens": "Dark night run to a loan shop for a challenge wheel task, streamer holds a customer hostage and shoots by accident, then plants an explosive on the staff door. Dark first half, violence on a bystander as the event, context depends on the wheel challenge",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
- "chat-2959663584-308": {
-  "at": "2026-12-15T23:13:33.551967+00:00",
-  "moment_score": 2,
-  "what_happens": "Nearly black night shootout that ends in wasted, then the stream switches to a browser challenge wheel. Ordinary death in the dark and a browser window for the last part",
-  "gameplay_visible": true,
-  "gambling_ad": false,
-  "caption": ""
- },
- "chat-2959663584-310": {
-  "at": "2026-12-15T23:13:33.593033+00:00",
-  "moment_score": 1,
-  "what_happens": "Full-screen webcam and then a browser challenge wheel with a chess punishment. No GTA 6 gameplay on screen at all",
-  "gameplay_visible": false,
-  "gambling_ad": false,
-  "caption": ""
- },
  "chat-2959628773-393": {
   "at": "2026-12-16T00:13:21.227386+00:00",
   "moment_score": 2,
@@ -815,6 +759,80 @@
   "at": "2026-12-17T22:15:45.097646+00:00",
   "moment_score": 3,
   "what_happens": "Challenge stream setup: a phone call on a highway, a stolen truck, the map menu and talk with chat about moving the start point, chat calls the streamer a coward. Talk with chat, no event",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2961543023-138": {
+  "at": "2026-12-17T23:18:16.841988+00:00",
+  "moment_score": 6,
+  "what_happens": "Challenge run: a 30 second countdown to find a new car after beaching a jet ski; runs up a slope to a highway, gets hit by a police car at 14 s left, run over by a pickup at 6 s left, reaches the pickup door at 2 s and GAME OVER shows. Bright daylight, clean speech, timer and GAME OVER text inside the gameplay crop. Chat overlay lines overlap the left of the webcam crop (benign lines seen); check the finished video on the shelf sheet before its slot.",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": "DougDoug needs a new car before the timer runs out, and traffic hits back twice",
+  "keep_start": 18.5,
+  "keep_end": 46.5,
+  "cam": [
+   0.03,
+   0.57,
+   0.2,
+   0.25
+  ],
+  "hook": "Car or game over",
+  "cover_at": 37.4
+ },
+ "chat-2961412530-289": {
+  "at": "2026-12-17T23:18:16.882988+00:00",
+  "moment_score": 2,
+  "what_happens": "Meme filter switched off at night, chat cheers; a stream layout joke with no in-game event.",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2961543023-71": {
+  "at": "2026-12-17T23:18:16.922726+00:00",
+  "moment_score": 2,
+  "what_happens": "Challenge start: map menu, lining up a pickup, talk; no event.",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2961543023-100": {
+  "at": "2026-12-17T23:18:16.961147+00:00",
+  "moment_score": 4,
+  "what_happens": "Timer scramble: pulls a driver out of a pickup, drives into a hedge, steals a police car and crashes at an intersection; busy but no single clear payoff.",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2961543023-108": {
+  "at": "2026-12-17T23:18:17.001979+00:00",
+  "moment_score": 5,
+  "what_happens": "Steals a car under a wanted level, says not the pole, crashes into a police car and a pole, wasted; ordinary chase death, saturated joke type, needs challenge context.",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2961543023-113": {
+  "at": "2026-12-17T23:18:17.040036+00:00",
+  "moment_score": 1,
+  "what_happens": "Browser and stream manager windows, reading chat; game not on screen.",
+  "gameplay_visible": false,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2961543023-145": {
+  "at": "2026-12-17T23:18:17.080914+00:00",
+  "moment_score": 4,
+  "what_happens": "Boat beaches on an islet while a long TTS donation story plays, timer runs out; donation-driven.",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": ""
+ },
+ "chat-2961543023-147": {
+  "at": "2026-12-17T23:18:17.129511+00:00",
+  "moment_score": 4,
+  "what_happens": "Boat run through bushes makes it to a dock, chat cheers; clean success with no gag.",
   "gameplay_visible": true,
   "gambling_ad": false,
   "caption": ""
