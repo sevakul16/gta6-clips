@@ -3227,11 +3227,11 @@
    "retry_asked": "2026-12-18T16:24:22.957252+00:00"
   },
   "chat-2961543023-599": {
-   "at": "2026-12-18T16:12:11.834201+00:00",
+   "at": "2026-12-18T23:05:14.834233+00:00",
    "ok": true,
    "profile": "gta6en",
    "platforms": [
-    "tiktok"
+    "youtube"
    ],
    "shelf": true,
    "login": "dougdoug",
@@ -3243,25 +3243,37 @@
    "vod": "2961543023",
    "vod_t": 26926.507449,
    "hook": "Straight to the ocean",
-   "request_id": "bacb1a4e425c4e9393bdf928cf531ec7",
-   "result": [
+   "request_id": "b3779eac448741e0b2d9c5cd2415b0c8",
+   "earlier": [
     {
+     "at": "2026-12-18T16:12:11.834201+00:00",
+     "profile": "gta6en",
      "platform": "tiktok",
-     "success": true,
-     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7720677623357017377"
+     "success": true
     }
    ]
+  },
+  "chat-2961543023-138": {
+   "at": "2026-12-18T23:05:03.390393+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok"
+   ],
+   "shelf": true,
+   "login": "dougdoug",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2961543023",
+   "kind": "chat",
+   "score": 6,
+   "caption": "DougDoug needs a new car before the timer runs out, and traffic hits back twice",
+   "vod": "2961543023",
+   "vod_t": 6203.44349,
+   "hook": "Car or game over",
+   "request_id": "6ecb16c24ed74f93adecfa1bf2da37be"
   }
  },
  "rejected": {
-  "chat-2959628773-363": {
-   "at": "2026-12-15T22:57:10.210542+00:00",
-   "why": "picture is almost static (motion 0.03)",
-   "login": "emiru",
-   "kind": "chat",
-   "vod": "2959628773",
-   "vod_t": 16329.986362
-  },
   "chat-2959628773-312": {
    "at": "2026-12-15T23:19:40.733116+00:00",
    "why": "editor: 2/10, Story cutscene: a house tour with scripted dialogue about a pizza oven in the yard. No gameplay event, streamer only watches",
@@ -4669,6 +4681,14 @@
    "kind": "chat",
    "vod": "2961908606",
    "vod_t": 29344.030831
+  },
+  "chat-2962340689-284": {
+   "at": "2026-12-18T23:04:47.607669+00:00",
+   "why": "no sound in the recording (15 s of 56 s are silent)",
+   "login": "5opka",
+   "kind": "chat",
+   "vod": "2962340689",
+   "vod_t": 12764.52593
   }
  },
  "pending": {
@@ -6002,6 +6022,228 @@
     "level_db": -27.765844345092773
    },
    "silence": []
+  },
+  "chat-2962340689-286": {
+   "id": "chat-2962340689-286",
+   "url": "https://www.twitch.tv/videos/2962340689",
+   "section": [
+    12859.308475,
+    12915.308475
+   ],
+   "kind": "chat",
+   "views": 64,
+   "title": "",
+   "vod": "2962340689",
+   "vod_t": 12859.308475,
+   "group": "ru",
+   "login": "5opka",
+   "name": "5opka",
+   "viewers": 3315,
+   "chat_score": 4.92,
+   "found_at": "2026-12-18T23:04:16.809079+00:00",
+   "spike_at": "2026-12-18T22:51:59.308475+00:00",
+   "chat": [
+    "27x бб",
+    "12x bb",
+    "4x ПОКА",
+    "3x бб Босс",
+    "2x пака",
+    "Ьь",
+    "Пака босс",
+    "а рейдус",
+    "оффнулл с позором",
+    "не сладких снов",
+    "ФУУУУУУУУУУХ",
+    "привет бос когда стрим",
+    "ну все спатьки всеем спокойной ночиъъ"
+   ],
+   "source": "cut from the live stream at a chat spike: 64 chatters in 15 s, 4.9x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-18T23:04:41.463707+00:00",
+   "cam": [
+    465,
+    289,
+    453,
+    319
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 38.0,
+   "words": [
+    {
+     "word": " Чатку",
+     "start": 0.0,
+     "end": 0.94
+    },
+    {
+     "word": " Игра",
+     "start": 6.48,
+     "end": 6.98
+    },
+    {
+     "word": " больше",
+     "start": 6.98,
+     "end": 7.22
+    },
+    {
+     "word": " не",
+     "start": 7.22,
+     "end": 7.42
+    },
+    {
+     "word": " хочешь,",
+     "start": 7.42,
+     "end": 7.68
+    },
+    {
+     "word": " чтоб",
+     "start": 7.82,
+     "end": 7.94
+    },
+    {
+     "word": " я",
+     "start": 7.94,
+     "end": 8.08
+    },
+    {
+     "word": " в",
+     "start": 8.08,
+     "end": 8.18
+    },
+    {
+     "word": " неё",
+     "start": 8.18,
+     "end": 8.34
+    },
+    {
+     "word": " играл.",
+     "start": 8.34,
+     "end": 9.16
+    },
+    {
+     "word": " Вот",
+     "start": 24.55,
+     "end": 25.05
+    },
+    {
+     "word": " и",
+     "start": 25.05,
+     "end": 25.27
+    },
+    {
+     "word": " такая",
+     "start": 25.27,
+     "end": 26.19
+    },
+    {
+     "word": " вечеринка.",
+     "start": 26.19,
+     "end": 27.07
+    },
+    {
+     "word": " Всё,",
+     "start": 28.45,
+     "end": 28.95
+    },
+    {
+     "word": " чики",
+     "start": 29.07,
+     "end": 29.27
+    },
+    {
+     "word": "-рюпсики,",
+     "start": 29.27,
+     "end": 29.75
+    },
+    {
+     "word": " давайте,",
+     "start": 29.89,
+     "end": 30.21
+    },
+    {
+     "word": " до",
+     "start": 30.71,
+     "end": 30.95
+    },
+    {
+     "word": " завтра.",
+     "start": 30.95,
+     "end": 31.41
+    },
+    {
+     "word": " Если",
+     "start": 31.97,
+     "end": 32.31
+    },
+    {
+     "word": " мне",
+     "start": 32.31,
+     "end": 32.47
+    },
+    {
+     "word": " завтра",
+     "start": 32.47,
+     "end": 32.75
+    },
+    {
+     "word": " свет",
+     "start": 32.75,
+     "end": 32.95
+    },
+    {
+     "word": " не",
+     "start": 32.95,
+     "end": 33.15
+    },
+    {
+     "word": " выключат,",
+     "start": 33.15,
+     "end": 33.61
+    },
+    {
+     "word": " блять,",
+     "start": 33.65,
+     "end": 33.83
+    },
+    {
+     "word": " опять",
+     "start": 34.19,
+     "end": 34.19
+    },
+    {
+     "word": " на",
+     "start": 34.19,
+     "end": 34.63
+    },
+    {
+     "word": " весь",
+     "start": 34.63,
+     "end": 34.81
+    },
+    {
+     "word": " день.",
+     "start": 34.81,
+     "end": 35.05
+    }
+   ],
+   "metrics": {
+    "motion": 0.21772682999925078,
+    "motion_p90": 0.31437776279313706,
+    "static_share": 0.0,
+    "peak_db": 29.194915771484375,
+    "level_db": -56.1131591796875
+   },
+   "silence": [
+    [
+     16.7,
+     2.1
+    ],
+    [
+     35.3,
+     2.5
+    ]
+   ]
   }
  },
  "pool": {},
@@ -7249,7 +7491,11 @@
    "cover": "dougdoug_61543023-138_cover.jpg",
    "cover_ms": 200,
    "volume": -18.8,
-   "seconds": 28.1
+   "seconds": 28.1,
+   "sent": {
+    "tiktok": "2026-12-18T23:05:03.390393+00:00"
+   },
+   "sent_at": "2026-12-18T23:05:03.390393+00:00"
   },
   "chat-2961543023-599": {
    "artifact": "shelf-50229877380",
@@ -7277,11 +7523,20 @@
    "volume": -20.0,
    "seconds": 35.1,
    "sent": {
-    "tiktok": "2026-12-18T16:12:11.834201+00:00"
+    "tiktok": "2026-12-18T16:12:11.834201+00:00",
+    "youtube": "2026-12-18T23:05:14.834233+00:00"
    },
-   "sent_at": "2026-12-18T16:12:11.834201+00:00"
+   "sent_at": "2026-12-18T23:05:14.834233+00:00",
+   "earlier": [
+    {
+     "at": "2026-12-18T16:12:11.834201+00:00",
+     "profile": "gta6en",
+     "platform": "tiktok",
+     "success": true
+    }
+   ]
   }
  },
- "checked_n": 2675,
+ "checked_n": 2677,
  "check_errors": {}
 }
