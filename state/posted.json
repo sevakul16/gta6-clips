@@ -4715,7 +4715,90 @@
    "vod_t": 10214
   }
  },
- "pending": {},
+ "pending": {
+  "chat-2961908606-627": {
+   "id": "chat-2961908606-627",
+   "url": "https://www.twitch.tv/videos/2961908606",
+   "section": [
+    28197.195977,
+    28253.195977
+   ],
+   "kind": "chat",
+   "views": 36,
+   "title": "",
+   "vod": "2961908606",
+   "vod_t": 28197.195977,
+   "group": "en",
+   "login": "fanfan",
+   "name": "fanfan",
+   "viewers": 3253,
+   "chat_score": 12.0,
+   "found_at": "2026-12-18T14:03:14.284763+00:00",
+   "spike_at": "2026-12-18T13:55:17.195977+00:00",
+   "chat": [
+    "5x LOL",
+    "3x LO",
+    "2x om",
+    "2x LUL",
+    "o7 Dedge",
+    "you killed him",
+    "you had the help botton",
+    "missed the QTE om",
+    "You killed Caden 0",
+    "first time seeing him fall om",
+    "messed it up",
+    "cops ruined it lol"
+   ],
+   "source": "cut from the live stream at a chat spike: 36 chatters in 15 s, 12.0x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-18T14:03:43.152367+00:00",
+   "cam": [
+    98,
+    467,
+    260,
+    183
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 63.2,
+   "words": [
+    {
+     "word": " He's",
+     "start": 12.09,
+     "end": 12.73
+    },
+    {
+     "word": " fucking",
+     "start": 12.73,
+     "end": 13.05
+    },
+    {
+     "word": " gone,",
+     "start": 13.05,
+     "end": 13.51
+    },
+    {
+     "word": " isn't",
+     "start": 13.65,
+     "end": 13.93
+    },
+    {
+     "word": " he?",
+     "start": 13.93,
+     "end": 14.25
+    }
+   ],
+   "metrics": {
+    "motion": 0.24978611150720093,
+    "motion_p90": 0.45419221445886215,
+    "static_share": 0.027777777777777776,
+    "peak_db": 17.317991256713867,
+    "level_db": -33.76042175292969
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -6021,6 +6104,6 @@
    "seconds": 35.1
   }
  },
- "checked_n": 2670,
+ "checked_n": 2671,
  "check_errors": {}
 }
