@@ -86,6 +86,9 @@ def save_state(state):
 LIMIT_RE = re.compile(r"limit|quota|may upload|too many", re.I)
 # the channel itself is out of uploads (the wording of YouTube's own daily limit): only time frees it
 CHANNEL_LIMIT_RE = re.compile(r"may upload|number of videos|daily limit|uploadLimit", re.I)
+# the daily quota of the uploading service's own API project (`youtube_project_daily_upload_limit`, first seen 17.12
+# at 23:05 UTC): no count of ours explains it, it starts again at midnight Pacific
+PROJECT_LIMIT_RE = re.compile(r"project_daily|project.{0,20}(quota|limit)", re.I)
 MAX_ATTEMPTS = 3        # a post refused this many times is given up: an endless retry would only burn uploads
 DAY = dt.timedelta(hours=24)
 POOL_HOURS = 72         # an approved moment waits this long for a slot. With three slots a day 48 h was six chances,
@@ -196,6 +199,8 @@ def hold_until(state, profile, platform, at, why, strikes):
     is a day old, that is when the platform's rolling window has room again. Any other limit (the general
     "rate limit exceeded" came twice around 05:20 UTC with only six uploads behind, and on 19.11 was gone
     after midnight Pacific): a short break, stretched past that midnight when it is near."""
+    if PROJECT_LIMIT_RE.search(why):
+        return pacific_midnight(at) + dt.timedelta(minutes=10)
     if CHANNEL_LIMIT_RE.search(why) or strikes > 1:
         before = [t for t in recent_posts(state, profile, at, platform) if t < at]
         return before[0] + DAY + dt.timedelta(minutes=10) if before else at + dt.timedelta(minutes=135)
@@ -949,7 +954,16 @@ def check_posts(cfg, state):
                                                               "thumbnail_pending", "thumbnail_note",
                                                               "thumbnail_error", "warnings") if x.get(k) is not None)
                 for x in j.get("results") or [] if isinstance(x, dict)))
-            if str(j.get("status", "")).lower() in ("completed", "finished", "done", "failed", "error"):
+            st = str(j.get("status", "")).lower()
+            # "retryable": upload-post stopped with a platform refused and nothing still running; it waits for
+            # a retry call and does not change by itself, so it is an answer like "failed". When a retry is
+            # already listed its outcome is not known here: then nothing is settled and nothing is sent again
+            retried = bool(j.get("retries")) or any(isinstance(x, dict) and x.get("retried_in")
+                                                    for x in j.get("results") or [])
+            if st == "retryable" and retried:
+                log(f"   WARN {v.get('login')} {cid[-12:]}: upload-post lists a retry of this upload, "
+                    f"its outcome is not followed here")
+            if st in ("completed", "finished", "done", "failed", "error") or (st == "retryable" and not retried):
                 v["result"] = [{k: x.get(k) for k in ("platform", "success", "post_url", "error_message",
                                                        "error_code", "restricted_until",
                                                        "thumbnail_set", "thumbnail_pending", "thumbnail_error")
@@ -1003,9 +1017,10 @@ def settle_failed(cfg, state):
             if res:
                 v.pop("cand", None)
             continue
-        why = "; ".join(str(x.get("error_message") or "")[:160] for x in failed)
+        said = lambda x: " ".join(str(x[k]) for k in ("error_message", "error_code") if x.get(k))  # noqa
+        why = "; ".join(said(x)[:160] for x in failed)
         for x in failed:
-            msg = str(x.get("error_message") or "")
+            msg = said(x)
             if LIMIT_RE.search(msg) and v.get("profile"):
                 for p in [str(x["platform"])] if x.get("platform") else (v.get("platforms") or cfg["platforms"]):
                     hold_platform(state, holds, v["profile"], p, at, msg, x.get("restricted_until"))
@@ -1664,10 +1679,44 @@ def shelf_file(ent, name, td):
     return hit
 
 
+def delivered_since(old, to):
+    """Platforms of `to` that must not get the video from here a second time: upload-post lists a retry of the
+    refused upload (its outcome is not known here), or shows the platform as done after all. None when
+    upload-post cannot be asked: then nothing is sent in this pass."""
+    key = os.environ.get("UPLOAD_POST_KEY")
+    if not key or not old.get("request_id"):
+        return []
+    try:
+        r = requests.get("https://api.upload-post.com/api/uploadposts/status", timeout=30,
+                         params={"request_id": old["request_id"]}, headers={"Authorization": "Apikey " + key})
+        r.raise_for_status()
+        j = r.json()
+    except Exception as e:  # noqa
+        log("   WARN could not ask upload-post about the refused upload:", type(e).__name__)
+        return None
+    if j.get("retries"):
+        return list(to)
+    res = [x for x in j.get("results") or [] if isinstance(x, dict)]
+    return [p for p in to if any(x.get("platform") == p and (x.get("success") or x.get("retried_in")) for x in res)]
+
+
 def post_from_shelf(cfg, state, cid, to):
     """Post a finished video from the shelf to the platforms in `to` and note on its entry where it has been."""
     ent = state["shelf"][cid]
     g = cfg["groups"][ent["group"]]
+    old = state["posted"].get(cid)
+    refused = [p for p in to if old and isinstance(old.get("result"), list) and any(
+        isinstance(x, dict) and x.get("platform") == p and not x.get("success") for x in old["result"])]
+    if refused:         # a platform refused this video before: make sure the service has not retried it itself
+        gone = delivered_since(old, refused)
+        if gone is None:
+            return False
+        for p in gone:
+            ent.setdefault("sent", {})[p] = old["at"]
+            log(f"   {ent['login']} {cid[-12:]}: upload-post has retried {p} itself, nothing more goes there from here")
+        to = [p for p in to if p not in gone]
+        if not to:
+            return True
     log(f"=> publishing from the shelf [{ent.get('kind')}] {ent['login']} {ent.get('score')}/10 to {', '.join(to)}: "
         f"{ent.get('caption') or ent.get('title')}")
     try:
@@ -1692,7 +1741,6 @@ def post_from_shelf(cfg, state, cid, to):
             log(f"   {ent['login']} {cid[-12:]}: given up after {ent['fails']} failures")
         return False
     now = now_utc().isoformat()
-    old = state["posted"].get(cid)
     earlier = list(ent.get("earlier") or [])
     if old and old.get("ok"):       # where an earlier post of this video went stays counted for the daily caps
         earlier += [{"at": old["at"], "profile": old.get("profile"), "platform": p, "success": True}
@@ -1755,7 +1803,10 @@ def shelf_due(cfg, state, dry):
                 log(f"{prof}: {p} is not connected to the upload-post profile yet, it gets no posts")
         picks = {}
         for p in [p for p in free if p in linked]:
-            best = max(todo(p), key=lambda kv: (kv[1].get("score") or 0, kv[1]["at"]), default=None)
+            # among equal scores a video that is already out on another platform goes first (a platform
+            # refused it and owes it), then the newest
+            best = max(todo(p), key=lambda kv: (kv[1].get("score") or 0, bool(kv[1].get("sent")), kv[1]["at"]),
+                       default=None)
             if best:
                 picks.setdefault(best[0], []).append(p)
         for cid, to in picks.items():
