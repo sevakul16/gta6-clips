@@ -3218,11 +3218,13 @@
     },
     {
      "platform": "youtube",
-     "success": false,
-     "error_code": "youtube_project_daily_upload_limit"
+     "success": true,
+     "error_code": "youtube_project_daily_upload_limit",
+     "retry": "ok"
     }
    ],
-   "settled": true
+   "settled": true,
+   "retry_asked": "2026-12-18T16:24:22.957252+00:00"
   },
   "chat-2961543023-599": {
    "at": "2026-12-18T16:12:11.834201+00:00",
@@ -3241,7 +3243,14 @@
    "vod": "2961543023",
    "vod_t": 26926.507449,
    "hook": "Straight to the ocean",
-   "request_id": "bacb1a4e425c4e9393bdf928cf531ec7"
+   "request_id": "bacb1a4e425c4e9393bdf928cf531ec7",
+   "result": [
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7720677623357017377"
+    }
+   ]
   }
  },
  "rejected": {
