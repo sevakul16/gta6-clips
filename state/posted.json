@@ -3226,14 +3226,6 @@
   }
  },
  "rejected": {
-  "chat-2959291183-487": {
-   "at": "2026-12-15T14:16:00.941565+00:00",
-   "why": "editor: 5/10, Daytime armored truck robbery, hero rides off on a motorcycle and the dye pack in the stolen cash detonates, screen and hero turn pink. Striking effect but the streamer says nothing in the whole clip (no speech recognised), a song plays throughout per chat, and the first 20 s are a routine robbery with crude game lines",
-   "login": "peter",
-   "kind": "chat",
-   "vod": "2959291183",
-   "vod_t": 21873.310955
-  },
   "chat-2959291183-532": {
    "at": "2026-12-15T15:20:03.333167+00:00",
    "why": "editor: 3/10, Mod shop menu and then a story cutscene where a mechanic reveals an anime wrap with tentacle art on the car. Scripted cutscene with dialogue, no player-driven event, suggestive artwork that chat calls out",
@@ -4713,90 +4705,372 @@
    "kind": "clip",
    "vod": "2961278263",
    "vod_t": 10214
+  },
+  "chat-2961908606-627": {
+   "at": "2026-12-18T14:25:23.197898+00:00",
+   "why": "editor: 4/10, Night: scripted encounter with a selfie-taking character hanging off an overpass ledge, the prompt is missed and he falls to his death, then police arrive. Scripted encounter with a death as the event, dark picture, the streamer says one line, detector box sits on the shirt instead of the face",
+   "login": "fanfan",
+   "kind": "chat",
+   "vod": "2961908606",
+   "vod_t": 28197.195977
   }
  },
  "pending": {
-  "chat-2961908606-627": {
-   "id": "chat-2961908606-627",
+  "chat-2961908606-653": {
+   "id": "chat-2961908606-653",
    "url": "https://www.twitch.tv/videos/2961908606",
    "section": [
-    28197.195977,
-    28253.195977
+    29344.030831,
+    29400.030831
    ],
    "kind": "chat",
    "views": 36,
    "title": "",
    "vod": "2961908606",
-   "vod_t": 28197.195977,
+   "vod_t": 29344.030831,
    "group": "en",
    "login": "fanfan",
    "name": "fanfan",
-   "viewers": 3253,
-   "chat_score": 12.0,
-   "found_at": "2026-12-18T14:03:14.284763+00:00",
-   "spike_at": "2026-12-18T13:55:17.195977+00:00",
+   "viewers": 3295,
+   "chat_score": 3.27,
+   "found_at": "2026-12-18T14:24:41.997164+00:00",
+   "spike_at": "2026-12-18T14:14:24.030831+00:00",
    "chat": [
-    "5x LOL",
-    "3x LO",
-    "2x om",
-    "2x LUL",
-    "o7 Dedge",
-    "you killed him",
-    "you had the help botton",
-    "missed the QTE om",
-    "You killed Caden 0",
-    "first time seeing him fall om",
-    "messed it up",
-    "cops ruined it lol"
+    "8x om",
+    "3x LOL",
+    "3x LMAO",
+    "what da helly",
+    "Lucia how could you...",
+    "?",
+    "good night out?",
+    "o7",
+    "LMAOOOOOOOOOO",
+    "OKAY??????????",
+    "wrong way"
    ],
-   "source": "cut from the live stream at a chat spike: 36 chatters in 15 s, 12.0x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
-   "at": "2026-12-18T14:03:43.152367+00:00",
+   "source": "cut from the live stream at a chat spike: 36 chatters in 15 s, 3.3x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-18T14:25:19.548689+00:00",
    "cam": [
-    98,
-    467,
-    260,
-    183
+    0,
+    287,
+    394,
+    277
    ],
    "size": [
     1920,
     1080
    ],
-   "dur": 63.2,
+   "dur": 60.2,
    "words": [
     {
-     "word": " He's",
-     "start": 12.09,
-     "end": 12.73
+     "word": " Pick",
+     "start": 0.0,
+     "end": 0.44
     },
     {
-     "word": " fucking",
-     "start": 12.73,
-     "end": 13.05
+     "word": " up",
+     "start": 0.44,
+     "end": 0.52
     },
     {
-     "word": " gone,",
-     "start": 13.05,
-     "end": 13.51
+     "word": " my",
+     "start": 0.52,
+     "end": 0.68
     },
     {
-     "word": " isn't",
-     "start": 13.65,
-     "end": 13.93
+     "word": " hat.",
+     "start": 0.68,
+     "end": 0.96
     },
     {
-     "word": " he?",
-     "start": 13.93,
-     "end": 14.25
+     "word": " I",
+     "start": 1.88,
+     "end": 2.56
+    },
+    {
+     "word": " can't",
+     "start": 2.56,
+     "end": 2.8
+    },
+    {
+     "word": " believe",
+     "start": 2.8,
+     "end": 2.92
+    },
+    {
+     "word": " how",
+     "start": 2.92,
+     "end": 3.08
+    },
+    {
+     "word": " useless",
+     "start": 3.08,
+     "end": 3.54
+    },
+    {
+     "word": " Jason",
+     "start": 3.54,
+     "end": 3.98
+    },
+    {
+     "word": " was",
+     "start": 3.98,
+     "end": 4.36
+    },
+    {
+     "word": " just",
+     "start": 4.36,
+     "end": 4.6
+    },
+    {
+     "word": " now",
+     "start": 4.6,
+     "end": 5.0
+    },
+    {
+     "word": " Oh,",
+     "start": 10.97,
+     "end": 11.31
+    },
+    {
+     "word": " they're",
+     "start": 11.31,
+     "end": 11.99
+    },
+    {
+     "word": " scared",
+     "start": 11.99,
+     "end": 12.33
+    },
+    {
+     "word": " look",
+     "start": 12.33,
+     "end": 12.75
+    },
+    {
+     "word": " at",
+     "start": 12.75,
+     "end": 12.87
+    },
+    {
+     "word": " them",
+     "start": 12.87,
+     "end": 13.17
+    },
+    {
+     "word": " Calm",
+     "start": 16.21,
+     "end": 16.89
+    },
+    {
+     "word": " down",
+     "start": 16.89,
+     "end": 17.45
+    },
+    {
+     "word": " Guys",
+     "start": 18.73,
+     "end": 19.41
+    },
+    {
+     "word": " we",
+     "start": 19.41,
+     "end": 19.57
+    },
+    {
+     "word": " can",
+     "start": 19.57,
+     "end": 19.67
+    },
+    {
+     "word": " still",
+     "start": 19.67,
+     "end": 19.85
+    },
+    {
+     "word": " be",
+     "start": 19.85,
+     "end": 19.99
+    },
+    {
+     "word": " friends.",
+     "start": 19.99,
+     "end": 20.43
+    },
+    {
+     "word": " I've",
+     "start": 20.87,
+     "end": 21.51
+    },
+    {
+     "word": " never",
+     "start": 28.94,
+     "end": 29.08
+    },
+    {
+     "word": " seen",
+     "start": 29.08,
+     "end": 29.3
+    },
+    {
+     "word": " them",
+     "start": 29.3,
+     "end": 29.44
+    },
+    {
+     "word": " not",
+     "start": 29.44,
+     "end": 29.62
+    },
+    {
+     "word": " back",
+     "start": 29.62,
+     "end": 29.8
+    },
+    {
+     "word": " each",
+     "start": 29.8,
+     "end": 29.96
+    },
+    {
+     "word": " other",
+     "start": 29.96,
+     "end": 30.1
+    },
+    {
+     "word": " up",
+     "start": 30.1,
+     "end": 30.28
+    },
+    {
+     "word": " either,",
+     "start": 30.28,
+     "end": 30.62
+    },
+    {
+     "word": " but",
+     "start": 30.62,
+     "end": 31.56
+    },
+    {
+     "word": " usually",
+     "start": 31.56,
+     "end": 31.92
+    },
+    {
+     "word": " I",
+     "start": 31.92,
+     "end": 32.68
+    },
+    {
+     "word": " don't",
+     "start": 32.68,
+     "end": 32.98
+    },
+    {
+     "word": " know",
+     "start": 32.98,
+     "end": 33.1
+    },
+    {
+     "word": " Jason",
+     "start": 33.1,
+     "end": 33.38
+    },
+    {
+     "word": " knocked",
+     "start": 33.38,
+     "end": 34.12
+    },
+    {
+     "word": " out",
+     "start": 34.12,
+     "end": 34.4
+    },
+    {
+     "word": " a",
+     "start": 34.4,
+     "end": 34.76
+    },
+    {
+     "word": " Like",
+     "start": 35.58,
+     "end": 36.26
+    },
+    {
+     "word": " an",
+     "start": 36.26,
+     "end": 36.68
+    },
+    {
+     "word": " innocent",
+     "start": 36.68,
+     "end": 37.12
+    },
+    {
+     "word": " bystander",
+     "start": 37.12,
+     "end": 38.08
+    },
+    {
+     "word": " girl",
+     "start": 38.08,
+     "end": 38.42
+    },
+    {
+     "word": " When",
+     "start": 40.74,
+     "end": 41.26
+    },
+    {
+     "word": " I",
+     "start": 41.26,
+     "end": 41.78
+    },
+    {
+     "word": " was",
+     "start": 41.78,
+     "end": 41.92
+    },
+    {
+     "word": " fighting",
+     "start": 41.92,
+     "end": 42.2
+    },
+    {
+     "word": " at",
+     "start": 42.2,
+     "end": 42.4
+    },
+    {
+     "word": " the",
+     "start": 42.4,
+     "end": 42.48
+    },
+    {
+     "word": " strip",
+     "start": 42.48,
+     "end": 42.72
+    },
+    {
+     "word": " club",
+     "start": 42.72,
+     "end": 43.12
     }
    ],
    "metrics": {
-    "motion": 0.24978611150720093,
-    "motion_p90": 0.45419221445886215,
-    "static_share": 0.027777777777777776,
-    "peak_db": 17.317991256713867,
-    "level_db": -33.76042175292969
+    "motion": 0.2888766114180479,
+    "motion_p90": 0.46394106813996316,
+    "static_share": 0.09166666666666666,
+    "peak_db": 17.53400993347168,
+    "level_db": -36.255645751953125
    },
-   "silence": []
+   "silence": [
+    [
+     56.3,
+     2.1
+    ]
+   ]
   }
  },
  "pool": {},
@@ -6104,6 +6378,6 @@
    "seconds": 35.1
   }
  },
- "checked_n": 2671,
+ "checked_n": 2672,
  "check_errors": {}
 }
