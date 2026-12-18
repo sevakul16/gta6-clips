@@ -971,7 +971,105 @@ def check_posts(cfg, state):
                               or str(j.get("status"))
         except Exception as e:  # noqa
             log("   WARN upload status check failed:", repr(e)[:200])
+    follow_retries(state)
     settle_failed(cfg, state)
+
+
+def upload_status(request_id):
+    """upload-post's answer about one upload, None when it cannot be asked. The answer carries account
+    details: it is never logged whole."""
+    key = os.environ.get("UPLOAD_POST_KEY")
+    if not key or not request_id:
+        return None
+    try:
+        r = requests.get("https://api.upload-post.com/api/uploadposts/status", timeout=30,
+                         params={"request_id": request_id}, headers={"Authorization": "Apikey " + key})
+        r.raise_for_status()
+        j = r.json()
+        return j if isinstance(j, dict) else None
+    except Exception as e:  # noqa
+        log("   WARN could not ask upload-post about an upload:", type(e).__name__)
+        return None
+
+
+def retry_ids(j):
+    """Request ids of the retries that upload-post lists for an upload (`retries`, `results[].retried_in`)."""
+    ids = []
+    for x in j.get("retries") if isinstance(j.get("retries"), list) else []:
+        rid = x if isinstance(x, str) else \
+            (x.get("request_id") or x.get("retry_request_id") or x.get("id")) if isinstance(x, dict) else None
+        if rid:
+            ids.append(str(rid))
+    for x in j.get("results") or []:
+        if isinstance(x, dict) and isinstance(x.get("retried_in"), str):
+            ids.append(x["retried_in"])
+    return list(dict.fromkeys(ids))
+
+
+def retry_end(j, platform):
+    """How the retries listed for an upload ended for one platform: "ok", "running", "failed <why>", or
+    "unknown" when a retry is listed and cannot be read. None when no retry is listed."""
+    ok = lambda k: any(isinstance(x, dict) and x.get("platform") == platform and x.get("success")  # noqa
+                       for x in k.get("results") or [])
+    if ok(j):
+        return "ok"
+    todo, seen, end = retry_ids(j), set(), None
+    if not todo:
+        return "unknown" if j.get("retries") else None
+    while todo and len(seen) < 6:       # a retry can be retried again: follow the chain, not for ever
+        rid = todo.pop(0)
+        if rid in seen:
+            continue
+        seen.add(rid)
+        k = upload_status(rid)
+        if k is None:
+            end = end or "unknown"
+            continue
+        if ok(k):
+            return "ok"
+        todo += retry_ids(k)
+        if str(k.get("status", "")).lower() in ("pending", "queued", "processing", "in_progress"):
+            end = "running"
+        elif end != "running":
+            bad = next((x for x in k.get("results") or [] if isinstance(x, dict) and x.get("platform") == platform), {})
+            end = ("failed " + str(bad.get("error_code") or bad.get("error_message") or k.get("status") or "")[:80]).strip()
+    return end
+
+
+def follow_retries(state):
+    """A platform refused a post and upload-post retried the upload without being asked from here (first seen
+    on 18.12.2026): find out how that ended. A platform that got the video this way is done, which is noted on
+    the post and on its shelf entry, so that nothing is sent there twice. A retry that failed stays a refusal,
+    and the video is still not sent there from here again (see delivered_since): a video missing on one
+    platform is a smaller harm than the same video twice, and a post cannot be taken back."""
+    for cid, v in state["posted"].items():
+        res = v.get("result")
+        if not v.get("request_id") or not isinstance(res, list) or age_hours(v["at"]) > 72:
+            continue
+        bad = [x for x in res if isinstance(x, dict) and x.get("platform") and not x.get("success")]
+        if not bad or (v.get("retry_asked") and age_hours(v["retry_asked"]) < 0.5):
+            continue
+        j = upload_status(v["request_id"])
+        if j is None:
+            continue
+        v["retry_asked"] = now_utc().isoformat()
+        listed = j.get("retries") if isinstance(j.get("retries"), list) else []
+        for x in bad:
+            end = retry_end(j, x["platform"])
+            if not end or end == x.get("retry"):
+                continue
+            x["retry"] = end
+            # the shape of `retries` is not documented in detail: the names of its fields (not their values)
+            # show whether the ids were read
+            fields = sorted({str(k) for e in listed if isinstance(e, dict) for k in e})
+            log(f"   {v.get('login')} {cid[-12:]}: upload-post retried {x['platform']} itself: {end} "
+                f"(status {j.get('status')}, retries listed {len(listed)}, their fields {fields}, "
+                f"ids read {len(retry_ids(j))})")
+            if end == "ok":
+                x["success"] = True
+                ent = state["shelf"].get(cid)
+                if ent is not None and x["platform"] not in (ent.get("sent") or {}):
+                    ent.setdefault("sent", {})[x["platform"]] = v["retry_asked"]
 
 
 def hold_platform(state, holds, profile, platform, at, why, restricted_until=None):
@@ -1047,6 +1145,7 @@ def settle_failed(cfg, state):
         if cand and tries <= MAX_ATTEMPTS and (only or not done):
             cand = {k: x for k, x in cand.items() if k != "previewed"}
             cand["attempt"] = tries
+            cand["refused_request"], cand["refused_at"] = v.get("request_id"), v["at"]
             if only:            # out on the other platforms already: the retry goes to the refusing ones alone
                 cand["platforms"] = only
                 cand["earlier"] = (cand.get("earlier") or []) + done
@@ -1598,6 +1697,14 @@ def publish_due(cfg, state, dry):
             if not c:
                 break
             to = [p for p in (c.get("platforms") or pc["platforms"]) if p in free]
+            if c.get("refused_request") and not dry:    # upload-post may have retried the refused upload itself
+                gone = delivered_since({"request_id": c["refused_request"]}, to)
+                if gone is None:        # it cannot be asked now: nothing of this profile goes out in this pass
+                    break
+                if gone:
+                    taken_by_service(state, c, prof, pc["platforms"], gone)
+                    save_state(state)
+                    continue
             try:
                 publish(cfg, state, c, dry, to)
             except Exception as e:  # noqa
@@ -1612,6 +1719,26 @@ def publish_due(cfg, state, dry):
         review_shelf(state)
         save_state(state)
     shelf_due(cfg, state, dry)
+
+
+def taken_by_service(state, c, prof, platforms, gone):
+    """upload-post retried the refused upload of a queued moment itself: the platforms in `gone` get nothing
+    more from here. What another platform is still owed stays in the queue, otherwise the moment is out."""
+    c = state["pool"].get(c["id"], c)
+    left = [p for p in (c.get("platforms") or platforms) if p not in gone]
+    at = c.get("refused_at") or now_utc().isoformat()
+    log(f"   {c['login']} {c['id'][-12:]}: upload-post has retried {', '.join(gone)} itself, nothing more goes "
+        f"there from here" + (f"; still owed to {', '.join(left)}" if left else ""))
+    earlier = (c.get("earlier") or []) + [{"at": at, "profile": prof, "platform": p, "success": True} for p in gone]
+    if left:
+        c["platforms"], c["earlier"] = left, earlier
+        return
+    state["pool"].pop(c["id"], None)
+    state["posted"][c["id"]] = {"at": at, "ok": True, "profile": prof, "platforms": list(gone),
+                                "login": c["login"], "group": c["group"], "url": c.get("url"),
+                                "kind": c.get("kind"), "score": c.get("score"), "caption": c.get("caption"),
+                                "vod": c.get("vod"), "vod_t": c.get("vod_t"), "hook": c.get("hook"),
+                                "service_retry": True, **({"earlier": c["earlier"]} if c.get("earlier") else {})}
 
 
 def shelve_due(cfg, state, dry, limit=2):
