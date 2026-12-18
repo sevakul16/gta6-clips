@@ -4723,7 +4723,105 @@
    "vod_t": 30967.341949
   }
  },
- "pending": {},
+ "pending": {
+  "RelentlessVastDadPJSugar-QwvuDjI53ApyND7R": {
+   "id": "RelentlessVastDadPJSugar-QwvuDjI53ApyND7R",
+   "vod": "2948789123",
+   "vod_t": 1790,
+   "group": "ru",
+   "views": 1086,
+   "title": "GTA 6 Moment",
+   "url": "https://www.twitch.tv/mcpieoff/clip/RelentlessVastDadPJSugar-QwvuDjI53ApyND7R",
+   "section": null,
+   "kind": "clip",
+   "hot": true,
+   "login": "mcpieoff",
+   "name": "McPieoff",
+   "source": "Twitch clip made by a viewer, 1086 views: one of the most viewed GTA 6 clips on Twitch right now, titled \"GTA 6 Moment\"",
+   "at": "2026-12-18T11:22:35.283128+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 35.1,
+   "words": [
+    {
+     "word": " Е?",
+     "start": 2.45,
+     "end": 2.95
+    },
+    {
+     "word": " Ух!",
+     "start": 2.95,
+     "end": 3.01
+    },
+    {
+     "word": " Ох!",
+     "start": 3.79,
+     "end": 5.17
+    },
+    {
+     "word": " Ох!",
+     "start": 5.17,
+     "end": 5.43
+    },
+    {
+     "word": " Я",
+     "start": 5.43,
+     "end": 5.43
+    },
+    {
+     "word": " здесь",
+     "start": 5.43,
+     "end": 7.53
+    },
+    {
+     "word": " где",
+     "start": 7.53,
+     "end": 7.53
+    },
+    {
+     "word": "-то",
+     "start": 7.53,
+     "end": 7.53
+    },
+    {
+     "word": " здесь",
+     "start": 7.53,
+     "end": 8.41
+    },
+    {
+     "word": " где",
+     "start": 8.41,
+     "end": 8.41
+    },
+    {
+     "word": "-то!",
+     "start": 8.41,
+     "end": 8.41
+    },
+    {
+     "word": " С",
+     "start": 8.89,
+     "end": 10.27
+    },
+    {
+     "word": " Hungarianه!",
+     "start": 10.27,
+     "end": 23.65
+    }
+   ],
+   "metrics": {
+    "motion": 0.25930555555555557,
+    "motion_p90": 0.39051388888888894,
+    "static_share": 0.0,
+    "peak_db": 15.752573013305664,
+    "level_db": -40.439170837402344
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -6029,6 +6127,6 @@
    "seconds": 35.1
   }
  },
- "checked_n": 2668,
+ "checked_n": 2669,
  "check_errors": {}
 }
