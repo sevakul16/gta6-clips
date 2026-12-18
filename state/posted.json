@@ -3210,7 +3210,19 @@
    "vod": "2947404917",
    "vod_t": 2477.70775,
    "hook": "Head over heels",
-   "request_id": "b6a4e9b094b54c75877eba792542802b"
+   "request_id": "b6a4e9b094b54c75877eba792542802b",
+   "result": [
+    {
+     "platform": "tiktok",
+     "success": true
+    },
+    {
+     "platform": "youtube",
+     "success": false,
+     "error_code": "youtube_project_daily_upload_limit"
+    }
+   ],
+   "settled": true
   }
  },
  "rejected": {
@@ -8662,12 +8674,629 @@
     "level_db": -32.816078186035156
    },
    "silence": []
+  },
+  "chat-2961583094-212": {
+   "id": "chat-2961583094-212",
+   "url": "https://www.twitch.tv/videos/2961583094",
+   "section": [
+    9508.708511,
+    9564.708511
+   ],
+   "kind": "chat",
+   "views": 43,
+   "title": "",
+   "vod": "2961583094",
+   "vod_t": 9508.708511,
+   "group": "en",
+   "login": "penta",
+   "name": "PENTA",
+   "viewers": 2002,
+   "chat_score": 4.3,
+   "found_at": "2026-12-18T00:58:50.319513+00:00",
+   "spike_at": "2026-12-18T00:41:02.708511+00:00",
+   "chat": [
+    "2x Nerdge",
+    "you'll get used to them and you'll get used to the bullying",
+    "That would be good bait",
+    "you look fine",
+    "ew",
+    "YOU LOOK DISTINGUISHED",
+    "you look so cool",
+    "get em",
+    "it's just who you are"
+   ],
+   "source": "cut from the live stream at a chat spike: 43 chatters in 15 s, 4.3x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-18T00:59:34.189811+00:00",
+   "cam": [
+    1327,
+    0,
+    592,
+    416
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 65.0,
+   "words": [
+    {
+     "word": " nice",
+     "start": 0.0,
+     "end": 0.36
+    },
+    {
+     "word": " I'm",
+     "start": 0.36,
+     "end": 1.44
+    },
+    {
+     "word": " surprised",
+     "start": 7.26,
+     "end": 7.5
+    },
+    {
+     "word": " the",
+     "start": 7.5,
+     "end": 7.74
+    },
+    {
+     "word": " bike",
+     "start": 7.74,
+     "end": 7.96
+    },
+    {
+     "word": " didn't",
+     "start": 7.96,
+     "end": 8.18
+    },
+    {
+     "word": " explode",
+     "start": 8.18,
+     "end": 8.64
+    },
+    {
+     "word": " with",
+     "start": 8.64,
+     "end": 8.96
+    },
+    {
+     "word": " Lucia",
+     "start": 8.96,
+     "end": 9.32
+    },
+    {
+     "word": " on",
+     "start": 9.32,
+     "end": 9.54
+    },
+    {
+     "word": " the",
+     "start": 9.54,
+     "end": 9.62
+    },
+    {
+     "word": " back",
+     "start": 9.62,
+     "end": 9.9
+    },
+    {
+     "word": " oh",
+     "start": 9.9,
+     "end": 12.2
+    },
+    {
+     "word": " is",
+     "start": 12.2,
+     "end": 12.32
+    },
+    {
+     "word": " this",
+     "start": 12.32,
+     "end": 12.38
+    },
+    {
+     "word": " another",
+     "start": 12.38,
+     "end": 12.62
+    },
+    {
+     "word": " one",
+     "start": 12.62,
+     "end": 12.86
+    },
+    {
+     "word": " look",
+     "start": 12.86,
+     "end": 13.88
+    },
+    {
+     "word": " at",
+     "start": 22.72,
+     "end": 22.8
+    },
+    {
+     "word": " this",
+     "start": 22.8,
+     "end": 22.98
+    },
+    {
+     "word": " oh",
+     "start": 22.98,
+     "end": 23.28
+    },
+    {
+     "word": " I",
+     "start": 23.28,
+     "end": 23.4
+    },
+    {
+     "word": " thought",
+     "start": 23.4,
+     "end": 23.54
+    },
+    {
+     "word": " that",
+     "start": 23.54,
+     "end": 23.64
+    },
+    {
+     "word": " was",
+     "start": 23.64,
+     "end": 23.74
+    },
+    {
+     "word": " another",
+     "start": 23.74,
+     "end": 23.92
+    },
+    {
+     "word": " ramp",
+     "start": 23.92,
+     "end": 24.2
+    },
+    {
+     "word": " okay",
+     "start": 24.2,
+     "end": 24.94
+    },
+    {
+     "word": " I",
+     "start": 24.94,
+     "end": 25.26
+    },
+    {
+     "word": " I",
+     "start": 25.26,
+     "end": 25.68
+    },
+    {
+     "word": " may",
+     "start": 25.68,
+     "end": 25.96
+    },
+    {
+     "word": " need",
+     "start": 25.96,
+     "end": 26.16
+    },
+    {
+     "word": " the",
+     "start": 26.16,
+     "end": 26.32
+    },
+    {
+     "word": " glasses",
+     "start": 26.32,
+     "end": 26.66
+    },
+    {
+     "word": " I",
+     "start": 26.66,
+     "end": 27.1
+    },
+    {
+     "word": " guys",
+     "start": 27.1,
+     "end": 28.2
+    },
+    {
+     "word": " my",
+     "start": 28.2,
+     "end": 28.48
+    },
+    {
+     "word": " vision",
+     "start": 28.48,
+     "end": 28.74
+    },
+    {
+     "word": " is",
+     "start": 28.74,
+     "end": 28.94
+    },
+    {
+     "word": " getting",
+     "start": 28.94,
+     "end": 29.08
+    },
+    {
+     "word": " worse",
+     "start": 29.08,
+     "end": 29.5
+    },
+    {
+     "word": " I",
+     "start": 29.5,
+     "end": 29.74
+    },
+    {
+     "word": " don't",
+     "start": 29.74,
+     "end": 29.86
+    },
+    {
+     "word": " know",
+     "start": 29.86,
+     "end": 29.94
+    },
+    {
+     "word": " what",
+     "start": 29.94,
+     "end": 30.08
+    },
+    {
+     "word": " the",
+     "start": 30.08,
+     "end": 30.2
+    },
+    {
+     "word": " hell",
+     "start": 30.2,
+     "end": 30.3
+    },
+    {
+     "word": " is",
+     "start": 30.3,
+     "end": 30.4
+    },
+    {
+     "word": " going",
+     "start": 30.4,
+     "end": 30.56
+    },
+    {
+     "word": " on",
+     "start": 30.56,
+     "end": 30.86
+    },
+    {
+     "word": " I",
+     "start": 30.86,
+     "end": 32.38
+    },
+    {
+     "word": " thought",
+     "start": 32.38,
+     "end": 33.14
+    },
+    {
+     "word": " yeah",
+     "start": 33.14,
+     "end": 33.56
+    },
+    {
+     "word": " I",
+     "start": 33.56,
+     "end": 33.98
+    },
+    {
+     "word": " thought",
+     "start": 33.98,
+     "end": 34.16
+    },
+    {
+     "word": " that",
+     "start": 34.16,
+     "end": 34.34
+    },
+    {
+     "word": " was",
+     "start": 34.34,
+     "end": 34.48
+    },
+    {
+     "word": " a",
+     "start": 34.48,
+     "end": 34.64
+    },
+    {
+     "word": " ramp",
+     "start": 34.64,
+     "end": 34.8
+    },
+    {
+     "word": " for",
+     "start": 34.8,
+     "end": 35.02
+    },
+    {
+     "word": " sure",
+     "start": 35.02,
+     "end": 35.48
+    },
+    {
+     "word": " put",
+     "start": 35.48,
+     "end": 37.54
+    },
+    {
+     "word": " them",
+     "start": 38.85,
+     "end": 38.95
+    },
+    {
+     "word": " on",
+     "start": 38.95,
+     "end": 39.19
+    },
+    {
+     "word": " they",
+     "start": 39.19,
+     "end": 39.59
+    },
+    {
+     "word": " I",
+     "start": 39.59,
+     "end": 39.77
+    },
+    {
+     "word": " don't",
+     "start": 39.77,
+     "end": 39.93
+    },
+    {
+     "word": " like",
+     "start": 39.93,
+     "end": 40.07
+    },
+    {
+     "word": " they",
+     "start": 40.07,
+     "end": 40.21
+    },
+    {
+     "word": " make",
+     "start": 40.21,
+     "end": 40.37
+    },
+    {
+     "word": " me",
+     "start": 40.37,
+     "end": 40.47
+    },
+    {
+     "word": " feel",
+     "start": 40.47,
+     "end": 40.65
+    },
+    {
+     "word": " sick",
+     "start": 40.65,
+     "end": 41.11
+    },
+    {
+     "word": " and",
+     "start": 41.11,
+     "end": 41.95
+    },
+    {
+     "word": " I",
+     "start": 41.95,
+     "end": 42.03
+    },
+    {
+     "word": " feel",
+     "start": 42.03,
+     "end": 42.15
+    },
+    {
+     "word": " like",
+     "start": 42.15,
+     "end": 42.25
+    },
+    {
+     "word": " they",
+     "start": 42.25,
+     "end": 42.33
+    },
+    {
+     "word": " make",
+     "start": 42.33,
+     "end": 42.47
+    },
+    {
+     "word": " me",
+     "start": 42.47,
+     "end": 42.57
+    },
+    {
+     "word": " look",
+     "start": 42.57,
+     "end": 42.71
+    },
+    {
+     "word": " like",
+     "start": 42.71,
+     "end": 42.83
+    },
+    {
+     "word": " a",
+     "start": 42.83,
+     "end": 42.95
+    },
+    {
+     "word": " bitch",
+     "start": 42.95,
+     "end": 43.43
+    },
+    {
+     "word": " dude",
+     "start": 43.43,
+     "end": 43.91
+    },
+    {
+     "word": " like",
+     "start": 44.65,
+     "end": 44.93
+    },
+    {
+     "word": " I",
+     "start": 44.93,
+     "end": 45.03
+    },
+    {
+     "word": " don't",
+     "start": 45.03,
+     "end": 45.17
+    },
+    {
+     "word": " want",
+     "start": 45.17,
+     "end": 45.25
+    },
+    {
+     "word": " people",
+     "start": 45.25,
+     "end": 45.43
+    },
+    {
+     "word": " to",
+     "start": 45.43,
+     "end": 45.57
+    },
+    {
+     "word": " think",
+     "start": 45.57,
+     "end": 45.69
+    },
+    {
+     "word": " I",
+     "start": 45.69,
+     "end": 45.83
+    },
+    {
+     "word": " look",
+     "start": 45.83,
+     "end": 45.97
+    },
+    {
+     "word": " like",
+     "start": 45.97,
+     "end": 46.17
+    },
+    {
+     "word": " I",
+     "start": 46.17,
+     "end": 46.29
+    },
+    {
+     "word": " can",
+     "start": 46.29,
+     "end": 46.41
+    },
+    {
+     "word": " be",
+     "start": 46.41,
+     "end": 46.53
+    },
+    {
+     "word": " bullied",
+     "start": 46.53,
+     "end": 46.91
+    },
+    {
+     "word": " in",
+     "start": 46.91,
+     "end": 47.15
+    },
+    {
+     "word": " a",
+     "start": 47.15,
+     "end": 47.25
+    },
+    {
+     "word": " pussy",
+     "start": 47.25,
+     "end": 47.61
+    },
+    {
+     "word": " you",
+     "start": 47.61,
+     "end": 48.95
+    },
+    {
+     "word": " I",
+     "start": 62.26,
+     "end": 62.76
+    },
+    {
+     "word": " feel",
+     "start": 63.58,
+     "end": 63.86
+    },
+    {
+     "word": " like",
+     "start": 63.86,
+     "end": 64.0
+    },
+    {
+     "word": " it's",
+     "start": 64.0,
+     "end": 64.14
+    },
+    {
+     "word": " like",
+     "start": 64.14,
+     "end": 64.24
+    },
+    {
+     "word": " the",
+     "start": 64.24,
+     "end": 64.34
+    },
+    {
+     "word": " dream",
+     "start": 64.34,
+     "end": 64.66
+    },
+    {
+     "word": " review",
+     "start": 64.66,
+     "end": 64.86
+    }
+   ],
+   "metrics": {
+    "motion": 0.5773122529644269,
+    "motion_p90": 0.7380553359683795,
+    "static_share": 0.14285714285714285,
+    "peak_db": 12.315740585327148,
+    "level_db": -36.730201721191406
+   },
+   "silence": []
   }
  },
  "pool": {},
  "no_vod": {},
  "holds": {
-  "gta6": {}
+  "gta6": {},
+  "gta6en": {
+   "youtube": {
+    "until": "2026-12-18T08:10:00+00:00",
+    "why": "youtube_project_daily_upload_limit",
+    "strikes": 1,
+    "post": "2026-12-17T23:05:11.485023+00:00"
+   }
+  }
  },
  "shelf": {
   "chat-2934872080-304": {
@@ -9903,10 +10532,10 @@
    "volume": -19.1,
    "seconds": 28.1,
    "sent": {
-    "tiktok": "2026-12-17T23:05:11.485023+00:00",
-    "youtube": "2026-12-17T23:05:11.485023+00:00"
+    "tiktok": "2026-12-17T23:05:11.485023+00:00"
    },
-   "sent_at": "2026-12-17T23:05:11.485023+00:00"
+   "sent_at": "2026-12-17T23:05:11.485023+00:00",
+   "tries": 1
   },
   "chat-2960443448-496": {
    "artifact": "shelf-49928637778",
@@ -9966,6 +10595,6 @@
    "seconds": 28.1
   }
  },
- "checked_n": 2634,
+ "checked_n": 2635,
  "check_errors": {}
 }
