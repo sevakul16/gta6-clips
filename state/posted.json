@@ -3223,6 +3223,25 @@
     }
    ],
    "settled": true
+  },
+  "chat-2961543023-599": {
+   "at": "2026-12-18T16:12:11.834201+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok"
+   ],
+   "shelf": true,
+   "login": "dougdoug",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2961543023",
+   "kind": "chat",
+   "score": 6,
+   "caption": "DougDoug steals a truck towing a boat and launches it straight into the ocean 🚤",
+   "vod": "2961543023",
+   "vod_t": 26926.507449,
+   "hook": "Straight to the ocean",
+   "request_id": "bacb1a4e425c4e9393bdf928cf531ec7"
   }
  },
  "rejected": {
@@ -5939,7 +5958,8 @@
    "volume": -19.1,
    "seconds": 28.1,
    "sent": {
-    "tiktok": "2026-12-17T23:05:11.485023+00:00"
+    "tiktok": "2026-12-17T23:05:11.485023+00:00",
+    "youtube": "2026-12-17T23:05:11.485023+00:00"
    },
    "sent_at": "2026-12-17T23:05:11.485023+00:00",
    "tries": 1
@@ -5994,7 +6014,11 @@
    "cover": "dougdoug_61543023-599_cover.jpg",
    "cover_ms": 200,
    "volume": -20.0,
-   "seconds": 35.1
+   "seconds": 35.1,
+   "sent": {
+    "tiktok": "2026-12-18T16:12:11.834201+00:00"
+   },
+   "sent_at": "2026-12-18T16:12:11.834201+00:00"
   }
  },
  "checked_n": 2672,
