@@ -1067,6 +1067,9 @@ def follow_retries(state):
                 f"ids read {len(retry_ids(j))})")
             if end == "ok":
                 x["success"] = True
+                if not v.get("ok"):         # it was the only platform of the post: the post is out after all
+                    v["ok"] = True
+                    v.pop("error", None)
                 ent = state["shelf"].get(cid)
                 if ent is not None and x["platform"] not in (ent.get("sent") or {}):
                     ent.setdefault("sent", {})[x["platform"]] = v["retry_asked"]
