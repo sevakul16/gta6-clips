@@ -3300,11 +3300,11 @@
    ]
   },
   "chat-2946140806-334": {
-   "at": "2026-12-19T16:16:31.435499+00:00",
+   "at": "2026-12-19T23:09:02.624469+00:00",
    "ok": true,
    "profile": "gta6en",
    "platforms": [
-    "tiktok"
+    "youtube"
    ],
    "shelf": true,
    "login": "ohnepixel",
@@ -3316,14 +3316,34 @@
    "vod": "2946140806",
    "vod_t": 14990.384577,
    "hook": "That's not me",
-   "request_id": "7a144c8f833948a6a64ebb0034a121d6",
-   "result": [
+   "request_id": "ed56956fa28a4ff498ae336ac4042106",
+   "earlier": [
     {
+     "at": "2026-12-19T16:16:31.435499+00:00",
+     "profile": "gta6en",
      "platform": "tiktok",
-     "success": true,
-     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7721049840192458023"
+     "success": true
     }
    ]
+  },
+  "DaintyEndearingFiddleheadsChocolateRain-DAntBYcGD0dwitB-": {
+   "at": "2026-12-19T23:08:55.552086+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok"
+   ],
+   "shelf": true,
+   "login": "ohnepixel",
+   "group": "en",
+   "url": "https://www.twitch.tv/ohnepixel/clip/DaintyEndearingFiddleheadsChocolateRain-DAntBYcGD0dwitB-",
+   "kind": "clip",
+   "score": 6,
+   "caption": "The supercar is a crumpled ball and the repair costs $6k. Drives it anyway 💀",
+   "vod": "2945234870",
+   "vod_t": 9850,
+   "hook": "Not paying 6k",
+   "request_id": "2dacb8606cf5496d9717f08a10a4585b"
   }
  },
  "rejected": {
@@ -5659,7 +5679,11 @@
    "cover": "ohnepixel_BYcGD0dwitB-_cover.jpg",
    "cover_ms": 200,
    "volume": -18.2,
-   "seconds": 21.1
+   "seconds": 21.1,
+   "sent": {
+    "tiktok": "2026-12-19T23:08:55.552086+00:00"
+   },
+   "sent_at": "2026-12-19T23:08:55.552086+00:00"
   },
   "chat-2946140806-334": {
    "artifact": "shelf-46710636149",
@@ -5687,9 +5711,18 @@
    "volume": -18.2,
    "seconds": 21.1,
    "sent": {
-    "tiktok": "2026-12-19T16:16:31.435499+00:00"
+    "tiktok": "2026-12-19T16:16:31.435499+00:00",
+    "youtube": "2026-12-19T23:09:02.624469+00:00"
    },
-   "sent_at": "2026-12-19T16:16:31.435499+00:00"
+   "sent_at": "2026-12-19T23:09:02.624469+00:00",
+   "earlier": [
+    {
+     "at": "2026-12-19T16:16:31.435499+00:00",
+     "profile": "gta6en",
+     "platform": "tiktok",
+     "success": true
+    }
+   ]
   },
   "chat-2961543023-138": {
    "artifact": "shelf-50179545368",
