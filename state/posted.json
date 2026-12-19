@@ -3264,11 +3264,11 @@
    "settled": true
   },
   "chat-2961543023-138": {
-   "at": "2026-12-18T23:05:03.390393+00:00",
+   "at": "2026-12-19T16:16:43.604978+00:00",
    "ok": true,
    "profile": "gta6en",
    "platforms": [
-    "tiktok"
+    "youtube"
    ],
    "shelf": true,
    "login": "dougdoug",
@@ -3280,25 +3280,37 @@
    "vod": "2961543023",
    "vod_t": 6203.44349,
    "hook": "Car or game over",
-   "request_id": "6ecb16c24ed74f93adecfa1bf2da37be",
-   "result": [
+   "request_id": "43924cdfe6694316abca28a2949e166a",
+   "earlier": [
     {
+     "at": "2026-12-18T23:05:03.390393+00:00",
+     "profile": "gta6en",
      "platform": "tiktok",
-     "success": true,
-     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7720784021990559015"
+     "success": true
     }
    ]
+  },
+  "chat-2946140806-334": {
+   "at": "2026-12-19T16:16:31.435499+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok"
+   ],
+   "shelf": true,
+   "login": "ohnepixel",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2946140806",
+   "kind": "chat",
+   "score": 6,
+   "caption": "This is me on the way to get fast food after stream. Three seconds later 💀",
+   "vod": "2946140806",
+   "vod_t": 14990.384577,
+   "hook": "That's not me",
+   "request_id": "7a144c8f833948a6a64ebb0034a121d6"
   }
  },
  "rejected": {
-  "CleverImpartialHorseCurseLit-MEoUPnL2nVCsG1CW": {
-   "at": "2026-12-16T16:14:02.833318+00:00",
-   "why": "no sound in the recording (30 s of 30 s are silent)",
-   "login": "buster",
-   "kind": "clip",
-   "vod": "2934878423",
-   "vod_t": 1574
-  },
   "chat-2960443448-62": {
    "at": "2026-12-16T17:31:22.683775+00:00",
    "why": "streamer fills the screen, no gameplay",
@@ -4604,7 +4616,193 @@
    "vod_t": 33947.871825
   }
  },
- "pending": {},
+ "pending": {
+  "chat-2962798252-871": {
+   "id": "chat-2962798252-871",
+   "url": "https://www.twitch.tv/videos/2962798252",
+   "section": [
+    39161.645922,
+    39217.645922
+   ],
+   "kind": "chat",
+   "views": 51,
+   "title": "",
+   "vod": "2962798252",
+   "vod_t": 39161.645922,
+   "group": "en",
+   "login": "peter",
+   "name": "Peter",
+   "viewers": 3166,
+   "chat_score": 8.5,
+   "found_at": "2026-12-19T16:15:39.210899+00:00",
+   "spike_at": "2026-12-19T16:05:46.645922+00:00",
+   "chat": [
+    "18x om",
+    "6x lol",
+    "3x EZ",
+    "3x ICANT",
+    "3x LUL",
+    "2x KEKW",
+    "2x LMAO",
+    "haha",
+    "NAH I CANT HAHAHA",
+    "o7",
+    "Why???",
+    "BRO",
+    "premierL",
+    "BRO OMEGALUL",
+    "ok"
+   ],
+   "source": "cut from the live stream at a chat spike: 51 chatters in 15 s, 8.5x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-19T16:16:16.370388+00:00",
+   "cam": [
+    1411,
+    678,
+    466,
+    328
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 58.0,
+   "words": [
+    {
+     "word": " Is",
+     "start": 4.69,
+     "end": 4.69
+    },
+    {
+     "word": " anyone",
+     "start": 4.69,
+     "end": 4.91
+    },
+    {
+     "word": " else",
+     "start": 4.91,
+     "end": 5.05
+    },
+    {
+     "word": " gonna",
+     "start": 5.05,
+     "end": 5.39
+    },
+    {
+     "word": " fucking",
+     "start": 5.39,
+     "end": 5.47
+    },
+    {
+     "word": " try",
+     "start": 5.47,
+     "end": 5.87
+    },
+    {
+     "word": " me?",
+     "start": 5.87,
+     "end": 6.05
+    },
+    {
+     "word": " What",
+     "start": 6.11,
+     "end": 6.17
+    },
+    {
+     "word": " are",
+     "start": 6.17,
+     "end": 6.29
+    },
+    {
+     "word": " you",
+     "start": 6.29,
+     "end": 6.41
+    },
+    {
+     "word": " doing?",
+     "start": 6.41,
+     "end": 6.85
+    },
+    {
+     "word": " I",
+     "start": 7.45,
+     "end": 7.57
+    },
+    {
+     "word": " landed",
+     "start": 41.81,
+     "end": 42.07
+    },
+    {
+     "word": " in",
+     "start": 42.07,
+     "end": 42.29
+    },
+    {
+     "word": " the",
+     "start": 42.29,
+     "end": 42.39
+    },
+    {
+     "word": " river.",
+     "start": 42.39,
+     "end": 42.63
+    },
+    {
+     "word": " Get",
+     "start": 43.17,
+     "end": 43.35
+    },
+    {
+     "word": " my",
+     "start": 43.35,
+     "end": 43.63
+    },
+    {
+     "word": " dita",
+     "start": 43.63,
+     "end": 44.21
+    },
+    {
+     "word": " wine.",
+     "start": 44.21,
+     "end": 44.69
+    },
+    {
+     "word": " Check",
+     "start": 45.37,
+     "end": 45.81
+    },
+    {
+     "word": " if",
+     "start": 45.81,
+     "end": 45.99
+    },
+    {
+     "word": " they",
+     "start": 45.99,
+     "end": 46.13
+    },
+    {
+     "word": " can",
+     "start": 46.13,
+     "end": 46.27
+    },
+    {
+     "word": " swim.",
+     "start": 46.27,
+     "end": 46.53
+    }
+   ],
+   "metrics": {
+    "motion": 0.5703313253012048,
+    "motion_p90": 0.7661897590361446,
+    "static_share": 0.06493506493506493,
+    "peak_db": 5.502573013305664,
+    "level_db": -15.738285064697266
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -5824,7 +6022,11 @@
    "cover": "ohnepixel_46140806-334_cover.jpg",
    "cover_ms": 200,
    "volume": -18.2,
-   "seconds": 21.1
+   "seconds": 21.1,
+   "sent": {
+    "tiktok": "2026-12-19T16:16:31.435499+00:00"
+   },
+   "sent_at": "2026-12-19T16:16:31.435499+00:00"
   },
   "chat-2961543023-138": {
    "artifact": "shelf-50179545368",
@@ -5852,11 +6054,20 @@
    "volume": -18.8,
    "seconds": 28.1,
    "sent": {
-    "tiktok": "2026-12-18T23:05:03.390393+00:00"
+    "tiktok": "2026-12-18T23:05:03.390393+00:00",
+    "youtube": "2026-12-19T16:16:43.604978+00:00"
    },
-   "sent_at": "2026-12-18T23:05:03.390393+00:00"
+   "sent_at": "2026-12-19T16:16:43.604978+00:00",
+   "earlier": [
+    {
+     "at": "2026-12-18T23:05:03.390393+00:00",
+     "profile": "gta6en",
+     "platform": "tiktok",
+     "success": true
+    }
+   ]
   }
  },
- "checked_n": 2708,
+ "checked_n": 2709,
  "check_errors": {}
 }
