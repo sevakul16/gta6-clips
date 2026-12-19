@@ -3301,7 +3301,7 @@
   },
   "chat-2946140806-334": {
    "at": "2026-12-19T23:09:02.624469+00:00",
-   "ok": true,
+   "ok": false,
    "profile": "gta6en",
    "platforms": [
     "youtube"
@@ -3324,7 +3324,17 @@
      "platform": "tiktok",
      "success": true
     }
-   ]
+   ],
+   "result": [
+    {
+     "platform": "youtube",
+     "success": false,
+     "error_code": "youtube_project_daily_upload_limit"
+    }
+   ],
+   "retry_asked": "2026-12-19T23:31:53.570205+00:00",
+   "settled": true,
+   "error": "youtube_project_daily_upload_limit"
   },
   "DaintyEndearingFiddleheadsChocolateRain-DAntBYcGD0dwitB-": {
    "at": "2026-12-19T23:08:55.552086+00:00",
@@ -3343,66 +3353,17 @@
    "vod": "2945234870",
    "vod_t": 9850,
    "hook": "Not paying 6k",
-   "request_id": "2dacb8606cf5496d9717f08a10a4585b"
+   "request_id": "2dacb8606cf5496d9717f08a10a4585b",
+   "result": [
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7721156113747545383"
+    }
+   ]
   }
  },
  "rejected": {
-  "chat-2960443448-452": {
-   "at": "2026-12-16T23:31:33.673017+00:00",
-   "why": "editor: 3/10, Night: the streamer parks a car by rental scooters to set up a launch glitch. Dark setup only, no payoff",
-   "login": "jerma985",
-   "kind": "chat",
-   "vod": "2960443448",
-   "vod_t": 20323.786459
-  },
-  "chat-2960443448-488": {
-   "at": "2026-12-16T23:31:33.673289+00:00",
-   "why": "editor: 4/10, Dusk plaza: an early try at the scooter launch glitch, the character just dies on the spot and the streamer asks why. Weaker take of the same bit as 496, dim",
-   "login": "jerma985",
-   "kind": "chat",
-   "vod": "2960443448",
-   "vod_t": 21926.616028
-  },
-  "chat-2960443448-490": {
-   "at": "2026-12-16T23:31:33.673525+00:00",
-   "why": "editor: 3/10, Night: the streamer tells chatting passers-by to shut up and leave because of the scooter glitch attempt, pause menu in the middle. Hostile lines at passers-by as the joke, no event",
-   "login": "jerma985",
-   "kind": "chat",
-   "vod": "2960443448",
-   "vod_t": 22051.742481
-  },
-  "chat-2960443448-494": {
-   "at": "2026-12-16T23:31:33.673813+00:00",
-   "why": "editor: 3/10, Night: more scooter stacking while a passer-by tells a long story, nothing happens. Dark, no payoff",
-   "login": "jerma985",
-   "kind": "chat",
-   "vod": "2960443448",
-   "vod_t": 22196.753714
-  },
-  "chat-2960443448-498": {
-   "at": "2026-12-16T23:31:33.674123+00:00",
-   "why": "editor: 3/10, Night: the streamer looks for a cherry picker truck, opens the map several times while chat shouts that it is right there. Chat-driven joke, dark, map screens",
-   "login": "jerma985",
-   "kind": "chat",
-   "vod": "2960443448",
-   "vod_t": 22386.598288
-  },
-  "chat-2960443448-516": {
-   "at": "2026-12-16T23:31:33.674415+00:00",
-   "why": "editor: 2/10, Night: scripted protester side mission dialogue in front of the oceanarium. Scripted dialogue, dark, no event",
-   "login": "jerma985",
-   "kind": "chat",
-   "vod": "2960443448",
-   "vod_t": 23218.4102
-  },
-  "chat-2960443448-519": {
-   "at": "2026-12-16T23:31:33.674699+00:00",
-   "why": "editor: 2/10, Night: scripted dialogue with a protester and a security guard, then a walk into the dark oceanarium. Scripted dialogue, dark, no event",
-   "login": "jerma985",
-   "kind": "chat",
-   "vod": "2960443448",
-   "vod_t": 23317.642379
-  },
   "chat-2960542420-383": {
    "at": "2026-12-17T00:17:16.731066+00:00",
    "why": "editor: 3/10, Story mission at night: chase to hijack a boat, the streamer dies on the dirt bike near the railway bridge and restarts from the checkpoint. Story mission fail, dark",
@@ -5558,7 +5519,14 @@
  "no_vod": {},
  "holds": {
   "gta6": {},
-  "gta6en": {}
+  "gta6en": {
+   "youtube": {
+    "until": "2026-12-20T08:10:00+00:00",
+    "why": "youtube_project_daily_upload_limit",
+    "strikes": 1,
+    "post": "2026-12-19T23:09:02.624469+00:00"
+   }
+  }
  },
  "shelf": {
   "chat-2934872080-304": {
@@ -6772,8 +6740,7 @@
    "volume": -18.2,
    "seconds": 21.1,
    "sent": {
-    "tiktok": "2026-12-19T16:16:31.435499+00:00",
-    "youtube": "2026-12-19T23:09:02.624469+00:00"
+    "tiktok": "2026-12-19T16:16:31.435499+00:00"
    },
    "sent_at": "2026-12-19T23:09:02.624469+00:00",
    "earlier": [
@@ -6783,7 +6750,8 @@
      "platform": "tiktok",
      "success": true
     }
-   ]
+   ],
+   "tries": 1
   },
   "chat-2961543023-138": {
    "artifact": "shelf-50179545368",
