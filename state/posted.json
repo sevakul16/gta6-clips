@@ -3327,70 +3327,6 @@
   }
  },
  "rejected": {
-  "chat-2960443448-209": {
-   "at": "2026-12-16T19:24:23.118913+00:00",
-   "why": "picture is almost static (motion 0.00)",
-   "login": "jerma985",
-   "kind": "chat",
-   "vod": "2960443448",
-   "vod_t": 9373.544692
-  },
-  "chat-2960443448-119": {
-   "at": "2026-12-16T19:24:23.448617+00:00",
-   "why": "editor: 3/10, Story mission: scripted fist fight on a night train with mission dialogue, the streamer comments on the size of the opponent. Story mission, no player-driven event",
-   "login": "jerma985",
-   "kind": "chat",
-   "vod": "2960443448",
-   "vod_t": 5349.407083
-  },
-  "chat-2960443448-129": {
-   "at": "2026-12-16T19:24:23.448988+00:00",
-   "why": "editor: 2/10, Pause menu, then the streamer watches another creators video of a mission and comments. Watching a video, not own gameplay",
-   "login": "jerma985",
-   "kind": "chat",
-   "vod": "2960443448",
-   "vod_t": 5774.05994
-  },
-  "chat-2960443448-152": {
-   "at": "2026-12-16T19:24:23.449428+00:00",
-   "why": "editor: 4/10, Looting a gang hideout room by room: a watch, grenades, then a rocket launcher, exit over the roof. Loot run without an event or a gag",
-   "login": "jerma985",
-   "kind": "chat",
-   "vod": "2960443448",
-   "vod_t": 6798.490921
-  },
-  "chat-2960443448-154": {
-   "at": "2026-12-16T19:24:23.449830+00:00",
-   "why": "editor: 4/10, Hideout escape: the car is stuck behind a closed gate, the streamer shouts open, then the gate turns out open after the partner shot the lock. Confusion joke that needs context, bodies on the ground in the crop, weak payoff",
-   "login": "jerma985",
-   "kind": "chat",
-   "vod": "2960443448",
-   "vod_t": 6893.196973
-  },
-  "chat-2960443448-168": {
-   "at": "2026-12-16T19:24:23.450368+00:00",
-   "why": "editor: 4/10, The streamer stops at a police shooting scene, opens the trunk with a rocket launcher next to the officers and panics to put it away. Nothing happens after, no payoff",
-   "login": "jerma985",
-   "kind": "chat",
-   "vod": "2960443448",
-   "vod_t": 7543.235583
-  },
-  "chat-2960443448-170": {
-   "at": "2026-12-16T19:24:23.450902+00:00",
-   "why": "editor: 3/10, The streamer takes a weapon from the trunk and blows up a passing car at the intersection, chat calls it psycho. Cruelty to passers-by as the event",
-   "login": "jerma985",
-   "kind": "chat",
-   "vod": "2960443448",
-   "vod_t": 7638.660209
-  },
-  "chat-2960443448-201": {
-   "at": "2026-12-16T19:24:23.451505+00:00",
-   "why": "editor: 2/10, Story heist planning room with scripted dialogue, dark, the streamer talks to chat about predictions. Story scene and chat talk, no event",
-   "login": "jerma985",
-   "kind": "chat",
-   "vod": "2960443448",
-   "vod_t": 9017.414115
-  },
   "chat-2960443448-241": {
    "at": "2026-12-16T19:45:47.852286+00:00",
    "why": "picture is almost static (motion 0.04)",
@@ -4638,6 +4574,14 @@
    "kind": "chat",
    "vod": "2963137511",
    "vod_t": 9926.406273
+  },
+  "chat-2963137511-261": {
+   "at": "2026-12-19T19:34:52.908967+00:00",
+   "why": "picture is almost static (motion 0.01)",
+   "login": "barbarousking",
+   "kind": "chat",
+   "vod": "2963137511",
+   "vod_t": 11738.353967
   }
  },
  "pending": {
@@ -6058,6 +6002,6 @@
    ]
   }
  },
- "checked_n": 2722,
+ "checked_n": 2723,
  "check_errors": {}
 }
