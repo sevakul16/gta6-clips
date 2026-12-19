@@ -3228,7 +3228,7 @@
   },
   "chat-2961543023-599": {
    "at": "2026-12-18T23:05:14.834233+00:00",
-   "ok": false,
+   "ok": true,
    "profile": "gta6en",
    "platforms": [
     "youtube"
@@ -3255,13 +3255,13 @@
    "result": [
     {
      "platform": "youtube",
-     "success": false,
-     "error_code": "youtube_project_daily_upload_limit"
+     "success": true,
+     "error_code": "youtube_project_daily_upload_limit",
+     "retry": "ok"
     }
    ],
-   "retry_asked": "2026-12-19T07:54:31.049504+00:00",
-   "settled": true,
-   "error": "youtube_project_daily_upload_limit"
+   "retry_asked": "2026-12-19T08:27:44.081206+00:00",
+   "settled": true
   },
   "chat-2961543023-138": {
    "at": "2026-12-18T23:05:03.390393+00:00",
@@ -3291,14 +3291,6 @@
   }
  },
  "rejected": {
-  "BlindingProtectiveOkapiBleedPurple-N66JI6pnbfm8xiFv": {
-   "at": "2026-12-16T08:20:41.675066+00:00",
-   "why": "editor: 2/10, Viewer clip of the story ending cutscene on the bridge with a licensed song and the first credits, no gameplay event",
-   "login": "tminnzy",
-   "kind": "clip",
-   "vod": "2958962495",
-   "vod_t": 13500
-  },
   "CleverImpartialHorseCurseLit-MEoUPnL2nVCsG1CW": {
    "at": "2026-12-16T16:14:02.833318+00:00",
    "why": "no sound in the recording (30 s of 30 s are silent)",
@@ -5858,7 +5850,8 @@
    "volume": -20.0,
    "seconds": 35.1,
    "sent": {
-    "tiktok": "2026-12-18T16:12:11.834201+00:00"
+    "tiktok": "2026-12-18T16:12:11.834201+00:00",
+    "youtube": "2026-12-19T08:27:44.081206+00:00"
    },
    "sent_at": "2026-12-18T23:05:14.834233+00:00",
    "earlier": [
