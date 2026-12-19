@@ -1,0 +1,70 @@
+{
+ "id": "chat-2962798252-691",
+ "kind": "chat",
+ "login": "peter",
+ "name": "Peter",
+ "language": "en",
+ "source": "cut from the live stream at a chat spike: 39 chatters in 15 s, 4.9x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+ "url": "https://www.twitch.tv/videos/2962798252",
+ "section": [
+  31095.165542,
+  31151.165542
+ ],
+ "duration": 61.0,
+ "frames": "3 columns x 5 rows, left to right then top to bottom",
+ "frame_times": [
+  2.0,
+  6.1,
+  10.2,
+  14.2,
+  18.3,
+  22.4,
+  26.4,
+  30.5,
+  34.6,
+  38.6,
+  42.7,
+  46.8,
+  50.8,
+  54.9,
+  59.0
+ ],
+ "video_size": [
+  1920,
+  1080
+ ],
+ "boxes": "lime = webcam crop (top of the vertical video), yellow = gameplay crop (bottom)",
+ "cam_box": [
+  0.75,
+  0.652,
+  0.221,
+  0.276
+ ],
+ "metrics": {
+  "motion": 0.411,
+  "motion_p90": 0.621,
+  "static_share": 0.091,
+  "peak_db": 4.537,
+  "level_db": -19.912
+ },
+ "found_at": "2026-12-19T14:06:59.888241+00:00",
+ "silent_stretches": null,
+ "chat_at_spike": [
+  "5x om",
+  "4x o7",
+  "2x NotLikeThis",
+  "2x LUL",
+  "2x o7 truck",
+  "2x ICANT",
+  "2x premierL",
+  "hide in there its good",
+  "It’s not a boat",
+  "glup",
+  "Peter....",
+  "You can’t be serious",
+  "insurance will pay for that",
+  "EZ Clap",
+  "what number wreck is this? LUL"
+ ],
+ "transcript": "[0s] my rough okay this\n[11s] is like my wife saying you need to get up early I told you\n[13s] my guess I know we would\n[20s] have been on time if you'd gotten up earlier I know that is that\n[26s] a cop oh now you're turning on your lights real slick dude"
+}

@@ -1,0 +1,70 @@
+{
+ "id": "chat-2962798252-698",
+ "kind": "chat",
+ "login": "peter",
+ "name": "Peter",
+ "language": "en",
+ "source": "cut from the live stream at a chat spike: 39 chatters in 15 s, 3.9x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+ "url": "https://www.twitch.tv/videos/2962798252",
+ "section": [
+  31369.583213,
+  31425.583213
+ ],
+ "duration": 56.0,
+ "frames": "3 columns x 5 rows, left to right then top to bottom",
+ "frame_times": [
+  1.9,
+  5.6,
+  9.3,
+  13.1,
+  16.8,
+  20.5,
+  24.3,
+  28.0,
+  31.7,
+  35.5,
+  39.2,
+  42.9,
+  46.7,
+  50.4,
+  54.1
+ ],
+ "video_size": [
+  1920,
+  1080
+ ],
+ "boxes": "lime = webcam crop (top of the vertical video), yellow = gameplay crop (bottom)",
+ "cam_box": [
+  0.74,
+  0.647,
+  0.232,
+  0.29
+ ],
+ "metrics": {
+  "motion": 0.492,
+  "motion_p90": 0.683,
+  "static_share": 0.103,
+  "peak_db": 10.044,
+  "level_db": -27.627
+ },
+ "found_at": "2026-12-19T14:07:46.491289+00:00",
+ "silent_stretches": null,
+ "chat_at_spike": [
+  "4x KEKW",
+  "4x om",
+  "4x monkaW",
+  "3x LUL",
+  "3x LOL",
+  "2x premierL",
+  "2x LMAO",
+  "ahahaha",
+  "ALERT",
+  "Round 2",
+  "Here we go again",
+  "LO",
+  "lol here we go again",
+  "O well, I was nice out there for a bit",
+  "If u just waited"
+ ],
+ "transcript": "[8s] Are we still in the red? Yes.\n[27s] Look at this piece of shit. Look at this\n[37s] piece of shit. Suspect in the red. Suspect\n[42s] in the red. Suspect in the red. Suspect in the red. Suspect\n[46s] in the red. Why the fuck are they in\n[51s] that area?"
+}
