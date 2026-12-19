@@ -3288,6 +3288,15 @@
      "platform": "tiktok",
      "success": true
     }
+   ],
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "https://www.youtube.com/watch?v=E6O2bE-WISY",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    }
    ]
   },
   "chat-2946140806-334": {
@@ -3307,7 +3316,14 @@
    "vod": "2946140806",
    "vod_t": 14990.384577,
    "hook": "That's not me",
-   "request_id": "7a144c8f833948a6a64ebb0034a121d6"
+   "request_id": "7a144c8f833948a6a64ebb0034a121d6",
+   "result": [
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7721049840192458023"
+    }
+   ]
   }
  },
  "rejected": {
@@ -4815,14 +4831,7 @@
  "no_vod": {},
  "holds": {
   "gta6": {},
-  "gta6en": {
-   "youtube": {
-    "until": "2026-12-19T08:10:00+00:00",
-    "why": "youtube_project_daily_upload_limit",
-    "strikes": 2,
-    "post": "2026-12-18T23:05:14.834233+00:00"
-   }
-  }
+  "gta6en": {}
  },
  "shelf": {
   "chat-2934872080-304": {
