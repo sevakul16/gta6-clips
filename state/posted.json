@@ -3259,7 +3259,7 @@
      "error_code": "youtube_project_daily_upload_limit"
     }
    ],
-   "retry_asked": "2026-12-19T01:40:39.425978+00:00",
+   "retry_asked": "2026-12-19T02:24:33.837700+00:00",
    "settled": true,
    "error": "youtube_project_daily_upload_limit"
   },
@@ -4642,6 +4642,22 @@
    "kind": "chat",
    "vod": "2962487440",
    "vod_t": 11952.821153
+  },
+  "chat-2962487440-357": {
+   "at": "2026-12-19T02:45:09.465522+00:00",
+   "why": "picture is almost static (motion 0.04)",
+   "login": "emiru",
+   "kind": "chat",
+   "vod": "2962487440",
+   "vod_t": 16034.046877
+  },
+  "chat-2962487440-360": {
+   "at": "2026-12-19T02:46:23.158159+00:00",
+   "why": "picture is almost static (motion 0.03)",
+   "login": "emiru",
+   "kind": "chat",
+   "vod": "2962487440",
+   "vod_t": 16169.02399
   }
  },
  "pending": {
@@ -5399,6 +5415,308 @@
     "static_share": 0.2242152466367713,
     "peak_db": 11.612516403198242,
     "level_db": -38.41577911376953
+   },
+   "silence": []
+  },
+  "chat-2962487440-347": {
+   "id": "chat-2962487440-347",
+   "url": "https://www.twitch.tv/videos/2962487440",
+   "section": [
+    15588.998189,
+    15644.998189
+   ],
+   "kind": "chat",
+   "views": 91,
+   "title": "",
+   "vod": "2962487440",
+   "vod_t": 15588.998189,
+   "group": "en",
+   "login": "emiru",
+   "name": "Emiru",
+   "viewers": 14185,
+   "chat_score": 2.6,
+   "found_at": "2026-12-19T02:44:36.075989+00:00",
+   "spike_at": "2026-12-19T02:34:22.998189+00:00",
+   "chat": [
+    "17x LOL",
+    "11x SON",
+    "6x o",
+    "5x LO",
+    "4x agony",
+    "4x sob",
+    "2x KEKW",
+    "2x makkit1Makgiggle",
+    "2x Classic",
+    "whoa timing",
+    "are you okay lucia Degloved",
+    "emiruSMILE",
+    "I will blow my shit smoove off if you do races",
+    "oh god",
+    "what now",
+    "agony AAAAA",
+    "EMIIIi"
+   ],
+   "source": "cut from the live stream at a chat spike: 91 chatters in 15 s, 2.6x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-19T02:45:31.095718+00:00",
+   "cam": [
+    0,
+    174,
+    613,
+    431
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 65.0,
+   "words": [
+    {
+     "word": " Nice",
+     "start": 1.87,
+     "end": 2.69
+    },
+    {
+     "word": " all",
+     "start": 2.69,
+     "end": 4.31
+    },
+    {
+     "word": " right",
+     "start": 5.91,
+     "end": 8.17
+    },
+    {
+     "word": " We're",
+     "start": 9.93,
+     "end": 10.49
+    },
+    {
+     "word": " gonna",
+     "start": 10.49,
+     "end": 10.63
+    },
+    {
+     "word": " get",
+     "start": 10.63,
+     "end": 10.79
+    },
+    {
+     "word": " a",
+     "start": 10.79,
+     "end": 10.89
+    },
+    {
+     "word": " decorated",
+     "start": 10.89,
+     "end": 11.19
+    },
+    {
+     "word": " all",
+     "start": 11.19,
+     "end": 11.43
+    },
+    {
+     "word": " nice",
+     "start": 11.43,
+     "end": 11.77
+    },
+    {
+     "word": " and",
+     "start": 11.77,
+     "end": 12.67
+    },
+    {
+     "word": " then",
+     "start": 12.67,
+     "end": 12.79
+    },
+    {
+     "word": " maybe",
+     "start": 12.79,
+     "end": 13.07
+    },
+    {
+     "word": " I",
+     "start": 13.07,
+     "end": 13.31
+    },
+    {
+     "word": " should",
+     "start": 13.31,
+     "end": 13.49
+    },
+    {
+     "word": " try",
+     "start": 13.49,
+     "end": 13.89
+    },
+    {
+     "word": " to",
+     "start": 13.89,
+     "end": 14.03
+    },
+    {
+     "word": " win",
+     "start": 14.03,
+     "end": 14.33
+    },
+    {
+     "word": " some",
+     "start": 14.33,
+     "end": 14.67
+    },
+    {
+     "word": " of",
+     "start": 14.67,
+     "end": 14.81
+    },
+    {
+     "word": " those",
+     "start": 14.81,
+     "end": 14.99
+    },
+    {
+     "word": " races",
+     "start": 14.99,
+     "end": 15.55
+    },
+    {
+     "word": " so",
+     "start": 15.55,
+     "end": 15.89
+    },
+    {
+     "word": " I",
+     "start": 15.89,
+     "end": 15.97
+    },
+    {
+     "word": " can",
+     "start": 15.97,
+     "end": 16.07
+    },
+    {
+     "word": " get",
+     "start": 16.07,
+     "end": 16.23
+    },
+    {
+     "word": " the",
+     "start": 16.23,
+     "end": 16.43
+    },
+    {
+     "word": " nice",
+     "start": 16.43,
+     "end": 16.85
+    },
+    {
+     "word": " some",
+     "start": 16.85,
+     "end": 17.27
+    },
+    {
+     "word": " underlight",
+     "start": 18.59,
+     "end": 19.15
+    },
+    {
+     "word": " things",
+     "start": 19.15,
+     "end": 19.71
+    },
+    {
+     "word": " pain",
+     "start": 24.44,
+     "end": 25.0
+    },
+    {
+     "word": " Pain",
+     "start": 26.2,
+     "end": 26.76
+    },
+    {
+     "word": " and",
+     "start": 26.76,
+     "end": 27.1
+    },
+    {
+     "word": " suffering.",
+     "start": 27.1,
+     "end": 27.94
+    },
+    {
+     "word": " Oh",
+     "start": 36.65,
+     "end": 37.21
+    },
+    {
+     "word": " my",
+     "start": 37.21,
+     "end": 37.41
+    },
+    {
+     "word": " gosh.",
+     "start": 37.41,
+     "end": 37.75
+    },
+    {
+     "word": " We're",
+     "start": 37.77,
+     "end": 37.99
+    },
+    {
+     "word": " so",
+     "start": 37.99,
+     "end": 38.19
+    },
+    {
+     "word": " fast.",
+     "start": 38.19,
+     "end": 38.87
+    },
+    {
+     "word": " I",
+     "start": 63.55,
+     "end": 63.99
+    },
+    {
+     "word": " don't",
+     "start": 63.99,
+     "end": 64.09
+    },
+    {
+     "word": " even",
+     "start": 64.09,
+     "end": 64.27
+    },
+    {
+     "word": " know",
+     "start": 64.27,
+     "end": 64.51
+    },
+    {
+     "word": " what",
+     "start": 64.51,
+     "end": 64.63
+    },
+    {
+     "word": " to",
+     "start": 64.63,
+     "end": 64.79
+    },
+    {
+     "word": " say",
+     "start": 64.79,
+     "end": 64.87
+    }
+   ],
+   "metrics": {
+    "motion": 0.2615421609490221,
+    "motion_p90": 0.4132895158704713,
+    "static_share": 0.0,
+    "peak_db": 14.012472152709961,
+    "level_db": -32.45212173461914
    },
    "silence": []
   }
@@ -6694,6 +7012,6 @@
    "tries": 1
   }
  },
- "checked_n": 2689,
+ "checked_n": 2692,
  "check_errors": {}
 }
