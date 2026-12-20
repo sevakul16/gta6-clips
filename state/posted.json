@@ -3332,7 +3332,7 @@
      "error_code": "youtube_project_daily_upload_limit"
     }
    ],
-   "retry_asked": "2026-12-20T02:16:41.028704+00:00",
+   "retry_asked": "2026-12-20T02:49:31.702701+00:00",
    "settled": true,
    "error": "youtube_project_daily_upload_limit"
   },
@@ -4467,6 +4467,14 @@
    "kind": "chat",
    "vod": "2963567266",
    "vod_t": 6879.353125
+  },
+  "chat-2963567266-195": {
+   "at": "2026-12-20T03:09:50.508486+00:00",
+   "why": "streamer fills the screen, no gameplay",
+   "login": "berleezy",
+   "kind": "chat",
+   "vod": "2963567266",
+   "vod_t": 8744.777566
   }
  },
  "pending": {
@@ -6647,6 +6655,6 @@
    ]
   }
  },
- "checked_n": 2737,
+ "checked_n": 2738,
  "check_errors": {}
 }
