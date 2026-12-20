@@ -3332,7 +3332,7 @@
      "error_code": "youtube_project_daily_upload_limit"
     }
    ],
-   "retry_asked": "2026-12-19T23:31:53.570205+00:00",
+   "retry_asked": "2026-12-20T00:04:13.965798+00:00",
    "settled": true,
    "error": "youtube_project_daily_upload_limit"
   },
@@ -5513,6 +5513,168 @@
     "level_db": -28.430294036865234
    },
    "silence": []
+  },
+  "AssiduousEsteemedSrirachaOMGScoots-JFpDZB-ItHYh8vaX": {
+   "id": "AssiduousEsteemedSrirachaOMGScoots-JFpDZB-ItHYh8vaX",
+   "vod": "2961695552",
+   "vod_t": 1711,
+   "group": "en",
+   "views": 5016,
+   "title": "Driver",
+   "url": "https://www.twitch.tv/kyootbot/clip/AssiduousEsteemedSrirachaOMGScoots-JFpDZB-ItHYh8vaX",
+   "section": null,
+   "kind": "clip",
+   "hot": true,
+   "login": "kyootbot",
+   "name": "kyootbot",
+   "source": "Twitch clip made by a viewer, 5016 views: one of the most viewed GTA 6 clips on Twitch right now, titled \"Driver\"",
+   "at": "2026-12-20T00:04:39.454344+00:00",
+   "cam": [
+    1227,
+    288,
+    693,
+    487
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 11.6,
+   "words": [
+    {
+     "word": " Okay,",
+     "start": 0.0,
+     "end": 0.76
+    },
+    {
+     "word": " let's",
+     "start": 0.76,
+     "end": 0.98
+    },
+    {
+     "word": " join",
+     "start": 0.98,
+     "end": 1.28
+    },
+    {
+     "word": " Billy",
+     "start": 1.28,
+     "end": 1.76
+    },
+    {
+     "word": " on",
+     "start": 1.76,
+     "end": 2.76
+    },
+    {
+     "word": " a",
+     "start": 2.76,
+     "end": 2.86
+    },
+    {
+     "word": " job",
+     "start": 2.86,
+     "end": 3.28
+    },
+    {
+     "word": " He",
+     "start": 3.84,
+     "end": 4.38
+    },
+    {
+     "word": " needs",
+     "start": 4.38,
+     "end": 4.56
+    },
+    {
+     "word": " one",
+     "start": 4.56,
+     "end": 4.7
+    },
+    {
+     "word": " more",
+     "start": 4.7,
+     "end": 4.92
+    },
+    {
+     "word": " rider",
+     "start": 4.92,
+     "end": 5.14
+    },
+    {
+     "word": " and",
+     "start": 5.14,
+     "end": 5.7
+    },
+    {
+     "word": " it's",
+     "start": 5.7,
+     "end": 5.9
+    },
+    {
+     "word": " gonna",
+     "start": 5.9,
+     "end": 6.0
+    },
+    {
+     "word": " be",
+     "start": 6.0,
+     "end": 6.24
+    },
+    {
+     "word": " another",
+     "start": 6.24,
+     "end": 6.64
+    },
+    {
+     "word": " it's",
+     "start": 6.64,
+     "end": 7.16
+    },
+    {
+     "word": " gonna",
+     "start": 7.16,
+     "end": 7.28
+    },
+    {
+     "word": " be",
+     "start": 7.28,
+     "end": 7.52
+    },
+    {
+     "word": " a",
+     "start": 7.52,
+     "end": 7.62
+    },
+    {
+     "word": " driving",
+     "start": 7.62,
+     "end": 8.36
+    },
+    {
+     "word": " Okay,",
+     "start": 9.84,
+     "end": 10.44
+    },
+    {
+     "word": " I'm",
+     "start": 10.44,
+     "end": 11.02
+    },
+    {
+     "word": " racist",
+     "start": 11.02,
+     "end": 11.4
+    }
+   ],
+   "metrics": {
+    "motion": 0.5426301780069871,
+    "motion_p90": 0.7524954250540675,
+    "static_share": 0.1956521739130435,
+    "peak_db": 2.560953140258789,
+    "level_db": -17.684717178344727
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -6793,6 +6955,6 @@
    ]
   }
  },
- "checked_n": 2734,
+ "checked_n": 2735,
  "check_errors": {}
 }
