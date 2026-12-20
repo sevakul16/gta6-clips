@@ -3374,7 +3374,7 @@
   },
   "chat-2946117004-155": {
    "at": "2026-12-20T23:03:35.995849+00:00",
-   "ok": true,
+   "ok": false,
    "profile": "gta6en",
    "platforms": [
     "youtube"
@@ -3397,7 +3397,17 @@
      "platform": "tiktok",
      "success": true
     }
-   ]
+   ],
+   "result": [
+    {
+     "platform": "youtube",
+     "success": false,
+     "error_code": "youtube_project_daily_upload_limit"
+    }
+   ],
+   "retry_asked": "2026-12-20T23:26:49.804204+00:00",
+   "settled": true,
+   "error": "youtube_project_daily_upload_limit"
   },
   "chat-2945510375-439": {
    "at": "2026-12-20T23:03:30.435932+00:00",
@@ -3416,66 +3426,17 @@
    "vod": "2945510375",
    "vod_t": 19718.396013,
    "hook": "Just got it repaired",
-   "request_id": "9269a7380b4745baaab244bf557a8b6d"
+   "request_id": "9269a7380b4745baaab244bf557a8b6d",
+   "result": [
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7721525798066261287"
+    }
+   ]
   }
  },
  "rejected": {
-  "chat-2961412530-289": {
-   "at": "2026-12-17T23:27:42.920094+00:00",
-   "why": "editor: 2/10, Meme filter switched off at night, chat cheers; a stream layout joke with no in-game event.",
-   "login": "5opka",
-   "kind": "chat",
-   "vod": "2961412530",
-   "vod_t": 12993.391869
-  },
-  "chat-2961543023-71": {
-   "at": "2026-12-17T23:27:42.920747+00:00",
-   "why": "editor: 2/10, Challenge start: map menu, lining up a pickup, talk; no event.",
-   "login": "dougdoug",
-   "kind": "chat",
-   "vod": "2961543023",
-   "vod_t": 3174.44336
-  },
-  "chat-2961543023-100": {
-   "at": "2026-12-17T23:27:42.921480+00:00",
-   "why": "editor: 4/10, Timer scramble: pulls a driver out of a pickup, drives into a hedge, steals a police car and crashes at an intersection; busy but no single clear payoff.",
-   "login": "dougdoug",
-   "kind": "chat",
-   "vod": "2961543023",
-   "vod_t": 4490.572378
-  },
-  "chat-2961543023-108": {
-   "at": "2026-12-17T23:27:42.922110+00:00",
-   "why": "editor: 5/10, Steals a car under a wanted level, says not the pole, crashes into a police car and a pole, wasted; ordinary chase death, saturated joke type, needs challenge context.",
-   "login": "dougdoug",
-   "kind": "chat",
-   "vod": "2961543023",
-   "vod_t": 4826.174046
-  },
-  "chat-2961543023-113": {
-   "at": "2026-12-17T23:27:42.922681+00:00",
-   "why": "editor: no gameplay on screen",
-   "login": "dougdoug",
-   "kind": "chat",
-   "vod": "2961543023",
-   "vod_t": 5070.827079
-  },
-  "chat-2961543023-145": {
-   "at": "2026-12-17T23:27:42.923289+00:00",
-   "why": "editor: 4/10, Boat beaches on an islet while a long TTS donation story plays, timer runs out; donation-driven.",
-   "login": "dougdoug",
-   "kind": "chat",
-   "vod": "2961543023",
-   "vod_t": 6498.344929
-  },
-  "chat-2961543023-147": {
-   "at": "2026-12-17T23:27:42.923970+00:00",
-   "why": "editor: 4/10, Boat run through bushes makes it to a dock, chat cheers; clean success with no gag.",
-   "login": "dougdoug",
-   "kind": "chat",
-   "vod": "2961543023",
-   "vod_t": 6603.19497
-  },
   "IntelligentShyBatteryDancingBaby-xWytGmnsJzGe5UJD": {
    "at": "2026-12-18T00:14:47.292344+00:00",
    "why": "editor: no gameplay on screen",
@@ -4611,6 +4572,14 @@
    "kind": "chat",
    "vod": "2964254141",
    "vod_t": 13220.687631
+  },
+  "chat-2964254141-350": {
+   "at": "2026-12-20T23:47:42.741279+00:00",
+   "why": "picture is almost static (motion 0.01)",
+   "login": "stormfall33",
+   "kind": "chat",
+   "vod": "2964254141",
+   "vod_t": 15751.642125
   }
  },
  "pending": {
@@ -5262,13 +5231,461 @@
     "level_db": -35.38211441040039
    },
    "silence": []
+  },
+  "chat-2964254141-362": {
+   "id": "chat-2964254141-362",
+   "url": "https://www.twitch.tv/videos/2964254141",
+   "section": [
+    16291.752336,
+    16347.752336
+   ],
+   "kind": "chat",
+   "views": 35,
+   "title": "",
+   "vod": "2964254141",
+   "vod_t": 16291.752336,
+   "group": "en",
+   "login": "stormfall33",
+   "name": "Stormfall33",
+   "viewers": 3239,
+   "chat_score": 5.0,
+   "found_at": "2026-12-20T23:46:52.073132+00:00",
+   "spike_at": "2026-12-20T23:39:28.752336+00:00",
+   "chat": [
+    "3x PEPW",
+    "3x Shruge",
+    "2x it is",
+    "im sure it varies so Shruge",
+    "LMAO",
+    "it was pretty long",
+    "@itsSam96 RESPONSE: JUST LIKE THERE ARE 7 DRAGON BALLS, HE ONLY NEEDS 7",
+    "they are full of shit",
+    "its short",
+    "its literally 6 hours long AT MOST",
+    "@pos_t_ree GlorpSniper"
+   ],
+   "source": "cut from the live stream at a chat spike: 35 chatters in 15 s, 5.0x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-20T23:47:20.232593+00:00",
+   "cam": [
+    1411,
+    556,
+    508,
+    357
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 58.0,
+   "words": [
+    {
+     "word": " Well,",
+     "start": 0.69,
+     "end": 0.83
+    },
+    {
+     "word": " yeah,",
+     "start": 0.83,
+     "end": 1.39
+    },
+    {
+     "word": " yeah,",
+     "start": 1.49,
+     "end": 1.97
+    },
+    {
+     "word": " yeah,",
+     "start": 1.97,
+     "end": 2.33
+    },
+    {
+     "word": " get",
+     "start": 2.33,
+     "end": 2.91
+    },
+    {
+     "word": " up.",
+     "start": 2.91,
+     "end": 3.39
+    },
+    {
+     "word": " It's",
+     "start": 3.45,
+     "end": 3.87
+    },
+    {
+     "word": " time",
+     "start": 3.87,
+     "end": 4.15
+    },
+    {
+     "word": " for",
+     "start": 4.15,
+     "end": 4.43
+    },
+    {
+     "word": " training.",
+     "start": 4.43,
+     "end": 5.05
+    },
+    {
+     "word": " Training.",
+     "start": 5.87,
+     "end": 6.15
+    },
+    {
+     "word": " Really?",
+     "start": 6.89,
+     "end": 7.59
+    },
+    {
+     "word": " Up",
+     "start": 9.11,
+     "end": 9.59
+    },
+    {
+     "word": " and",
+     "start": 9.59,
+     "end": 9.91
+    },
+    {
+     "word": " change",
+     "start": 9.91,
+     "end": 11.75
+    },
+    {
+     "word": " out",
+     "start": 11.75,
+     "end": 11.99
+    },
+    {
+     "word": " of",
+     "start": 11.99,
+     "end": 12.07
+    },
+    {
+     "word": " those",
+     "start": 12.07,
+     "end": 12.23
+    },
+    {
+     "word": " fucking",
+     "start": 12.23,
+     "end": 12.69
+    },
+    {
+     "word": " clothes.",
+     "start": 12.69,
+     "end": 13.01
+    },
+    {
+     "word": " Okay.",
+     "start": 13.35,
+     "end": 13.81
+    },
+    {
+     "word": " Finishing",
+     "start": 24.42,
+     "end": 25.12
+    },
+    {
+     "word": " the",
+     "start": 25.12,
+     "end": 25.36
+    },
+    {
+     "word": " game",
+     "start": 25.36,
+     "end": 25.56
+    },
+    {
+     "word": " Maya",
+     "start": 25.56,
+     "end": 25.98
+    },
+    {
+     "word": " this",
+     "start": 25.98,
+     "end": 26.46
+    },
+    {
+     "word": " shit.",
+     "start": 26.46,
+     "end": 26.78
+    },
+    {
+     "word": " Yeah.",
+     "start": 27.2,
+     "end": 27.9
+    },
+    {
+     "word": " I",
+     "start": 29.04,
+     "end": 29.74
+    },
+    {
+     "word": " guess",
+     "start": 29.74,
+     "end": 29.9
+    },
+    {
+     "word": " the",
+     "start": 29.9,
+     "end": 30.08
+    },
+    {
+     "word": " stuff",
+     "start": 30.08,
+     "end": 30.36
+    },
+    {
+     "word": " in",
+     "start": 30.36,
+     "end": 30.5
+    },
+    {
+     "word": " the",
+     "start": 30.5,
+     "end": 30.6
+    },
+    {
+     "word": " closet's",
+     "start": 30.6,
+     "end": 31.18
+    },
+    {
+     "word": " ours.",
+     "start": 31.18,
+     "end": 31.42
+    },
+    {
+     "word": " So",
+     "start": 32.72,
+     "end": 33.42
+    },
+    {
+     "word": " it's",
+     "start": 33.42,
+     "end": 33.78
+    },
+    {
+     "word": " chapter",
+     "start": 33.78,
+     "end": 34.04
+    },
+    {
+     "word": " five,",
+     "start": 34.04,
+     "end": 34.5
+    },
+    {
+     "word": " not",
+     "start": 34.66,
+     "end": 34.9
+    },
+    {
+     "word": " like",
+     "start": 34.9,
+     "end": 35.22
+    },
+    {
+     "word": " six",
+     "start": 35.22,
+     "end": 35.46
+    },
+    {
+     "word": " hours",
+     "start": 35.46,
+     "end": 35.82
+    },
+    {
+     "word": " long,",
+     "start": 35.82,
+     "end": 36.28
+    },
+    {
+     "word": " or",
+     "start": 36.28,
+     "end": 36.9
+    },
+    {
+     "word": " are",
+     "start": 36.9,
+     "end": 37.3
+    },
+    {
+     "word": " people",
+     "start": 37.3,
+     "end": 37.58
+    },
+    {
+     "word": " just",
+     "start": 37.58,
+     "end": 37.9
+    },
+    {
+     "word": " actually",
+     "start": 37.9,
+     "end": 38.56
+    },
+    {
+     "word": " full",
+     "start": 38.56,
+     "end": 38.86
+    },
+    {
+     "word": " of",
+     "start": 38.86,
+     "end": 38.98
+    },
+    {
+     "word": " shit?",
+     "start": 38.98,
+     "end": 39.24
+    },
+    {
+     "word": " I",
+     "start": 40.4,
+     "end": 41.08
+    },
+    {
+     "word": " keep",
+     "start": 41.08,
+     "end": 41.3
+    },
+    {
+     "word": " getting,",
+     "start": 41.3,
+     "end": 41.64
+    },
+    {
+     "word": " like,",
+     "start": 41.72,
+     "end": 42.08
+    },
+    {
+     "word": " everyone",
+     "start": 43.12,
+     "end": 43.94
+    },
+    {
+     "word": " fucking",
+     "start": 43.94,
+     "end": 44.44
+    },
+    {
+     "word": " telling",
+     "start": 44.44,
+     "end": 44.78
+    },
+    {
+     "word": " me",
+     "start": 44.78,
+     "end": 45.0
+    },
+    {
+     "word": " different",
+     "start": 45.0,
+     "end": 45.36
+    },
+    {
+     "word": " amounts",
+     "start": 45.36,
+     "end": 45.74
+    },
+    {
+     "word": " of",
+     "start": 45.74,
+     "end": 46.06
+    },
+    {
+     "word": " time",
+     "start": 46.06,
+     "end": 46.44
+    },
+    {
+     "word": " that",
+     "start": 46.44,
+     "end": 46.7
+    },
+    {
+     "word": " this",
+     "start": 46.7,
+     "end": 46.86
+    },
+    {
+     "word": " chapter",
+     "start": 46.86,
+     "end": 47.24
+    },
+    {
+     "word": " takes.",
+     "start": 47.24,
+     "end": 47.8
+    },
+    {
+     "word": " Well,",
+     "start": 54.83,
+     "end": 55.29
+    },
+    {
+     "word": " damn,",
+     "start": 55.33,
+     "end": 55.53
+    },
+    {
+     "word": " guys.",
+     "start": 55.71,
+     "end": 55.77
+    },
+    {
+     "word": " This",
+     "start": 55.85,
+     "end": 55.95
+    },
+    {
+     "word": " is",
+     "start": 55.95,
+     "end": 56.05
+    },
+    {
+     "word": " some",
+     "start": 56.05,
+     "end": 56.21
+    },
+    {
+     "word": " bougie",
+     "start": 56.21,
+     "end": 56.59
+    },
+    {
+     "word": " sweat.",
+     "start": 56.59,
+     "end": 56.83
+    }
+   ],
+   "metrics": {
+    "motion": 0.36863855513889954,
+    "motion_p90": 0.6954924619269917,
+    "static_share": 0.021645021645021644,
+    "peak_db": 9.853080749511719,
+    "level_db": -37.487789154052734
+   },
+   "silence": []
   }
  },
  "pool": {},
  "no_vod": {},
  "holds": {
   "gta6": {},
-  "gta6en": {}
+  "gta6en": {
+   "youtube": {
+    "until": "2026-12-21T08:10:00+00:00",
+    "why": "youtube_project_daily_upload_limit",
+    "strikes": 1,
+    "post": "2026-12-20T23:03:35.995849+00:00"
+   }
+  }
  },
  "shelf": {
   "chat-2934872080-304": {
@@ -6433,8 +6850,7 @@
    "volume": -18.3,
    "seconds": 20.1,
    "sent": {
-    "tiktok": "2026-12-20T16:02:03.514060+00:00",
-    "youtube": "2026-12-20T23:03:35.995849+00:00"
+    "tiktok": "2026-12-20T16:02:03.514060+00:00"
    },
    "sent_at": "2026-12-20T23:03:35.995849+00:00",
    "earlier": [
@@ -6444,7 +6860,8 @@
      "platform": "tiktok",
      "success": true
     }
-   ]
+   ],
+   "tries": 1
   },
   "DaintyEndearingFiddleheadsChocolateRain-DAntBYcGD0dwitB-": {
    "artifact": "shelf-46688069634",
@@ -6483,6 +6900,6 @@
    ]
   }
  },
- "checked_n": 2765,
+ "checked_n": 2767,
  "check_errors": {}
 }
