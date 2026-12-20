@@ -3301,7 +3301,7 @@
   },
   "chat-2946140806-334": {
    "at": "2026-12-19T23:09:02.624469+00:00",
-   "ok": false,
+   "ok": true,
    "profile": "gta6en",
    "platforms": [
     "youtube"
@@ -3328,13 +3328,13 @@
    "result": [
     {
      "platform": "youtube",
-     "success": false,
-     "error_code": "youtube_project_daily_upload_limit"
+     "success": true,
+     "error_code": "youtube_project_daily_upload_limit",
+     "retry": "ok"
     }
    ],
-   "retry_asked": "2026-12-20T07:33:24.605661+00:00",
-   "settled": true,
-   "error": "youtube_project_daily_upload_limit"
+   "retry_asked": "2026-12-20T08:17:23.779128+00:00",
+   "settled": true
   },
   "DaintyEndearingFiddleheadsChocolateRain-DAntBYcGD0dwitB-": {
    "at": "2026-12-19T23:08:55.552086+00:00",
@@ -4990,6 +4990,1388 @@
     "level_db": -47.473114013671875
    },
    "silence": []
+  },
+  "chat-2963646800-479": {
+   "id": "chat-2963646800-479",
+   "url": "https://www.twitch.tv/videos/2963646800",
+   "section": [
+    21529.522186,
+    21585.522186
+   ],
+   "kind": "chat",
+   "views": 67,
+   "title": "",
+   "vod": "2963646800",
+   "vod_t": 21529.522186,
+   "group": "en",
+   "login": "yourragegaming",
+   "name": "yourragegaming",
+   "viewers": 8798,
+   "chat_score": 3.53,
+   "found_at": "2026-12-20T08:37:25.944342+00:00",
+   "spike_at": "2026-12-20T08:23:53.522186+00:00",
+   "chat": [
+    "8x ?",
+    "4x ???",
+    "4x ??",
+    "3x 29.. wow...",
+    "2x uuh",
+    "2x 30",
+    "2x WTF",
+    "sonion",
+    "this why he only got 500k in the savings",
+    "Whattttttt",
+    "this rp is nuts",
+    "holy fuck bro",
+    "you js be saying shit bruh 💔",
+    "ok lu",
+    "💀💀💀💀💀💀"
+   ],
+   "source": "cut from the live stream at a chat spike: 67 chatters in 15 s, 3.5x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-20T08:37:55.011431+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 58.4,
+   "words": [
+    {
+     "word": " I",
+     "start": 0.94,
+     "end": 1.5
+    },
+    {
+     "word": " thought",
+     "start": 1.5,
+     "end": 1.68
+    },
+    {
+     "word": " my",
+     "start": 1.68,
+     "end": 1.88
+    },
+    {
+     "word": " so",
+     "start": 1.88,
+     "end": 2.06
+    },
+    {
+     "word": " once",
+     "start": 2.06,
+     "end": 2.2
+    },
+    {
+     "word": " I",
+     "start": 2.2,
+     "end": 2.32
+    },
+    {
+     "word": " reached",
+     "start": 2.32,
+     "end": 2.48
+    },
+    {
+     "word": " that",
+     "start": 2.48,
+     "end": 2.66
+    },
+    {
+     "word": " limit",
+     "start": 2.66,
+     "end": 2.88
+    },
+    {
+     "word": " you",
+     "start": 2.88,
+     "end": 3.12
+    },
+    {
+     "word": " good",
+     "start": 3.12,
+     "end": 3.4
+    },
+    {
+     "word": " nigga.",
+     "start": 3.4,
+     "end": 3.66
+    },
+    {
+     "word": " They",
+     "start": 3.88,
+     "end": 4.24
+    },
+    {
+     "word": " said",
+     "start": 4.24,
+     "end": 4.38
+    },
+    {
+     "word": " the",
+     "start": 4.38,
+     "end": 4.48
+    },
+    {
+     "word": " limit",
+     "start": 4.48,
+     "end": 4.62
+    },
+    {
+     "word": " is",
+     "start": 4.62,
+     "end": 4.84
+    },
+    {
+     "word": " bitches.",
+     "start": 4.84,
+     "end": 5.06
+    },
+    {
+     "word": " I'm",
+     "start": 5.2,
+     "end": 5.48
+    },
+    {
+     "word": " I'ma",
+     "start": 5.48,
+     "end": 6.34
+    },
+    {
+     "word": " get",
+     "start": 6.34,
+     "end": 6.5
+    },
+    {
+     "word": " there",
+     "start": 6.5,
+     "end": 6.68
+    },
+    {
+     "word": " I'ma",
+     "start": 6.68,
+     "end": 7.0
+    },
+    {
+     "word": " then",
+     "start": 7.0,
+     "end": 7.18
+    },
+    {
+     "word": " that's",
+     "start": 7.18,
+     "end": 7.56
+    },
+    {
+     "word": " it.",
+     "start": 7.56,
+     "end": 7.74
+    },
+    {
+     "word": " I",
+     "start": 9.67,
+     "end": 10.03
+    },
+    {
+     "word": " dare",
+     "start": 10.03,
+     "end": 10.27
+    },
+    {
+     "word": " there",
+     "start": 10.27,
+     "end": 10.43
+    },
+    {
+     "word": " to",
+     "start": 10.43,
+     "end": 10.61
+    },
+    {
+     "word": " be",
+     "start": 10.61,
+     "end": 10.73
+    },
+    {
+     "word": " another",
+     "start": 10.73,
+     "end": 10.89
+    },
+    {
+     "word": " fucking",
+     "start": 10.89,
+     "end": 11.29
+    },
+    {
+     "word": " goal",
+     "start": 11.29,
+     "end": 11.53
+    },
+    {
+     "word": " after",
+     "start": 11.53,
+     "end": 11.81
+    },
+    {
+     "word": " an",
+     "start": 11.81,
+     "end": 11.95
+    },
+    {
+     "word": " M.",
+     "start": 11.95,
+     "end": 12.11
+    },
+    {
+     "word": " I",
+     "start": 12.21,
+     "end": 12.27
+    },
+    {
+     "word": " dare",
+     "start": 12.27,
+     "end": 12.53
+    },
+    {
+     "word": " there",
+     "start": 12.53,
+     "end": 12.69
+    },
+    {
+     "word": " to",
+     "start": 12.69,
+     "end": 12.81
+    },
+    {
+     "word": " be",
+     "start": 12.81,
+     "end": 13.03
+    },
+    {
+     "word": " I",
+     "start": 13.03,
+     "end": 13.89
+    },
+    {
+     "word": " dare",
+     "start": 13.89,
+     "end": 14.19
+    },
+    {
+     "word": " there",
+     "start": 14.19,
+     "end": 14.37
+    },
+    {
+     "word": " to",
+     "start": 14.37,
+     "end": 14.51
+    },
+    {
+     "word": " be",
+     "start": 14.51,
+     "end": 14.91
+    },
+    {
+     "word": " Who",
+     "start": 14.91,
+     "end": 15.43
+    },
+    {
+     "word": " birthdays",
+     "start": 21.58,
+     "end": 22.02
+    },
+    {
+     "word": " it",
+     "start": 22.02,
+     "end": 22.32
+    },
+    {
+     "word": " bae",
+     "start": 22.32,
+     "end": 23.16
+    },
+    {
+     "word": " bae",
+     "start": 23.16,
+     "end": 23.36
+    },
+    {
+     "word": " take",
+     "start": 23.36,
+     "end": 23.52
+    },
+    {
+     "word": " the",
+     "start": 23.52,
+     "end": 23.64
+    },
+    {
+     "word": " mask",
+     "start": 23.64,
+     "end": 24.02
+    },
+    {
+     "word": " off.",
+     "start": 24.02,
+     "end": 24.28
+    },
+    {
+     "word": " You're",
+     "start": 24.42,
+     "end": 24.46
+    },
+    {
+     "word": " embarrassing",
+     "start": 24.46,
+     "end": 24.94
+    },
+    {
+     "word": " me",
+     "start": 24.94,
+     "end": 25.32
+    },
+    {
+     "word": " me.",
+     "start": 25.32,
+     "end": 25.54
+    },
+    {
+     "word": " Oh",
+     "start": 25.88,
+     "end": 25.94
+    },
+    {
+     "word": " Hey",
+     "start": 28.0,
+     "end": 28.36
+    },
+    {
+     "word": " bae",
+     "start": 28.36,
+     "end": 28.62
+    },
+    {
+     "word": " you",
+     "start": 28.62,
+     "end": 28.7
+    },
+    {
+     "word": " looking",
+     "start": 28.7,
+     "end": 28.92
+    },
+    {
+     "word": " good",
+     "start": 28.92,
+     "end": 29.16
+    },
+    {
+     "word": " again,",
+     "start": 29.16,
+     "end": 29.38
+    },
+    {
+     "word": " you",
+     "start": 29.46,
+     "end": 29.5
+    },
+    {
+     "word": " look",
+     "start": 29.5,
+     "end": 29.66
+    },
+    {
+     "word": " as",
+     "start": 29.66,
+     "end": 29.88
+    },
+    {
+     "word": " muscular",
+     "start": 29.88,
+     "end": 30.34
+    },
+    {
+     "word": " and",
+     "start": 30.34,
+     "end": 30.56
+    },
+    {
+     "word": " like",
+     "start": 30.56,
+     "end": 30.72
+    },
+    {
+     "word": " a",
+     "start": 30.72,
+     "end": 30.86
+    },
+    {
+     "word": " bodybuilder",
+     "start": 30.86,
+     "end": 31.32
+    },
+    {
+     "word": " no",
+     "start": 31.32,
+     "end": 31.44
+    },
+    {
+     "word": " more",
+     "start": 31.44,
+     "end": 31.62
+    },
+    {
+     "word": " I",
+     "start": 31.62,
+     "end": 31.74
+    },
+    {
+     "word": " can",
+     "start": 31.74,
+     "end": 31.82
+    },
+    {
+     "word": " finally",
+     "start": 31.82,
+     "end": 32.04
+    },
+    {
+     "word": " want",
+     "start": 32.04,
+     "end": 32.32
+    },
+    {
+     "word": " to",
+     "start": 32.32,
+     "end": 32.46
+    },
+    {
+     "word": " fuck",
+     "start": 32.46,
+     "end": 32.62
+    },
+    {
+     "word": " the",
+     "start": 32.62,
+     "end": 32.86
+    },
+    {
+     "word": " shit",
+     "start": 32.86,
+     "end": 32.88
+    },
+    {
+     "word": " out",
+     "start": 32.88,
+     "end": 33.06
+    },
+    {
+     "word": " you",
+     "start": 33.06,
+     "end": 33.28
+    },
+    {
+     "word": " Yeah,",
+     "start": 34.1,
+     "end": 34.46
+    },
+    {
+     "word": " I",
+     "start": 34.46,
+     "end": 34.56
+    },
+    {
+     "word": " finally",
+     "start": 35.96,
+     "end": 37.0
+    },
+    {
+     "word": " want",
+     "start": 37.0,
+     "end": 37.12
+    },
+    {
+     "word": " to",
+     "start": 37.12,
+     "end": 37.2
+    },
+    {
+     "word": " fuck",
+     "start": 37.2,
+     "end": 37.38
+    },
+    {
+     "word": " the",
+     "start": 37.38,
+     "end": 37.56
+    },
+    {
+     "word": " shit",
+     "start": 37.56,
+     "end": 37.68
+    },
+    {
+     "word": " out",
+     "start": 37.68,
+     "end": 37.84
+    },
+    {
+     "word": " you",
+     "start": 37.84,
+     "end": 38.1
+    },
+    {
+     "word": " Yeah,",
+     "start": 40.0,
+     "end": 40.4
+    },
+    {
+     "word": " you",
+     "start": 40.48,
+     "end": 40.64
+    },
+    {
+     "word": " want",
+     "start": 40.64,
+     "end": 40.74
+    },
+    {
+     "word": " to",
+     "start": 40.74,
+     "end": 40.84
+    },
+    {
+     "word": " fuck",
+     "start": 40.84,
+     "end": 40.98
+    },
+    {
+     "word": " this",
+     "start": 40.98,
+     "end": 41.2
+    },
+    {
+     "word": " wet",
+     "start": 41.2,
+     "end": 41.4
+    },
+    {
+     "word": " you",
+     "start": 41.4,
+     "end": 41.52
+    },
+    {
+     "word": " see",
+     "start": 41.52,
+     "end": 41.68
+    },
+    {
+     "word": " pussy",
+     "start": 41.68,
+     "end": 42.0
+    },
+    {
+     "word": " come",
+     "start": 42.0,
+     "end": 42.48
+    },
+    {
+     "word": " show",
+     "start": 42.48,
+     "end": 42.7
+    },
+    {
+     "word": " me",
+     "start": 42.7,
+     "end": 42.82
+    },
+    {
+     "word": " about",
+     "start": 42.82,
+     "end": 43.0
+    },
+    {
+     "word": " it",
+     "start": 43.0,
+     "end": 43.1
+    },
+    {
+     "word": " then",
+     "start": 43.1,
+     "end": 43.34
+    },
+    {
+     "word": " Oh,",
+     "start": 46.24,
+     "end": 46.64
+    },
+    {
+     "word": " all",
+     "start": 46.64,
+     "end": 47.04
+    },
+    {
+     "word": " right",
+     "start": 47.04,
+     "end": 48.0
+    },
+    {
+     "word": " Bae",
+     "start": 51.24,
+     "end": 51.6
+    },
+    {
+     "word": " I've",
+     "start": 51.6,
+     "end": 51.68
+    },
+    {
+     "word": " been",
+     "start": 51.68,
+     "end": 51.76
+    },
+    {
+     "word": " meaning",
+     "start": 51.76,
+     "end": 52.04
+    },
+    {
+     "word": " to",
+     "start": 52.04,
+     "end": 52.26
+    },
+    {
+     "word": " want",
+     "start": 52.26,
+     "end": 52.38
+    },
+    {
+     "word": " to",
+     "start": 52.38,
+     "end": 52.48
+    },
+    {
+     "word": " fuck",
+     "start": 52.48,
+     "end": 52.86
+    },
+    {
+     "word": " you,",
+     "start": 52.86,
+     "end": 53.06
+    },
+    {
+     "word": " but",
+     "start": 53.08,
+     "end": 53.2
+    },
+    {
+     "word": " I've",
+     "start": 53.2,
+     "end": 53.34
+    },
+    {
+     "word": " been",
+     "start": 53.34,
+     "end": 53.4
+    },
+    {
+     "word": " on",
+     "start": 53.4,
+     "end": 53.56
+    },
+    {
+     "word": " them",
+     "start": 53.56,
+     "end": 53.72
+    },
+    {
+     "word": " fucking",
+     "start": 53.72,
+     "end": 54.02
+    },
+    {
+     "word": " hormones",
+     "start": 54.02,
+     "end": 54.86
+    },
+    {
+     "word": " and",
+     "start": 54.86,
+     "end": 55.18
+    },
+    {
+     "word": " shit",
+     "start": 55.18,
+     "end": 55.5
+    },
+    {
+     "word": " My",
+     "start": 56.52,
+     "end": 56.92
+    },
+    {
+     "word": " clip",
+     "start": 56.92,
+     "end": 57.18
+    },
+    {
+     "word": " grew",
+     "start": 57.18,
+     "end": 57.42
+    },
+    {
+     "word": " the",
+     "start": 57.42,
+     "end": 57.56
+    },
+    {
+     "word": " size",
+     "start": 57.56,
+     "end": 57.86
+    },
+    {
+     "word": " of",
+     "start": 57.86,
+     "end": 58.02
+    }
+   ],
+   "metrics": {
+    "motion": 0.5621527777777777,
+    "motion_p90": 0.7726111111111111,
+    "static_share": 0.017167381974248927,
+    "peak_db": 17.292686462402344,
+    "level_db": -36.056129455566406
+   },
+   "silence": []
+  },
+  "chat-2963646800-494": {
+   "id": "chat-2963646800-494",
+   "url": "https://www.twitch.tv/videos/2963646800",
+   "section": [
+    22189.448444,
+    22245.448444
+   ],
+   "kind": "chat",
+   "views": 35,
+   "title": "",
+   "vod": "2963646800",
+   "vod_t": 22189.448444,
+   "group": "en",
+   "login": "yourragegaming",
+   "name": "yourragegaming",
+   "viewers": 8798,
+   "chat_score": 2.69,
+   "found_at": "2026-12-20T08:37:26.073296+00:00",
+   "spike_at": "2026-12-20T08:34:53.448444+00:00",
+   "chat": [
+    "8x gg",
+    "3x OMG",
+    "2x pfft",
+    "?",
+    "Wasting time mud",
+    "LOL",
+    "damn",
+    "son ͏",
+    "FOLK",
+    "bro",
+    "GET THE SAFE"
+   ],
+   "source": "cut from the live stream at a chat spike: 35 chatters in 15 s, 2.7x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-20T08:38:11.618767+00:00",
+   "cam": [
+    1488,
+    781,
+    424,
+    298
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 65.9,
+   "words": [
+    {
+     "word": " Which",
+     "start": 8.14,
+     "end": 8.24
+    },
+    {
+     "word": " mantle",
+     "start": 8.24,
+     "end": 8.5
+    },
+    {
+     "word": " person",
+     "start": 8.5,
+     "end": 8.84
+    },
+    {
+     "word": " on",
+     "start": 8.84,
+     "end": 9.1
+    },
+    {
+     "word": " the",
+     "start": 9.1,
+     "end": 9.24
+    },
+    {
+     "word": " planet?",
+     "start": 9.24,
+     "end": 9.64
+    },
+    {
+     "word": " Maybe.",
+     "start": 10.04,
+     "end": 10.22
+    },
+    {
+     "word": " Out.",
+     "start": 17.84,
+     "end": 18.24
+    },
+    {
+     "word": " Get",
+     "start": 18.76,
+     "end": 18.96
+    },
+    {
+     "word": " out.",
+     "start": 18.96,
+     "end": 19.26
+    },
+    {
+     "word": " Hey,",
+     "start": 19.3,
+     "end": 19.48
+    },
+    {
+     "word": " we're",
+     "start": 19.66,
+     "end": 19.8
+    },
+    {
+     "word": " not",
+     "start": 19.8,
+     "end": 19.86
+    },
+    {
+     "word": " doing",
+     "start": 19.86,
+     "end": 20.06
+    },
+    {
+     "word": " that.",
+     "start": 20.06,
+     "end": 20.36
+    },
+    {
+     "word": " Fuck",
+     "start": 56.76,
+     "end": 57.16
+    },
+    {
+     "word": " the",
+     "start": 57.16,
+     "end": 57.34
+    },
+    {
+     "word": " safe",
+     "start": 57.34,
+     "end": 57.52
+    },
+    {
+     "word": " call.",
+     "start": 57.52,
+     "end": 57.72
+    },
+    {
+     "word": " Let's",
+     "start": 57.84,
+     "end": 57.92
+    },
+    {
+     "word": " just",
+     "start": 57.92,
+     "end": 58.0
+    },
+    {
+     "word": " get",
+     "start": 58.0,
+     "end": 58.16
+    },
+    {
+     "word": " it.",
+     "start": 58.16,
+     "end": 58.32
+    },
+    {
+     "word": " I",
+     "start": 65.14,
+     "end": 65.54
+    },
+    {
+     "word": " was",
+     "start": 65.54,
+     "end": 65.7
+    },
+    {
+     "word": " like",
+     "start": 65.7,
+     "end": 65.7
+    },
+    {
+     "word": "-",
+     "start": 65.7,
+     "end": 65.7
+    }
+   ],
+   "metrics": {
+    "motion": 0.5514074074074073,
+    "motion_p90": 0.8109851851851853,
+    "static_share": 0.019083969465648856,
+    "peak_db": 7.296905517578125,
+    "level_db": -43.231605529785156
+   },
+   "silence": []
+  },
+  "chat-2963646800-477": {
+   "id": "chat-2963646800-477",
+   "url": "https://www.twitch.tv/videos/2963646800",
+   "section": [
+    21434.696218,
+    21490.696218
+   ],
+   "kind": "chat",
+   "views": 39,
+   "title": "",
+   "vod": "2963646800",
+   "vod_t": 21434.696218,
+   "group": "en",
+   "login": "yourragegaming",
+   "name": "yourragegaming",
+   "viewers": 8798,
+   "chat_score": 2.69,
+   "found_at": "2026-12-20T08:37:26.227527+00:00",
+   "spike_at": "2026-12-20T08:22:18.696218+00:00",
+   "chat": [
+    "2x pfft",
+    "2x weak ass savings",
+    "2x BROKE",
+    "soneybun",
+    "Broke asf",
+    "Lmao you still gon need 1.5",
+    "Does he know sobb",
+    "LOL",
+    "500k out of 2mil gg",
+    "1/4th done",
+    "Add more money"
+   ],
+   "source": "cut from the live stream at a chat spike: 39 chatters in 15 s, 2.7x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-20T08:38:31.094696+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 63.4,
+   "words": [
+    {
+     "word": " We're",
+     "start": 0.0,
+     "end": 0.2
+    },
+    {
+     "word": " not",
+     "start": 0.2,
+     "end": 0.3
+    },
+    {
+     "word": " violent",
+     "start": 0.3,
+     "end": 0.7
+    },
+    {
+     "word": " fucking",
+     "start": 0.7,
+     "end": 1.1
+    },
+    {
+     "word": " creatures.",
+     "start": 1.1,
+     "end": 2.14
+    },
+    {
+     "word": " I'm",
+     "start": 5.61,
+     "end": 6.05
+    },
+    {
+     "word": " actually",
+     "start": 6.05,
+     "end": 6.19
+    },
+    {
+     "word": " so",
+     "start": 6.19,
+     "end": 6.39
+    },
+    {
+     "word": " happy.",
+     "start": 6.39,
+     "end": 6.63
+    },
+    {
+     "word": " I'm",
+     "start": 6.95,
+     "end": 7.39
+    },
+    {
+     "word": " actually",
+     "start": 7.39,
+     "end": 7.57
+    },
+    {
+     "word": " so",
+     "start": 7.57,
+     "end": 7.81
+    },
+    {
+     "word": " happy!",
+     "start": 7.81,
+     "end": 8.21
+    },
+    {
+     "word": " Well,",
+     "start": 8.97,
+     "end": 9.41
+    },
+    {
+     "word": " we",
+     "start": 9.49,
+     "end": 9.69
+    },
+    {
+     "word": " did",
+     "start": 9.69,
+     "end": 9.81
+    },
+    {
+     "word": " a",
+     "start": 9.81,
+     "end": 9.91
+    },
+    {
+     "word": " lot",
+     "start": 9.91,
+     "end": 10.05
+    },
+    {
+     "word": " of",
+     "start": 10.05,
+     "end": 10.17
+    },
+    {
+     "word": " shooting",
+     "start": 10.17,
+     "end": 10.37
+    },
+    {
+     "word": " of",
+     "start": 10.37,
+     "end": 10.77
+    },
+    {
+     "word": " the",
+     "start": 10.77,
+     "end": 10.85
+    },
+    {
+     "word": " ACLs,",
+     "start": 10.85,
+     "end": 12.03
+    },
+    {
+     "word": " so.",
+     "start": 12.03,
+     "end": 12.17
+    },
+    {
+     "word": " Nigga,",
+     "start": 23.79,
+     "end": 24.15
+    },
+    {
+     "word": " you",
+     "start": 24.37,
+     "end": 24.61
+    },
+    {
+     "word": " could",
+     "start": 24.61,
+     "end": 24.79
+    },
+    {
+     "word": " be",
+     "start": 24.79,
+     "end": 25.15
+    },
+    {
+     "word": " a",
+     "start": 25.15,
+     "end": 25.33
+    },
+    {
+     "word": " real",
+     "start": 25.33,
+     "end": 25.61
+    },
+    {
+     "word": " dad.",
+     "start": 25.61,
+     "end": 26.01
+    },
+    {
+     "word": " Fuck",
+     "start": 26.55,
+     "end": 26.89
+    },
+    {
+     "word": " you",
+     "start": 26.89,
+     "end": 27.05
+    },
+    {
+     "word": " about",
+     "start": 27.05,
+     "end": 27.35
+    },
+    {
+     "word": " that.",
+     "start": 27.35,
+     "end": 27.55
+    },
+    {
+     "word": " You",
+     "start": 31.09,
+     "end": 31.53
+    },
+    {
+     "word": " still",
+     "start": 31.53,
+     "end": 31.97
+    },
+    {
+     "word": " broke?",
+     "start": 31.97,
+     "end": 32.23
+    },
+    {
+     "word": " Oh,",
+     "start": 32.39,
+     "end": 32.49
+    },
+    {
+     "word": " I'm",
+     "start": 32.51,
+     "end": 32.67
+    },
+    {
+     "word": " broke.",
+     "start": 32.67,
+     "end": 32.87
+    },
+    {
+     "word": " I",
+     "start": 33.03,
+     "end": 33.09
+    },
+    {
+     "word": " got",
+     "start": 33.09,
+     "end": 33.21
+    },
+    {
+     "word": " 300k",
+     "start": 33.21,
+     "end": 33.85
+    },
+    {
+     "word": " in",
+     "start": 33.85,
+     "end": 33.97
+    },
+    {
+     "word": " the",
+     "start": 33.97,
+     "end": 34.09
+    },
+    {
+     "word": " bank.",
+     "start": 34.09,
+     "end": 34.35
+    },
+    {
+     "word": " Plus",
+     "start": 34.73,
+     "end": 35.13
+    },
+    {
+     "word": " what",
+     "start": 35.13,
+     "end": 35.29
+    },
+    {
+     "word": " else",
+     "start": 35.29,
+     "end": 35.41
+    },
+    {
+     "word": " I",
+     "start": 35.41,
+     "end": 35.53
+    },
+    {
+     "word": " got?",
+     "start": 35.53,
+     "end": 35.67
+    },
+    {
+     "word": " Broke",
+     "start": 35.81,
+     "end": 35.99
+    },
+    {
+     "word": "-ass",
+     "start": 35.99,
+     "end": 36.11
+    },
+    {
+     "word": " nigga.",
+     "start": 36.11,
+     "end": 36.39
+    },
+    {
+     "word": " I",
+     "start": 42.02,
+     "end": 42.18
+    },
+    {
+     "word": " had",
+     "start": 42.18,
+     "end": 42.28
+    },
+    {
+     "word": " 372",
+     "start": 42.28,
+     "end": 43.02
+    },
+    {
+     "word": " in",
+     "start": 43.02,
+     "end": 43.1
+    },
+    {
+     "word": " the",
+     "start": 43.1,
+     "end": 43.2
+    },
+    {
+     "word": " bank",
+     "start": 43.2,
+     "end": 43.62
+    },
+    {
+     "word": " and",
+     "start": 43.62,
+     "end": 43.98
+    },
+    {
+     "word": " 500",
+     "start": 43.98,
+     "end": 44.38
+    },
+    {
+     "word": ",000",
+     "start": 44.38,
+     "end": 44.96
+    },
+    {
+     "word": " in",
+     "start": 44.96,
+     "end": 45.06
+    },
+    {
+     "word": " my",
+     "start": 45.06,
+     "end": 45.2
+    },
+    {
+     "word": " kid's",
+     "start": 45.2,
+     "end": 45.54
+    },
+    {
+     "word": " savings.",
+     "start": 45.54,
+     "end": 45.86
+    },
+    {
+     "word": " Whole",
+     "start": 45.86,
+     "end": 46.48
+    },
+    {
+     "word": "-ass",
+     "start": 46.48,
+     "end": 46.74
+    },
+    {
+     "word": " nigga!",
+     "start": 46.74,
+     "end": 47.46
+    },
+    {
+     "word": " Fucking",
+     "start": 51.52,
+     "end": 51.94
+    },
+    {
+     "word": " typing",
+     "start": 51.94,
+     "end": 52.34
+    },
+    {
+     "word": " fast",
+     "start": 52.34,
+     "end": 52.76
+    },
+    {
+     "word": " and",
+     "start": 52.76,
+     "end": 52.96
+    },
+    {
+     "word": " a",
+     "start": 52.96,
+     "end": 53.06
+    },
+    {
+     "word": " bitch.",
+     "start": 53.06,
+     "end": 53.34
+    }
+   ],
+   "metrics": {
+    "motion": 0.32090277777777776,
+    "motion_p90": 0.6326250000000002,
+    "static_share": 0.11857707509881422,
+    "peak_db": 25.76088523864746,
+    "level_db": -43.06322479248047
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -6217,7 +7599,8 @@
    "volume": -18.2,
    "seconds": 21.1,
    "sent": {
-    "tiktok": "2026-12-19T16:16:31.435499+00:00"
+    "tiktok": "2026-12-19T16:16:31.435499+00:00",
+    "youtube": "2026-12-20T08:17:23.779128+00:00"
    },
    "sent_at": "2026-12-19T23:09:02.624469+00:00",
    "earlier": [
@@ -6231,6 +7614,6 @@
    "tries": 1
   }
  },
- "checked_n": 2741,
+ "checked_n": 2744,
  "check_errors": {}
 }
