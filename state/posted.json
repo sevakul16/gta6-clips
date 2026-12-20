@@ -3337,11 +3337,11 @@
    "settled": true
   },
   "DaintyEndearingFiddleheadsChocolateRain-DAntBYcGD0dwitB-": {
-   "at": "2026-12-19T23:08:55.552086+00:00",
+   "at": "2026-12-20T16:02:38.817535+00:00",
    "ok": true,
    "profile": "gta6en",
    "platforms": [
-    "tiktok"
+    "youtube"
    ],
    "shelf": true,
    "login": "ohnepixel",
@@ -3353,14 +3353,34 @@
    "vod": "2945234870",
    "vod_t": 9850,
    "hook": "Not paying 6k",
-   "request_id": "2dacb8606cf5496d9717f08a10a4585b",
-   "result": [
+   "request_id": "44df618f2345466cb5d2dd97d062fde9",
+   "earlier": [
     {
+     "at": "2026-12-19T23:08:55.552086+00:00",
+     "profile": "gta6en",
      "platform": "tiktok",
-     "success": true,
-     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7721156113747545383"
+     "success": true
     }
    ]
+  },
+  "chat-2946117004-155": {
+   "at": "2026-12-20T16:02:03.514060+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok"
+   ],
+   "shelf": true,
+   "login": "cohhcarnage",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2946117004",
+   "kind": "chat",
+   "score": 6,
+   "caption": "Can you just jump off a radio tower and use a parachute? Apparently not 💀",
+   "vod": "2946117004",
+   "vod_t": 6951.963964,
+   "hook": "Can I just jump?",
+   "request_id": "5db85ed6e4a64725aef597e50dc8f3d2"
   }
  },
  "rejected": {
@@ -5784,7 +5804,11 @@
    "cover": "cohhcarnage_46117004-155_cover.jpg",
    "cover_ms": 200,
    "volume": -18.3,
-   "seconds": 20.1
+   "seconds": 20.1,
+   "sent": {
+    "tiktok": "2026-12-20T16:02:03.514060+00:00"
+   },
+   "sent_at": "2026-12-20T16:02:03.514060+00:00"
   },
   "DaintyEndearingFiddleheadsChocolateRain-DAntBYcGD0dwitB-": {
    "artifact": "shelf-46688069634",
@@ -5809,9 +5833,18 @@
    "volume": -18.2,
    "seconds": 21.1,
    "sent": {
-    "tiktok": "2026-12-19T23:08:55.552086+00:00"
+    "tiktok": "2026-12-19T23:08:55.552086+00:00",
+    "youtube": "2026-12-20T16:02:38.817535+00:00"
    },
-   "sent_at": "2026-12-19T23:08:55.552086+00:00"
+   "sent_at": "2026-12-20T16:02:38.817535+00:00",
+   "earlier": [
+    {
+     "at": "2026-12-19T23:08:55.552086+00:00",
+     "profile": "gta6en",
+     "platform": "tiktok",
+     "success": true
+    }
+   ]
   }
  },
  "checked_n": 2760,
