@@ -3446,11 +3446,11 @@
    ]
   },
   "chat-2945260000-260": {
-   "at": "2026-12-21T16:02:19.368647+00:00",
+   "at": "2026-12-21T23:01:53.716744+00:00",
    "ok": true,
    "profile": "gta6en",
    "platforms": [
-    "tiktok"
+    "youtube"
    ],
    "shelf": true,
    "login": "elajjaz",
@@ -3462,14 +3462,34 @@
    "vod": "2945260000",
    "vod_t": 11680.267242,
    "hook": "I would never",
-   "request_id": "0aea6621efeb4471bcecdf0e7a4b8239",
-   "result": [
+   "request_id": "956e01aa05e446949764ce12583e6fb9",
+   "earlier": [
     {
+     "at": "2026-12-21T16:02:19.368647+00:00",
+     "profile": "gta6en",
      "platform": "tiktok",
-     "success": true,
-     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7721788371495963937"
+     "success": true
     }
    ]
+  },
+  "chat-2945209307-324": {
+   "at": "2026-12-21T23:01:31.323373+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok"
+   ],
+   "shelf": true,
+   "login": "cohhcarnage",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2945209307",
+   "kind": "chat",
+   "score": 6,
+   "caption": "Clean robbery. Then the getaway partner just stood there 🚗💀",
+   "vod": "2945209307",
+   "vod_t": 14550.218457,
+   "hook": "Lou, get in!",
+   "request_id": "d840c664bd874becbc0506fcdb40adb9"
   }
  },
  "rejected": {
@@ -4426,7 +4446,557 @@
    "vod_t": 4969.708431
   }
  },
- "pending": {},
+ "pending": {
+  "chat-2965170062-269": {
+   "id": "chat-2965170062-269",
+   "url": "https://www.twitch.tv/videos/2965170062",
+   "section": [
+    12097.858735,
+    12153.858735
+   ],
+   "kind": "chat",
+   "views": 41,
+   "title": "",
+   "vod": "2965170062",
+   "vod_t": 12097.858735,
+   "group": "en",
+   "login": "stormfall33",
+   "name": "Stormfall33",
+   "viewers": 3378,
+   "chat_score": 3.42,
+   "found_at": "2026-12-21T23:00:32.270966+00:00",
+   "spike_at": "2026-12-21T22:58:24.858735+00:00",
+   "chat": [
+    "7x PEPW",
+    "5x o",
+    "3x YES",
+    "2x sus",
+    "2x YEP",
+    "2x Sisi",
+    "Uh oh..",
+    "vampya1EAT",
+    "shoot that man NOW",
+    "Susge",
+    "PLEAD THE FIFTH",
+    "we killed a million people",
+    "NOTED",
+    "lol"
+   ],
+   "source": "cut from the live stream at a chat spike: 41 chatters in 15 s, 3.4x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-21T23:01:11.321938+00:00",
+   "cam": [
+    1319,
+    519,
+    600,
+    422
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 64.0,
+   "words": [
+    {
+     "word": " Who",
+     "start": 0.88,
+     "end": 1.24
+    },
+    {
+     "word": " did",
+     "start": 1.24,
+     "end": 1.3
+    },
+    {
+     "word": " he",
+     "start": 1.3,
+     "end": 1.78
+    },
+    {
+     "word": " just",
+     "start": 1.78,
+     "end": 2.02
+    },
+    {
+     "word": " call?",
+     "start": 2.02,
+     "end": 2.3
+    },
+    {
+     "word": " Because",
+     "start": 3.58,
+     "end": 3.68
+    },
+    {
+     "word": " it",
+     "start": 3.68,
+     "end": 3.8
+    },
+    {
+     "word": " wasn't",
+     "start": 3.8,
+     "end": 4.16
+    },
+    {
+     "word": " him.",
+     "start": 4.16,
+     "end": 5.0
+    },
+    {
+     "word": " It's",
+     "start": 7.76,
+     "end": 9.16
+    },
+    {
+     "word": " not",
+     "start": 9.16,
+     "end": 9.4
+    },
+    {
+     "word": " easy.",
+     "start": 9.4,
+     "end": 19.72
+    },
+    {
+     "word": " It's",
+     "start": 19.98,
+     "end": 20.26
+    },
+    {
+     "word": " not",
+     "start": 20.26,
+     "end": 20.26
+    },
+    {
+     "word": " easy.",
+     "start": 20.26,
+     "end": 29.4
+    },
+    {
+     "word": " Your",
+     "start": 35.0,
+     "end": 35.14
+    },
+    {
+     "word": " clothes",
+     "start": 35.14,
+     "end": 35.14
+    },
+    {
+     "word": " will",
+     "start": 35.14,
+     "end": 35.24
+    },
+    {
+     "word": " not",
+     "start": 35.24,
+     "end": 35.42
+    },
+    {
+     "word": " be",
+     "start": 35.42,
+     "end": 35.54
+    },
+    {
+     "word": " included",
+     "start": 35.54,
+     "end": 35.96
+    },
+    {
+     "word": " in",
+     "start": 35.96,
+     "end": 36.22
+    },
+    {
+     "word": " this",
+     "start": 36.22,
+     "end": 36.38
+    },
+    {
+     "word": " deal.",
+     "start": 36.38,
+     "end": 36.6
+    },
+    {
+     "word": " So",
+     "start": 36.78,
+     "end": 36.78
+    },
+    {
+     "word": " unless",
+     "start": 36.78,
+     "end": 37.22
+    },
+    {
+     "word": " you",
+     "start": 37.22,
+     "end": 37.36
+    },
+    {
+     "word": " want",
+     "start": 37.36,
+     "end": 37.48
+    },
+    {
+     "word": " to",
+     "start": 37.48,
+     "end": 37.54
+    },
+    {
+     "word": " finger",
+     "start": 37.54,
+     "end": 37.84
+    },
+    {
+     "word": " bang",
+     "start": 37.84,
+     "end": 38.08
+    },
+    {
+     "word": " another",
+     "start": 38.08,
+     "end": 38.3
+    },
+    {
+     "word": " senator",
+     "start": 38.3,
+     "end": 38.7
+    },
+    {
+     "word": " or",
+     "start": 38.7,
+     "end": 38.96
+    },
+    {
+     "word": " whatever",
+     "start": 38.96,
+     "end": 39.14
+    },
+    {
+     "word": " you",
+     "start": 39.14,
+     "end": 39.28
+    },
+    {
+     "word": " had",
+     "start": 39.28,
+     "end": 39.38
+    },
+    {
+     "word": " to",
+     "start": 39.38,
+     "end": 39.44
+    },
+    {
+     "word": " do",
+     "start": 39.44,
+     "end": 39.58
+    },
+    {
+     "word": " to",
+     "start": 39.58,
+     "end": 39.68
+    },
+    {
+     "word": " get",
+     "start": 39.68,
+     "end": 39.84
+    },
+    {
+     "word": " in",
+     "start": 39.84,
+     "end": 39.98
+    },
+    {
+     "word": " here.",
+     "start": 39.98,
+     "end": 40.2
+    },
+    {
+     "word": " Wait,",
+     "start": 40.26,
+     "end": 40.4
+    },
+    {
+     "word": " is",
+     "start": 40.46,
+     "end": 40.56
+    },
+    {
+     "word": " he",
+     "start": 40.56,
+     "end": 40.66
+    },
+    {
+     "word": " saying",
+     "start": 40.66,
+     "end": 40.86
+    },
+    {
+     "word": " write",
+     "start": 40.86,
+     "end": 41.58
+    },
+    {
+     "word": " down",
+     "start": 41.58,
+     "end": 42.02
+    },
+    {
+     "word": " everything",
+     "start": 42.02,
+     "end": 42.52
+    },
+    {
+     "word": " you've",
+     "start": 42.52,
+     "end": 43.06
+    },
+    {
+     "word": " done?",
+     "start": 43.06,
+     "end": 43.3
+    },
+    {
+     "word": " Now",
+     "start": 43.9,
+     "end": 44.1
+    },
+    {
+     "word": " Sandy's",
+     "start": 44.1,
+     "end": 44.58
+    },
+    {
+     "word": " going",
+     "start": 44.58,
+     "end": 44.68
+    },
+    {
+     "word": " to",
+     "start": 44.68,
+     "end": 44.74
+    },
+    {
+     "word": " take",
+     "start": 44.74,
+     "end": 44.94
+    },
+    {
+     "word": " it",
+     "start": 44.94,
+     "end": 45.04
+    },
+    {
+     "word": " from",
+     "start": 45.04,
+     "end": 45.2
+    },
+    {
+     "word": " here,",
+     "start": 45.2,
+     "end": 45.54
+    },
+    {
+     "word": " start",
+     "start": 46.02,
+     "end": 46.64
+    },
+    {
+     "word": " at",
+     "start": 46.64,
+     "end": 46.76
+    },
+    {
+     "word": " the",
+     "start": 46.76,
+     "end": 46.8
+    },
+    {
+     "word": " beginning.",
+     "start": 46.8,
+     "end": 47.1
+    },
+    {
+     "word": " Don't",
+     "start": 47.86,
+     "end": 48.1
+    },
+    {
+     "word": " do",
+     "start": 48.1,
+     "end": 48.32
+    },
+    {
+     "word": " that.",
+     "start": 48.32,
+     "end": 48.58
+    },
+    {
+     "word": " And",
+     "start": 48.86,
+     "end": 49.1
+    },
+    {
+     "word": " go",
+     "start": 49.1,
+     "end": 49.34
+    },
+    {
+     "word": " slow.",
+     "start": 49.34,
+     "end": 49.7
+    },
+    {
+     "word": " He's",
+     "start": 50.44,
+     "end": 50.72
+    },
+    {
+     "word": " not",
+     "start": 50.72,
+     "end": 50.82
+    },
+    {
+     "word": " so",
+     "start": 50.82,
+     "end": 51.0
+    },
+    {
+     "word": " smart.",
+     "start": 51.0,
+     "end": 51.3
+    },
+    {
+     "word": " You",
+     "start": 52.42,
+     "end": 52.7
+    },
+    {
+     "word": " got",
+     "start": 52.7,
+     "end": 52.86
+    },
+    {
+     "word": " this?",
+     "start": 52.86,
+     "end": 53.06
+    },
+    {
+     "word": " Yeah.",
+     "start": 53.44,
+     "end": 53.52
+    },
+    {
+     "word": " Do",
+     "start": 53.58,
+     "end": 53.76
+    },
+    {
+     "word": " not",
+     "start": 53.76,
+     "end": 54.08
+    },
+    {
+     "word": " do",
+     "start": 54.08,
+     "end": 54.44
+    },
+    {
+     "word": " that.",
+     "start": 54.44,
+     "end": 54.74
+    },
+    {
+     "word": " Great.",
+     "start": 56.8,
+     "end": 57.24
+    },
+    {
+     "word": " What",
+     "start": 57.6,
+     "end": 57.82
+    },
+    {
+     "word": " kind",
+     "start": 57.82,
+     "end": 59.22
+    },
+    {
+     "word": " of",
+     "start": 59.22,
+     "end": 59.44
+    },
+    {
+     "word": " idiot",
+     "start": 59.44,
+     "end": 59.7
+    },
+    {
+     "word": " would",
+     "start": 59.7,
+     "end": 60.08
+    },
+    {
+     "word": " believe",
+     "start": 60.08,
+     "end": 60.52
+    },
+    {
+     "word": " that?",
+     "start": 60.52,
+     "end": 61.0
+    },
+    {
+     "word": " From",
+     "start": 61.26,
+     "end": 61.32
+    },
+    {
+     "word": " the",
+     "start": 61.32,
+     "end": 61.4
+    },
+    {
+     "word": " beginning.",
+     "start": 61.4,
+     "end": 61.58
+    },
+    {
+     "word": " Call",
+     "start": 62.42,
+     "end": 62.66
+    },
+    {
+     "word": " me",
+     "start": 62.66,
+     "end": 62.76
+    },
+    {
+     "word": " when",
+     "start": 62.76,
+     "end": 62.86
+    },
+    {
+     "word": " they're",
+     "start": 62.86,
+     "end": 62.92
+    },
+    {
+     "word": " done.",
+     "start": 62.92,
+     "end": 63.06
+    }
+   ],
+   "metrics": {
+    "motion": 0.2716491563196434,
+    "motion_p90": 0.575214899713467,
+    "static_share": 0.00392156862745098,
+    "peak_db": 10.206363677978516,
+    "level_db": -37.24174880981445
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -5512,7 +6082,11 @@
    "cover": "cohhcarnage_45209307-324_cover.jpg",
    "cover_ms": 200,
    "volume": -17.9,
-   "seconds": 23.1
+   "seconds": 23.1,
+   "sent": {
+    "tiktok": "2026-12-21T23:01:31.323373+00:00"
+   },
+   "sent_at": "2026-12-21T23:01:31.323373+00:00"
   },
   "chat-2945260000-260": {
    "artifact": "shelf-46480576325",
@@ -5540,9 +6114,18 @@
    "volume": -18.1,
    "seconds": 24.1,
    "sent": {
-    "tiktok": "2026-12-21T16:02:19.368647+00:00"
+    "tiktok": "2026-12-21T16:02:19.368647+00:00",
+    "youtube": "2026-12-21T23:01:53.716744+00:00"
    },
-   "sent_at": "2026-12-21T16:02:19.368647+00:00"
+   "sent_at": "2026-12-21T23:01:53.716744+00:00",
+   "earlier": [
+    {
+     "at": "2026-12-21T16:02:19.368647+00:00",
+     "profile": "gta6en",
+     "platform": "tiktok",
+     "success": true
+    }
+   ]
   },
   "chat-2945510375-439": {
    "artifact": "shelf-46558121719",
@@ -5584,6 +6167,6 @@
    ]
   }
  },
- "checked_n": 2791,
+ "checked_n": 2792,
  "check_errors": {}
 }
