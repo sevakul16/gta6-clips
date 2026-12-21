@@ -4370,7 +4370,65 @@
    "vod_t": 21001.144588
   }
  },
- "pending": {},
+ "pending": {
+  "chat-2964805713-523": {
+   "id": "chat-2964805713-523",
+   "url": "https://www.twitch.tv/videos/2964805713",
+   "section": [
+    23500.056139,
+    23556.056139
+   ],
+   "kind": "chat",
+   "views": 52,
+   "title": "",
+   "vod": "2964805713",
+   "vod_t": 23500.056139,
+   "group": "en",
+   "login": "peter",
+   "name": "Peter",
+   "viewers": 3980,
+   "chat_score": 3.59,
+   "found_at": "2026-12-21T17:06:24.491787+00:00",
+   "spike_at": "2026-12-21T16:48:37.056139+00:00",
+   "chat": [
+    "10x om",
+    "6x LUL",
+    "6x lol",
+    "5x ICANT",
+    "2x LO",
+    "Cinema",
+    "OH JASON",
+    "jasons lookin like that old serial killer LUL",
+    "This song is suach a mood sometimes LUL",
+    "premierHAHAHA",
+    "feaky lucia",
+    "om ͏",
+    "That was Haunting"
+   ],
+   "source": "cut from the live stream at a chat spike: 52 chatters in 15 s, 3.6x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-21T17:06:50.914691+00:00",
+   "cam": [
+    1445,
+    699,
+    474,
+    333
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.4,
+   "words": [],
+   "metrics": {
+    "motion": 0.5222809667673716,
+    "motion_p90": 0.6776132930513595,
+    "static_share": 0.04888888888888889,
+    "peak_db": 7.657571792602539,
+    "level_db": -24.23019027709961
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -5528,6 +5586,6 @@
    ]
   }
  },
- "checked_n": 2784,
+ "checked_n": 2785,
  "check_errors": {}
 }
