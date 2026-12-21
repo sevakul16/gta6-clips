@@ -3434,6 +3434,15 @@
      "platform": "tiktok",
      "success": true
     }
+   ],
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "https://www.youtube.com/watch?v=MbkP8rOIN1o",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    }
    ]
   },
   "chat-2945260000-260": {
@@ -3453,7 +3462,14 @@
    "vod": "2945260000",
    "vod_t": 11680.267242,
    "hook": "I would never",
-   "request_id": "0aea6621efeb4471bcecdf0e7a4b8239"
+   "request_id": "0aea6621efeb4471bcecdf0e7a4b8239",
+   "result": [
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7721788371495963937"
+    }
+   ]
   }
  },
  "rejected": {
@@ -4359,14 +4375,7 @@
  "no_vod": {},
  "holds": {
   "gta6": {},
-  "gta6en": {
-   "youtube": {
-    "until": "2026-12-21T08:10:00+00:00",
-    "why": "youtube_project_daily_upload_limit",
-    "strikes": 1,
-    "post": "2026-12-20T23:03:35.995849+00:00"
-   }
-  }
+  "gta6en": {}
  },
  "shelf": {
   "chat-2934872080-304": {
