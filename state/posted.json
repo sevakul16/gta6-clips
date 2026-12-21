@@ -3405,7 +3405,7 @@
      "error_code": "youtube_project_daily_upload_limit"
     }
    ],
-   "retry_asked": "2026-12-21T06:20:02.635897+00:00",
+   "retry_asked": "2026-12-21T07:02:29.993654+00:00",
    "settled": true,
    "error": "youtube_project_daily_upload_limit"
   },
@@ -4356,64 +4356,17 @@
    "kind": "chat",
    "vod": "2964623201",
    "vod_t": 9561.196083
-  }
- },
- "pending": {
+  },
   "chat-2964503833-467": {
-   "id": "chat-2964503833-467",
-   "url": "https://www.twitch.tv/videos/2964503833",
-   "section": [
-    21001.144588,
-    21057.144588
-   ],
-   "kind": "chat",
-   "views": 44,
-   "title": "",
-   "vod": "2964503833",
-   "vod_t": 21001.144588,
-   "group": "en",
+   "at": "2026-12-21T07:22:38.933338+00:00",
+   "why": "editor: 4/10, smoking supercar crashes on the highway, catches fire and the hero bails out; ordinary crash with no setup and no words from the streamer",
    "login": "gingy",
-   "name": "Gingy",
-   "viewers": 4166,
-   "chat_score": 7.33,
-   "found_at": "2026-12-21T06:18:27.899572+00:00",
-   "spike_at": "2026-12-21T06:09:20.144588+00:00",
-   "chat": [
-    "2x Welp",
-    "2x o7",
-    "gg",
-    "SIGNAL GG!!",
-    "It’s fineeeeee",
-    "U gon bow up",
-    "bye car",
-    "ur dead",
-    "Pause and try",
-    "No"
-   ],
-   "source": "cut from the live stream at a chat spike: 44 chatters in 15 s, 7.3x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
-   "at": "2026-12-21T06:18:59.693038+00:00",
-   "cam": [
-    1575,
-    581,
-    294,
-    206
-   ],
-   "size": [
-    1920,
-    1080
-   ],
-   "dur": 57.0,
-   "words": [],
-   "metrics": {
-    "motion": 0.45412186379928315,
-    "motion_p90": 0.6559713261648746,
-    "static_share": 0.00881057268722467,
-    "peak_db": 7.30229377746582,
-    "level_db": -33.64419937133789
-   },
-   "silence": []
+   "kind": "chat",
+   "vod": "2964503833",
+   "vod_t": 21001.144588
   }
  },
+ "pending": {},
  "pool": {},
  "no_vod": {},
  "holds": {
