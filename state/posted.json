@@ -3478,7 +3478,7 @@
      "error_code": "youtube_project_daily_upload_limit"
     }
    ],
-   "retry_asked": "2026-12-22T00:11:29.199093+00:00",
+   "retry_asked": "2026-12-22T00:54:21.690623+00:00",
    "settled": true,
    "error": "youtube_project_daily_upload_limit"
   },
@@ -5091,6 +5091,584 @@
     "level_db": -33.426273345947266
    },
    "silence": []
+  },
+  "chat-2965170062-443": {
+   "id": "chat-2965170062-443",
+   "url": "https://www.twitch.tv/videos/2965170062",
+   "section": [
+    19929.105042,
+    19985.105042
+   ],
+   "kind": "chat",
+   "views": 39,
+   "title": "",
+   "vod": "2965170062",
+   "vod_t": 19929.105042,
+   "group": "en",
+   "login": "stormfall33",
+   "name": "Stormfall33",
+   "viewers": 3059,
+   "chat_score": 2.6,
+   "found_at": "2026-12-22T01:14:24.325476+00:00",
+   "spike_at": "2026-12-22T01:08:56.105042+00:00",
+   "chat": [
+    "thats just leonida/florida but that the cops get called in like a second is true",
+    "@Stormfall33 you get hunted until you die basically",
+    "thats supposed to be like that cause rockstar nakes fun of de US cops",
+    "They bring out thanks",
+    "lol how good are you at the game mechanics",
+    "LVL 6 = TANKS + Hunt till Death",
+    "They go scorch earth on you",
+    "good thing you can't buy Skittles in game"
+   ],
+   "source": "cut from the live stream at a chat spike: 39 chatters in 15 s, 2.6x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-22T01:15:04.662258+00:00",
+   "cam": [
+    1344,
+    525,
+    575,
+    404
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 65.0,
+   "words": [
+    {
+     "word": " the",
+     "start": 0.75,
+     "end": 1.05
+    },
+    {
+     "word": " cops",
+     "start": 1.05,
+     "end": 1.35
+    },
+    {
+     "word": " on",
+     "start": 1.35,
+     "end": 1.57
+    },
+    {
+     "word": " you",
+     "start": 1.57,
+     "end": 1.75
+    },
+    {
+     "word": " for",
+     "start": 1.75,
+     "end": 1.97
+    },
+    {
+     "word": " literally",
+     "start": 1.97,
+     "end": 2.43
+    },
+    {
+     "word": " fucking",
+     "start": 2.43,
+     "end": 3.03
+    },
+    {
+     "word": " anything",
+     "start": 3.03,
+     "end": 3.87
+    },
+    {
+     "word": " you",
+     "start": 3.87,
+     "end": 4.77
+    },
+    {
+     "word": " bump",
+     "start": 4.77,
+     "end": 5.11
+    },
+    {
+     "word": " shoulders",
+     "start": 5.11,
+     "end": 5.47
+    },
+    {
+     "word": " with",
+     "start": 5.47,
+     "end": 5.75
+    },
+    {
+     "word": " someone",
+     "start": 5.75,
+     "end": 6.07
+    },
+    {
+     "word": " oh",
+     "start": 6.07,
+     "end": 6.65
+    },
+    {
+     "word": " my",
+     "start": 6.65,
+     "end": 6.81
+    },
+    {
+     "word": " god",
+     "start": 6.81,
+     "end": 6.99
+    },
+    {
+     "word": " this",
+     "start": 6.99,
+     "end": 7.21
+    },
+    {
+     "word": " psycho",
+     "start": 7.21,
+     "end": 7.55
+    },
+    {
+     "word": " I'm",
+     "start": 7.55,
+     "end": 7.79
+    },
+    {
+     "word": " calling",
+     "start": 7.79,
+     "end": 8.05
+    },
+    {
+     "word": " the",
+     "start": 8.05,
+     "end": 8.23
+    },
+    {
+     "word": " cops",
+     "start": 8.23,
+     "end": 8.51
+    },
+    {
+     "word": " and",
+     "start": 8.51,
+     "end": 9.35
+    },
+    {
+     "word": " then",
+     "start": 9.35,
+     "end": 9.47
+    },
+    {
+     "word": " the",
+     "start": 9.47,
+     "end": 9.57
+    },
+    {
+     "word": " cops",
+     "start": 9.57,
+     "end": 9.81
+    },
+    {
+     "word": " show",
+     "start": 9.81,
+     "end": 10.15
+    },
+    {
+     "word": " up",
+     "start": 10.15,
+     "end": 10.45
+    },
+    {
+     "word": " and",
+     "start": 10.45,
+     "end": 10.85
+    },
+    {
+     "word": " they",
+     "start": 10.85,
+     "end": 11.01
+    },
+    {
+     "word": " just",
+     "start": 11.01,
+     "end": 11.21
+    },
+    {
+     "word": " start",
+     "start": 11.21,
+     "end": 11.47
+    },
+    {
+     "word": " shooting",
+     "start": 11.47,
+     "end": 12.01
+    },
+    {
+     "word": " you",
+     "start": 12.01,
+     "end": 12.49
+    },
+    {
+     "word": " they",
+     "start": 12.49,
+     "end": 13.13
+    },
+    {
+     "word": " just",
+     "start": 13.13,
+     "end": 13.35
+    },
+    {
+     "word": " fucking",
+     "start": 13.35,
+     "end": 13.65
+    },
+    {
+     "word": " shoot",
+     "start": 13.65,
+     "end": 14.09
+    },
+    {
+     "word": " your",
+     "start": 14.09,
+     "end": 14.39
+    },
+    {
+     "word": " ass",
+     "start": 14.39,
+     "end": 14.85
+    },
+    {
+     "word": " you",
+     "start": 14.85,
+     "end": 15.67
+    },
+    {
+     "word": " get",
+     "start": 15.67,
+     "end": 16.21
+    },
+    {
+     "word": " you",
+     "start": 16.21,
+     "end": 16.45
+    },
+    {
+     "word": " rear",
+     "start": 16.45,
+     "end": 16.79
+    },
+    {
+     "word": " end",
+     "start": 16.79,
+     "end": 17.01
+    },
+    {
+     "word": " someone",
+     "start": 17.01,
+     "end": 17.35
+    },
+    {
+     "word": " like",
+     "start": 17.35,
+     "end": 17.71
+    },
+    {
+     "word": " a",
+     "start": 17.71,
+     "end": 17.89
+    },
+    {
+     "word": " tiny",
+     "start": 17.89,
+     "end": 18.25
+    },
+    {
+     "word": " little",
+     "start": 18.25,
+     "end": 18.57
+    },
+    {
+     "word": " bump",
+     "start": 18.57,
+     "end": 18.97
+    },
+    {
+     "word": " they",
+     "start": 18.97,
+     "end": 19.63
+    },
+    {
+     "word": " fucking",
+     "start": 19.63,
+     "end": 20.37
+    },
+    {
+     "word": " slide",
+     "start": 20.37,
+     "end": 21.15
+    },
+    {
+     "word": " around",
+     "start": 21.15,
+     "end": 21.61
+    },
+    {
+     "word": " and",
+     "start": 21.61,
+     "end": 22.19
+    },
+    {
+     "word": " bash",
+     "start": 22.19,
+     "end": 23.05
+    },
+    {
+     "word": " into",
+     "start": 23.05,
+     "end": 23.29
+    },
+    {
+     "word": " your",
+     "start": 23.29,
+     "end": 23.55
+    },
+    {
+     "word": " car",
+     "start": 23.55,
+     "end": 23.97
+    },
+    {
+     "word": " dude",
+     "start": 23.97,
+     "end": 24.43
+    },
+    {
+     "word": " oh",
+     "start": 24.43,
+     "end": 25.09
+    },
+    {
+     "word": " my",
+     "start": 25.09,
+     "end": 25.37
+    },
+    {
+     "word": " god",
+     "start": 25.37,
+     "end": 25.57
+    },
+    {
+     "word": " everybody's",
+     "start": 25.57,
+     "end": 26.09
+    },
+    {
+     "word": " so",
+     "start": 26.09,
+     "end": 26.31
+    },
+    {
+     "word": " aggressive",
+     "start": 26.31,
+     "end": 26.89
+    },
+    {
+     "word": " shit",
+     "start": 26.89,
+     "end": 28.29
+    },
+    {
+     "word": " man",
+     "start": 30.85,
+     "end": 31.27
+    },
+    {
+     "word": " yeah",
+     "start": 32.39,
+     "end": 32.97
+    },
+    {
+     "word": " welcome",
+     "start": 32.97,
+     "end": 33.23
+    },
+    {
+     "word": " to",
+     "start": 33.23,
+     "end": 33.41
+    },
+    {
+     "word": " Florida",
+     "start": 33.41,
+     "end": 33.75
+    },
+    {
+     "word": " I",
+     "start": 33.75,
+     "end": 34.89
+    },
+    {
+     "word": " never",
+     "start": 36.27,
+     "end": 36.55
+    },
+    {
+     "word": " got",
+     "start": 36.55,
+     "end": 36.85
+    },
+    {
+     "word": " to",
+     "start": 36.85,
+     "end": 37.09
+    },
+    {
+     "word": " the",
+     "start": 37.09,
+     "end": 37.23
+    },
+    {
+     "word": " highest",
+     "start": 37.23,
+     "end": 37.55
+    },
+    {
+     "word": " wanted",
+     "start": 37.55,
+     "end": 38.03
+    },
+    {
+     "word": " rating",
+     "start": 38.03,
+     "end": 38.37
+    },
+    {
+     "word": " though",
+     "start": 38.37,
+     "end": 38.69
+    },
+    {
+     "word": " I'm",
+     "start": 38.69,
+     "end": 39.01
+    },
+    {
+     "word": " wondering",
+     "start": 39.01,
+     "end": 39.15
+    },
+    {
+     "word": " what",
+     "start": 39.15,
+     "end": 39.33
+    },
+    {
+     "word": " happens",
+     "start": 39.33,
+     "end": 39.73
+    },
+    {
+     "word": " do",
+     "start": 39.73,
+     "end": 40.89
+    },
+    {
+     "word": " you",
+     "start": 40.89,
+     "end": 40.99
+    },
+    {
+     "word": " just",
+     "start": 40.99,
+     "end": 41.15
+    },
+    {
+     "word": " immediately",
+     "start": 41.15,
+     "end": 41.47
+    },
+    {
+     "word": " do",
+     "start": 41.47,
+     "end": 41.87
+    },
+    {
+     "word": " they",
+     "start": 41.87,
+     "end": 41.99
+    },
+    {
+     "word": " just",
+     "start": 41.99,
+     "end": 42.15
+    },
+    {
+     "word": " like",
+     "start": 42.15,
+     "end": 42.35
+    },
+    {
+     "word": " what",
+     "start": 42.35,
+     "end": 42.55
+    },
+    {
+     "word": " happens",
+     "start": 42.55,
+     "end": 42.87
+    },
+    {
+     "word": " you",
+     "start": 42.87,
+     "end": 43.05
+    },
+    {
+     "word": " they",
+     "start": 43.05,
+     "end": 44.03
+    },
+    {
+     "word": " just",
+     "start": 54.46,
+     "end": 54.6
+    },
+    {
+     "word": " fucking",
+     "start": 54.6,
+     "end": 54.88
+    },
+    {
+     "word": " nuke",
+     "start": 54.88,
+     "end": 56.12
+    },
+    {
+     "word": " they",
+     "start": 56.12,
+     "end": 56.34
+    },
+    {
+     "word": " nucleonido",
+     "start": 56.34,
+     "end": 57.06
+    },
+    {
+     "word": " it's",
+     "start": 57.06,
+     "end": 57.7
+    },
+    {
+     "word": " over",
+     "start": 57.7,
+     "end": 57.88
+    }
+   ],
+   "metrics": {
+    "motion": 0.2088050314465409,
+    "motion_p90": 0.26537735849056604,
+    "static_share": 0.0,
+    "peak_db": 6.054714202880859,
+    "level_db": -32.11394500732422
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -6270,6 +6848,6 @@
    ]
   }
  },
- "checked_n": 2802,
+ "checked_n": 2803,
  "check_errors": {}
 }
