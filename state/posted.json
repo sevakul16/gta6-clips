@@ -3515,7 +3515,7 @@
      "error_code": "youtube_project_daily_upload_limit"
     }
    ],
-   "retry_asked": "2026-12-22T22:31:09.191714+00:00",
+   "retry_asked": "2026-12-22T23:04:10.422615+00:00",
    "settled": true,
    "error": "youtube_project_daily_upload_limit"
   },
@@ -3544,6 +3544,25 @@
      "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7722159696844508455"
     }
    ]
+  },
+  "chat-2944585181-570": {
+   "at": "2026-12-22T23:04:16.495825+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok"
+   ],
+   "shelf": true,
+   "login": "shroud",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2944585181",
+   "kind": "chat",
+   "score": 6,
+   "caption": "\"Can you cheese it before it blows up?\" Traffic had another idea 🔥🚗💀",
+   "vod": "2944585181",
+   "vod_t": 25626.609969,
+   "hook": "Can you cheese it?",
+   "request_id": "b492231f810f46f39ad1bbaf44bf539e"
   }
  },
  "rejected": {
@@ -5421,7 +5440,11 @@
    "cover": "shroud_44585181-570_cover.jpg",
    "cover_ms": 200,
    "volume": -18.3,
-   "seconds": 22.1
+   "seconds": 22.1,
+   "sent": {
+    "tiktok": "2026-12-22T23:04:16.495825+00:00"
+   },
+   "sent_at": "2026-12-22T23:04:16.495825+00:00"
   },
   "chat-2944931492-124": {
    "artifact": "shelf-46350079693",
