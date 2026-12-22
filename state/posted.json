@@ -3484,7 +3484,7 @@
   },
   "chat-2945209307-324": {
    "at": "2026-12-22T16:05:12.319289+00:00",
-   "ok": true,
+   "ok": false,
    "profile": "gta6en",
    "platforms": [
     "youtube"
@@ -3507,7 +3507,17 @@
      "platform": "tiktok",
      "success": true
     }
-   ]
+   ],
+   "result": [
+    {
+     "platform": "youtube",
+     "success": false,
+     "error_code": "youtube_project_daily_upload_limit"
+    }
+   ],
+   "retry_asked": "2026-12-22T16:17:08.789542+00:00",
+   "settled": true,
+   "error": "youtube_project_daily_upload_limit"
   },
   "chat-2944931492-124": {
    "at": "2026-12-22T16:03:20.607814+00:00",
@@ -3526,7 +3536,14 @@
    "vod": "2944931492",
    "vod_t": 5567.856951,
    "hook": "The car snitched",
-   "request_id": "146d76d04545443c9454cdd995681896"
+   "request_id": "146d76d04545443c9454cdd995681896",
+   "result": [
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7722159696844508455"
+    }
+   ]
   }
  },
  "rejected": {
@@ -4386,10 +4403,10 @@
   "gta6": {},
   "gta6en": {
    "youtube": {
-    "until": "2026-12-22T08:10:00+00:00",
+    "until": "2026-12-23T08:10:00+00:00",
     "why": "youtube_project_daily_upload_limit",
-    "strikes": 1,
-    "post": "2026-12-21T23:01:53.716744+00:00"
+    "strikes": 2,
+    "post": "2026-12-22T16:05:12.319289+00:00"
    }
   }
  },
@@ -5478,8 +5495,7 @@
    "volume": -17.9,
    "seconds": 23.1,
    "sent": {
-    "tiktok": "2026-12-21T23:01:31.323373+00:00",
-    "youtube": "2026-12-22T16:05:12.319289+00:00"
+    "tiktok": "2026-12-21T23:01:31.323373+00:00"
    },
    "sent_at": "2026-12-22T16:05:12.319289+00:00",
    "earlier": [
@@ -5489,7 +5505,8 @@
      "platform": "tiktok",
      "success": true
     }
-   ]
+   ],
+   "tries": 1
   }
  },
  "checked_n": 2814,
