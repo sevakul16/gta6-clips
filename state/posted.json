@@ -3447,7 +3447,7 @@
   },
   "chat-2945260000-260": {
    "at": "2026-12-21T23:01:53.716744+00:00",
-   "ok": false,
+   "ok": true,
    "profile": "gta6en",
    "platforms": [
     "youtube"
@@ -3474,13 +3474,13 @@
    "result": [
     {
      "platform": "youtube",
-     "success": false,
-     "error_code": "youtube_project_daily_upload_limit"
+     "success": true,
+     "error_code": "youtube_project_daily_upload_limit",
+     "retry": "ok"
     }
    ],
-   "retry_asked": "2026-12-22T08:20:16.147460+00:00",
-   "settled": true,
-   "error": "youtube_project_daily_upload_limit"
+   "retry_asked": "2026-12-22T08:53:16.496748+00:00",
+   "settled": true
   },
   "chat-2945209307-324": {
    "at": "2026-12-21T23:01:31.323373+00:00",
@@ -5516,7 +5516,8 @@
    "volume": -18.1,
    "seconds": 24.1,
    "sent": {
-    "tiktok": "2026-12-21T16:02:19.368647+00:00"
+    "tiktok": "2026-12-21T16:02:19.368647+00:00",
+    "youtube": "2026-12-22T08:53:16.496748+00:00"
    },
    "sent_at": "2026-12-21T23:01:53.716744+00:00",
    "earlier": [
