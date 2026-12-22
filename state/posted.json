@@ -3515,7 +3515,7 @@
      "error_code": "youtube_project_daily_upload_limit"
     }
    ],
-   "retry_asked": "2026-12-22T21:57:43.250458+00:00",
+   "retry_asked": "2026-12-22T22:31:09.191714+00:00",
    "settled": true,
    "error": "youtube_project_daily_upload_limit"
   },
@@ -3547,30 +3547,6 @@
   }
  },
  "rejected": {
-  "chat-2963137511-461": {
-   "at": "2026-12-19T22:26:55.744689+00:00",
-   "why": "editor: 2/10, A nearly black black-and-white walking minigame fills the screen while the streamer talks to chat about a friend who gifted the game. Chat talk over a dark picture, no event.",
-   "login": "barbarousking",
-   "kind": "chat",
-   "vod": "2963137511",
-   "vod_t": 20736.628325
-  },
-  "chat-2963137511-473": {
-   "at": "2026-12-19T22:26:55.744977+00:00",
-   "why": "editor: 2/10, Ending of the black-and-white art minigame: doors in a white hall, a seated figure, then the title card. Scripted ending, the streamer only watches, nothing reads as GTA 6.",
-   "login": "barbarousking",
-   "kind": "chat",
-   "vod": "2963137511",
-   "vod_t": 21266.907514
-  },
-  "chat-2963137511-475": {
-   "at": "2026-12-19T22:26:55.745214+00:00",
-   "why": "editor: 1/10, Credits of the art minigame scroll on a black screen while the streamer reads them and thanks subscribers. Credits, no gameplay event.",
-   "login": "barbarousking",
-   "kind": "chat",
-   "vod": "2963137511",
-   "vod_t": 21361.522592
-  },
   "chat-2963336966-274": {
    "at": "2026-12-19T23:30:39.664260+00:00",
    "why": "picture is almost static (motion 0.02)",
