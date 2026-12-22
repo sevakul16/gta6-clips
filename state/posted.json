@@ -3483,11 +3483,11 @@
    "settled": true
   },
   "chat-2945209307-324": {
-   "at": "2026-12-21T23:01:31.323373+00:00",
+   "at": "2026-12-22T16:05:12.319289+00:00",
    "ok": true,
    "profile": "gta6en",
    "platforms": [
-    "tiktok"
+    "youtube"
    ],
    "shelf": true,
    "login": "cohhcarnage",
@@ -3499,14 +3499,34 @@
    "vod": "2945209307",
    "vod_t": 14550.218457,
    "hook": "Lou, get in!",
-   "request_id": "d840c664bd874becbc0506fcdb40adb9",
-   "result": [
+   "request_id": "5e2d17afee2e44ebb1152dc341c80a83",
+   "earlier": [
     {
+     "at": "2026-12-21T23:01:31.323373+00:00",
+     "profile": "gta6en",
      "platform": "tiktok",
-     "success": true,
-     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7721896379836026151"
+     "success": true
     }
    ]
+  },
+  "chat-2944931492-124": {
+   "at": "2026-12-22T16:03:20.607814+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok"
+   ],
+   "shelf": true,
+   "login": "moistcr1tikal",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2944931492",
+   "kind": "chat",
+   "score": 6,
+   "caption": "Stole a car. It locked the wheel and drove straight to the cops 🚗🚓💀",
+   "vod": "2944931492",
+   "vod_t": 5567.856951,
+   "hook": "The car snitched",
+   "request_id": "146d76d04545443c9454cdd995681896"
   }
  },
  "rejected": {
@@ -5426,7 +5446,11 @@
    "cover": "moistcr1tikal_44931492-124_cover.jpg",
    "cover_ms": 200,
    "volume": -19.5,
-   "seconds": 29.1
+   "seconds": 29.1,
+   "sent": {
+    "tiktok": "2026-12-22T16:03:20.607814+00:00"
+   },
+   "sent_at": "2026-12-22T16:03:20.607814+00:00"
   },
   "chat-2945209307-324": {
    "artifact": "shelf-46467882709",
@@ -5454,9 +5478,18 @@
    "volume": -17.9,
    "seconds": 23.1,
    "sent": {
-    "tiktok": "2026-12-21T23:01:31.323373+00:00"
+    "tiktok": "2026-12-21T23:01:31.323373+00:00",
+    "youtube": "2026-12-22T16:05:12.319289+00:00"
    },
-   "sent_at": "2026-12-21T23:01:31.323373+00:00"
+   "sent_at": "2026-12-22T16:05:12.319289+00:00",
+   "earlier": [
+    {
+     "at": "2026-12-21T23:01:31.323373+00:00",
+     "profile": "gta6en",
+     "platform": "tiktok",
+     "success": true
+    }
+   ]
   }
  },
  "checked_n": 2814,
