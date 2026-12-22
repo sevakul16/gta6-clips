@@ -3515,7 +3515,7 @@
      "error_code": "youtube_project_daily_upload_limit"
     }
    ],
-   "retry_asked": "2026-12-22T23:04:10.422615+00:00",
+   "retry_asked": "2026-12-22T23:37:33.043081+00:00",
    "settled": true,
    "error": "youtube_project_daily_upload_limit"
   },
@@ -3573,14 +3573,6 @@
   }
  },
  "rejected": {
-  "chat-2963336966-274": {
-   "at": "2026-12-19T23:30:39.664260+00:00",
-   "why": "picture is almost static (motion 0.02)",
-   "login": "stormfall33",
-   "kind": "chat",
-   "vod": "2963336966",
-   "vod_t": 12288.35778
-  },
   "chat-2963336966-271": {
    "at": "2026-12-20T00:15:45.200831+00:00",
    "why": "editor: 3/10, The streamer loads a duffel bag into a car and drives while arguing with chat about a random event, then runs over a dog near the end and chat is horrified. Animal harm as the event, mostly talk and plain driving.",
