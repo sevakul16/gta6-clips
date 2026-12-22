@@ -4388,7 +4388,99 @@
    "vod_t": 4268.160194
   }
  },
- "pending": {},
+ "pending": {
+  "chat-2965902210-170": {
+   "id": "chat-2965902210-170",
+   "url": "https://www.twitch.tv/videos/2965902210",
+   "section": [
+    7619.437083,
+    7675.437083
+   ],
+   "kind": "chat",
+   "views": 36,
+   "title": "",
+   "vod": "2965902210",
+   "vod_t": 7619.437083,
+   "group": "en",
+   "login": "silvervale",
+   "name": "Silvervale",
+   "viewers": 3677,
+   "chat_score": 4.0,
+   "found_at": "2026-12-22T18:14:52.970296+00:00",
+   "spike_at": "2026-12-22T18:01:09.437083+00:00",
+   "chat": [
+    "12x om",
+    "3x SilverLOLs",
+    "2x om ͏",
+    "NOT W VIBES",
+    "LMAO",
+    "LMAOOOO",
+    "o7",
+    "WOTTTTTTTT",
+    "LOL",
+    "Wow",
+    "LMAOOOOOO"
+   ],
+   "source": "cut from the live stream at a chat spike: 36 chatters in 15 s, 4.0x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-22T18:15:58.170937+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 65.0,
+   "words": [
+    {
+     "word": " My",
+     "start": 24.59,
+     "end": 25.13
+    },
+    {
+     "word": " god.",
+     "start": 25.13,
+     "end": 25.45
+    },
+    {
+     "word": " Oh",
+     "start": 25.51,
+     "end": 25.93
+    },
+    {
+     "word": " my",
+     "start": 25.93,
+     "end": 26.21
+    },
+    {
+     "word": " god.",
+     "start": 26.21,
+     "end": 26.51
+    },
+    {
+     "word": " Oh",
+     "start": 26.57,
+     "end": 26.81
+    },
+    {
+     "word": " my",
+     "start": 26.81,
+     "end": 27.03
+    },
+    {
+     "word": " god",
+     "start": 27.03,
+     "end": 27.35
+    }
+   ],
+   "metrics": {
+    "motion": 0.23833333333333334,
+    "motion_p90": 0.38711111111111113,
+    "static_share": 0.0,
+    "peak_db": 8.952475547790527,
+    "level_db": -20.143959045410156
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -5501,7 +5593,7 @@
    "tries": 1
   }
  },
- "checked_n": 2815,
+ "checked_n": 2816,
  "check_errors": {},
  "scheduled": {
   "gta6en": {
