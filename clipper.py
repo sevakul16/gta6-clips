@@ -95,6 +95,12 @@ POOL_HOURS = 72         # an approved moment waits this long for a slot. With th
                         # and a moment lost all six to moments of the same score from bigger streams
 LAST_DAY_HOURS = 24     # with this much left it stops yielding to moments of the same score
 SHORT_HOLD = dt.timedelta(hours=3)
+# upload-post finishes an upload that YouTube refused over the service's own daily quota by itself, once the quota
+# has started again (seen six mornings in a row between 08:00 and 09:08 UTC): for this long after that restart
+# such a video is the service's to deliver and is not offered to the platform from here
+SERVICE_WINDOW = dt.timedelta(hours=6)
+AHEAD_WINDOW = dt.timedelta(hours=6)        # uploads ahead of a slot are made this long after the quota restart
+AHEAD_MARGIN = dt.timedelta(minutes=20)     # and only for slots at least this far away
 
 
 def went_to(v, platform):
@@ -105,15 +111,18 @@ def went_to(v, platform):
     return platform in v["platforms"] if v.get("platforms") else True
 
 
-def post_times(state, profile, platform=None):
+def post_times(state, profile, platform=None, live=False):
     """When the profile posted (to the platform, or anywhere), oldest first. A clip that is back in the queue
-    for one platform is still out on the others: that post counts too."""
+    for one platform is still out on the others: that post counts too. `live` leaves out the uploads made
+    ahead of their slot (`publish_at`, see upload_ahead): nobody saw a new video at that moment, so they
+    neither fill a slot nor start the pause between posts. They still count for the platform's daily cap."""
     out = [dt.datetime.fromisoformat(v["at"]) for v in state["posted"].values()
-           if v.get("profile") == profile and v.get("ok") and (platform is None or went_to(v, platform))]
+           if v.get("profile") == profile and v.get("ok") and (platform is None or went_to(v, platform))
+           and not (live and v.get("publish_at"))]
     for c in list(state["posted"].values()) + list(state["pool"].values()):
         out += [dt.datetime.fromisoformat(x["at"]) for x in c.get("earlier") or []
                 if isinstance(x, dict) and x.get("at") and x.get("profile") == profile and x.get("success")
-                and (platform is None or x.get("platform") == platform)]
+                and (platform is None or x.get("platform") == platform) and not (live and x.get("ahead"))]
     return sorted(out)
 
 
@@ -126,12 +135,12 @@ def recent_posts(state, profile, until=None, platform=None):
 
 
 def minutes_since_last_post(state, profile):
-    times = post_times(state, profile)
+    times = post_times(state, profile, live=True)
     return (now_utc() - times[-1]).total_seconds() / 60 if times else 10 ** 6
 
 
 PROFILE_KEYS = ("post_times_utc", "slot_window_minutes", "max_posts_per_day", "min_gap_minutes", "platforms",
-                "platform_start")
+                "platform_start", "youtube_ahead_minutes")
 
 
 def profile_cfg(cfg, prof):
@@ -153,27 +162,32 @@ def as_time(x):
         return None
 
 
+def profile_slots(cfg, now):
+    """The posting moments of `post_times_utc` around `now` (yesterday to the day after tomorrow), oldest first."""
+    day = now.replace(hour=0, minute=0, second=0, microsecond=0)
+    slots = []
+    for t in [str(t) for t in cfg.get("post_times_utc") or []]:
+        # "HH:MM", or "HH:MM from YYYY-MM-DD" for a slot that is added later (a slow start)
+        since = as_time(t.split("from", 1)[1]) if "from" in t else None
+        slots += [x for x in (day + dt.timedelta(days=d, hours=int(t[:2]), minutes=int(t[3:5])) for d in (-1, 0, 1, 2))
+                  if not since or x >= since]
+    return sorted(slots)
+
+
 def slot_state(cfg, state, profile, now=None):
     """Fixed posting times (`post_times_utc`, "HH:MM" in UTC): a slot is open from its time for
     `slot_window_minutes`, until the profile has a post in it. A slot nobody could use (a platform cap,
     an empty queue) is skipped, it does not move to the night. Returns (open, text for the log).
     Without `post_times_utc` any moment is a slot and only `min_gap_minutes` paces the posts."""
-    times = [str(t) for t in cfg.get("post_times_utc") or []]
-    if not times:
+    if not cfg.get("post_times_utc"):
         return True, ""
     now = now or now_utc()
-    day = now.replace(hour=0, minute=0, second=0, microsecond=0)
-    slots = []
-    for t in times:         # "HH:MM", or "HH:MM from YYYY-MM-DD" for a slot that is added later (a slow start)
-        since = as_time(t.split("from", 1)[1]) if "from" in t else None
-        slots += [x for x in (day + dt.timedelta(days=d, hours=int(t[:2]), minutes=int(t[3:5])) for d in (-1, 0, 1, 2))
-                  if not since or x >= since]
-    slots.sort()
+    slots = profile_slots(cfg, now)
     if not [x for x in slots if x <= now]:      # every slot of the profile still lies ahead
         return False, f"next slot {min(slots):%d.%m %H:%M} UTC"
     cur = max(s for s in slots if s <= now)
     nxt = min(s for s in slots if s > now)
-    posts = post_times(state, profile)
+    posts = post_times(state, profile, live=True)
     if now - cur > dt.timedelta(minutes=cfg.get("slot_window_minutes", 150)):
         return False, f"next slot {nxt:%H:%M} UTC"
     if posts and posts[-1] >= cur:
@@ -895,13 +909,19 @@ def prune_audio(state):
 
 # ---------------------------------------------------------------- posting
 def post(cfg, profile, video, title, caption, yt_title, yt_desc, tags, idem, private=False, cover=None,
-         cover_ms=None, platforms=None):
+         cover_ms=None, platforms=None, publish_at=None):
+    """`publish_at` (YouTube alone): the video is uploaded now as private and YouTube itself makes it public at
+    that moment (upload-post's `youtube_publish_at`, which it passes on as the video's `status.publishAt`)."""
     platforms = platforms or cfg["platforms"]
+    if publish_at and list(platforms) != ["youtube"]:
+        raise ValueError("publish_at is for a post to YouTube alone")
     data = [("user", profile), ("title", title), ("tiktok_title", caption),
             ("youtube_title", yt_title), ("youtube_description", yt_desc),
             ("privacy_level", "SELF_ONLY" if private else "PUBLIC_TO_EVERYONE"),
-            ("privacyStatus", "private" if private else "public"),
+            ("privacyStatus", "private" if private or publish_at else "public"),
             ("categoryId", "20"), ("selfDeclaredMadeForKids", "false"), ("async_upload", "true")]
+    if publish_at:
+        data.append(("youtube_publish_at", publish_at.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")))
     data += [("platform[]", p) for p in platforms]
     data += [("tags[]", t) for t in tags]
     if cover_ms is not None:
@@ -1135,6 +1155,10 @@ def settle_failed(cfg, state):
                     if ent["tries"] <= MAX_ATTEMPTS:
                         for p in back:
                             (ent.get("sent") or {}).pop(p, None)
+                    for p in back:      # kept on the entry: the record of this post is replaced by the video's next post
+                        mine = next((said(x) for x in failed if x.get("platform") == p), why)
+                        ent.setdefault("refused", {})[p] = {"at": v["at"], "why": mine[:160],
+                                                           "request": v.get("request_id")}
                     log(f"   {v.get('login')} {cid[-12:]}: the post from the shelf was refused ({why[:110]}), "
                         + (f"it will be offered to {', '.join(back)} again" if ent["tries"] <= MAX_ATTEMPTS
                            else "no retry left"))
@@ -1830,25 +1854,57 @@ def delivered_since(old, to):
     return [p for p in to if any(x.get("platform") == p and (x.get("success") or x.get("retried_in")) for x in res)]
 
 
-def post_from_shelf(cfg, state, cid, to):
-    """Post a finished video from the shelf to the platforms in `to` and note on its entry where it has been."""
+def refusal_of(state, cid, platform):
+    """The last refusal of a shelved video by a platform: {at, why, request}, None when it was never refused.
+    It is noted on the shelf entry (settle_failed); a refusal settled before that was done is read from the
+    record of the post, as long as that record is still the refused one."""
+    r = ((state["shelf"].get(cid) or {}).get("refused") or {}).get(platform)
+    if r:
+        return r
+    v = state["posted"].get(cid) or {}
+    for x in v["result"] if isinstance(v.get("result"), list) else []:
+        if isinstance(x, dict) and x.get("platform") == platform and not x.get("success"):
+            return {"at": v["at"], "request": v.get("request_id"),
+                    "why": " ".join(str(x[k]) for k in ("error_message", "error_code") if x.get(k))}
+    return None
+
+
+def left_to_service(state, cid, platform):
+    """Whether a refused video is upload-post's to deliver right now. YouTube refused it over the daily quota
+    of the service's own API project: the service then finishes that upload by itself after the quota has
+    started again. Until a few hours past that restart the video is not offered to the platform from here,
+    or it could come out twice (a post cannot be taken back). After that the usual guard decides
+    (delivered_since, asked right before a video is sent again)."""
+    r = refusal_of(state, cid, platform)
+    if not r or not r.get("at") or not PROJECT_LIMIT_RE.search(str(r.get("why") or "")):
+        return False
+    return now_utc() < pacific_midnight(dt.datetime.fromisoformat(r["at"])) + SERVICE_WINDOW
+
+
+def post_from_shelf(cfg, state, cid, to, publish_at=None):
+    """Post a finished video from the shelf to the platforms in `to` and note on its entry where it has been.
+    `publish_at` (YouTube alone): upload now, YouTube makes the video public at that moment (see upload_ahead)."""
     ent = state["shelf"][cid]
     g = cfg["groups"][ent["group"]]
     old = state["posted"].get(cid)
-    refused = [p for p in to if old and isinstance(old.get("result"), list) and any(
-        isinstance(x, dict) and x.get("platform") == p and not x.get("success") for x in old["result"])]
-    if refused:         # a platform refused this video before: make sure the service has not retried it itself
-        gone = delivered_since(old, refused)
+    asks = {}           # request id of a refused upload -> when it was made and the platforms that refused it
+    for p in to:
+        r = refusal_of(state, cid, p)
+        if r and r.get("request"):
+            asks.setdefault(r["request"], {"at": r.get("at"), "to": []})["to"].append(p)
+    for rid, a in asks.items():     # a platform refused this video before: make sure the service has not retried it itself
+        gone = delivered_since({"request_id": rid}, a["to"])
         if gone is None:
             return False
         for p in gone:
-            ent.setdefault("sent", {})[p] = old["at"]
+            ent.setdefault("sent", {})[p] = a["at"] or now_utc().isoformat()
             log(f"   {ent['login']} {cid[-12:]}: upload-post has retried {p} itself, nothing more goes there from here")
         to = [p for p in to if p not in gone]
-        if not to:
-            return True
-    log(f"=> publishing from the shelf [{ent.get('kind')}] {ent['login']} {ent.get('score')}/10 to {', '.join(to)}: "
-        f"{ent.get('caption') or ent.get('title')}")
+    if not to:
+        return True
+    log(f"=> publishing from the shelf [{ent.get('kind')}] {ent['login']} {ent.get('score')}/10 to {', '.join(to)}"
+        + (f" (uploaded ahead, public at {publish_at:%d.%m %H:%M} UTC)" if publish_at else "")
+        + f": {ent.get('caption') or ent.get('title')}")
     try:
         with tempfile.TemporaryDirectory() as td:
             video = shelf_file(ent, ent["video"], td)
@@ -1860,7 +1916,7 @@ def post_from_shelf(cfg, state, cid, to):
             tries = int(ent.get("tries") or 0) + int(ent.get("fails") or 0)
             idem = f"{cid}-shelf-{'-'.join(sorted(to))}" + (f"-r{tries}" if tries else "")
             res = post(cfg, g["profile"], video, base, caption, yt_title, yt_desc, tags, idem, cover=cover,
-                       cover_ms=ent.get("cover_ms"), platforms=to)
+                       cover_ms=ent.get("cover_ms"), platforms=to, publish_at=publish_at)
     except Exception as e:  # noqa
         log("   ERROR while publishing from the shelf:", repr(e)[:400])
         ent["fails"] = int(ent.get("fails") or 0) + 1
@@ -1873,7 +1929,8 @@ def post_from_shelf(cfg, state, cid, to):
     now = now_utc().isoformat()
     earlier = list(ent.get("earlier") or [])
     if old and old.get("ok"):       # where an earlier post of this video went stays counted for the daily caps
-        earlier += [{"at": old["at"], "profile": old.get("profile"), "platform": p, "success": True}
+        earlier += [{"at": old["at"], "profile": old.get("profile"), "platform": p, "success": True,
+                     **({"ahead": True} if old.get("publish_at") else {})}
                     for p in old.get("platforms") or [] if went_to(old, p)]
     if earlier:
         ent["earlier"] = earlier
@@ -1884,8 +1941,100 @@ def post_from_shelf(cfg, state, cid, to):
                             "login": ent["login"], "group": ent["group"], "url": ent.get("url"),
                             "kind": ent.get("kind"), "score": ent.get("score"), "caption": ent.get("caption"),
                             "vod": ent.get("vod"), "vod_t": ent.get("vod_t"), "hook": ent.get("hook"),
-                            "request_id": res.get("request_id"), **({"earlier": earlier} if earlier else {})}
+                            "request_id": res.get("request_id"), **({"earlier": earlier} if earlier else {}),
+                            **({"publish_at": publish_at.isoformat()} if publish_at else {})}
     return True
+
+
+def ahead_marks(state, prof, platform):
+    """Slots that already have their video on the platform: slot time -> {cid, at, request} (see upload_ahead)."""
+    return ((state.get("scheduled") or {}).get(prof) or {}).get(platform) or {}
+
+
+def upload_ahead(cfg, state, prof, pc, todo, dry):
+    """YouTube's videos for the coming slots are uploaded in the morning and go public at the slot by themselves.
+
+    upload-post sends to YouTube through its own API project, whose daily quota starts at midnight Pacific and
+    is shared by all its users. From 17.12 it was used up by the night slot (23:00 UTC) every day, on 22.12
+    already by 16:05 UTC, and a refused upload came out the next morning instead of at its slot. So with
+    `youtube_ahead_minutes` set for the profile, that many minutes after the restart each slot until the next
+    restart gets its video uploaded at once, private, with `publish_at` set to the slot: YouTube makes it
+    public then. The slot times stay what they are; the other platforms post at the slot as before.
+
+    state["scheduled"][profile]["youtube"][slot] marks a slot that has its video; shelf_due then leaves
+    YouTube out at that slot. A refused upload takes its mark away again, and the slot is filled the usual way.
+    When an upload ahead fails for a reason that is not a limit, nothing more is uploaded ahead for 20 hours
+    (state["ahead_off"]): a mistake here must not use up the attempts of one video after another."""
+    p, now = "youtube", now_utc()
+    marks = state.setdefault("scheduled", {}).setdefault(prof, {}).setdefault(p, {})
+    off = state.setdefault("ahead_off", {})
+    said = lambda x: " ".join(str(x[k]) for k in ("error_message", "error_code") if x.get(k))  # noqa
+    for key, m in list(marks.items()):
+        if now - dt.datetime.fromisoformat(key) > 3 * DAY:
+            del marks[key]
+            continue
+        v = state["posted"].get(m.get("cid")) or {}
+        if not m.get("request") or v.get("request_id") != m["request"]:
+            continue        # the answer was read before the video went on to another platform, or cannot be read
+        res, bad = v.get("result"), None
+        if isinstance(res, list):
+            bad = next((x for x in res if isinstance(x, dict) and x.get("platform") == p and not x.get("success")), None)
+        elif isinstance(res, str) and res.lower() in ("failed", "error"):
+            bad = {"error_message": "upload " + res}
+        if bad:
+            why = said(bad) or "no reason given"
+            del marks[key]
+            log(f"{prof}: the upload ahead for the {key[8:10]}.{key[5:7]} {key[11:16]} UTC slot was refused "
+                f"({why[:110]}), that slot is filled the usual way")
+            if not LIMIT_RE.search(why):
+                off[prof] = {"at": now.isoformat(), "why": why[:160]}
+                log(f"   WARN {prof}: uploads ahead are off for 20 hours, the refusal is not a limit")
+    mins = pc.get("youtube_ahead_minutes")
+    if mins is None or p not in pc["platforms"] or not pc.get("post_times_utc"):
+        return
+    if off.get(prof):
+        if age_hours(off[prof]["at"]) < 20:
+            return
+        del off[prof]
+    start, end = pacific_midnight(now - DAY), pacific_midnight(now)     # the quota day that is running
+    if not start + dt.timedelta(minutes=float(mins)) <= now <= start + AHEAD_WINDOW:
+        return
+    slots = [s for s in profile_slots(pc, now) if now + AHEAD_MARGIN <= s < end and s.isoformat() not in marks]
+    taken = set()       # a dry run changes nothing on the shelf: remember what it would have used
+    for s in slots:
+        for _ in range(3):      # a video that the service turns out to have delivered itself leaves the slot to the next
+            if p not in open_platforms(pc, state, prof, dry):
+                return
+            linked = connected_platforms(prof)
+            if linked is None or p not in linked:
+                log(f"{prof}: {p} is not connected to the upload-post profile (or that cannot be checked), "
+                    f"nothing is uploaded ahead")
+                return
+            best = max([kv for kv in todo(p) if kv[0] not in taken and not left_to_service(state, kv[0], p)],
+                       key=lambda kv: (kv[1].get("score") or 0, bool(kv[1].get("sent")), kv[1]["at"]), default=None)
+            if not best:
+                return
+            cid, ent = best
+            if dry:
+                log(f"   DRY RUN, would upload to {p} ahead, public at {s:%d.%m %H:%M} UTC: "
+                    f"{ent['login']} {ent.get('hook')}")
+                taken.add(cid)
+                break
+            fails = int(ent.get("fails") or 0)
+            ok = post_from_shelf(cfg, state, cid, [p], publish_at=s)
+            v = state["posted"].get(cid) or {}
+            if ok and v.get("publish_at") == s.isoformat():
+                marks[s.isoformat()] = {"cid": cid, "at": v["at"], "request": v.get("request_id")}
+                save_state(state)
+                break
+            if int(ent.get("fails") or 0) > fails:      # the upload itself failed: no second try with the next video
+                off[prof] = {"at": now.isoformat(), "why": "the upload ahead failed"}
+                log(f"   WARN {prof}: uploads ahead are off for 20 hours, the upload failed")
+                save_state(state)
+                return
+            save_state(state)
+            if not ok:          # upload-post could not be asked about an earlier refusal: the next pass tries again
+                return
 
 
 def shelf_due(cfg, state, dry):
@@ -1909,6 +2058,7 @@ def shelf_due(cfg, state, dry):
                 del state["shelf"][cid]
         todo = lambda p: [(cid, v) for cid, v in state["shelf"].items()
                           if v.get("group") in gnames and v.get("video") and p not in (v.get("sent") or {})]
+        upload_ahead(cfg, state, prof, pc, todo, dry)
         if not any(todo(p) for p in pc["platforms"]):
             continue
         slot, why = slot_state(pc, state, prof)
@@ -1920,6 +2070,10 @@ def shelf_due(cfg, state, dry):
             log(f"{prof}: last post {gap:.0f} min ago, next slot in {pc.get('min_gap_minutes', 120) - gap:.0f} min")
             continue
         free = open_platforms(pc, state, prof, dry)
+        cur = max((s for s in profile_slots(pc, now_utc()) if s <= now_utc()), default=None)
+        for p in [p for p in free if cur and cur.isoformat() in ahead_marks(state, prof, p)]:
+            log(f"{prof}: {p} has its video for the {cur:%H:%M} UTC slot already (uploaded ahead, it goes public by itself)")
+            free.remove(p)
         if not free:
             continue
         # the accounts may be connected to the profile later than the code is ready: post only where one is,
@@ -1934,9 +2088,9 @@ def shelf_due(cfg, state, dry):
         picks = {}
         for p in [p for p in free if p in linked]:
             # among equal scores a video that is already out on another platform goes first (a platform
-            # refused it and owes it), then the newest
-            best = max(todo(p), key=lambda kv: (kv[1].get("score") or 0, bool(kv[1].get("sent")), kv[1]["at"]),
-                       default=None)
+            # refused it and owes it), then the newest. A video that the service is still to deliver is left out
+            best = max([kv for kv in todo(p) if not left_to_service(state, kv[0], p)],
+                       key=lambda kv: (kv[1].get("score") or 0, bool(kv[1].get("sent")), kv[1]["at"]), default=None)
             if best:
                 picks.setdefault(best[0], []).append(p)
         for cid, to in picks.items():
