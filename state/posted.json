@@ -3618,17 +3618,28 @@
      "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7722532000720031009"
     }
    ]
+  },
+  "chat-2944585181-140": {
+   "at": "2026-12-23T23:02:05.952105+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok"
+   ],
+   "shelf": true,
+   "login": "shroud",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2944585181",
+   "kind": "chat",
+   "score": 6,
+   "caption": "First run over, then on fire. \"Hot, hot, hot, hot!\" 🔥💀",
+   "vod": "2944585181",
+   "vod_t": 6296.888434,
+   "hook": "Hot, hot, hot, hot!",
+   "request_id": "07b823eef5184fed91fcaa0dad6de1ea"
   }
  },
  "rejected": {
-  "chat-2964232604-251": {
-   "at": "2026-12-20T22:40:43.197749+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "shylily",
-   "kind": "chat",
-   "vod": "2964232604",
-   "vod_t": 11290.862188
-  },
   "chat-2964232604-340": {
    "at": "2026-12-20T23:25:40.666259+00:00",
    "why": "editor: no gameplay on screen",
@@ -7388,7 +7399,11 @@
    "cover": "shroud_44585181-140_cover.jpg",
    "cover_ms": 200,
    "volume": -18.1,
-   "seconds": 22.6
+   "seconds": 22.6,
+   "sent": {
+    "tiktok": "2026-12-23T23:02:05.952105+00:00"
+   },
+   "sent_at": "2026-12-23T23:02:05.952105+00:00"
   },
   "chat-2944508618-292": {
    "artifact": "shelf-46314904873",
