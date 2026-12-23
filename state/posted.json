@@ -4718,7 +4718,119 @@
    "vod_t": 13270.706534
   }
  },
- "pending": {},
+ "pending": {
+  "chat-2966818291-431": {
+   "id": "chat-2966818291-431",
+   "url": "https://www.twitch.tv/videos/2966818291",
+   "section": [
+    19368.229439,
+    19424.229439
+   ],
+   "kind": "chat",
+   "views": 36,
+   "title": "",
+   "vod": "2966818291",
+   "vod_t": 19368.229439,
+   "group": "ru",
+   "login": "5opka",
+   "name": "5opka",
+   "viewers": 3357,
+   "chat_score": 3.0,
+   "found_at": "2026-12-23T21:11:31.016910+00:00",
+   "spike_at": "2026-12-23T20:59:18.229439+00:00",
+   "chat": [
+    "5x 30",
+    "4x +1000",
+    "3x -1000",
+    "))",
+    "WOW",
+    "аахахахахахахах",
+    "rfr d ;bpyb",
+    "а в ирл сможешь такие трюки исполнить ?",
+    "@tikila7 (",
+    "нихуя трюки",
+    "суперплейс1337"
+   ],
+   "source": "cut from the live stream at a chat spike: 36 chatters in 15 s, 3.0x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-23T21:12:02.154997+00:00",
+   "cam": [
+    0,
+    235,
+    499,
+    351
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 64.0,
+   "words": [
+    {
+     "word": " 800",
+     "start": 1.81,
+     "end": 2.43
+    },
+    {
+     "word": " метров",
+     "start": 2.43,
+     "end": 2.95
+    },
+    {
+     "word": " осталось",
+     "start": 2.95,
+     "end": 3.81
+    },
+    {
+     "word": " Вот",
+     "start": 5.05,
+     "end": 5.37
+    },
+    {
+     "word": " такие",
+     "start": 41.69,
+     "end": 42.05
+    },
+    {
+     "word": " трюки",
+     "start": 42.05,
+     "end": 42.47
+    },
+    {
+     "word": " Я",
+     "start": 42.47,
+     "end": 43.19
+    },
+    {
+     "word": " отвлекся",
+     "start": 51.32,
+     "end": 52.2
+    },
+    {
+     "word": " на",
+     "start": 52.2,
+     "end": 52.36
+    },
+    {
+     "word": " дебильный",
+     "start": 52.36,
+     "end": 53.06
+    },
+    {
+     "word": " дом",
+     "start": 53.06,
+     "end": 53.3
+    }
+   ],
+   "metrics": {
+    "motion": 0.3734398782343988,
+    "motion_p90": 0.5426636225266362,
+    "static_share": 0.0,
+    "peak_db": 11.53122329711914,
+    "level_db": -35.05292510986328
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -5733,7 +5845,7 @@
    "sent_at": "2026-12-23T16:07:57.178680+00:00"
   }
  },
- "checked_n": 2897,
+ "checked_n": 2898,
  "check_errors": {},
  "scheduled": {
   "gta6en": {
