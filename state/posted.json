@@ -3515,7 +3515,7 @@
      "error_code": "youtube_project_daily_upload_limit"
     }
    ],
-   "retry_asked": "2026-12-23T03:04:22.069633+00:00",
+   "retry_asked": "2026-12-23T03:49:46.091046+00:00",
    "settled": true,
    "error": "youtube_project_daily_upload_limit"
   },
@@ -4348,6 +4348,14 @@
    "kind": "chat",
    "vod": "2966040702",
    "vod_t": 7748.974884
+  },
+  "chat-2966399597-147": {
+   "at": "2026-12-23T04:10:15.702732+00:00",
+   "why": "streamer fills the screen, no gameplay",
+   "login": "yourragegaming",
+   "kind": "chat",
+   "vod": "2966399597",
+   "vod_t": 6601.346071
   }
  },
  "pending": {
@@ -10110,7 +10118,7 @@
    "tries": 1
   }
  },
- "checked_n": 2843,
+ "checked_n": 2844,
  "check_errors": {},
  "scheduled": {
   "gta6en": {
