@@ -3595,14 +3595,6 @@
   }
  },
  "rejected": {
-  "chat-2963646800-575": {
-   "at": "2026-12-20T09:43:28.420872+00:00",
-   "why": "picture is almost static (motion 0.03)",
-   "login": "yourragegaming",
-   "kind": "chat",
-   "vod": "2963646800",
-   "vod_t": 25856.397669
-  },
   "chat-2963646800-545": {
    "at": "2026-12-20T10:28:27.600661+00:00",
    "why": "editor: no webcam in the picture",
@@ -5813,6 +5805,251 @@
     "level_db": -33.998779296875
    },
    "silence": []
+  },
+  "chat-2966399597-634": {
+   "id": "chat-2966399597-634",
+   "url": "https://www.twitch.tv/videos/2966399597",
+   "section": [
+    28497.290601,
+    28553.290601
+   ],
+   "kind": "chat",
+   "views": 57,
+   "title": "",
+   "vod": "2966399597",
+   "vod_t": 28497.290601,
+   "group": "en",
+   "login": "yourragegaming",
+   "name": "yourragegaming",
+   "viewers": 7966,
+   "chat_score": 2.85,
+   "found_at": "2026-12-23T10:03:59.198969+00:00",
+   "spike_at": "2026-12-23T09:57:56.290601+00:00",
+   "chat": [
+    "7x sobb",
+    "3x LMAO",
+    "3x ???",
+    "3x LMFAO",
+    "3x LO",
+    "2x son",
+    "2x DAMN",
+    "2x LMAOOO",
+    "Ngl I don’t think you’ll finish tonight",
+    "Bro",
+    "nah lmao",
+    "Lmaoooooo",
+    "LIKE HOWWWW ͏",
+    "Listen to JT she knows",
+    "nice way to park",
+    "dayum"
+   ],
+   "source": "cut from the live stream at a chat spike: 57 chatters in 15 s, 2.9x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-23T10:04:29.135320+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.3,
+   "words": [],
+   "metrics": {
+    "motion": 0.5742013888888888,
+    "motion_p90": 0.7232708333333333,
+    "static_share": 0.008928571428571428,
+    "peak_db": 2.2397918701171875,
+    "level_db": -27.205503463745117
+   },
+   "silence": []
+  },
+  "chat-2966399597-628": {
+   "id": "chat-2966399597-628",
+   "url": "https://www.twitch.tv/videos/2966399597",
+   "section": [
+    28257.242624,
+    28313.242624
+   ],
+   "kind": "chat",
+   "views": 54,
+   "title": "",
+   "vod": "2966399597",
+   "vod_t": 28257.242624,
+   "group": "en",
+   "login": "yourragegaming",
+   "name": "yourragegaming",
+   "viewers": 7966,
+   "chat_score": 2.84,
+   "found_at": "2026-12-23T10:03:59.293692+00:00",
+   "spike_at": "2026-12-23T09:53:56.242624+00:00",
+   "chat": [
+    "6x yes",
+    "5x WTF",
+    "4x gg",
+    "3x evil gta",
+    "2x Yea",
+    "2x no",
+    "2x WW 6k",
+    "nope",
+    "I don't",
+    "see what",
+    "PS5 ABOUT TO EXPLODE",
+    "yeah gg",
+    "6k",
+    "p5 dyin gg",
+    "ps5 dying gg"
+   ],
+   "source": "cut from the live stream at a chat spike: 54 chatters in 15 s, 2.8x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-23T10:04:58.219136+00:00",
+   "cam": [
+    1454,
+    757,
+    457,
+    322
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 63.9,
+   "words": [
+    {
+     "word": " Just",
+     "start": 0.0,
+     "end": 0.26
+    },
+    {
+     "word": " go",
+     "start": 0.26,
+     "end": 0.42
+    },
+    {
+     "word": " scare",
+     "start": 0.42,
+     "end": 0.66
+    },
+    {
+     "word": " I",
+     "start": 0.66,
+     "end": 1.64
+    },
+    {
+     "word": " get",
+     "start": 1.64,
+     "end": 1.86
+    },
+    {
+     "word": " it",
+     "start": 1.86,
+     "end": 2.08
+    },
+    {
+     "word": " Why",
+     "start": 36.41,
+     "end": 36.85
+    },
+    {
+     "word": " is",
+     "start": 38.58,
+     "end": 39.02
+    },
+    {
+     "word": " my",
+     "start": 39.02,
+     "end": 39.22
+    },
+    {
+     "word": " dad",
+     "start": 39.22,
+     "end": 39.44
+    },
+    {
+     "word": " why",
+     "start": 39.44,
+     "end": 40.3
+    },
+    {
+     "word": " did",
+     "start": 40.3,
+     "end": 40.44
+    },
+    {
+     "word": " it",
+     "start": 40.44,
+     "end": 40.54
+    },
+    {
+     "word": " look",
+     "start": 40.54,
+     "end": 40.68
+    },
+    {
+     "word": " like",
+     "start": 40.68,
+     "end": 40.92
+    },
+    {
+     "word": " that",
+     "start": 40.92,
+     "end": 41.12
+    },
+    {
+     "word": " just",
+     "start": 41.12,
+     "end": 41.28
+    },
+    {
+     "word": " now?",
+     "start": 41.28,
+     "end": 41.56
+    },
+    {
+     "word": " I",
+     "start": 50.52,
+     "end": 51.18
+    },
+    {
+     "word": " don't",
+     "start": 51.18,
+     "end": 51.36
+    },
+    {
+     "word": " see",
+     "start": 51.36,
+     "end": 51.52
+    },
+    {
+     "word": " that",
+     "start": 51.52,
+     "end": 51.82
+    },
+    {
+     "word": " just",
+     "start": 51.82,
+     "end": 52.62
+    },
+    {
+     "word": " get",
+     "start": 56.01,
+     "end": 56.17
+    },
+    {
+     "word": " six",
+     "start": 56.17,
+     "end": 56.53
+    },
+    {
+     "word": " thousand",
+     "start": 56.53,
+     "end": 56.97
+    }
+   ],
+   "metrics": {
+    "motion": 0.4315576534052596,
+    "motion_p90": 0.7551359856147449,
+    "static_share": 0.011764705882352941,
+    "peak_db": 8.311609268188477,
+    "level_db": -29.90837287902832
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -6903,7 +7140,7 @@
    ]
   }
  },
- "checked_n": 2875,
+ "checked_n": 2877,
  "check_errors": {},
  "scheduled": {
   "gta6en": {
