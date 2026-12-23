@@ -4716,117 +4716,557 @@
    "kind": "chat",
    "vod": "2966818291",
    "vod_t": 13270.706534
+  },
+  "chat-2966914655-288": {
+   "at": "2026-12-23T21:35:06.300444+00:00",
+   "why": "streamer fills the screen, no gameplay",
+   "login": "lydiaviolet",
+   "kind": "chat",
+   "vod": "2966914655",
+   "vod_t": 12927.723511
+  },
+  "chat-2966818291-431": {
+   "at": "2026-12-23T21:35:06.726270+00:00",
+   "why": "editor: 4/10, Long plain scooter ride on a highway, then the rider is thrown off in a crash and walks on; streamer says he got distracted, ordinary crash without setup, a donation text on screen at the end",
+   "login": "5opka",
+   "kind": "chat",
+   "vod": "2966818291",
+   "vod_t": 19368.229439
   }
  },
  "pending": {
-  "chat-2966818291-431": {
-   "id": "chat-2966818291-431",
+  "chat-2966818291-455": {
+   "id": "chat-2966818291-455",
    "url": "https://www.twitch.tv/videos/2966818291",
    "section": [
-    19368.229439,
-    19424.229439
+    20440.408636,
+    20496.408636
    ],
    "kind": "chat",
-   "views": 36,
+   "views": 43,
    "title": "",
    "vod": "2966818291",
-   "vod_t": 19368.229439,
+   "vod_t": 20440.408636,
    "group": "ru",
    "login": "5opka",
    "name": "5opka",
-   "viewers": 3357,
-   "chat_score": 3.0,
-   "found_at": "2026-12-23T21:11:31.016910+00:00",
-   "spike_at": "2026-12-23T20:59:18.229439+00:00",
+   "viewers": 3135,
+   "chat_score": 3.91,
+   "found_at": "2026-12-23T21:33:08.887067+00:00",
+   "spike_at": "2026-12-23T21:17:10.408636+00:00",
    "chat": [
-    "5x 30",
-    "4x +1000",
-    "3x -1000",
-    "))",
-    "WOW",
-    "аахахахахахахах",
-    "rfr d ;bpyb",
-    "а в ирл сможешь такие трюки исполнить ?",
-    "@tikila7 (",
-    "нихуя трюки",
-    "суперплейс1337"
+    "11x 0",
+    "2x КУДА",
+    "эээээ",
+    "уффф",
+    "ЕБЛАН",
+    "потны мэнчик",
+    "ЕБАТЬ",
+    "волнуется",
+    "speedJerk",
+    "оу"
    ],
-   "source": "cut from the live stream at a chat spike: 36 chatters in 15 s, 3.0x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
-   "at": "2026-12-23T21:12:02.154997+00:00",
+   "source": "cut from the live stream at a chat spike: 43 chatters in 15 s, 3.9x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-23T21:33:42.347269+00:00",
    "cam": [
     0,
-    235,
-    499,
-    351
+    367,
+    193,
+    135
    ],
    "size": [
     1920,
     1080
    ],
-   "dur": 64.0,
+   "dur": 56.0,
    "words": [
     {
-     "word": " 800",
-     "start": 1.81,
-     "end": 2.43
+     "word": " Почему",
+     "start": 8.5,
+     "end": 9.26
     },
     {
-     "word": " метров",
-     "start": 2.43,
-     "end": 2.95
+     "word": " он",
+     "start": 9.26,
+     "end": 9.9
     },
     {
-     "word": " осталось",
-     "start": 2.95,
-     "end": 3.81
+     "word": " всегда",
+     "start": 9.9,
+     "end": 10.38
     },
     {
-     "word": " Вот",
-     "start": 5.05,
-     "end": 5.37
+     "word": " потный?",
+     "start": 10.38,
+     "end": 11.48
     },
     {
-     "word": " такие",
-     "start": 41.69,
-     "end": 42.05
+     "word": " А",
+     "start": 18.9,
+     "end": 19.38
     },
     {
-     "word": " трюки",
-     "start": 42.05,
-     "end": 42.47
+     "word": " мне",
+     "start": 19.38,
+     "end": 19.56
     },
     {
-     "word": " Я",
-     "start": 42.47,
-     "end": 43.19
+     "word": " надо",
+     "start": 19.56,
+     "end": 19.94
     },
     {
-     "word": " отвлекся",
-     "start": 51.32,
-     "end": 52.2
+     "word": " что",
+     "start": 19.94,
+     "end": 20.26
     },
     {
-     "word": " на",
-     "start": 52.2,
-     "end": 52.36
+     "word": "-то",
+     "start": 20.26,
+     "end": 20.38
     },
     {
-     "word": " дебильный",
-     "start": 52.36,
-     "end": 53.06
+     "word": " подсыпать",
+     "start": 20.38,
+     "end": 20.92
     },
     {
-     "word": " дом",
-     "start": 53.06,
-     "end": 53.3
+     "word": " или",
+     "start": 20.92,
+     "end": 21.08
+    },
+    {
+     "word": " у",
+     "start": 21.08,
+     "end": 21.2
+    },
+    {
+     "word": " нее",
+     "start": 21.2,
+     "end": 21.36
+    },
+    {
+     "word": " выведать?",
+     "start": 21.36,
+     "end": 21.88
+    },
+    {
+     "word": " Спасибо,",
+     "start": 25.66,
+     "end": 26.14
+    },
+    {
+     "word": " спасибо",
+     "start": 26.98,
+     "end": 27.18
+    },
+    {
+     "word": " Бля",
+     "start": 38.43,
+     "end": 38.91
+    },
+    {
+     "word": " ну",
+     "start": 38.91,
+     "end": 39.03
+    },
+    {
+     "word": " по",
+     "start": 39.03,
+     "end": 39.17
+    },
+    {
+     "word": " ним",
+     "start": 39.17,
+     "end": 39.29
+    },
+    {
+     "word": " прям",
+     "start": 39.29,
+     "end": 39.47
+    },
+    {
+     "word": " реально",
+     "start": 39.47,
+     "end": 39.71
+    },
+    {
+     "word": " капли",
+     "start": 39.71,
+     "end": 40.15
+    },
+    {
+     "word": " стекают",
+     "start": 40.15,
+     "end": 40.57
+    },
+    {
+     "word": " Ну",
+     "start": 40.57,
+     "end": 40.73
+    },
+    {
+     "word": " бля",
+     "start": 40.73,
+     "end": 40.89
+    },
+    {
+     "word": " я",
+     "start": 40.89,
+     "end": 41.03
+    },
+    {
+     "word": " заебался,",
+     "start": 41.03,
+     "end": 41.57
+    },
+    {
+     "word": " может",
+     "start": 41.57,
+     "end": 41.79
+    },
+    {
+     "word": " перезагрузить",
+     "start": 41.79,
+     "end": 42.53
+    },
+    {
+     "word": " игру",
+     "start": 42.53,
+     "end": 42.77
+    },
+    {
+     "word": " Может",
+     "start": 42.77,
+     "end": 42.97
+    },
+    {
+     "word": " с",
+     "start": 42.97,
+     "end": 43.15
+    },
+    {
+     "word": " него",
+     "start": 43.15,
+     "end": 43.25
+    },
+    {
+     "word": " слетит",
+     "start": 43.25,
+     "end": 43.73
+    },
+    {
+     "word": " этот",
+     "start": 43.73,
+     "end": 43.91
+    },
+    {
+     "word": " потный",
+     "start": 43.91,
+     "end": 44.83
+    },
+    {
+     "word": " спрей,",
+     "start": 44.83,
+     "end": 45.27
+    },
+    {
+     "word": " бля",
+     "start": 45.41,
+     "end": 45.61
     }
    ],
    "metrics": {
-    "motion": 0.3734398782343988,
-    "motion_p90": 0.5426636225266362,
-    "static_share": 0.0,
-    "peak_db": 11.53122329711914,
-    "level_db": -35.05292510986328
+    "motion": 0.22590870667793744,
+    "motion_p90": 0.49914060298675683,
+    "static_share": 0.10762331838565023,
+    "peak_db": 16.604595184326172,
+    "level_db": -37.45769500732422
+   },
+   "silence": []
+  },
+  "chat-2966818291-457": {
+   "id": "chat-2966818291-457",
+   "url": "https://www.twitch.tv/videos/2966818291",
+   "section": [
+    20545.605178,
+    20601.605178
+   ],
+   "kind": "chat",
+   "views": 43,
+   "title": "",
+   "vod": "2966818291",
+   "vod_t": 20545.605178,
+   "group": "ru",
+   "login": "5opka",
+   "name": "5opka",
+   "viewers": 3135,
+   "chat_score": 2.87,
+   "found_at": "2026-12-23T21:33:09.046396+00:00",
+   "spike_at": "2026-12-23T21:18:55.605178+00:00",
+   "chat": [
+    "5x 0",
+    "2x 30",
+    "хахаххааахаха сукааа",
+    "ХААХАХАХП",
+    "хаххахахаххахахах",
+    "АХПХПАХПХАХПАХХАП",
+    "Уходи",
+    "ВАВАХВАХВАХАВ",
+    "Это тот самый финальный босс?",
+    "ХПАХПАХПАПХАПАХ"
+   ],
+   "source": "cut from the live stream at a chat spike: 43 chatters in 15 s, 2.9x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-23T21:34:39.003063+00:00",
+   "cam": [
+    0,
+    367,
+    193,
+    135
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 62.0,
+   "words": [
+    {
+     "word": " Покорми",
+     "start": 0.0,
+     "end": 1.24
+    },
+    {
+     "word": " меня",
+     "start": 1.24,
+     "end": 1.46
+    },
+    {
+     "word": " грудью!",
+     "start": 1.46,
+     "end": 1.92
+    },
+    {
+     "word": " Может",
+     "start": 2.52,
+     "end": 3.18
+    },
+    {
+     "word": " быть,",
+     "start": 3.18,
+     "end": 3.4
+    },
+    {
+     "word": " да?",
+     "start": 3.54,
+     "end": 3.58
+    },
+    {
+     "word": " Да!",
+     "start": 4.32,
+     "end": 4.56
+    },
+    {
+     "word": " Кицер",
+     "start": 4.56,
+     "end": 4.92
+    },
+    {
+     "word": " пайжа...",
+     "start": 4.92,
+     "end": 6.44
+    },
+    {
+     "word": " Ох!",
+     "start": 8.04,
+     "end": 8.48
+    },
+    {
+     "word": " Мне",
+     "start": 10.62,
+     "end": 10.92
+    },
+    {
+     "word": " кажется,",
+     "start": 10.92,
+     "end": 11.1
+    },
+    {
+     "word": " что",
+     "start": 11.12,
+     "end": 11.18
+    },
+    {
+     "word": " ты",
+     "start": 11.18,
+     "end": 11.32
+    },
+    {
+     "word": " начинаешь",
+     "start": 11.32,
+     "end": 11.6
+    },
+    {
+     "word": " сомневаться!",
+     "start": 11.6,
+     "end": 12.18
+    },
+    {
+     "word": " Аааа!",
+     "start": 30.83,
+     "end": 31.49
+    },
+    {
+     "word": " Ааа!",
+     "start": 34.17,
+     "end": 34.57
+    },
+    {
+     "word": " Аааа!",
+     "start": 36.57,
+     "end": 36.97
+    },
+    {
+     "word": " Аааа!",
+     "start": 39.35,
+     "end": 39.89
+    },
+    {
+     "word": " Аааа!",
+     "start": 40.65,
+     "end": 41.31
+    },
+    {
+     "word": " Аааа!",
+     "start": 41.57,
+     "end": 41.93
+    },
+    {
+     "word": " Ааа!",
+     "start": 43.01,
+     "end": 43.25
+    },
+    {
+     "word": " Ааа!",
+     "start": 43.75,
+     "end": 44.41
+    },
+    {
+     "word": " Ааа!",
+     "start": 44.75,
+     "end": 45.05
+    },
+    {
+     "word": " Ааа!",
+     "start": 45.09,
+     "end": 45.21
+    },
+    {
+     "word": " Ааа!",
+     "start": 45.21,
+     "end": 45.63
+    },
+    {
+     "word": " Ааа!",
+     "start": 45.63,
+     "end": 45.67
+    },
+    {
+     "word": " Ааа!",
+     "start": 45.67,
+     "end": 45.91
+    },
+    {
+     "word": " Ааа!",
+     "start": 45.91,
+     "end": 46.07
+    },
+    {
+     "word": " Ааа!",
+     "start": 46.19,
+     "end": 46.51
+    },
+    {
+     "word": " Ааа!",
+     "start": 47.11,
+     "end": 47.71
+    },
+    {
+     "word": " Ааа!",
+     "start": 47.93,
+     "end": 48.63
+    },
+    {
+     "word": " Да.",
+     "start": 48.67,
+     "end": 48.99
+    },
+    {
+     "word": " Ааа!",
+     "start": 51.67,
+     "end": 52.07
+    },
+    {
+     "word": " Ааа!",
+     "start": 53.25,
+     "end": 54.05
+    },
+    {
+     "word": " Ааа!",
+     "start": 54.19,
+     "end": 54.99
+    },
+    {
+     "word": " Бля,",
+     "start": 56.03,
+     "end": 56.31
+    },
+    {
+     "word": " мне",
+     "start": 56.43,
+     "end": 56.51
+    },
+    {
+     "word": " кажется,",
+     "start": 56.51,
+     "end": 56.79
+    },
+    {
+     "word": " надоят",
+     "start": 57.05,
+     "end": 57.59
+    },
+    {
+     "word": " еще",
+     "start": 57.59,
+     "end": 57.99
+    },
+    {
+     "word": " несколько...",
+     "start": 57.99,
+     "end": 58.93
+    },
+    {
+     "word": " Может,",
+     "start": 60.53,
+     "end": 61.33
+    },
+    {
+     "word": " я",
+     "start": 61.61,
+     "end": 61.67
+    },
+    {
+     "word": " уйде...",
+     "start": 61.67,
+     "end": 61.95
+    }
+   ],
+   "metrics": {
+    "motion": 0.2703578472809242,
+    "motion_p90": 0.5226683572837418,
+    "static_share": 0.09716599190283401,
+    "peak_db": 13.221179962158203,
+    "level_db": -30.306743621826172
    },
    "silence": []
   }
@@ -5845,7 +6285,7 @@
    "sent_at": "2026-12-23T16:07:57.178680+00:00"
   }
  },
- "checked_n": 2898,
+ "checked_n": 2901,
  "check_errors": {},
  "scheduled": {
   "gta6en": {
