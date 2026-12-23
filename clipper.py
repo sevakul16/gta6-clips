@@ -993,6 +993,10 @@ def check_posts(cfg, state):
             log("   WARN upload status check failed:", repr(e)[:200])
     follow_retries(state)
     settle_failed(cfg, state)
+    try:
+        watch_ahead(state)
+    except Exception as e:  # noqa
+        log("   WARN the check of the videos uploaded ahead failed:", repr(e)[:200])
 
 
 def upload_status(request_id):
@@ -1949,6 +1953,73 @@ def post_from_shelf(cfg, state, cid, to, publish_at=None):
 def ahead_marks(state, prof, platform):
     """Slots that already have their video on the platform: slot time -> {cid, at, request} (see upload_ahead)."""
     return ((state.get("scheduled") or {}).get(prof) or {}).get(platform) or {}
+
+
+YT_ID_RE = re.compile(r"(?:[?&]v=|youtu\.be/|/shorts/)([A-Za-z0-9_-]{11})")
+
+
+def youtube_shows(video_id):
+    """What YouTube shows of a video to a visitor who is not signed in, asked through its public oEmbed
+    address: ("public", 200) when everybody can open it, ("closed", code) when it answers 401, 403 or 404
+    (private, or not there), otherwise ("unclear", the code or the error's name). Nothing of the answer is
+    logged or kept."""
+    try:
+        r = requests.get("https://www.youtube.com/oembed", timeout=15,
+                         params={"url": "https://www.youtube.com/watch?v=" + video_id, "format": "json"})
+    except Exception as e:  # noqa
+        return "unclear", type(e).__name__
+    if r.status_code == 200:
+        try:
+            j = r.json()
+        except Exception:  # noqa
+            j = None
+        return ("public" if isinstance(j, dict) and j.get("title") else "unclear"), 200
+    return ("closed" if r.status_code in (401, 403, 404) else "unclear"), r.status_code
+
+
+def watch_ahead(state):
+    """A video uploaded ahead (see upload_ahead) must stay closed until its slot and be public after it.
+    upload-post only reports that YouTube took the upload, so YouTube itself is asked: every two hours before
+    the slot, and on every run after it until the video has been seen public (for 6 hours at the longest).
+    This only writes to the log and to the slot's mark (`video`, `asked`, `early`, `public`); what to do
+    about a WARN is the editor's decision (see EDITOR.md)."""
+    now = now_utc()
+    for prof, pls in sorted((state.get("scheduled") or {}).items()):
+        for key, m in sorted(((pls or {}).get("youtube") or {}).items()):
+            slot = dt.datetime.fromisoformat(key)
+            if m.get("public") or now - slot > dt.timedelta(hours=6):
+                continue        # seen public after its slot, or too old to keep asking
+            if m.get("asked") and age_hours(m["asked"]) < (2 if now < slot else 0.15):
+                continue
+            v = state["posted"].get(m.get("cid")) or {}
+            if not m.get("video") and v.get("publish_at") == key and isinstance(v.get("result"), list):
+                url = next((x.get("post_url") for x in v["result"] if isinstance(x, dict)
+                            and x.get("platform") == "youtube" and x.get("success")), None)
+                found = YT_ID_RE.search(str(url or ""))
+                if found:
+                    m["video"] = found.group(1)
+            if not m.get("video"):
+                continue        # upload-post has not said yet where the video is
+            what, code = youtube_shows(m["video"])
+            m["asked"] = now.isoformat()
+            name = (f"{prof}: the video uploaded ahead for the {key[8:10]}.{key[5:7]} {key[11:16]} UTC slot "
+                    f"({v.get('login') or '?'} {str(m.get('cid'))[-12:]})")
+            mins = int(abs((now - slot).total_seconds()) // 60)
+            if what == "unclear":
+                log(f"{name}: YouTube could not be asked whether it is public ({code})")
+            elif now < slot:
+                if what == "public":
+                    m["early"] = m.get("early") or now.isoformat()
+                    log(f"   WARN {name} is public already, {mins} min before its slot")
+                else:
+                    log(f"{name} is closed until its slot, as it should be (YouTube answers {code})")
+            elif what == "public":
+                m["public"] = now.isoformat()
+                log(f"{name} is public, seen {mins} min after its slot")
+            elif mins >= 20:
+                log(f"   WARN {name} is still not public {mins} min after its slot (YouTube answers {code})")
+            else:
+                log(f"{name} is not public yet, {mins} min after its slot (YouTube answers {code})")
 
 
 def upload_ahead(cfg, state, prof, pc, todo, dry):

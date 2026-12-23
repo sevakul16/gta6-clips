@@ -84,3 +84,19 @@ such a group takes no slot: `shelve_due()` renders it like a post and keeps the 
 files in the workflow artifact `shelf-<run id>` (90 days). `state/posted.json`, key `shelf`, lists what is kept:
 artifact name, file names, caption, hook, score. When the group gets its own upload-post profile, set
 `groups.<name>.profile`, remove `publish: false`, and post the kept files from the artifacts.
+
+## YouTube videos uploaded ahead of their slot (EN channel, since 22.12.2026)
+
+With `youtube_ahead_minutes` set for a group, the YouTube videos of the coming slots are uploaded in the morning
+(after upload-post's daily quota restarts at 08:00 UTC) as private videos that YouTube itself makes public at
+the slot (`upload_ahead` in clipper.py). `watch_ahead` then asks YouTube's public oEmbed address whether each
+of them is visible, and writes one line per video to the run log:
+
+- "is closed until its slot, as it should be": nothing to do.
+- "is public, seen N min after its slot": nothing to do.
+- "WARN ... is public already, N min before its slot": YouTube did not keep it private. Remove
+  `youtube_ahead_minutes` from config.yaml (posting then goes straight into the slot again) and tell the owner.
+- "WARN ... is still not public N min after its slot": if the next run still says so, tell the owner: the video
+  has to be made public by hand in YouTube Studio. Nothing here can do that.
+- "YouTube could not be asked": the check itself failed (network, rate limit); only a concern when every run
+  says so.
