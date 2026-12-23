@@ -3515,7 +3515,7 @@
      "error_code": "youtube_project_daily_upload_limit"
     }
    ],
-   "retry_asked": "2026-12-23T06:47:12.910878+00:00",
+   "retry_asked": "2026-12-23T07:31:31.272588+00:00",
    "settled": true,
    "error": "youtube_project_daily_upload_limit"
   },
@@ -4574,7 +4574,635 @@
    "vod_t": 17843.778871
   }
  },
- "pending": {},
+ "pending": {
+  "chat-2966399597-458": {
+   "id": "chat-2966399597-458",
+   "url": "https://www.twitch.tv/videos/2966399597",
+   "section": [
+    20586.980421,
+    20642.980421
+   ],
+   "kind": "chat",
+   "views": 39,
+   "title": "",
+   "vod": "2966399597",
+   "vod_t": 20586.980421,
+   "group": "en",
+   "login": "yourragegaming",
+   "name": "yourragegaming",
+   "viewers": 8873,
+   "chat_score": 3.55,
+   "found_at": "2026-12-23T07:51:33.519844+00:00",
+   "spike_at": "2026-12-23T07:46:05.980421+00:00",
+   "chat": [
+    "5x yes",
+    "4x yea",
+    "2x sonion",
+    "2x Yeah",
+    "Yes retard",
+    "You on the last one",
+    "PLEASE speed it up",
+    "prolly do",
+    "All you need is the bread",
+    "One final mission",
+    "No you’re like 2-3 more from ending",
+    "One mission."
+   ],
+   "source": "cut from the live stream at a chat spike: 39 chatters in 15 s, 3.5x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-23T07:52:08.651986+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 59.2,
+   "words": [
+    {
+     "word": " Let's",
+     "start": 0.21,
+     "end": 0.71
+    },
+    {
+     "word": " just",
+     "start": 0.71,
+     "end": 0.79
+    },
+    {
+     "word": " do",
+     "start": 0.79,
+     "end": 0.91
+    },
+    {
+     "word": " time",
+     "start": 0.91,
+     "end": 1.13
+    },
+    {
+     "word": " efficiency,",
+     "start": 1.13,
+     "end": 1.43
+    },
+    {
+     "word": " bro.",
+     "start": 1.49,
+     "end": 1.71
+    },
+    {
+     "word": " Let's",
+     "start": 1.81,
+     "end": 2.07
+    },
+    {
+     "word": " do",
+     "start": 2.07,
+     "end": 2.21
+    },
+    {
+     "word": " it",
+     "start": 2.21,
+     "end": 2.53
+    },
+    {
+     "word": " be",
+     "start": 2.53,
+     "end": 3.53
+    },
+    {
+     "word": " efficient.",
+     "start": 3.53,
+     "end": 3.89
+    },
+    {
+     "word": " Let's",
+     "start": 4.15,
+     "end": 4.21
+    },
+    {
+     "word": " just",
+     "start": 4.21,
+     "end": 4.33
+    },
+    {
+     "word": " be",
+     "start": 4.33,
+     "end": 4.45
+    },
+    {
+     "word": " efficient.",
+     "start": 4.45,
+     "end": 4.75
+    },
+    {
+     "word": " Hey,",
+     "start": 4.89,
+     "end": 5.25
+    },
+    {
+     "word": " don't",
+     "start": 5.25,
+     "end": 5.45
+    },
+    {
+     "word": " look",
+     "start": 5.45,
+     "end": 5.61
+    },
+    {
+     "word": " bad.",
+     "start": 5.61,
+     "end": 5.77
+    },
+    {
+     "word": " Let's",
+     "start": 5.85,
+     "end": 5.95
+    },
+    {
+     "word": " be",
+     "start": 5.95,
+     "end": 6.03
+    },
+    {
+     "word": " efficient",
+     "start": 6.03,
+     "end": 6.35
+    },
+    {
+     "word": " Let's",
+     "start": 6.35,
+     "end": 6.57
+    },
+    {
+     "word": " go",
+     "start": 6.57,
+     "end": 6.73
+    },
+    {
+     "word": " Don't",
+     "start": 9.95,
+     "end": 10.39
+    },
+    {
+     "word": " worry",
+     "start": 10.39,
+     "end": 10.61
+    },
+    {
+     "word": " about",
+     "start": 10.61,
+     "end": 10.85
+    },
+    {
+     "word": " it,",
+     "start": 10.85,
+     "end": 11.15
+    },
+    {
+     "word": " I",
+     "start": 11.15,
+     "end": 11.67
+    },
+    {
+     "word": " know",
+     "start": 11.67,
+     "end": 11.83
+    },
+    {
+     "word": " where",
+     "start": 11.83,
+     "end": 11.99
+    },
+    {
+     "word": " we're",
+     "start": 11.99,
+     "end": 12.09
+    },
+    {
+     "word": " going",
+     "start": 12.09,
+     "end": 12.31
+    },
+    {
+     "word": " already.",
+     "start": 12.31,
+     "end": 12.71
+    },
+    {
+     "word": " What",
+     "start": 12.71,
+     "end": 13.07
+    },
+    {
+     "word": " you",
+     "start": 13.07,
+     "end": 13.41
+    },
+    {
+     "word": " see",
+     "start": 13.41,
+     "end": 13.51
+    },
+    {
+     "word": " 150",
+     "start": 13.51,
+     "end": 13.77
+    },
+    {
+     "word": " for",
+     "start": 13.77,
+     "end": 13.99
+    },
+    {
+     "word": " the",
+     "start": 13.99,
+     "end": 14.09
+    },
+    {
+     "word": " lower",
+     "start": 14.09,
+     "end": 14.23
+    },
+    {
+     "word": " It's",
+     "start": 16.93,
+     "end": 17.37
+    },
+    {
+     "word": " really",
+     "start": 17.37,
+     "end": 17.59
+    },
+    {
+     "word": " you",
+     "start": 17.59,
+     "end": 18.35
+    },
+    {
+     "word": " know",
+     "start": 18.35,
+     "end": 18.47
+    },
+    {
+     "word": " what",
+     "start": 18.47,
+     "end": 18.71
+    },
+    {
+     "word": " I'm",
+     "start": 18.71,
+     "end": 19.17
+    },
+    {
+     "word": " not",
+     "start": 19.17,
+     "end": 19.27
+    },
+    {
+     "word": " even",
+     "start": 19.27,
+     "end": 19.39
+    },
+    {
+     "word": " gonna",
+     "start": 19.39,
+     "end": 19.59
+    },
+    {
+     "word": " tell",
+     "start": 19.59,
+     "end": 19.79
+    },
+    {
+     "word": " you",
+     "start": 19.79,
+     "end": 20.37
+    },
+    {
+     "word": " it's",
+     "start": 20.37,
+     "end": 20.77
+    },
+    {
+     "word": " a",
+     "start": 20.77,
+     "end": 20.87
+    },
+    {
+     "word": " surprise",
+     "start": 20.87,
+     "end": 21.17
+    },
+    {
+     "word": " I'm",
+     "start": 21.95,
+     "end": 22.35
+    },
+    {
+     "word": " a",
+     "start": 22.35,
+     "end": 22.43
+    },
+    {
+     "word": " surprise",
+     "start": 22.43,
+     "end": 22.77
+    },
+    {
+     "word": " Definitely",
+     "start": 24.83,
+     "end": 25.23
+    },
+    {
+     "word": " say",
+     "start": 25.23,
+     "end": 25.53
+    },
+    {
+     "word": " the",
+     "start": 25.53,
+     "end": 25.63
+    },
+    {
+     "word": " game",
+     "start": 25.63,
+     "end": 25.95
+    },
+    {
+     "word": " 98",
+     "start": 33.98,
+     "end": 35.2
+    },
+    {
+     "word": " wait.",
+     "start": 35.2,
+     "end": 36.18
+    },
+    {
+     "word": " I'm",
+     "start": 36.66,
+     "end": 37.06
+    },
+    {
+     "word": " actually",
+     "start": 37.06,
+     "end": 37.26
+    },
+    {
+     "word": " close",
+     "start": 37.26,
+     "end": 37.72
+    },
+    {
+     "word": " I",
+     "start": 39.04,
+     "end": 39.44
+    },
+    {
+     "word": " thought",
+     "start": 39.44,
+     "end": 39.84
+    },
+    {
+     "word": " it'd",
+     "start": 39.84,
+     "end": 39.98
+    },
+    {
+     "word": " be",
+     "start": 39.98,
+     "end": 40.04
+    },
+    {
+     "word": " like",
+     "start": 40.04,
+     "end": 40.2
+    },
+    {
+     "word": " five",
+     "start": 40.2,
+     "end": 40.48
+    },
+    {
+     "word": " like",
+     "start": 40.48,
+     "end": 40.78
+    },
+    {
+     "word": " five",
+     "start": 40.78,
+     "end": 41.06
+    },
+    {
+     "word": " more",
+     "start": 41.06,
+     "end": 41.24
+    },
+    {
+     "word": " missions",
+     "start": 41.24,
+     "end": 41.5
+    },
+    {
+     "word": " or",
+     "start": 41.5,
+     "end": 41.7
+    },
+    {
+     "word": " something.",
+     "start": 41.7,
+     "end": 41.94
+    },
+    {
+     "word": " Yo,",
+     "start": 46.37,
+     "end": 46.77
+    },
+    {
+     "word": " bro.",
+     "start": 46.79,
+     "end": 46.97
+    },
+    {
+     "word": " That's",
+     "start": 47.05,
+     "end": 47.25
+    },
+    {
+     "word": " sad.",
+     "start": 47.25,
+     "end": 47.43
+    },
+    {
+     "word": " Chill.",
+     "start": 47.49,
+     "end": 47.77
+    },
+    {
+     "word": " What",
+     "start": 47.93,
+     "end": 48.33
+    },
+    {
+     "word": " was",
+     "start": 48.33,
+     "end": 48.49
+    },
+    {
+     "word": " I",
+     "start": 48.49,
+     "end": 48.63
+    },
+    {
+     "word": " saying?",
+     "start": 48.63,
+     "end": 48.85
+    },
+    {
+     "word": " I",
+     "start": 49.99,
+     "end": 50.39
+    },
+    {
+     "word": " don't",
+     "start": 50.39,
+     "end": 50.49
+    },
+    {
+     "word": " need",
+     "start": 50.49,
+     "end": 50.59
+    },
+    {
+     "word": " it",
+     "start": 50.59,
+     "end": 50.73
+    },
+    {
+     "word": " any",
+     "start": 50.73,
+     "end": 50.91
+    },
+    {
+     "word": " Little",
+     "start": 52.21,
+     "end": 52.61
+    },
+    {
+     "word": " swim",
+     "start": 52.61,
+     "end": 53.01
+    },
+    {
+     "word": " trunks",
+     "start": 53.01,
+     "end": 53.43
+    },
+    {
+     "word": " and",
+     "start": 53.43,
+     "end": 53.59
+    },
+    {
+     "word": " some",
+     "start": 53.59,
+     "end": 53.73
+    },
+    {
+     "word": " sunscreen",
+     "start": 53.73,
+     "end": 54.15
+    },
+    {
+     "word": " and",
+     "start": 54.15,
+     "end": 54.95
+    },
+    {
+     "word": " you're",
+     "start": 54.95,
+     "end": 55.09
+    },
+    {
+     "word": " good",
+     "start": 55.09,
+     "end": 55.29
+    },
+    {
+     "word": " You",
+     "start": 56.19,
+     "end": 56.57
+    },
+    {
+     "word": " don't",
+     "start": 56.57,
+     "end": 56.69
+    },
+    {
+     "word": " need",
+     "start": 56.69,
+     "end": 56.77
+    },
+    {
+     "word": " to",
+     "start": 56.77,
+     "end": 56.89
+    },
+    {
+     "word": " see",
+     "start": 56.89,
+     "end": 57.03
+    },
+    {
+     "word": " unless",
+     "start": 57.03,
+     "end": 57.19
+    },
+    {
+     "word": " it",
+     "start": 57.19,
+     "end": 57.35
+    },
+    {
+     "word": " tells",
+     "start": 57.35,
+     "end": 57.53
+    },
+    {
+     "word": " you",
+     "start": 57.53,
+     "end": 57.63
+    },
+    {
+     "word": " to",
+     "start": 57.63,
+     "end": 57.77
+    },
+    {
+     "word": " yeah,",
+     "start": 57.77,
+     "end": 57.97
+    },
+    {
+     "word": " dude.",
+     "start": 58.09,
+     "end": 58.37
+    },
+    {
+     "word": " Yeah",
+     "start": 58.71,
+     "end": 59.11
+    }
+   ],
+   "metrics": {
+    "motion": 0.4232638888888889,
+    "motion_p90": 0.7051736111111111,
+    "static_share": 0.1228813559322034,
+    "peak_db": 18.11337661743164,
+    "level_db": -34.4349250793457
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -5691,7 +6319,7 @@
    "tries": 1
   }
  },
- "checked_n": 2864,
+ "checked_n": 2865,
  "check_errors": {},
  "scheduled": {
   "gta6en": {
