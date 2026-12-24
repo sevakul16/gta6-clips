@@ -3631,11 +3631,11 @@
    ]
   },
   "chat-2944585181-140": {
-   "at": "2026-12-23T23:02:05.952105+00:00",
+   "at": "2026-12-24T08:43:13.158189+00:00",
    "ok": true,
    "profile": "gta6en",
    "platforms": [
-    "tiktok"
+    "youtube"
    ],
    "shelf": true,
    "login": "shroud",
@@ -3647,14 +3647,16 @@
    "vod": "2944585181",
    "vod_t": 6296.888434,
    "hook": "Hot, hot, hot, hot!",
-   "request_id": "07b823eef5184fed91fcaa0dad6de1ea",
-   "result": [
+   "request_id": "f423a96c3a684e16901f9cf2108a1fc8",
+   "earlier": [
     {
+     "at": "2026-12-23T23:02:05.952105+00:00",
+     "profile": "gta6en",
      "platform": "tiktok",
-     "success": true,
-     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7722638699309092135"
+     "success": true
     }
-   ]
+   ],
+   "publish_at": "2026-12-24T23:00:00+00:00"
   }
  },
  "rejected": {
@@ -5619,9 +5621,18 @@
    "volume": -18.1,
    "seconds": 22.6,
    "sent": {
-    "tiktok": "2026-12-23T23:02:05.952105+00:00"
+    "tiktok": "2026-12-23T23:02:05.952105+00:00",
+    "youtube": "2026-12-24T08:43:13.158189+00:00"
    },
-   "sent_at": "2026-12-23T23:02:05.952105+00:00"
+   "sent_at": "2026-12-24T08:43:13.158189+00:00",
+   "earlier": [
+    {
+     "at": "2026-12-23T23:02:05.952105+00:00",
+     "profile": "gta6en",
+     "platform": "tiktok",
+     "success": true
+    }
+   ]
   },
   "chat-2944508618-292": {
    "artifact": "shelf-46314904873",
@@ -5716,6 +5727,11 @@
      "request": "e706e896e03b4f9fb1be1ee84f17ad4c",
      "video": "Wwy-XHKBJHI",
      "asked": "2026-12-24T08:31:54.913420+00:00"
+    },
+    "2026-12-24T23:00:00+00:00": {
+     "cid": "chat-2944585181-140",
+     "at": "2026-12-24T08:43:13.158189+00:00",
+     "request": "f423a96c3a684e16901f9cf2108a1fc8"
     }
    }
   }
