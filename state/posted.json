@@ -4648,7 +4648,193 @@
    "vod_t": 20388.356613
   }
  },
- "pending": {},
+ "pending": {
+  "chat-2967763083-333": {
+   "id": "chat-2967763083-333",
+   "url": "https://www.twitch.tv/videos/2967763083",
+   "section": [
+    14966.955521,
+    15022.955521
+   ],
+   "kind": "chat",
+   "views": 66,
+   "title": "",
+   "vod": "2967763083",
+   "vod_t": 14966.955521,
+   "group": "ru",
+   "login": "5opka",
+   "name": "5opka",
+   "viewers": 4703,
+   "chat_score": 9.43,
+   "found_at": "2026-12-24T20:30:39.085737+00:00",
+   "spike_at": "2026-12-24T20:27:11.955521+00:00",
+   "chat": [
+    "65x 42",
+    "3x speedWhat",
+    "@dermodemon_1945 У нас так и есть гдет",
+    "ХАХАХАХАХАХА 42",
+    "@zehend0 +",
+    "да ну нахуй",
+    "42 НАШИ",
+    "данунахуй",
+    "....",
+    "agada"
+   ],
+   "source": "cut from the live stream at a chat spike: 66 chatters in 15 s, 9.4x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-24T20:31:12.121704+00:00",
+   "cam": [
+    0,
+    249,
+    466,
+    328
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 63.0,
+   "words": [
+    {
+     "word": " пожалуйста",
+     "start": 7.45,
+     "end": 7.97
+    },
+    {
+     "word": " не",
+     "start": 7.97,
+     "end": 8.35
+    },
+    {
+     "word": " вставайте,",
+     "start": 8.35,
+     "end": 8.89
+    },
+    {
+     "word": " просто",
+     "start": 8.99,
+     "end": 9.19
+    },
+    {
+     "word": " притворите,",
+     "start": 9.19,
+     "end": 9.75
+    },
+    {
+     "word": " что",
+     "start": 9.81,
+     "end": 9.99
+    },
+    {
+     "word": " вы",
+     "start": 9.99,
+     "end": 10.17
+    },
+    {
+     "word": " умерли",
+     "start": 10.17,
+     "end": 10.71
+    },
+    {
+     "word": " бля,",
+     "start": 24.23,
+     "end": 24.75
+    },
+    {
+     "word": " у",
+     "start": 24.87,
+     "end": 24.89
+    },
+    {
+     "word": " меня",
+     "start": 24.89,
+     "end": 24.99
+    },
+    {
+     "word": " все",
+     "start": 24.99,
+     "end": 25.21
+    },
+    {
+     "word": " закончилось",
+     "start": 25.21,
+     "end": 25.71
+    },
+    {
+     "word": " о,",
+     "start": 26.93,
+     "end": 27.45
+    },
+    {
+     "word": " аптечка",
+     "start": 27.45,
+     "end": 27.97
+    },
+    {
+     "word": " oh",
+     "start": 37.81,
+     "end": 38.33
+    },
+    {
+     "word": " my",
+     "start": 50.52,
+     "end": 51.04
+    },
+    {
+     "word": " god",
+     "start": 51.04,
+     "end": 52.1
+    },
+    {
+     "word": " блять,",
+     "start": 52.84,
+     "end": 53.36
+    },
+    {
+     "word": " этого",
+     "start": 53.44,
+     "end": 53.68
+    },
+    {
+     "word": " быть",
+     "start": 53.68,
+     "end": 53.96
+    },
+    {
+     "word": " просто",
+     "start": 53.96,
+     "end": 54.22
+    },
+    {
+     "word": " не",
+     "start": 54.22,
+     "end": 54.46
+    },
+    {
+     "word": " может,",
+     "start": 54.46,
+     "end": 54.72
+    },
+    {
+     "word": " блять",
+     "start": 54.88,
+     "end": 55.12
+    }
+   ],
+   "metrics": {
+    "motion": 0.4304770517748135,
+    "motion_p90": 0.7162559348858241,
+    "static_share": 0.16733067729083664,
+    "peak_db": 7.320117950439453,
+    "level_db": -31.95359992980957
+   },
+   "silence": [
+    [
+     45.0,
+     2.4
+    ]
+   ]
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -5645,45 +5831,6 @@
     }
    ]
   },
-  "chat-2944508618-292": {
-   "artifact": "shelf-46314904873",
-   "run": "46314904873",
-   "at": "2026-11-29T22:20:09.893908+00:00",
-   "found": "2026-11-29T22:19:42.069522+00:00",
-   "login": "shylily",
-   "name": "Shylily",
-   "group": "en",
-   "kind": "chat",
-   "score": 6,
-   "url": "https://www.twitch.tv/videos/2944508618",
-   "section": [
-    13117.734915,
-    13173.734915
-   ],
-   "vod": "2944508618",
-   "vod_t": 13117.734915,
-   "title": "",
-   "caption": "Came back for leftover loot. The gator got there first 🐊💀",
-   "hook": "Welcome to Florida",
-   "video": "shylily_44508618-292_vertical.mp4",
-   "cover": "shylily_44508618-292_cover.jpg",
-   "cover_ms": 200,
-   "volume": -18.1,
-   "seconds": 22.1,
-   "sent": {
-    "tiktok": "2026-12-23T16:07:57.178680+00:00",
-    "youtube": "2026-12-24T08:20:56.371592+00:00"
-   },
-   "sent_at": "2026-12-24T08:20:56.371592+00:00",
-   "earlier": [
-    {
-     "at": "2026-12-23T16:07:57.178680+00:00",
-     "profile": "gta6en",
-     "platform": "tiktok",
-     "success": true
-    }
-   ]
-  },
   "chat-2966914655-368": {
    "artifact": "shelf-51459255037",
    "run": "51459255037",
@@ -5715,7 +5862,7 @@
    "sent_at": "2026-12-24T16:08:33.921845+00:00"
   }
  },
- "checked_n": 2907,
+ "checked_n": 2908,
  "check_errors": {},
  "scheduled": {
   "gta6en": {
