@@ -3666,6 +3666,25 @@
      "thumbnail_pending": true
     }
    ]
+  },
+  "chat-2966914655-368": {
+   "at": "2026-12-24T16:08:33.921845+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok"
+   ],
+   "shelf": true,
+   "login": "lydiaviolet",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2966914655",
+   "kind": "chat",
+   "score": 6,
+   "caption": "\"These roads hate me.\" Seconds later the overpass proved it 💀",
+   "vod": "2966914655",
+   "vod_t": 16540.651974,
+   "hook": "THESE ROADS HATE ME",
+   "request_id": "e771d892c9344d458c951bbcced2a415"
   }
  },
  "rejected": {
@@ -5706,7 +5725,11 @@
    "cover": "lydiaviolet_66914655-368_cover.jpg",
    "cover_ms": 200,
    "volume": -18.2,
-   "seconds": 34.1
+   "seconds": 34.1,
+   "sent": {
+    "tiktok": "2026-12-24T16:08:33.921845+00:00"
+   },
+   "sent_at": "2026-12-24T16:08:33.921845+00:00"
   }
  },
  "checked_n": 2907,
@@ -5735,7 +5758,8 @@
      "at": "2026-12-24T08:20:56.371592+00:00",
      "request": "e706e896e03b4f9fb1be1ee84f17ad4c",
      "video": "Wwy-XHKBJHI",
-     "asked": "2026-12-24T14:36:35.588987+00:00"
+     "asked": "2026-12-24T16:08:23.464718+00:00",
+     "public": "2026-12-24T16:08:23.464718+00:00"
     },
     "2026-12-24T23:00:00+00:00": {
      "cid": "chat-2944585181-140",
