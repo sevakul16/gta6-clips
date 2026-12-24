@@ -3619,7 +3619,16 @@
      "success": true
     }
    ],
-   "publish_at": "2026-12-24T16:00:00+00:00"
+   "publish_at": "2026-12-24T16:00:00+00:00",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "Scheduled on YouTube for 2026-12-24T16:00:00Z (private until then): https://www.youtube.com/watch?v=Wwy-XHKBJHI",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    }
+   ]
   },
   "chat-2944585181-140": {
    "at": "2026-12-23T23:02:05.952105+00:00",
@@ -5704,7 +5713,9 @@
     "2026-12-24T16:00:00+00:00": {
      "cid": "chat-2944508618-292",
      "at": "2026-12-24T08:20:56.371592+00:00",
-     "request": "e706e896e03b4f9fb1be1ee84f17ad4c"
+     "request": "e706e896e03b4f9fb1be1ee84f17ad4c",
+     "video": "Wwy-XHKBJHI",
+     "asked": "2026-12-24T08:31:54.913420+00:00"
     }
    }
   }
