@@ -3693,7 +3693,16 @@
      "success": true
     }
    ],
-   "publish_at": "2026-12-25T16:00:00+00:00"
+   "publish_at": "2026-12-25T16:00:00+00:00",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "Scheduled on YouTube for 2026-12-25T16:00:00Z (private until then): https://www.youtube.com/watch?v=NUqV9YJVe0M",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    }
+   ]
   },
   "chat-2944508618-146": {
    "at": "2026-12-25T08:32:32.820634+00:00",
@@ -3721,7 +3730,16 @@
      "success": true
     }
    ],
-   "publish_at": "2026-12-25T23:00:00+00:00"
+   "publish_at": "2026-12-25T23:00:00+00:00",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "Scheduled on YouTube for 2026-12-25T23:00:00Z (private until then): https://www.youtube.com/watch?v=ZBHys8gJZEE",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    }
+   ]
   }
  },
  "rejected": {
@@ -5737,12 +5755,16 @@
     "2026-12-25T16:00:00+00:00": {
      "cid": "chat-2966914655-368",
      "at": "2026-12-25T08:32:17.728217+00:00",
-     "request": "498724efce2a491c8c5fdf82ad1146f6"
+     "request": "498724efce2a491c8c5fdf82ad1146f6",
+     "video": "NUqV9YJVe0M",
+     "asked": "2026-12-25T08:43:34.854121+00:00"
     },
     "2026-12-25T23:00:00+00:00": {
      "cid": "chat-2944508618-146",
      "at": "2026-12-25T08:32:32.820634+00:00",
-     "request": "eb21f20bba2048348d9b19eeb1851efd"
+     "request": "eb21f20bba2048348d9b19eeb1851efd",
+     "video": "ZBHys8gJZEE",
+     "asked": "2026-12-25T08:43:34.854121+00:00"
     }
    }
   }
