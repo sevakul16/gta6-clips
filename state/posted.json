@@ -3769,22 +3769,6 @@
   }
  },
  "rejected": {
-  "chat-2965991261-77": {
-   "at": "2026-12-22T18:59:11.582646+00:00",
-   "why": "picture is almost static (motion 0.02)",
-   "login": "5opka",
-   "kind": "chat",
-   "vod": "2965991261",
-   "vod_t": 3452.951175
-  },
-  "chat-2965991261-119": {
-   "at": "2026-12-22T19:20:31.840667+00:00",
-   "why": "picture is almost static (motion 0.01)",
-   "login": "5opka",
-   "kind": "chat",
-   "vod": "2965991261",
-   "vod_t": 5351.324139
-  },
   "chat-2965902210-170": {
    "at": "2026-12-22T19:22:15.147252+00:00",
    "why": "editor: no webcam in the picture",
@@ -4720,98 +4704,241 @@
    "kind": "chat",
    "vod": "2968207989",
    "vod_t": 9481.314924
+  },
+  "TubularMoralTofuMau5-gaBS3wiOIO0u5Coi": {
+   "at": "2026-12-25T19:20:34.796762+00:00",
+   "why": "editor: 3/10, Viewer clip, 11 s, story mission of chapter 4: the chased white van rams a truck on an overpass by itself, then the mission pause menu; heavy swearing, sponsor banners in the layout, no setup. Story mission moment, not taken.",
+   "login": "5opka",
+   "kind": "clip",
+   "vod": "2967763083",
+   "vod_t": 15128
   }
  },
  "pending": {
-  "TubularMoralTofuMau5-gaBS3wiOIO0u5Coi": {
-   "id": "TubularMoralTofuMau5-gaBS3wiOIO0u5Coi",
-   "vod": "2967763083",
-   "vod_t": 15128,
+  "chat-2968504892-277": {
+   "id": "chat-2968504892-277",
+   "url": "https://www.twitch.tv/videos/2968504892",
+   "section": [
+    12423.552519,
+    12479.552519
+   ],
+   "kind": "chat",
+   "views": 35,
+   "title": "",
+   "vod": "2968504892",
+   "vod_t": 12423.552519,
    "group": "ru",
-   "views": 1015,
-   "title": "ТОП 5 БАГОВ В ГТА 6",
-   "url": "https://www.twitch.tv/5opka/clip/TubularMoralTofuMau5-gaBS3wiOIO0u5Coi",
-   "section": null,
-   "kind": "clip",
-   "hot": true,
    "login": "5opka",
    "name": "5opka",
-   "source": "Twitch clip made by a viewer, 1015 views: one of the most viewed GTA 6 clips on Twitch right now, titled \"ТОП 5 БАГОВ В ГТА 6\"",
-   "at": "2026-12-25T18:58:41.781674+00:00",
+   "viewers": 3474,
+   "chat_score": 4.12,
+   "found_at": "2026-12-25T19:19:38.622634+00:00",
+   "spike_at": "2026-12-25T19:02:00.552519+00:00",
+   "chat": [
+    "34x banger",
+    "3x dj",
+    "2x speedWhat",
+    "2x ооо",
+    "ЕБАААААААТЬ",
+    "РОСТОООООВГРАААД",
+    "фиин",
+    "Фортнайт",
+    "OPA",
+    "banger5",
+    "эээээ",
+    "@zerone656 Да они все хороши баля"
+   ],
+   "source": "cut from the live stream at a chat spike: 35 chatters in 15 s, 4.1x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-25T19:20:32.650595+00:00",
    "cam": [
     0,
-    241,
-    483,
-    339
+    243,
+    478,
+    336
    ],
    "size": [
     1920,
     1080
    ],
-   "dur": 11.2,
+   "dur": 60.0,
    "words": [
     {
-     "word": " Блядь",
-     "start": 6.28,
-     "end": 7.08
+     "word": " а",
+     "start": 24.16,
+     "end": 24.82
     },
     {
-     "word": " ну",
-     "start": 7.08,
-     "end": 7.18
+     "word": " рэп",
+     "start": 24.82,
+     "end": 24.96
     },
     {
-     "word": " это",
-     "start": 7.18,
-     "end": 7.38
+     "word": " рэп",
+     "start": 24.96,
+     "end": 25.26
     },
     {
-     "word": " ну",
-     "start": 7.38,
-     "end": 7.7
+     "word": " рэп",
+     "start": 25.26,
+     "end": 25.52
     },
     {
-     "word": " бля",
-     "start": 7.7,
-     "end": 8.26
+     "word": " рэп",
+     "start": 25.52,
+     "end": 26.34
     },
     {
-     "word": " ну",
-     "start": 8.26,
-     "end": 8.92
+     "word": " а",
+     "start": 26.34,
+     "end": 26.56
     },
     {
-     "word": " бля",
-     "start": 8.92,
-     "end": 9.74
+     "word": " он",
+     "start": 26.56,
+     "end": 26.92
     },
     {
-     "word": " сделайте",
-     "start": 9.74,
-     "end": 10.26
+     "word": " диджей",
+     "start": 26.92,
+     "end": 27.42
     },
     {
-     "word": " клип",
-     "start": 10.26,
-     "end": 10.66
+     "word": " Ежели",
+     "start": 30.5,
+     "end": 31.34
+    },
+    {
+     "word": " да",
+     "start": 31.34,
+     "end": 31.78
+    },
+    {
+     "word": " Мерзо",
+     "start": 31.78,
+     "end": 33.36
+    },
+    {
+     "word": " Телесер",
+     "start": 34.68,
+     "end": 35.52
+    },
+    {
+     "word": " Бызот",
+     "start": 35.52,
+     "end": 36.0
+    },
+    {
+     "word": " Ееее!",
+     "start": 38.04,
+     "end": 38.88
+    },
+    {
+     "word": " Бленин,",
+     "start": 45.46,
+     "end": 45.88
+    },
+    {
+     "word": " вы",
+     "start": 46.18,
+     "end": 46.32
+    },
+    {
+     "word": " видели",
+     "start": 46.32,
+     "end": 46.44
+    },
+    {
+     "word": " линк",
+     "start": 46.44,
+     "end": 46.72
+    },
+    {
+     "word": " на?」",
+     "start": 46.72,
+     "end": 47.04
+    },
+    {
+     "word": " Кого",
+     "start": 48.36,
+     "end": 49.2
+    },
+    {
+     "word": " нахуй?",
+     "start": 49.2,
+     "end": 49.6
+    },
+    {
+     "word": " Hey,",
+     "start": 51.75,
+     "end": 52.25
+    },
+    {
+     "word": " никто",
+     "start": 54.01,
+     "end": 54.65
+    },
+    {
+     "word": " не",
+     "start": 54.65,
+     "end": 54.99
+    },
+    {
+     "word": " сдаст",
+     "start": 54.99,
+     "end": 55.41
+    },
+    {
+     "word": " нас",
+     "start": 55.41,
+     "end": 55.55
     },
     {
      "word": " на",
-     "start": 10.66,
-     "end": 10.8
+     "start": 55.55,
+     "end": 55.71
     },
     {
-     "word": " хуй",
-     "start": 10.8,
-     "end": 11.02
+     "word": " 88",
+     "start": 55.71,
+     "end": 55.85
+    },
+    {
+     "word": " лет",
+     "start": 55.85,
+     "end": 56.01
+    },
+    {
+     "word": " Бъю",
+     "start": 56.01,
+     "end": 56.79
+    },
+    {
+     "word": "-Бъю",
+     "start": 56.79,
+     "end": 57.61
+    },
+    {
+     "word": "-Бъю",
+     "start": 57.61,
+     "end": 58.35
+    },
+    {
+     "word": "-Бъю",
+     "start": 58.35,
+     "end": 58.73
+    },
+    {
+     "word": "-Бъю",
+     "start": 58.73,
+     "end": 59.85
     }
    ],
    "metrics": {
-    "motion": 0.5006812504730906,
-    "motion_p90": 0.6960411778063735,
-    "static_share": 0.1590909090909091,
-    "peak_db": 15.627317428588867,
-    "level_db": -32.604835510253906
+    "motion": 0.38270392749244714,
+    "motion_p90": 0.6408157099697885,
+    "static_share": 0.0,
+    "peak_db": 10.573659896850586,
+    "level_db": -34.40142822265625
    },
    "silence": []
   }
@@ -5830,7 +5957,7 @@
    ]
   }
  },
- "checked_n": 2936,
+ "checked_n": 2937,
  "check_errors": {},
  "scheduled": {
   "gta6en": {
@@ -5880,7 +6007,7 @@
      "at": "2026-12-25T08:32:32.820634+00:00",
      "request": "eb21f20bba2048348d9b19eeb1851efd",
      "video": "ZBHys8gJZEE",
-     "asked": "2026-12-25T16:50:13.066493+00:00"
+     "asked": "2026-12-25T18:59:35.716228+00:00"
     }
    }
   }
