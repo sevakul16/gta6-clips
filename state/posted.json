@@ -4722,7 +4722,100 @@
    "vod_t": 9481.314924
   }
  },
- "pending": {},
+ "pending": {
+  "TubularMoralTofuMau5-gaBS3wiOIO0u5Coi": {
+   "id": "TubularMoralTofuMau5-gaBS3wiOIO0u5Coi",
+   "vod": "2967763083",
+   "vod_t": 15128,
+   "group": "ru",
+   "views": 1015,
+   "title": "ТОП 5 БАГОВ В ГТА 6",
+   "url": "https://www.twitch.tv/5opka/clip/TubularMoralTofuMau5-gaBS3wiOIO0u5Coi",
+   "section": null,
+   "kind": "clip",
+   "hot": true,
+   "login": "5opka",
+   "name": "5opka",
+   "source": "Twitch clip made by a viewer, 1015 views: one of the most viewed GTA 6 clips on Twitch right now, titled \"ТОП 5 БАГОВ В ГТА 6\"",
+   "at": "2026-12-25T18:58:41.781674+00:00",
+   "cam": [
+    0,
+    241,
+    483,
+    339
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 11.2,
+   "words": [
+    {
+     "word": " Блядь",
+     "start": 6.28,
+     "end": 7.08
+    },
+    {
+     "word": " ну",
+     "start": 7.08,
+     "end": 7.18
+    },
+    {
+     "word": " это",
+     "start": 7.18,
+     "end": 7.38
+    },
+    {
+     "word": " ну",
+     "start": 7.38,
+     "end": 7.7
+    },
+    {
+     "word": " бля",
+     "start": 7.7,
+     "end": 8.26
+    },
+    {
+     "word": " ну",
+     "start": 8.26,
+     "end": 8.92
+    },
+    {
+     "word": " бля",
+     "start": 8.92,
+     "end": 9.74
+    },
+    {
+     "word": " сделайте",
+     "start": 9.74,
+     "end": 10.26
+    },
+    {
+     "word": " клип",
+     "start": 10.26,
+     "end": 10.66
+    },
+    {
+     "word": " на",
+     "start": 10.66,
+     "end": 10.8
+    },
+    {
+     "word": " хуй",
+     "start": 10.8,
+     "end": 11.02
+    }
+   ],
+   "metrics": {
+    "motion": 0.5006812504730906,
+    "motion_p90": 0.6960411778063735,
+    "static_share": 0.1590909090909091,
+    "peak_db": 15.627317428588867,
+    "level_db": -32.604835510253906
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -5737,7 +5830,7 @@
    ]
   }
  },
- "checked_n": 2935,
+ "checked_n": 2936,
  "check_errors": {},
  "scheduled": {
   "gta6en": {
