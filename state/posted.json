@@ -3740,6 +3740,25 @@
      "thumbnail_pending": true
     }
    ]
+  },
+  "chat-2944273241-49": {
+   "at": "2026-12-25T16:06:15.120035+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok"
+   ],
+   "shelf": true,
+   "login": "cohhcarnage",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2944273241",
+   "kind": "chat",
+   "score": 6,
+   "caption": "\"This can't go through the water, can it?\" Spoiler: it can't 🚙🌊",
+   "vod": "2944273241",
+   "vod_t": 2178.52622,
+   "hook": "Are we doing this?",
+   "request_id": "c98002d02f214326b9f80d924fa7eb89"
   }
  },
  "rejected": {
@@ -5634,7 +5653,11 @@
    "cover": "cohhcarnage_944273241-49_cover.jpg",
    "cover_ms": 200,
    "volume": -18.9,
-   "seconds": 27.6
+   "seconds": 27.6,
+   "sent": {
+    "tiktok": "2026-12-25T16:06:15.120035+00:00"
+   },
+   "sent_at": "2026-12-25T16:06:15.120035+00:00"
   },
   "chat-2944508618-146": {
    "artifact": "shelf-46303970869",
@@ -5757,7 +5780,8 @@
      "at": "2026-12-25T08:32:17.728217+00:00",
      "request": "498724efce2a491c8c5fdf82ad1146f6",
      "video": "NUqV9YJVe0M",
-     "asked": "2026-12-25T14:48:43.853917+00:00"
+     "asked": "2026-12-25T16:05:45.674525+00:00",
+     "public": "2026-12-25T16:05:45.674525+00:00"
     },
     "2026-12-25T23:00:00+00:00": {
      "cid": "chat-2944508618-146",
