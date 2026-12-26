@@ -3742,11 +3742,11 @@
    ]
   },
   "chat-2944273241-49": {
-   "at": "2026-12-25T16:06:15.120035+00:00",
+   "at": "2026-12-26T08:22:36.748531+00:00",
    "ok": true,
    "profile": "gta6en",
    "platforms": [
-    "tiktok"
+    "youtube"
    ],
    "shelf": true,
    "login": "cohhcarnage",
@@ -3758,14 +3758,16 @@
    "vod": "2944273241",
    "vod_t": 2178.52622,
    "hook": "Are we doing this?",
-   "request_id": "c98002d02f214326b9f80d924fa7eb89",
-   "result": [
+   "request_id": "b58f7c4d34384ea2aecadc8dc0a93e83",
+   "earlier": [
     {
+     "at": "2026-12-25T16:06:15.120035+00:00",
+     "profile": "gta6en",
      "platform": "tiktok",
-     "success": true,
-     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7723273727546379553"
+     "success": true
     }
-   ]
+   ],
+   "publish_at": "2026-12-26T16:00:00+00:00"
   },
   "chat-2943877411-282": {
    "at": "2026-12-25T23:01:06.053794+00:00",
@@ -3795,14 +3797,6 @@
   }
  },
  "rejected": {
-  "chat-2966399597-458": {
-   "at": "2026-12-23T08:13:39.780066+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "yourragegaming",
-   "kind": "chat",
-   "vod": "2966399597",
-   "vod_t": 20586.980421
-  },
   "chat-2966399597-481": {
    "at": "2026-12-23T09:21:20.510589+00:00",
    "why": "editor: no webcam in the picture",
@@ -5412,9 +5406,18 @@
    "volume": -18.9,
    "seconds": 27.6,
    "sent": {
-    "tiktok": "2026-12-25T16:06:15.120035+00:00"
+    "tiktok": "2026-12-25T16:06:15.120035+00:00",
+    "youtube": "2026-12-26T08:22:36.748531+00:00"
    },
-   "sent_at": "2026-12-25T16:06:15.120035+00:00"
+   "sent_at": "2026-12-26T08:22:36.748531+00:00",
+   "earlier": [
+    {
+     "at": "2026-12-25T16:06:15.120035+00:00",
+     "profile": "gta6en",
+     "platform": "tiktok",
+     "success": true
+    }
+   ]
   }
  },
  "checked_n": 2950,
@@ -5469,6 +5472,11 @@
      "video": "ZBHys8gJZEE",
      "asked": "2026-12-25T23:22:07.763085+00:00",
      "public": "2026-12-25T23:22:07.763085+00:00"
+    },
+    "2026-12-26T16:00:00+00:00": {
+     "cid": "chat-2944273241-49",
+     "at": "2026-12-26T08:22:36.748531+00:00",
+     "request": "b58f7c4d34384ea2aecadc8dc0a93e83"
     }
    }
   }
