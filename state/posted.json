@@ -3873,6 +3873,25 @@
      "post_url": "https://www.tiktok.com/@gta6.viral42/video/7723678770296622369"
     }
    ]
+  },
+  "chat-2943354257-441": {
+   "at": "2026-12-26T23:05:11.973358+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok"
+   ],
+   "shelf": true,
+   "login": "vei",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2943354257",
+   "kind": "chat",
+   "score": 6,
+   "caption": "Just wanted to pet the cat. Jason said the wrong thing 😿",
+   "vod": "2943354257",
+   "vod_t": 19807.153591,
+   "hook": "The cat got offended",
+   "request_id": "fccb0718baac4b7f9a55625cfdeb674d"
   }
  },
  "rejected": {
@@ -5129,7 +5148,11 @@
    "cover": "vei_43354257-441_cover.jpg",
    "cover_ms": 200,
    "volume": -18.2,
-   "seconds": 20.1
+   "seconds": 20.1,
+   "sent": {
+    "tiktok": "2026-12-26T23:05:11.973358+00:00"
+   },
+   "sent_at": "2026-12-26T23:05:11.973358+00:00"
   },
   "chat-2943524212-349": {
    "artifact": "shelf-46204738394",
@@ -5167,14 +5190,6 @@
  "scheduled": {
   "gta6en": {
    "youtube": {
-    "2026-12-23T23:00:00+00:00": {
-     "cid": "chat-2944585181-570",
-     "at": "2026-12-23T08:36:00.233887+00:00",
-     "request": "aedd79a2e8c2498c8f7f552981076ede",
-     "video": "nThY89DD0mE",
-     "asked": "2026-12-23T23:02:56.022777+00:00",
-     "public": "2026-12-23T23:02:56.022777+00:00"
-    },
     "2026-12-24T16:00:00+00:00": {
      "cid": "chat-2944508618-292",
      "at": "2026-12-24T08:20:56.371592+00:00",
@@ -5220,7 +5235,8 @@
      "at": "2026-12-26T08:33:58.901480+00:00",
      "request": "7c008741214f418b8d9eded2d1c6cd39",
      "video": "JvyBzpp3lm4",
-     "asked": "2026-12-26T22:53:41.221895+00:00"
+     "asked": "2026-12-26T23:04:39.845935+00:00",
+     "public": "2026-12-26T23:04:39.845935+00:00"
     }
    }
   }
