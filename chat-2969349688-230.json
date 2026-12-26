@@ -1,0 +1,67 @@
+{
+ "id": "chat-2969349688-230",
+ "kind": "chat",
+ "login": "5opka",
+ "name": "5opka",
+ "language": "ru",
+ "source": "cut from the live stream at a chat spike: 45 chatters in 15 s, 5.0x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+ "url": "https://www.twitch.tv/videos/2969349688",
+ "section": [
+  10331.697826,
+  10387.697826
+ ],
+ "duration": 58.0,
+ "frames": "3 columns x 5 rows, left to right then top to bottom",
+ "frame_times": [
+  1.9,
+  5.8,
+  9.7,
+  13.5,
+  17.4,
+  21.3,
+  25.1,
+  29.0,
+  32.9,
+  36.8,
+  40.6,
+  44.5,
+  48.4,
+  52.2,
+  56.1
+ ],
+ "video_size": [
+  1920,
+  1080
+ ],
+ "boxes": "lime = webcam crop (top of the vertical video), yellow = gameplay crop (bottom)",
+ "cam_box": [
+  0.0,
+  0.219,
+  0.243,
+  0.304
+ ],
+ "metrics": {
+  "motion": 0.515,
+  "motion_p90": 0.763,
+  "static_share": 0.082,
+  "peak_db": 9.903,
+  "level_db": -29.901
+ },
+ "found_at": "2026-12-26T18:16:59.149353+00:00",
+ "silent_stretches": null,
+ "chat_at_spike": [
+  "4x 30",
+  "2x чвв",
+  "2x -1000",
+  "2x женщина",
+  "АУХХЫУХУЫАХУЫАХЫУХЫУАХАУХУЫА",
+  "Пизда",
+  "Аахахах",
+  "хапхапхап 30",
+  "АХАХАХАХАХАХ",
+  "хавхвахва",
+  "ААХАХАХАХАХАХА",
+  "ЗХАВРЗХЫВАЗРВЗХЗОХЗАХВОХ"
+ ],
+ "transcript": "[2s] Ты чё, сука? Это\n[13s] всё, блять? Ебать,\n[20s] чё за хуйня? Блять,\n[30s] дура, ёбаная, сядь!"
+}

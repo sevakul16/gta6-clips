@@ -1,0 +1,64 @@
+{
+ "id": "chat-2969349688-221",
+ "kind": "chat",
+ "login": "5opka",
+ "name": "5opka",
+ "language": "ru",
+ "source": "cut from the live stream at a chat spike: 39 chatters in 15 s, 4.3x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+ "url": "https://www.twitch.tv/videos/2969349688",
+ "section": [
+  9927.007667,
+  9983.007667
+ ],
+ "duration": 63.0,
+ "frames": "3 columns x 5 rows, left to right then top to bottom",
+ "frame_times": [
+  2.1,
+  6.3,
+  10.5,
+  14.7,
+  18.9,
+  23.1,
+  27.3,
+  31.5,
+  35.7,
+  39.9,
+  44.1,
+  48.3,
+  52.5,
+  56.7,
+  60.9
+ ],
+ "video_size": [
+  1920,
+  1080
+ ],
+ "boxes": "lime = webcam crop (top of the vertical video), yellow = gameplay crop (bottom)",
+ "cam_box": [
+  0.0,
+  0.212,
+  0.243,
+  0.304
+ ],
+ "metrics": {
+  "motion": 0.466,
+  "motion_p90": 0.67,
+  "static_share": 0.0,
+  "peak_db": 8.932,
+  "level_db": -32.275
+ },
+ "found_at": "2026-12-26T18:17:30.035494+00:00",
+ "silent_stretches": null,
+ "chat_at_spike": [
+  "15x 30",
+  "дада",
+  "@kokaleka2 Так ты уже",
+  "ААХХАХАХАХАХХА",
+  "Полетел",
+  "услышал",
+  "понял",
+  "@IvanMixnenko нет",
+  "ничего страшного"
+ ],
+ "transcript": "[5s] А я могу его и сказать еще быстрее, Аня. Сейчас\n[34s] я вам покажу, как ездить надо. БЛЯТЬ!\n[45s] Это залос был. Небольшая\n[51s] завозянка."
+}
