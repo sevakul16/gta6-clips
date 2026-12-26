@@ -3767,14 +3767,23 @@
      "success": true
     }
    ],
-   "publish_at": "2026-12-26T16:00:00+00:00"
+   "publish_at": "2026-12-26T16:00:00+00:00",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "Scheduled on YouTube for 2026-12-26T16:00:00Z (private until then): https://www.youtube.com/watch?v=k2jTJaEgBs0",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    }
+   ]
   },
   "chat-2943877411-282": {
-   "at": "2026-12-25T23:01:06.053794+00:00",
+   "at": "2026-12-26T08:33:58.901480+00:00",
    "ok": true,
    "profile": "gta6en",
    "platforms": [
-    "tiktok"
+    "youtube"
    ],
    "shelf": true,
    "login": "quarterjade",
@@ -3786,14 +3795,16 @@
    "vod": "2943877411",
    "vod_t": 12658.763357,
    "hook": "It looked fine",
-   "request_id": "2927d76cca0944daa50bb87f9f25e7cd",
-   "result": [
+   "request_id": "7c008741214f418b8d9eded2d1c6cd39",
+   "earlier": [
     {
+     "at": "2026-12-25T23:01:06.053794+00:00",
+     "profile": "gta6en",
      "platform": "tiktok",
-     "success": true,
-     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7723380629139672359"
+     "success": true
     }
-   ]
+   ],
+   "publish_at": "2026-12-26T23:00:00+00:00"
   }
  },
  "rejected": {
@@ -5376,9 +5387,18 @@
    "volume": -18.2,
    "seconds": 21.6,
    "sent": {
-    "tiktok": "2026-12-25T23:01:06.053794+00:00"
+    "tiktok": "2026-12-25T23:01:06.053794+00:00",
+    "youtube": "2026-12-26T08:33:58.901480+00:00"
    },
-   "sent_at": "2026-12-25T23:01:06.053794+00:00"
+   "sent_at": "2026-12-26T08:33:58.901480+00:00",
+   "earlier": [
+    {
+     "at": "2026-12-25T23:01:06.053794+00:00",
+     "profile": "gta6en",
+     "platform": "tiktok",
+     "success": true
+    }
+   ]
   },
   "chat-2944273241-49": {
    "artifact": "shelf-46270248657",
@@ -5476,7 +5496,14 @@
     "2026-12-26T16:00:00+00:00": {
      "cid": "chat-2944273241-49",
      "at": "2026-12-26T08:22:36.748531+00:00",
-     "request": "b58f7c4d34384ea2aecadc8dc0a93e83"
+     "request": "b58f7c4d34384ea2aecadc8dc0a93e83",
+     "video": "k2jTJaEgBs0",
+     "asked": "2026-12-26T08:33:45.094495+00:00"
+    },
+    "2026-12-26T23:00:00+00:00": {
+     "cid": "chat-2943877411-282",
+     "at": "2026-12-26T08:33:58.901480+00:00",
+     "request": "7c008741214f418b8d9eded2d1c6cd39"
     }
    }
   }
