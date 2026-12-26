@@ -3876,14 +3876,6 @@
   }
  },
  "rejected": {
-  "chat-2966818291-274": {
-   "at": "2026-12-23T19:03:56.325680+00:00",
-   "why": "picture is almost static (motion 0.02)",
-   "login": "5opka",
-   "kind": "chat",
-   "vod": "2966818291",
-   "vod_t": 12307.40041
-  },
   "chat-2966818291-291": {
    "at": "2026-12-23T20:29:41.062021+00:00",
    "why": "editor: 2/10, Taxi ride skip and a phone bank screen, streamer converts the balance into rubles with a voice assistant and chat spams a number meme, no gameplay event",
@@ -4315,299 +4307,438 @@
    "kind": "chat",
    "vod": "2968616827",
    "vod_t": 19151.700276
+  },
+  "chat-2969349688-221": {
+   "at": "2026-12-26T19:14:03.433597+00:00",
+   "why": "editor: 4/10, Story mission drive in a white SUV with dialogue choices on screen. The streamer says \"now I will show you how to drive\", the car skids onto the grass verge next to a trailer, the streamer swears, recovers and keeps driving, calls it a small wobble. No visible crash or payoff, the boast-then-slip joke type is common, story mission. Not taken.",
+   "login": "5opka",
+   "kind": "chat",
+   "vod": "2969349688",
+   "vod_t": 9927.007667
+  },
+  "chat-2969349688-230": {
+   "at": "2026-12-26T19:14:03.434009+00:00",
+   "why": "editor: 3/10, Story mission: robbery at an impound office with a cutscene of an officer, weapon wheel, then the partner character does not get into the car and the streamer shouts insults at the character with heavy swearing, photo mode blur for a while, then a police shootout at the gate and an escape along a canal. Story mission with cutscenes, insults and heavy swearing, no single clear moment. Not taken.",
+   "login": "5opka",
+   "kind": "chat",
+   "vod": "2969349688",
+   "vod_t": 10331.697826
   }
  },
  "pending": {
-  "chat-2969349688-230": {
-   "id": "chat-2969349688-230",
+  "chat-2969349688-329": {
+   "id": "chat-2969349688-329",
    "url": "https://www.twitch.tv/videos/2969349688",
    "section": [
-    10331.697826,
-    10387.697826
-   ],
-   "kind": "chat",
-   "views": 45,
-   "title": "",
-   "vod": "2969349688",
-   "vod_t": 10331.697826,
-   "group": "ru",
-   "login": "5opka",
-   "name": "5opka",
-   "viewers": 3159,
-   "chat_score": 5.0,
-   "found_at": "2026-12-26T18:16:22.424609+00:00",
-   "spike_at": "2026-12-26T18:10:04.697826+00:00",
-   "chat": [
-    "4x 30",
-    "2x чвв",
-    "2x -1000",
-    "2x женщина",
-    "АУХХЫУХУЫАХУЫАХЫУХЫУАХАУХУЫА",
-    "Пизда",
-    "Аахахах",
-    "хапхапхап 30",
-    "АХАХАХАХАХАХ",
-    "хавхвахва",
-    "ААХАХАХАХАХАХА",
-    "ЗХАВРЗХЫВАЗРВЗХЗОХЗАХВОХ"
-   ],
-   "source": "cut from the live stream at a chat spike: 45 chatters in 15 s, 5.0x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
-   "at": "2026-12-26T18:16:59.149353+00:00",
-   "cam": [
-    0,
-    236,
-    466,
-    328
-   ],
-   "size": [
-    1920,
-    1080
-   ],
-   "dur": 58.0,
-   "words": [
-    {
-     "word": " Ты",
-     "start": 2.19,
-     "end": 2.69
-    },
-    {
-     "word": " чё,",
-     "start": 2.69,
-     "end": 2.93
-    },
-    {
-     "word": " сука?",
-     "start": 3.03,
-     "end": 3.31
-    },
-    {
-     "word": " Это",
-     "start": 13.19,
-     "end": 13.39
-    },
-    {
-     "word": " всё,",
-     "start": 13.39,
-     "end": 13.73
-    },
-    {
-     "word": " блять?",
-     "start": 13.91,
-     "end": 14.23
-    },
-    {
-     "word": " Ебать,",
-     "start": 19.76,
-     "end": 20.36
-    },
-    {
-     "word": " чё",
-     "start": 20.42,
-     "end": 20.52
-    },
-    {
-     "word": " за",
-     "start": 20.52,
-     "end": 20.64
-    },
-    {
-     "word": " хуйня?",
-     "start": 20.64,
-     "end": 21.14
-    },
-    {
-     "word": " Блять,",
-     "start": 29.62,
-     "end": 30.22
-    },
-    {
-     "word": " дура,",
-     "start": 30.5,
-     "end": 30.8
-    },
-    {
-     "word": " ёбаная,",
-     "start": 30.98,
-     "end": 31.78
-    },
-    {
-     "word": " сядь!",
-     "start": 31.98,
-     "end": 32.72
-    }
-   ],
-   "metrics": {
-    "motion": 0.5151104077172357,
-    "motion_p90": 0.7630567488130229,
-    "static_share": 0.08225108225108226,
-    "peak_db": 9.902706146240234,
-    "level_db": -29.901134490966797
-   },
-   "silence": []
-  },
-  "chat-2969349688-221": {
-   "id": "chat-2969349688-221",
-   "url": "https://www.twitch.tv/videos/2969349688",
-   "section": [
-    9927.007667,
-    9983.007667
+    14769.6492,
+    14825.6492
    ],
    "kind": "chat",
    "views": 39,
    "title": "",
    "vod": "2969349688",
-   "vod_t": 9927.007667,
+   "vod_t": 14769.6492,
    "group": "ru",
    "login": "5opka",
    "name": "5opka",
-   "viewers": 3159,
-   "chat_score": 4.33,
-   "found_at": "2026-12-26T18:16:22.536208+00:00",
-   "spike_at": "2026-12-26T18:03:20.007667+00:00",
+   "viewers": 3092,
+   "chat_score": 2.79,
+   "found_at": "2026-12-26T19:34:05.238753+00:00",
+   "spike_at": "2026-12-26T19:24:02.649200+00:00",
    "chat": [
-    "15x 30",
-    "дада",
-    "@kokaleka2 Так ты уже",
-    "ААХХАХАХАХАХХА",
-    "Полетел",
-    "услышал",
-    "понял",
-    "@IvanMixnenko нет",
-    "ничего страшного"
+    "2x ((",
+    "ты резик не прошел тварь",
+    "стримить чет нормальное",
+    "делать моды на гта",
+    "@kokaleka2 Уроки вождения для чайников надо",
+    "стрипуха",
+    "Вот бы реально нормальный фильм мультик PlsGod",
+    "@aaakv4 не дай бог",
+    "будешь искать 280 экслюзивов"
    ],
-   "source": "cut from the live stream at a chat spike: 39 chatters in 15 s, 4.3x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
-   "at": "2026-12-26T18:17:30.035494+00:00",
+   "source": "cut from the live stream at a chat spike: 39 chatters in 15 s, 2.8x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-26T19:34:44.755398+00:00",
    "cam": [
     0,
-    229,
-    466,
-    328
+    233,
+    504,
+    354
    ],
    "size": [
     1920,
     1080
    ],
-   "dur": 63.0,
+   "dur": 56.0,
    "words": [
     {
-     "word": " А",
-     "start": 4.88,
-     "end": 5.32
+     "word": " Было",
+     "start": 0.0,
+     "end": 0.1
     },
     {
-     "word": " я",
-     "start": 5.32,
-     "end": 5.42
+     "word": " бы",
+     "start": 0.1,
+     "end": 0.3
     },
     {
-     "word": " могу",
-     "start": 5.42,
-     "end": 5.56
+     "word": " весело",
+     "start": 0.3,
+     "end": 0.68
     },
     {
-     "word": " его",
-     "start": 5.56,
-     "end": 5.76
-    },
-    {
-     "word": " и",
-     "start": 5.76,
-     "end": 5.84
-    },
-    {
-     "word": " сказать",
-     "start": 5.84,
-     "end": 6.06
-    },
-    {
-     "word": " еще",
-     "start": 6.06,
-     "end": 6.52
-    },
-    {
-     "word": " быстрее,",
-     "start": 6.52,
-     "end": 7.14
-    },
-    {
-     "word": " Аня.",
-     "start": 7.14,
-     "end": 7.5
-    },
-    {
-     "word": " Сейчас",
-     "start": 33.75,
-     "end": 34.47
-    },
-    {
-     "word": " я",
-     "start": 34.47,
-     "end": 34.57
-    },
-    {
-     "word": " вам",
-     "start": 34.57,
-     "end": 34.67
-    },
-    {
-     "word": " покажу,",
-     "start": 34.67,
-     "end": 35.01
+     "word": " интересно,",
+     "start": 0.68,
+     "end": 1.08
     },
     {
      "word": " как",
-     "start": 35.01,
-     "end": 35.19
+     "start": 1.4,
+     "end": 2.26
     },
     {
-     "word": " ездить",
-     "start": 35.19,
-     "end": 35.55
+     "word": " это",
+     "start": 2.26,
+     "end": 2.5
     },
     {
-     "word": " надо.",
-     "start": 35.55,
-     "end": 35.73
+     "word": " всё",
+     "start": 2.5,
+     "end": 2.68
     },
     {
-     "word": " БЛЯТЬ!",
-     "start": 42.34,
-     "end": 43.06
+     "word": " работает.",
+     "start": 2.68,
+     "end": 3.2
     },
     {
-     "word": " Это",
-     "start": 45.45,
-     "end": 45.77
+     "word": " Ну",
+     "start": 10.69,
+     "end": 11.13
     },
     {
-     "word": " залос",
-     "start": 45.77,
-     "end": 46.29
+     "word": " всё,",
+     "start": 11.13,
+     "end": 11.31
     },
     {
-     "word": " был.",
-     "start": 46.29,
-     "end": 46.57
+     "word": " сейчас",
+     "start": 11.43,
+     "end": 11.45
     },
     {
-     "word": " Небольшая",
-     "start": 50.12,
-     "end": 50.84
+     "word": " вот",
+     "start": 11.45,
+     "end": 11.65
     },
     {
-     "word": " завозянка.",
-     "start": 50.84,
-     "end": 51.56
+     "word": " за",
+     "start": 11.65,
+     "end": 11.85
+    },
+    {
+     "word": " 7",
+     "start": 11.85,
+     "end": 12.07
+    },
+    {
+     "word": " минут",
+     "start": 12.07,
+     "end": 12.33
+    },
+    {
+     "word": " вот",
+     "start": 12.33,
+     "end": 12.49
+    },
+    {
+     "word": " эту",
+     "start": 12.49,
+     "end": 12.67
+    },
+    {
+     "word": " хуйню",
+     "start": 12.67,
+     "end": 13.03
+    },
+    {
+     "word": " закрою",
+     "start": 13.03,
+     "end": 13.57
+    },
+    {
+     "word": " и...",
+     "start": 13.57,
+     "end": 14.45
+    },
+    {
+     "word": " И",
+     "start": 15.29,
+     "end": 15.73
+    },
+    {
+     "word": " всё,",
+     "start": 15.73,
+     "end": 15.95
+    },
+    {
+     "word": " наверное.",
+     "start": 16.09,
+     "end": 16.23
+    },
+    {
+     "word": " И",
+     "start": 17.37,
+     "end": 17.81
+    },
+    {
+     "word": " пойдём",
+     "start": 17.81,
+     "end": 18.15
+    },
+    {
+     "word": " сканить.",
+     "start": 18.15,
+     "end": 18.63
+    },
+    {
+     "word": " Бля,",
+     "start": 23.08,
+     "end": 23.3
+    },
+    {
+     "word": " вот",
+     "start": 23.4,
+     "end": 23.5
+    },
+    {
+     "word": " бы",
+     "start": 23.5,
+     "end": 23.64
+    },
+    {
+     "word": " что",
+     "start": 23.64,
+     "end": 23.8
+    },
+    {
+     "word": "-то",
+     "start": 23.8,
+     "end": 23.9
+    },
+    {
+     "word": " нормальное",
+     "start": 23.9,
+     "end": 24.4
+    },
+    {
+     "word": " было,",
+     "start": 24.4,
+     "end": 24.64
+    },
+    {
+     "word": " а",
+     "start": 24.76,
+     "end": 24.88
+    },
+    {
+     "word": " выпало",
+     "start": 24.88,
+     "end": 25.22
+    },
+    {
+     "word": " бы",
+     "start": 25.22,
+     "end": 25.36
+    },
+    {
+     "word": " на",
+     "start": 25.36,
+     "end": 25.52
+    },
+    {
+     "word": " скане.",
+     "start": 25.52,
+     "end": 25.88
+    },
+    {
+     "word": " Мне",
+     "start": 26.14,
+     "end": 26.26
+    },
+    {
+     "word": " хуйня",
+     "start": 26.26,
+     "end": 26.62
+    },
+    {
+     "word": " какая",
+     "start": 26.62,
+     "end": 26.88
+    },
+    {
+     "word": "-то",
+     "start": 26.88,
+     "end": 27.08
+    },
+    {
+     "word": " чуть",
+     "start": 27.08,
+     "end": 27.32
+    },
+    {
+     "word": "-чуть",
+     "start": 27.32,
+     "end": 27.44
+    },
+    {
+     "word": " будет.",
+     "start": 27.44,
+     "end": 27.6
+    },
+    {
+     "word": " Бля,",
+     "start": 39.21,
+     "end": 39.65
+    },
+    {
+     "word": " те",
+     "start": 40.01,
+     "end": 40.15
+    },
+    {
+     "word": " что",
+     "start": 40.15,
+     "end": 40.35
+    },
+    {
+     "word": " я",
+     "start": 40.35,
+     "end": 40.49
+    },
+    {
+     "word": " буду",
+     "start": 40.49,
+     "end": 40.61
+    },
+    {
+     "word": " делать,",
+     "start": 40.61,
+     "end": 41.01
+    },
+    {
+     "word": " когда",
+     "start": 41.09,
+     "end": 41.25
+    },
+    {
+     "word": " пройду",
+     "start": 41.25,
+     "end": 41.67
+    },
+    {
+     "word": " ГТА...",
+     "start": 41.67,
+     "end": 42.61
+    },
+    {
+     "word": " Мне",
+     "start": 49.75,
+     "end": 50.03
+    },
+    {
+     "word": " эти",
+     "start": 50.03,
+     "end": 50.25
+    },
+    {
+     "word": " ограбления",
+     "start": 50.25,
+     "end": 50.77
+    },
+    {
+     "word": " сняться,",
+     "start": 50.77,
+     "end": 51.49
+    },
+    {
+     "word": " бля.",
+     "start": 51.63,
+     "end": 51.85
+    },
+    {
+     "word": " А,",
+     "start": 52.35,
+     "end": 52.53
+    },
+    {
+     "word": " так",
+     "start": 52.71,
+     "end": 52.71
+    },
+    {
+     "word": " я",
+     "start": 52.71,
+     "end": 52.83
+    },
+    {
+     "word": " тут",
+     "start": 52.83,
+     "end": 52.91
+    },
+    {
+     "word": " уже",
+     "start": 52.91,
+     "end": 53.13
+    },
+    {
+     "word": " это",
+     "start": 53.13,
+     "end": 53.33
+    },
+    {
+     "word": " делал.",
+     "start": 53.33,
+     "end": 53.85
+    },
+    {
+     "word": " Грязь,",
+     "start": 54.75,
+     "end": 55.11
+    },
+    {
+     "word": " девочка,",
+     "start": 55.17,
+     "end": 55.33
+    },
+    {
+     "word": " тут",
+     "start": 55.39,
+     "end": 55.45
+    },
+    {
+     "word": " уже",
+     "start": 55.45,
+     "end": 55.65
+    },
+    {
+     "word": " была.",
+     "start": 55.65,
+     "end": 55.87
     }
    ],
    "metrics": {
-    "motion": 0.4655094679891794,
-    "motion_p90": 0.6701983769161407,
-    "static_share": 0.0,
-    "peak_db": 8.931819915771484,
-    "level_db": -32.2750244140625
+    "motion": 0.45751334858886344,
+    "motion_p90": 0.6424561403508772,
+    "static_share": 0.07623318385650224,
+    "peak_db": 8.911245346069336,
+    "level_db": -29.80315399169922
    },
-   "silence": []
+   "silence": [
+    [
+     5.6,
+     1.7
+    ]
+   ]
   }
  },
  "pool": {},
@@ -5572,7 +5703,7 @@
    ]
   }
  },
- "checked_n": 2953,
+ "checked_n": 2954,
  "check_errors": {},
  "scheduled": {
   "gta6en": {
