@@ -3814,6 +3814,25 @@
      "thumbnail_pending": true
     }
    ]
+  },
+  "chat-2943524212-349": {
+   "at": "2026-12-26T16:05:27.260021+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok"
+   ],
+   "shelf": true,
+   "login": "shylily",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2943524212",
+   "kind": "chat",
+   "score": 6,
+   "caption": "Every kid knows this bridge doesn't connect. Jumped it anyway 🛻",
+   "vod": "2943524212",
+   "vod_t": 15671.663,
+   "hook": "This bridge doesn't connect",
+   "request_id": "b967bcba9b804c1c9af3626d2f7e905f"
   }
  },
  "rejected": {
@@ -5144,7 +5163,11 @@
    "cover": "shylily_43524212-349_cover.jpg",
    "cover_ms": 200,
    "volume": -18.0,
-   "seconds": 26.1
+   "seconds": 26.1,
+   "sent": {
+    "tiktok": "2026-12-26T16:05:27.260021+00:00"
+   },
+   "sent_at": "2026-12-26T16:05:27.260021+00:00"
   },
   "chat-2943877411-282": {
    "artifact": "shelf-46231667062",
@@ -5230,14 +5253,6 @@
  "scheduled": {
   "gta6en": {
    "youtube": {
-    "2026-12-23T16:00:00+00:00": {
-     "cid": "chat-2944931492-124",
-     "at": "2026-12-23T08:35:55.067634+00:00",
-     "request": "acecb61bd6d649e5aec260d254e11e90",
-     "video": "su9-3Y1zKmE",
-     "asked": "2026-12-23T16:07:40.925105+00:00",
-     "public": "2026-12-23T16:07:40.925105+00:00"
-    },
     "2026-12-23T23:00:00+00:00": {
      "cid": "chat-2944585181-570",
      "at": "2026-12-23T08:36:00.233887+00:00",
@@ -5283,7 +5298,8 @@
      "at": "2026-12-26T08:22:36.748531+00:00",
      "request": "b58f7c4d34384ea2aecadc8dc0a93e83",
      "video": "k2jTJaEgBs0",
-     "asked": "2026-12-26T14:37:46.133420+00:00"
+     "asked": "2026-12-26T16:05:12.353792+00:00",
+     "public": "2026-12-26T16:05:12.353792+00:00"
     },
     "2026-12-26T23:00:00+00:00": {
      "cid": "chat-2943877411-282",
