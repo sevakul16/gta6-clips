@@ -1,0 +1,91 @@
+[
+ {
+  "id": "chat-2969349688-230",
+  "kind": "chat",
+  "login": "5opka",
+  "views": 45,
+  "url": "https://www.twitch.tv/videos/2969349688",
+  "section": [
+   10331.697826,
+   10387.697826
+  ],
+  "verdict": "pending",
+  "metrics": {
+   "motion": 0.5151104077172357,
+   "motion_p90": 0.7630567488130229,
+   "static_share": 0.08225108225108226,
+   "peak_db": 9.902706146240234,
+   "level_db": -29.901134490966797
+  }
+ },
+ {
+  "id": "chat-2969349688-221",
+  "kind": "chat",
+  "login": "5opka",
+  "views": 39,
+  "url": "https://www.twitch.tv/videos/2969349688",
+  "section": [
+   9927.007667,
+   9983.007667
+  ],
+  "verdict": "pending",
+  "metrics": {
+   "motion": 0.4655094679891794,
+   "motion_p90": 0.6701983769161407,
+   "static_share": 0.0,
+   "peak_db": 8.931819915771484,
+   "level_db": -32.2750244140625
+  }
+ },
+ {
+  "id": "chat-2969349688-202",
+  "kind": "chat",
+  "login": "5opka",
+  "views": 44,
+  "url": "https://www.twitch.tv/videos/2969349688",
+  "section": [
+   9060.797263,
+   9116.797263
+  ],
+  "verdict": "approved",
+  "score": 6,
+  "keep": [
+   34.0,
+   50.5
+  ],
+  "caption": "Шёл первым, до финиша 5%. Одно касание, и машина улетела с эстакады 💀",
+  "metrics": {
+   "motion": 0.47087236533957844,
+   "motion_p90": 0.6736973067915691,
+   "static_share": 0.0,
+   "peak_db": 11.349802017211914,
+   "level_db": -28.517606735229492
+  },
+  "editor": {
+   "at": "2026-12-26T18:16:07.488186+00:00",
+   "moment_score": 6,
+   "what_happens": "Street race on an elevated highway: the streamer leads 1 of 6 at 92-95 percent progress, a rival car makes contact, the red car spins, climbs the barrier with another car airborne next to it and falls nose-down off the overpass, position drops to 4 of 6. Clear striking payoff, strong visible reaction (shouting, laughing), chat spike 5.5x. No words in the kept stretch and the transcript there is garbage, so our subtitles are left out. Detector cam box is right, banners stay outside both crops. Cut 34-50.5.",
+   "gameplay_visible": true,
+   "gambling_ad": false,
+   "caption": "Шёл первым, до финиша 5%. Одно касание, и машина улетела с эстакады 💀",
+   "keep_start": 34.0,
+   "keep_end": 50.5,
+   "hook": "До финиша 5%",
+   "cover_at": 43.7,
+   "no_subs": true
+  }
+ },
+ {
+  "id": "chat-2969349688-202",
+  "kind": "chat",
+  "login": "5opka",
+  "views": 44,
+  "url": "https://www.twitch.tv/videos/2969349688",
+  "section": [
+   9060.797263,
+   9116.797263
+  ],
+  "verdict": "posted",
+  "caption": "Шёл первым, до финиша 5%. Одно касание, и машина улетела с эстакады 💀 🎥 twitch.tv/5opka #gta6 #гта6 #гта #стрим #твич #gaming"
+ }
+]
