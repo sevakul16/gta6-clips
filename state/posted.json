@@ -3816,11 +3816,11 @@
    ]
   },
   "chat-2943524212-349": {
-   "at": "2026-12-26T16:05:27.260021+00:00",
+   "at": "2026-12-27T08:23:54.366108+00:00",
    "ok": true,
    "profile": "gta6en",
    "platforms": [
-    "tiktok"
+    "youtube"
    ],
    "shelf": true,
    "login": "shylily",
@@ -3832,14 +3832,16 @@
    "vod": "2943524212",
    "vod_t": 15671.663,
    "hook": "This bridge doesn't connect",
-   "request_id": "b967bcba9b804c1c9af3626d2f7e905f",
-   "result": [
+   "request_id": "1b238ed2897d415eabd53ec4f25c335a",
+   "earlier": [
     {
+     "at": "2026-12-26T16:05:27.260021+00:00",
+     "profile": "gta6en",
      "platform": "tiktok",
-     "success": true,
-     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7723644614426512673"
+     "success": true
     }
-   ]
+   ],
+   "publish_at": "2026-12-27T16:00:00+00:00"
   },
   "chat-2969349688-202": {
    "at": "2026-12-26T18:18:00.764198+00:00",
@@ -3875,11 +3877,11 @@
    ]
   },
   "chat-2943354257-441": {
-   "at": "2026-12-26T23:05:11.973358+00:00",
+   "at": "2026-12-27T08:24:01.557831+00:00",
    "ok": true,
    "profile": "gta6en",
    "platforms": [
-    "tiktok"
+    "youtube"
    ],
    "shelf": true,
    "login": "vei",
@@ -3891,14 +3893,16 @@
    "vod": "2943354257",
    "vod_t": 19807.153591,
    "hook": "The cat got offended",
-   "request_id": "fccb0718baac4b7f9a55625cfdeb674d",
-   "result": [
+   "request_id": "28e7a31d84e14192a28a1abb173f0996",
+   "earlier": [
     {
+     "at": "2026-12-26T23:05:11.973358+00:00",
+     "profile": "gta6en",
      "platform": "tiktok",
-     "success": true,
-     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7723752758968339751"
+     "success": true
     }
-   ]
+   ],
+   "publish_at": "2026-12-27T23:00:00+00:00"
   }
  },
  "rejected": {
@@ -5133,9 +5137,18 @@
    "volume": -18.2,
    "seconds": 20.1,
    "sent": {
-    "tiktok": "2026-12-26T23:05:11.973358+00:00"
+    "tiktok": "2026-12-26T23:05:11.973358+00:00",
+    "youtube": "2026-12-27T08:24:01.557831+00:00"
    },
-   "sent_at": "2026-12-26T23:05:11.973358+00:00"
+   "sent_at": "2026-12-27T08:24:01.557831+00:00",
+   "earlier": [
+    {
+     "at": "2026-12-26T23:05:11.973358+00:00",
+     "profile": "gta6en",
+     "platform": "tiktok",
+     "success": true
+    }
+   ]
   },
   "chat-2943524212-349": {
    "artifact": "shelf-46204738394",
@@ -5163,9 +5176,18 @@
    "volume": -18.0,
    "seconds": 26.1,
    "sent": {
-    "tiktok": "2026-12-26T16:05:27.260021+00:00"
+    "tiktok": "2026-12-26T16:05:27.260021+00:00",
+    "youtube": "2026-12-27T08:23:54.366108+00:00"
    },
-   "sent_at": "2026-12-26T16:05:27.260021+00:00"
+   "sent_at": "2026-12-27T08:23:54.366108+00:00",
+   "earlier": [
+    {
+     "at": "2026-12-26T16:05:27.260021+00:00",
+     "profile": "gta6en",
+     "platform": "tiktok",
+     "success": true
+    }
+   ]
   }
  },
  "checked_n": 2955,
@@ -5220,6 +5242,16 @@
      "video": "JvyBzpp3lm4",
      "asked": "2026-12-26T23:04:39.845935+00:00",
      "public": "2026-12-26T23:04:39.845935+00:00"
+    },
+    "2026-12-27T16:00:00+00:00": {
+     "cid": "chat-2943524212-349",
+     "at": "2026-12-27T08:23:54.366108+00:00",
+     "request": "1b238ed2897d415eabd53ec4f25c335a"
+    },
+    "2026-12-27T23:00:00+00:00": {
+     "cid": "chat-2943354257-441",
+     "at": "2026-12-27T08:24:01.557831+00:00",
+     "request": "28e7a31d84e14192a28a1abb173f0996"
     }
    }
   }
