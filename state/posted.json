@@ -3921,6 +3921,25 @@
      "thumbnail_pending": true
     }
    ]
+  },
+  "chat-2943427718-95": {
+   "at": "2026-12-27T16:09:33.197532+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok"
+   ],
+   "shelf": true,
+   "login": "joe_bartolozzi",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2943427718",
+   "kind": "chat",
+   "score": 6,
+   "caption": "Texting, driving and saying \"no crashing\". Guess what happened next 💀",
+   "vod": "2943427718",
+   "vod_t": 4247.516108,
+   "hook": "No crashing, I said",
+   "request_id": "897ef4c3606b463e94e9294c038f1656"
   }
  },
  "rejected": {
@@ -5135,7 +5154,11 @@
    "cover": "joe_bartolozzi_943427718-95_cover.jpg",
    "cover_ms": 200,
    "volume": -18.9,
-   "seconds": 21.6
+   "seconds": 21.6,
+   "sent": {
+    "tiktok": "2026-12-27T16:09:33.197532+00:00"
+   },
+   "sent_at": "2026-12-27T16:09:33.197532+00:00"
   },
   "chat-2943354257-441": {
    "artifact": "shelf-46195440662",
@@ -5221,14 +5244,6 @@
  "scheduled": {
   "gta6en": {
    "youtube": {
-    "2026-12-24T16:00:00+00:00": {
-     "cid": "chat-2944508618-292",
-     "at": "2026-12-24T08:20:56.371592+00:00",
-     "request": "e706e896e03b4f9fb1be1ee84f17ad4c",
-     "video": "Wwy-XHKBJHI",
-     "asked": "2026-12-24T16:08:23.464718+00:00",
-     "public": "2026-12-24T16:08:23.464718+00:00"
-    },
     "2026-12-24T23:00:00+00:00": {
      "cid": "chat-2944585181-140",
      "at": "2026-12-24T08:43:13.158189+00:00",
@@ -5274,7 +5289,8 @@
      "at": "2026-12-27T08:23:54.366108+00:00",
      "request": "1b238ed2897d415eabd53ec4f25c335a",
      "video": "a0H17IGCYcA",
-     "asked": "2026-12-27T14:41:37.606114+00:00"
+     "asked": "2026-12-27T16:09:26.744374+00:00",
+     "public": "2026-12-27T16:09:26.744374+00:00"
     },
     "2026-12-27T23:00:00+00:00": {
      "cid": "chat-2943354257-441",
