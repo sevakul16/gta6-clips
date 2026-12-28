@@ -4057,38 +4057,6 @@
   }
  },
  "rejected": {
-  "chat-2968504892-369": {
-   "at": "2026-12-25T21:31:40.496220+00:00",
-   "why": "editor: 3/10, Story mission of chapter 4: night drive following a truck, the streamer loses sight of it and restarts from the pause menu while chat argues about the map marker. Story mission fail without a striking event.",
-   "login": "5opka",
-   "kind": "chat",
-   "vod": "2968504892",
-   "vod_t": 16602.387608
-  },
-  "chat-2968504892-372": {
-   "at": "2026-12-25T21:31:40.496481+00:00",
-   "why": "editor: 2/10, Scripted story fight in the landing gear bay of a flying airliner, an opponent falls out, then a story car scene; late story spoiler, cutscene and button prompts only. Not taken.",
-   "login": "5opka",
-   "kind": "chat",
-   "vod": "2968504892",
-   "vod_t": 16702.400172
-  },
-  "chat-2968504892-378": {
-   "at": "2026-12-25T21:31:40.496688+00:00",
-   "why": "editor: 2/10, Story cutscene fight inside the airliner, a character is thrown out of the door in flight, engine on fire; late story spoiler, almost no player action, heavy swearing. Not taken.",
-   "login": "5opka",
-   "kind": "chat",
-   "vod": "2968504892",
-   "vod_t": 17002.36671
-  },
-  "chat-2968504892-381": {
-   "at": "2026-12-25T21:31:40.501426+00:00",
-   "why": "editor: 3/10, Story mission shootout from cover under an overpass, then the cockpit cutscene about landing the plane; ordinary story shootout and a cutscene, no setup or payoff of the streamer.",
-   "login": "5opka",
-   "kind": "chat",
-   "vod": "2968504892",
-   "vod_t": 17137.52179
-  },
   "chat-2968616827-376": {
    "at": "2026-12-25T22:59:21.786973+00:00",
    "why": "picture is almost static (motion 0.01)",
@@ -5789,6 +5757,481 @@
     "level_db": -39.6300048828125
    },
    "silence": []
+  },
+  "chat-2971246664-456": {
+   "id": "chat-2971246664-456",
+   "url": "https://www.twitch.tv/videos/2971246664",
+   "section": [
+    20498.484042,
+    20554.484042
+   ],
+   "kind": "chat",
+   "views": 35,
+   "title": "",
+   "vod": "2971246664",
+   "vod_t": 20498.484042,
+   "group": "ru",
+   "login": "5opka",
+   "name": "5opka",
+   "viewers": 3562,
+   "chat_score": 3.5,
+   "found_at": "2026-12-28T21:36:59.501957+00:00",
+   "spike_at": "2026-12-28T21:19:26.484042+00:00",
+   "chat": [
+    "9x Listening",
+    "4x Listening ͏",
+    "3x vibee",
+    "3x Listening vibe",
+    "2x ej",
+    "2x vibee Listening",
+    "2x Dadada",
+    "атмосфера",
+    "@AlemArtRu нет, уже нет",
+    "BANGER",
+    "Wee kend",
+    "Музон",
+    "НАМОТАЙСЯ ХОТЯ БЫ СЕЙЧАС",
+    "Попахивает последней поездкой как в рдр",
+    "@kokaleka2 (("
+   ],
+   "source": "cut from the live stream at a chat spike: 35 chatters in 15 s, 3.5x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-28T21:37:34.143869+00:00",
+   "cam": [
+    0,
+    243,
+    457,
+    322
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 64.0,
+   "words": [
+    {
+     "word": " у",
+     "start": 5.58,
+     "end": 5.92
+    },
+    {
+     "word": " меня",
+     "start": 5.92,
+     "end": 6.02
+    },
+    {
+     "word": " опять",
+     "start": 6.02,
+     "end": 6.24
+    },
+    {
+     "word": " через",
+     "start": 6.24,
+     "end": 6.5
+    },
+    {
+     "word": " зону",
+     "start": 6.5,
+     "end": 6.88
+    },
+    {
+     "word": " где",
+     "start": 6.88,
+     "end": 7.0
+    },
+    {
+     "word": " меня...",
+     "start": 7.0,
+     "end": 7.38
+    },
+    {
+     "word": " ну",
+     "start": 7.38,
+     "end": 7.52
+    },
+    {
+     "word": " вот",
+     "start": 7.52,
+     "end": 7.68
+    },
+    {
+     "word": " бля",
+     "start": 12.55,
+     "end": 13.45
+    },
+    {
+     "word": " это",
+     "start": 13.45,
+     "end": 13.61
+    },
+    {
+     "word": " викинг",
+     "start": 13.61,
+     "end": 14.19
+    }
+   ],
+   "metrics": {
+    "motion": 0.3448301773369402,
+    "motion_p90": 0.5949654343252179,
+    "static_share": 0.00392156862745098,
+    "peak_db": 2.8426036834716797,
+    "level_db": -29.422260284423828
+   },
+   "silence": []
+  },
+  "chat-2971246664-463": {
+   "id": "chat-2971246664-463",
+   "url": "https://www.twitch.tv/videos/2971246664",
+   "section": [
+    20813.717168,
+    20869.717168
+   ],
+   "kind": "chat",
+   "views": 63,
+   "title": "",
+   "vod": "2971246664",
+   "vod_t": 20813.717168,
+   "group": "ru",
+   "login": "5opka",
+   "name": "5opka",
+   "viewers": 3562,
+   "chat_score": 3.15,
+   "found_at": "2026-12-28T21:36:59.563848+00:00",
+   "spike_at": "2026-12-28T21:24:41.717168+00:00",
+   "chat": [
+    "17x 200",
+    "7x 0",
+    "6x ))",
+    "3x чвв",
+    "2x эээ",
+    "ЕБААА 200",
+    "Конец",
+    "НЕЕЕЕЕЕТ ДЖЕКСОН",
+    "пуки каки какашки",
+    "Какая миссия?",
+    "300",
+    "300 тяжелый",
+    "НЕЕЕЕЕЕЕЕТ 200"
+   ],
+   "source": "cut from the live stream at a chat spike: 63 chatters in 15 s, 3.1x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-28T21:37:58.170699+00:00",
+   "cam": [
+    3,
+    254,
+    445,
+    313
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 60.0,
+   "words": [
+    {
+     "word": " Подожди,",
+     "start": 33.21,
+     "end": 33.77
+    },
+    {
+     "word": " в",
+     "start": 33.87,
+     "end": 33.91
+    },
+    {
+     "word": " смысле",
+     "start": 33.91,
+     "end": 34.31
+    },
+    {
+     "word": " мой",
+     "start": 34.31,
+     "end": 34.47
+    },
+    {
+     "word": " дробовик",
+     "start": 34.47,
+     "end": 34.93
+    },
+    {
+     "word": " комшот?",
+     "start": 34.93,
+     "end": 35.53
+    }
+   ],
+   "metrics": {
+    "motion": 0.11851353372214746,
+    "motion_p90": 0.3188724390608644,
+    "static_share": 0.06276150627615062,
+    "peak_db": 12.907890319824219,
+    "level_db": -36.64219284057617
+   },
+   "silence": []
+  },
+  "chat-2971246664-474": {
+   "id": "chat-2971246664-474",
+   "url": "https://www.twitch.tv/videos/2971246664",
+   "section": [
+    21313.478486,
+    21369.478486
+   ],
+   "kind": "chat",
+   "views": 52,
+   "title": "",
+   "vod": "2971246664",
+   "vod_t": 21313.478486,
+   "group": "ru",
+   "login": "5opka",
+   "name": "5opka",
+   "viewers": 3562,
+   "chat_score": 2.74,
+   "found_at": "2026-12-28T21:36:59.622224+00:00",
+   "spike_at": "2026-12-28T21:33:01.478486+00:00",
+   "chat": [
+    "22x 30",
+    "2x replay",
+    "2x чвв",
+    "ХАХАХХХАПХ",
+    "...",
+    "ЗПАЗАПХПАХАПХАПХ 30",
+    "FUF",
+    "лучший аим среди стримеров",
+    "пхахапхапхапхапхапхпахапхапхп",
+    "@kokaleka2 а, ладно",
+    "без мата"
+   ],
+   "source": "cut from the live stream at a chat spike: 52 chatters in 15 s, 2.7x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-28T21:38:22.879041+00:00",
+   "cam": [
+    0,
+    248,
+    441,
+    310
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 59.0,
+   "words": [
+    {
+     "word": " Ты",
+     "start": 45.46,
+     "end": 45.56
+    },
+    {
+     "word": " делаешь,",
+     "start": 45.56,
+     "end": 45.98
+    },
+    {
+     "word": " блять,",
+     "start": 46.12,
+     "end": 46.38
+    },
+    {
+     "word": " где",
+     "start": 46.48,
+     "end": 46.7
+    },
+    {
+     "word": " я?",
+     "start": 46.7,
+     "end": 46.9
+    },
+    {
+     "word": " Что",
+     "start": 47.06,
+     "end": 47.28
+    },
+    {
+     "word": " я",
+     "start": 47.28,
+     "end": 47.46
+    },
+    {
+     "word": " нахуй?",
+     "start": 47.46,
+     "end": 47.86
+    },
+    {
+     "word": " Кто",
+     "start": 47.96,
+     "end": 48.14
+    },
+    {
+     "word": " я,",
+     "start": 48.14,
+     "end": 48.32
+    },
+    {
+     "word": " блять?",
+     "start": 48.42,
+     "end": 48.62
+    }
+   ],
+   "metrics": {
+    "motion": 0.2808745615998806,
+    "motion_p90": 0.4603984777255429,
+    "static_share": 0.029787234042553193,
+    "peak_db": 6.72868537902832,
+    "level_db": -27.558534622192383
+   },
+   "silence": []
+  },
+  "chat-2971246664-468": {
+   "id": "chat-2971246664-468",
+   "url": "https://www.twitch.tv/videos/2971246664",
+   "section": [
+    21038.61089,
+    21094.61089
+   ],
+   "kind": "chat",
+   "views": 46,
+   "title": "",
+   "vod": "2971246664",
+   "vod_t": 21038.61089,
+   "group": "ru",
+   "login": "5opka",
+   "name": "5opka",
+   "viewers": 3562,
+   "chat_score": 2.71,
+   "found_at": "2026-12-28T21:36:59.665263+00:00",
+   "spike_at": "2026-12-28T21:28:26.610890+00:00",
+   "chat": [
+    "6x 200",
+    "5x speadops1",
+    "2x F",
+    "2x нееееет",
+    "2x Пиздак",
+    "2x бляяяя",
+    "2x жалко",
+    "2x ((",
+    "жалко ее",
+    "scary",
+    "В ГОЛОВЫ СТАРЫЙ",
+    "с каждой минутой все хуже и хуже",
+    "ГАНДОН",
+    "добей сучку",
+    "УБЕЙ ИИХ",
+    "ОНА ЕЩЁ 30 МИНУТ ТЁПЛАЯ, ДЕРЗАЙ"
+   ],
+   "source": "cut from the live stream at a chat spike: 46 chatters in 15 s, 2.7x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-28T21:38:53.807665+00:00",
+   "cam": [
+    19,
+    263,
+    424,
+    298
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 65.0,
+   "words": [
+    {
+     "word": " Дорбовик,",
+     "start": 0.0,
+     "end": 0.66
+    },
+    {
+     "word": " Камшот.",
+     "start": 0.76,
+     "end": 2.12
+    },
+    {
+     "word": " Не",
+     "start": 2.38,
+     "end": 2.38
+    },
+    {
+     "word": " яйца.",
+     "start": 2.38,
+     "end": 2.92
+    },
+    {
+     "word": " Не",
+     "start": 36.78,
+     "end": 36.86
+    },
+    {
+     "word": " move!",
+     "start": 36.86,
+     "end": 37.22
+    },
+    {
+     "word": " Не",
+     "start": 37.3,
+     "end": 37.3
+    },
+    {
+     "word": " shoot,",
+     "start": 37.3,
+     "end": 38.82
+    },
+    {
+     "word": " I'm",
+     "start": 39.0,
+     "end": 39.12
+    },
+    {
+     "word": " one",
+     "start": 39.12,
+     "end": 39.22
+    },
+    {
+     "word": " of",
+     "start": 39.22,
+     "end": 39.32
+    },
+    {
+     "word": " you!",
+     "start": 39.32,
+     "end": 39.52
+    },
+    {
+     "word": " No",
+     "start": 39.66,
+     "end": 39.82
+    },
+    {
+     "word": " you're",
+     "start": 39.82,
+     "end": 40.02
+    },
+    {
+     "word": " not.",
+     "start": 40.02,
+     "end": 40.24
+    },
+    {
+     "word": " Keep",
+     "start": 55.0,
+     "end": 55.22
+    },
+    {
+     "word": " some",
+     "start": 55.22,
+     "end": 55.38
+    },
+    {
+     "word": " pressure",
+     "start": 55.38,
+     "end": 55.66
+    },
+    {
+     "word": " on.",
+     "start": 55.66,
+     "end": 55.94
+    }
+   ],
+   "metrics": {
+    "motion": 0.1596850861556744,
+    "motion_p90": 0.39355317884729685,
+    "static_share": 0.0,
+    "peak_db": 6.683055877685547,
+    "level_db": -32.72244644165039
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -6571,7 +7014,7 @@
    "sent_at": "2026-12-28T16:07:28.569615+00:00"
   }
  },
- "checked_n": 2998,
+ "checked_n": 2,
  "check_errors": {},
  "scheduled": {
   "gta6en": {
@@ -6629,7 +7072,7 @@
      "at": "2026-12-28T08:32:51.483947+00:00",
      "request": "b3003fafc0874cf6b897f27141e3e739",
      "video": "eIY5kcvXKm4",
-     "asked": "2026-12-28T19:05:16.615984+00:00"
+     "asked": "2026-12-28T21:16:57.455380+00:00"
     }
    }
   }
