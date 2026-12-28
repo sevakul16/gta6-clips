@@ -3985,7 +3985,16 @@
      "success": true
     }
    ],
-   "publish_at": "2026-12-28T23:00:00+00:00"
+   "publish_at": "2026-12-28T23:00:00+00:00",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "Scheduled on YouTube for 2026-12-28T23:00:00Z (private until then): https://www.youtube.com/watch?v=eIY5kcvXKm4",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    }
+   ]
   }
  },
  "rejected": {
@@ -5220,7 +5229,9 @@
     "2026-12-28T23:00:00+00:00": {
      "cid": "chat-2943252066-164",
      "at": "2026-12-28T08:32:51.483947+00:00",
-     "request": "b3003fafc0874cf6b897f27141e3e739"
+     "request": "b3003fafc0874cf6b897f27141e3e739",
+     "video": "eIY5kcvXKm4",
+     "asked": "2026-12-28T08:43:52.562299+00:00"
     }
    }
   }
