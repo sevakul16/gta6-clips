@@ -4028,6 +4028,25 @@
      "post_url": "https://www.tiktok.com/@gta6.viral42/video/7724341510300323111"
     }
    ]
+  },
+  "chat-2942641007-452": {
+   "at": "2026-12-28T16:07:28.569615+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok"
+   ],
+   "shelf": true,
+   "login": "penta",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2942641007",
+   "kind": "chat",
+   "score": 6,
+   "caption": "\"I'm gonna get down.\" Technically correct, just faster than planned 💀",
+   "vod": "2942641007",
+   "vod_t": 20331.540953,
+   "hook": "I'm gonna get down",
+   "request_id": "0f89da67dea6468e8b03b11d96748f25"
   }
  },
  "rejected": {
@@ -5118,7 +5137,11 @@
    "cover": "penta_42641007-452_cover.jpg",
    "cover_ms": 200,
    "volume": -18.5,
-   "seconds": 21.1
+   "seconds": 21.1,
+   "sent": {
+    "tiktok": "2026-12-28T16:07:28.569615+00:00"
+   },
+   "sent_at": "2026-12-28T16:07:28.569615+00:00"
   },
   "chat-2943252066-164": {
    "artifact": "shelf-46163540717",
@@ -5204,14 +5227,6 @@
  "scheduled": {
   "gta6en": {
    "youtube": {
-    "2026-12-25T16:00:00+00:00": {
-     "cid": "chat-2966914655-368",
-     "at": "2026-12-25T08:32:17.728217+00:00",
-     "request": "498724efce2a491c8c5fdf82ad1146f6",
-     "video": "NUqV9YJVe0M",
-     "asked": "2026-12-25T16:05:45.674525+00:00",
-     "public": "2026-12-25T16:05:45.674525+00:00"
-    },
     "2026-12-25T23:00:00+00:00": {
      "cid": "chat-2944508618-146",
      "at": "2026-12-25T08:32:32.820634+00:00",
@@ -5257,7 +5272,8 @@
      "at": "2026-12-28T08:21:28.028815+00:00",
      "request": "d0f82587cab94a7697a304e696149626",
      "video": "bpreZvSmE1Q",
-     "asked": "2026-12-28T14:38:24.094749+00:00"
+     "asked": "2026-12-28T16:07:19.352464+00:00",
+     "public": "2026-12-28T16:07:19.352464+00:00"
     },
     "2026-12-28T23:00:00+00:00": {
      "cid": "chat-2943252066-164",
