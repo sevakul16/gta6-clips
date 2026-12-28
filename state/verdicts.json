@@ -163,5 +163,23 @@
   "gameplay_visible": true,
   "gambling_ad": false,
   "caption": ""
+ },
+ "HelpfulOnerousOkapiDogFace-EoneMgE_wXKWOFO5": {
+  "at": "2026-12-28T12:16:08.142593+00:00",
+  "moment_score": 6,
+  "what_happens": "Free roam on a mast platform on top of a skyscraper: the streamer looks for a spot to jump from with a parachute and says where to land, the character steps into an open hatch in the platform, falls to the roof below and dies, the streamer facepalms. Webcam top-left measured by hand (detector finds none), dim room, streamer wears a mask. Chat lines and the blurred minimap are outside both crops",
+  "gameplay_visible": true,
+  "gambling_ad": false,
+  "caption": "Искали место для прыжка с небоскрёба и не заметили люк под ногами 🪂",
+  "keep_start": 12.5,
+  "keep_end": 31.5,
+  "cam": [
+   0.0,
+   0.24,
+   0.18,
+   0.225
+  ],
+  "hook": "Парашют не понадобился",
+  "cover_at": 18.9
  }
 }
