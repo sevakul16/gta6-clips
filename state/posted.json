@@ -4359,9 +4359,704 @@
    "kind": "chat",
    "vod": "2970386780",
    "vod_t": 19681.605532
+  },
+  "chat-2970466892-567": {
+   "at": "2026-12-28T02:03:16.189876+00:00",
+   "why": "picture is almost static (motion 0.01)",
+   "login": "fuslie",
+   "kind": "chat",
+   "vod": "2970466892",
+   "vod_t": 25501.114736
   }
  },
- "pending": {},
+ "pending": {
+  "chat-2970466892-554": {
+   "id": "chat-2970466892-554",
+   "url": "https://www.twitch.tv/videos/2970466892",
+   "section": [
+    24901.396852,
+    24957.396852
+   ],
+   "kind": "chat",
+   "views": 68,
+   "title": "",
+   "vod": "2970466892",
+   "vod_t": 24901.396852,
+   "group": "en",
+   "login": "fuslie",
+   "name": "fuslie",
+   "viewers": 3172,
+   "chat_score": 2.96,
+   "found_at": "2026-12-28T02:02:47.024633+00:00",
+   "spike_at": "2026-12-28T01:48:39.396852+00:00",
+   "chat": [
+    "10x LO",
+    "6x Restart",
+    "5x om",
+    "4x ???",
+    "4x o",
+    "3x ICANT",
+    "the delayed reaction lmao",
+    "LOLL she can only do one thing at a time",
+    "retry checkpoint",
+    "buddy...",
+    "retty",
+    "180",
+    "restart for sure",
+    "Cs aim"
+   ],
+   "source": "cut from the live stream at a chat spike: 68 chatters in 15 s, 3.0x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-28T02:03:40.878844+00:00",
+   "cam": [
+    0,
+    43,
+    352,
+    248
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 57.0,
+   "words": [
+    {
+     "word": " No!",
+     "start": 1.96,
+     "end": 2.36
+    },
+    {
+     "word": " I",
+     "start": 2.52,
+     "end": 2.62
+    },
+    {
+     "word": " couldn't",
+     "start": 2.62,
+     "end": 2.82
+    },
+    {
+     "word": " decide",
+     "start": 2.82,
+     "end": 3.16
+    },
+    {
+     "word": " whether",
+     "start": 3.16,
+     "end": 3.38
+    },
+    {
+     "word": " to",
+     "start": 3.38,
+     "end": 3.52
+    },
+    {
+     "word": " go",
+     "start": 3.52,
+     "end": 3.6
+    },
+    {
+     "word": " that",
+     "start": 3.6,
+     "end": 3.8
+    },
+    {
+     "word": " way",
+     "start": 3.8,
+     "end": 3.96
+    },
+    {
+     "word": " or",
+     "start": 3.96,
+     "end": 4.06
+    },
+    {
+     "word": " that",
+     "start": 4.06,
+     "end": 4.28
+    },
+    {
+     "word": " way!",
+     "start": 4.28,
+     "end": 4.64
+    },
+    {
+     "word": " I",
+     "start": 7.48,
+     "end": 7.88
+    },
+    {
+     "word": " think",
+     "start": 7.88,
+     "end": 8.0
+    },
+    {
+     "word": " I",
+     "start": 8.0,
+     "end": 8.08
+    },
+    {
+     "word": " went",
+     "start": 8.08,
+     "end": 8.16
+    },
+    {
+     "word": " the",
+     "start": 8.16,
+     "end": 8.26
+    },
+    {
+     "word": " wrong",
+     "start": 8.26,
+     "end": 8.42
+    },
+    {
+     "word": " way.",
+     "start": 8.42,
+     "end": 8.72
+    },
+    {
+     "word": " No,",
+     "start": 13.95,
+     "end": 14.35
+    },
+    {
+     "word": " I",
+     "start": 14.37,
+     "end": 14.43
+    },
+    {
+     "word": " think",
+     "start": 14.43,
+     "end": 14.51
+    },
+    {
+     "word": " I",
+     "start": 14.51,
+     "end": 14.57
+    },
+    {
+     "word": " went",
+     "start": 14.57,
+     "end": 14.63
+    },
+    {
+     "word": " the",
+     "start": 14.63,
+     "end": 14.73
+    },
+    {
+     "word": " right",
+     "start": 14.73,
+     "end": 14.85
+    },
+    {
+     "word": " way.",
+     "start": 14.85,
+     "end": 15.05
+    },
+    {
+     "word": " Okay,",
+     "start": 16.05,
+     "end": 16.45
+    },
+    {
+     "word": " here",
+     "start": 16.51,
+     "end": 16.63
+    },
+    {
+     "word": " we",
+     "start": 16.63,
+     "end": 16.71
+    },
+    {
+     "word": " go.",
+     "start": 16.71,
+     "end": 16.89
+    },
+    {
+     "word": " Check",
+     "start": 17.23,
+     "end": 17.33
+    },
+    {
+     "word": " this",
+     "start": 17.33,
+     "end": 17.55
+    },
+    {
+     "word": " out.",
+     "start": 17.55,
+     "end": 17.77
+    },
+    {
+     "word": " Okay,",
+     "start": 19.07,
+     "end": 19.47
+    },
+    {
+     "word": " if",
+     "start": 19.53,
+     "end": 19.57
+    },
+    {
+     "word": " I",
+     "start": 19.57,
+     "end": 19.63
+    },
+    {
+     "word": " need",
+     "start": 19.63,
+     "end": 19.75
+    },
+    {
+     "word": " to",
+     "start": 19.75,
+     "end": 19.87
+    },
+    {
+     "word": " shoot,",
+     "start": 19.87,
+     "end": 20.19
+    },
+    {
+     "word": " uh",
+     "start": 20.81,
+     "end": 21.07
+    },
+    {
+     "word": "-huh.",
+     "start": 21.07,
+     "end": 21.25
+    },
+    {
+     "word": " No!",
+     "start": 32.65,
+     "end": 33.05
+    },
+    {
+     "word": " That's",
+     "start": 37.83,
+     "end": 38.23
+    },
+    {
+     "word": " so",
+     "start": 38.23,
+     "end": 38.37
+    },
+    {
+     "word": " annoying.",
+     "start": 38.37,
+     "end": 38.69
+    },
+    {
+     "word": " Is",
+     "start": 41.45,
+     "end": 41.85
+    },
+    {
+     "word": " this",
+     "start": 41.85,
+     "end": 42.25
+    },
+    {
+     "word": " a",
+     "start": 42.25,
+     "end": 42.39
+    },
+    {
+     "word": " restart",
+     "start": 42.39,
+     "end": 42.61
+    },
+    {
+     "word": " checkpoint",
+     "start": 42.61,
+     "end": 42.97
+    },
+    {
+     "word": " or",
+     "start": 42.97,
+     "end": 43.21
+    },
+    {
+     "word": " do",
+     "start": 43.21,
+     "end": 43.35
+    },
+    {
+     "word": " you",
+     "start": 43.35,
+     "end": 43.41
+    },
+    {
+     "word": " think",
+     "start": 43.41,
+     "end": 43.49
+    },
+    {
+     "word": " I",
+     "start": 43.49,
+     "end": 43.59
+    },
+    {
+     "word": " could",
+     "start": 43.59,
+     "end": 43.71
+    },
+    {
+     "word": " do",
+     "start": 43.71,
+     "end": 43.89
+    },
+    {
+     "word": " it?",
+     "start": 43.89,
+     "end": 44.15
+    },
+    {
+     "word": " Should",
+     "start": 47.83,
+     "end": 48.05
+    },
+    {
+     "word": " I",
+     "start": 48.05,
+     "end": 48.21
+    },
+    {
+     "word": " restart?",
+     "start": 48.21,
+     "end": 48.51
+    },
+    {
+     "word": " I",
+     "start": 49.07,
+     "end": 49.55
+    },
+    {
+     "word": " think",
+     "start": 49.55,
+     "end": 49.89
+    },
+    {
+     "word": " it's",
+     "start": 49.89,
+     "end": 50.07
+    },
+    {
+     "word": " a",
+     "start": 50.07,
+     "end": 50.15
+    },
+    {
+     "word": " retry",
+     "start": 50.15,
+     "end": 50.45
+    },
+    {
+     "word": " to",
+     "start": 50.45,
+     "end": 50.59
+    },
+    {
+     "word": " checkpoint.",
+     "start": 50.59,
+     "end": 50.87
+    },
+    {
+     "word": " Okay,",
+     "start": 51.33,
+     "end": 51.53
+    },
+    {
+     "word": " let's",
+     "start": 51.65,
+     "end": 51.81
+    },
+    {
+     "word": " try",
+     "start": 51.81,
+     "end": 51.93
+    },
+    {
+     "word": " again.",
+     "start": 51.93,
+     "end": 52.13
+    },
+    {
+     "word": " Okay.",
+     "start": 54.82,
+     "end": 55.2
+    }
+   ],
+   "metrics": {
+    "motion": 0.36026200873362446,
+    "motion_p90": 0.5920815138282388,
+    "static_share": 0.19383259911894274,
+    "peak_db": 12.476094245910645,
+    "level_db": -26.043540954589844
+   },
+   "silence": []
+  },
+  "chat-2970466892-552": {
+   "id": "chat-2970466892-552",
+   "url": "https://www.twitch.tv/videos/2970466892",
+   "section": [
+    24800.963216,
+    24856.963216
+   ],
+   "kind": "chat",
+   "views": 46,
+   "title": "",
+   "vod": "2970466892",
+   "vod_t": 24800.963216,
+   "group": "en",
+   "login": "fuslie",
+   "name": "fuslie",
+   "viewers": 3172,
+   "chat_score": 2.71,
+   "found_at": "2026-12-28T02:02:47.196044+00:00",
+   "spike_at": "2026-12-28T01:46:58.963216+00:00",
+   "chat": [
+    "9x swerving",
+    "2x ???",
+    "2x yes LO",
+    "2x om",
+    "wonder wjy",
+    "... does she not listen?",
+    "serpentine",
+    "YESSSSS",
+    "drivee fasterrr moslieee",
+    "yes",
+    "the game already said they have backup lol",
+    "yeah...."
+   ],
+   "source": "cut from the live stream at a chat spike: 46 chatters in 15 s, 2.7x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-28T02:04:05.637782+00:00",
+   "cam": [
+    0,
+    49,
+    348,
+    245
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 57.0,
+   "words": [
+    {
+     "word": " Hey,",
+     "start": 0.43,
+     "end": 0.99
+    },
+    {
+     "word": " is",
+     "start": 0.99,
+     "end": 1.95
+    },
+    {
+     "word": " this",
+     "start": 1.95,
+     "end": 2.91
+    },
+    {
+     "word": " the",
+     "start": 19.26,
+     "end": 19.42
+    },
+    {
+     "word": " same",
+     "start": 19.42,
+     "end": 19.68
+    },
+    {
+     "word": " highway",
+     "start": 19.68,
+     "end": 19.96
+    },
+    {
+     "word": " we",
+     "start": 19.96,
+     "end": 20.22
+    },
+    {
+     "word": " drove",
+     "start": 20.22,
+     "end": 20.42
+    },
+    {
+     "word": " on",
+     "start": 20.42,
+     "end": 20.6
+    },
+    {
+     "word": " before",
+     "start": 20.6,
+     "end": 20.86
+    },
+    {
+     "word": " with",
+     "start": 20.86,
+     "end": 21.22
+    },
+    {
+     "word": " the",
+     "start": 21.22,
+     "end": 21.44
+    },
+    {
+     "word": " drugs",
+     "start": 21.44,
+     "end": 22.08
+    },
+    {
+     "word": " and",
+     "start": 22.08,
+     "end": 22.3
+    },
+    {
+     "word": " stuff",
+     "start": 22.3,
+     "end": 22.54
+    },
+    {
+     "word": " or",
+     "start": 22.54,
+     "end": 22.74
+    },
+    {
+     "word": " no?",
+     "start": 22.74,
+     "end": 22.98
+    },
+    {
+     "word": " No,",
+     "start": 23.96,
+     "end": 24.4
+    },
+    {
+     "word": " it's",
+     "start": 24.48,
+     "end": 24.62
+    },
+    {
+     "word": " not",
+     "start": 24.62,
+     "end": 24.82
+    },
+    {
+     "word": " wait.",
+     "start": 24.82,
+     "end": 25.62
+    },
+    {
+     "word": " Whoa.",
+     "start": 25.66,
+     "end": 25.92
+    },
+    {
+     "word": " Whoa.",
+     "start": 26.34,
+     "end": 26.34
+    },
+    {
+     "word": " Whoa.",
+     "start": 26.42,
+     "end": 26.62
+    },
+    {
+     "word": " Whoa.",
+     "start": 26.62,
+     "end": 26.78
+    },
+    {
+     "word": " Whoa.",
+     "start": 26.78,
+     "end": 26.98
+    },
+    {
+     "word": " Why",
+     "start": 27.3,
+     "end": 27.3
+    },
+    {
+     "word": " are",
+     "start": 27.3,
+     "end": 27.36
+    },
+    {
+     "word": " they",
+     "start": 27.36,
+     "end": 27.42
+    },
+    {
+     "word": " shooting?",
+     "start": 27.42,
+     "end": 27.66
+    },
+    {
+     "word": " Why",
+     "start": 27.84,
+     "end": 27.84
+    },
+    {
+     "word": " are",
+     "start": 27.84,
+     "end": 27.9
+    },
+    {
+     "word": " they",
+     "start": 27.9,
+     "end": 27.98
+    },
+    {
+     "word": " shooting?",
+     "start": 27.98,
+     "end": 28.24
+    },
+    {
+     "word": " Am",
+     "start": 42.06,
+     "end": 42.06
+    },
+    {
+     "word": " I",
+     "start": 42.06,
+     "end": 42.14
+    },
+    {
+     "word": " supposed",
+     "start": 42.14,
+     "end": 42.24
+    },
+    {
+     "word": " to",
+     "start": 42.24,
+     "end": 42.38
+    },
+    {
+     "word": " shoot",
+     "start": 42.38,
+     "end": 42.52
+    },
+    {
+     "word": " back?",
+     "start": 42.52,
+     "end": 42.84
+    }
+   ],
+   "metrics": {
+    "motion": 0.41663035584604213,
+    "motion_p90": 0.5784458968772694,
+    "static_share": 0.0,
+    "peak_db": 12.976174354553223,
+    "level_db": -26.44919204711914
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -5198,7 +5893,7 @@
    "sent_at": "2026-12-27T16:09:33.197532+00:00"
   }
  },
- "checked_n": 2966,
+ "checked_n": 2969,
  "check_errors": {},
  "scheduled": {
   "gta6en": {
