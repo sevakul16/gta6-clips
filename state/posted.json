@@ -4311,7 +4311,8 @@
    "vod_t": 27873.672274
   }
  },
- "pending": {
+ "pending": {},
+ "pool": {
   "HelpfulOnerousOkapiDogFace-EoneMgE_wXKWOFO5": {
    "id": "HelpfulOnerousOkapiDogFace-EoneMgE_wXKWOFO5",
    "vod": "2970290102",
@@ -4326,8 +4327,13 @@
    "login": "lru_rose",
    "name": "LRU_ROSE",
    "source": "Twitch clip made by a viewer, 1000 views: one of the most viewed GTA 6 clips on Twitch right now, titled \"голова закружилась\"",
-   "at": "2026-12-28T12:03:08.712532+00:00",
-   "cam": null,
+   "at": "2026-12-28T12:25:07.866671+00:00",
+   "cam": [
+    0,
+    259,
+    345,
+    243
+   ],
    "size": [
     1920,
     1080
@@ -4592,10 +4598,18 @@
     "peak_db": 16.4027099609375,
     "level_db": -36.77564239501953
    },
-   "silence": []
+   "silence": [],
+   "cam_src": "editor",
+   "caption": "Искали место для прыжка с небоскрёба и не заметили люк под ногами 🪂",
+   "hook": "Парашют не понадобился",
+   "cover_at": 18.9,
+   "score": 6,
+   "keep": [
+    12.5,
+    31.5
+   ]
   }
  },
- "pool": {},
  "no_vod": {},
  "holds": {
   "gta6": {},
