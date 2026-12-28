@@ -3948,14 +3948,23 @@
      "success": true
     }
    ],
-   "publish_at": "2026-12-28T16:00:00+00:00"
+   "publish_at": "2026-12-28T16:00:00+00:00",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "Scheduled on YouTube for 2026-12-28T16:00:00Z (private until then): https://www.youtube.com/watch?v=bpreZvSmE1Q",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    }
+   ]
   },
   "chat-2943252066-164": {
-   "at": "2026-12-27T23:20:04.792594+00:00",
+   "at": "2026-12-28T08:32:51.483947+00:00",
    "ok": true,
    "profile": "gta6en",
    "platforms": [
-    "tiktok"
+    "youtube"
    ],
    "shelf": true,
    "login": "ohnepixel",
@@ -3967,14 +3976,16 @@
    "vod": "2943252066",
    "vod_t": 7363.501997,
    "hook": "Literal Easter egg",
-   "request_id": "2e54ba1239434014bd57def7f2d6f2cd",
-   "result": [
+   "request_id": "b3003fafc0874cf6b897f27141e3e739",
+   "earlier": [
     {
+     "at": "2026-12-27T23:20:04.792594+00:00",
+     "profile": "gta6en",
      "platform": "tiktok",
-     "success": true,
-     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7724127717448256807"
+     "success": true
     }
-   ]
+   ],
+   "publish_at": "2026-12-28T23:00:00+00:00"
   }
  },
  "rejected": {
@@ -5093,9 +5104,18 @@
    "volume": -18.5,
    "seconds": 26.1,
    "sent": {
-    "tiktok": "2026-12-27T23:20:04.792594+00:00"
+    "tiktok": "2026-12-27T23:20:04.792594+00:00",
+    "youtube": "2026-12-28T08:32:51.483947+00:00"
    },
-   "sent_at": "2026-12-27T23:20:04.792594+00:00"
+   "sent_at": "2026-12-28T08:32:51.483947+00:00",
+   "earlier": [
+    {
+     "at": "2026-12-27T23:20:04.792594+00:00",
+     "profile": "gta6en",
+     "platform": "tiktok",
+     "success": true
+    }
+   ]
   },
   "chat-2943427718-95": {
    "artifact": "shelf-46179694693",
@@ -5193,7 +5213,14 @@
     "2026-12-28T16:00:00+00:00": {
      "cid": "chat-2943427718-95",
      "at": "2026-12-28T08:21:28.028815+00:00",
-     "request": "d0f82587cab94a7697a304e696149626"
+     "request": "d0f82587cab94a7697a304e696149626",
+     "video": "bpreZvSmE1Q",
+     "asked": "2026-12-28T08:32:30.177730+00:00"
+    },
+    "2026-12-28T23:00:00+00:00": {
+     "cid": "chat-2943252066-164",
+     "at": "2026-12-28T08:32:51.483947+00:00",
+     "request": "b3003fafc0874cf6b897f27141e3e739"
     }
    }
   }
