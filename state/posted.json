@@ -4054,17 +4054,28 @@
      "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7724387275995401511"
     }
    ]
+  },
+  "chat-2942519348-536": {
+   "at": "2026-12-28T23:08:49.446707+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok"
+   ],
+   "shelf": true,
+   "login": "berleezy",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2942519348",
+   "kind": "chat",
+   "score": 6,
+   "caption": "\"I can't do anything wrong in this vehicle.\" Seconds later 😭",
+   "vod": "2942519348",
+   "vod_t": 24115.087043,
+   "hook": "Can't do anything wrong",
+   "request_id": "5c9e84c32ee94436ad086a741ac6c3f2"
   }
  },
  "rejected": {
-  "chat-2968616827-376": {
-   "at": "2026-12-25T22:59:21.786973+00:00",
-   "why": "picture is almost static (motion 0.01)",
-   "login": "lydiaviolet",
-   "kind": "chat",
-   "vod": "2968616827",
-   "vod_t": 16889.915204
-  },
   "chat-2968616827-446": {
    "at": "2026-12-26T00:04:38.201827+00:00",
    "why": "picture is almost static (motion 0.02)",
@@ -5337,7 +5348,11 @@
    "cover": "berleezy_42519348-536_cover.jpg",
    "cover_ms": 200,
    "volume": -18.0,
-   "seconds": 25.1
+   "seconds": 25.1,
+   "sent": {
+    "tiktok": "2026-12-28T23:08:49.446707+00:00"
+   },
+   "sent_at": "2026-12-28T23:08:49.446707+00:00"
   },
   "chat-2942641007-452": {
    "artifact": "shelf-46106121659",
@@ -5375,14 +5390,6 @@
  "scheduled": {
   "gta6en": {
    "youtube": {
-    "2026-12-25T23:00:00+00:00": {
-     "cid": "chat-2944508618-146",
-     "at": "2026-12-25T08:32:32.820634+00:00",
-     "request": "eb21f20bba2048348d9b19eeb1851efd",
-     "video": "ZBHys8gJZEE",
-     "asked": "2026-12-25T23:22:07.763085+00:00",
-     "public": "2026-12-25T23:22:07.763085+00:00"
-    },
     "2026-12-26T16:00:00+00:00": {
      "cid": "chat-2944273241-49",
      "at": "2026-12-26T08:22:36.748531+00:00",
@@ -5428,7 +5435,8 @@
      "at": "2026-12-28T08:32:51.483947+00:00",
      "request": "b3003fafc0874cf6b897f27141e3e739",
      "video": "eIY5kcvXKm4",
-     "asked": "2026-12-28T21:16:57.455380+00:00"
+     "asked": "2026-12-28T23:08:21.687061+00:00",
+     "public": "2026-12-28T23:08:21.687061+00:00"
     }
    }
   }
