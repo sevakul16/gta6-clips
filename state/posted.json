@@ -4072,7 +4072,14 @@
    "vod": "2942519348",
    "vod_t": 24115.087043,
    "hook": "Can't do anything wrong",
-   "request_id": "5c9e84c32ee94436ad086a741ac6c3f2"
+   "request_id": "5c9e84c32ee94436ad086a741ac6c3f2",
+   "result": [
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7724495860817546535"
+    }
+   ]
   }
  },
  "rejected": {
@@ -4515,92 +4522,17 @@
    "kind": "chat",
    "vod": "2971246664",
    "vod_t": 22658.186545
-  }
- },
- "pending": {
+  },
   "chat-2971246664-519": {
-   "id": "chat-2971246664-519",
-   "url": "https://www.twitch.tv/videos/2971246664",
-   "section": [
-    23323.157454,
-    23379.157454
-   ],
-   "kind": "chat",
-   "views": 76,
-   "title": "",
-   "vod": "2971246664",
-   "vod_t": 23323.157454,
-   "group": "ru",
+   "at": "2026-12-28T23:19:56.905408+00:00",
+   "why": "editor: 1/10, The final cutscene of the story on a sea bridge: the heroes surrounded by police, a jump into the water, an arrest, then the opening credits of the ending roll while the streamer watches in silence. Ending cutscene and credits, the biggest spoiler of the game",
    "login": "5opka",
-   "name": "5opka",
-   "viewers": 3580,
-   "chat_score": 2.92,
-   "found_at": "2026-12-28T22:21:23.818814+00:00",
-   "spike_at": "2026-12-28T22:06:31.157454+00:00",
-   "chat": [
-    "18x BigSad",
-    "10x Dadada",
-    "7x Listening",
-    "3x Clap",
-    "3x Clap ͏",
-    "3x Cinema",
-    "2x LUL",
-    "2x DinoDance",
-    "2x ((",
-    "Браво, это то что нужно",
-    "не верю, неужели он сам догадался до двух исходов, без спойлеров. он читает игру",
-    "да есть же",
-    "грутсно",
-    "ПААААМ ПАААААМ",
-    "ДААААА",
-    "Джексон кидок",
-    "Бля, ну актёр на стримере"
-   ],
-   "source": "cut from the live stream at a chat spike: 76 chatters in 15 s, 2.9x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
-   "at": "2026-12-28T22:22:11.417439+00:00",
-   "cam": [
-    21,
-    271,
-    407,
-    286
-   ],
-   "size": [
-    1920,
-    1080
-   ],
-   "dur": 59.0,
-   "words": [
-    {
-     "word": " Конечно!",
-     "start": 2.19,
-     "end": 2.67
-    },
-    {
-     "word": " Давай.",
-     "start": 4.88,
-     "end": 5.22
-    },
-    {
-     "word": " Три.",
-     "start": 6.06,
-     "end": 6.86
-    },
-    {
-     "word": " Три.",
-     "start": 7.54,
-     "end": 7.9
-    }
-   ],
-   "metrics": {
-    "motion": 0.2630683918669131,
-    "motion_p90": 0.5338410351201478,
-    "static_share": 0.05531914893617021,
-    "peak_db": 6.820505142211914,
-    "level_db": -37.12006378173828
-   },
-   "silence": []
+   "kind": "chat",
+   "vod": "2971246664",
+   "vod_t": 23323.157454
   }
  },
+ "pending": {},
  "pool": {},
  "no_vod": {},
  "holds": {
