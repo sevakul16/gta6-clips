@@ -4128,6 +4128,25 @@
      "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7724758994459430183"
     }
    ]
+  },
+  "chat-2942384261-259": {
+   "at": "2026-12-29T23:06:09.376809+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok"
+   ],
+   "shelf": true,
+   "login": "luality",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2942384261",
+   "kind": "chat",
+   "score": 6,
+   "caption": "Asked if driving on the train tracks was a bad idea. The bridge answered 😅",
+   "vod": "2942384261",
+   "vod_t": 11627.954077,
+   "hook": "Is this a bad idea?",
+   "request_id": "ef384a814fa94086b924b1eed54f8664"
   }
  },
  "rejected": {
@@ -5748,7 +5767,11 @@
    "cover": "luality_42384261-259_cover.jpg",
    "cover_ms": 200,
    "volume": -18.1,
-   "seconds": 28.1
+   "seconds": 28.1,
+   "sent": {
+    "tiktok": "2026-12-29T23:06:09.376809+00:00"
+   },
+   "sent_at": "2026-12-29T23:06:09.376809+00:00"
   },
   "chat-2942439925-529": {
    "artifact": "shelf-46091637712",
@@ -5786,14 +5809,6 @@
  "scheduled": {
   "gta6en": {
    "youtube": {
-    "2026-12-26T23:00:00+00:00": {
-     "cid": "chat-2943877411-282",
-     "at": "2026-12-26T08:33:58.901480+00:00",
-     "request": "7c008741214f418b8d9eded2d1c6cd39",
-     "video": "JvyBzpp3lm4",
-     "asked": "2026-12-26T23:04:39.845935+00:00",
-     "public": "2026-12-26T23:04:39.845935+00:00"
-    },
     "2026-12-27T16:00:00+00:00": {
      "cid": "chat-2943524212-349",
      "at": "2026-12-27T08:23:54.366108+00:00",
@@ -5839,7 +5854,8 @@
      "at": "2026-12-29T08:33:19.617671+00:00",
      "request": "ec4ab8c1a38144e1b889733fe810e0b7",
      "video": "9_n2CSsio-0",
-     "asked": "2026-12-29T21:27:00.569463+00:00"
+     "asked": "2026-12-29T23:05:55.886973+00:00",
+     "public": "2026-12-29T23:05:55.886973+00:00"
     }
    }
   }
