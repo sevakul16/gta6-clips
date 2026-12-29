@@ -4538,6 +4538,22 @@
    "kind": "chat",
    "vod": "2971497795",
    "vod_t": 22576.991218
+  },
+  "chat-2971497795-565": {
+   "at": "2026-12-29T03:48:06.435787+00:00",
+   "why": "picture is almost static (motion 0.03)",
+   "login": "extraemily",
+   "kind": "chat",
+   "vod": "2971497795",
+   "vod_t": 25427.458834
+  },
+  "chat-2971497795-577": {
+   "at": "2026-12-29T03:48:57.432576+00:00",
+   "why": "streamer fills the screen, no gameplay",
+   "login": "extraemily",
+   "kind": "chat",
+   "vod": "2971497795",
+   "vod_t": 25957.386959
   }
  },
  "pending": {
@@ -4635,6 +4651,625 @@
     "static_share": 0.058823529411764705,
     "peak_db": 7.623863220214844,
     "level_db": -25.106037139892578
+   },
+   "silence": []
+  },
+  "chat-2971497795-563": {
+   "id": "chat-2971497795-563",
+   "url": "https://www.twitch.tv/videos/2971497795",
+   "section": [
+    25332.656068,
+    25388.656068
+   ],
+   "kind": "chat",
+   "views": 44,
+   "title": "",
+   "vod": "2971497795",
+   "vod_t": 25332.656068,
+   "group": "en",
+   "login": "extraemily",
+   "name": "ExtraEmily",
+   "viewers": 4165,
+   "chat_score": 2.75,
+   "found_at": "2026-12-29T03:47:40.777086+00:00",
+   "spike_at": "2026-12-29T03:34:52.656068+00:00",
+   "chat": [
+    "5x om",
+    "4x LO",
+    "2x PMO",
+    "2x LUL",
+    "2x omgBruh DUNK",
+    "2x ICANT",
+    "christ1447LMAOOO",
+    "TWEAKING for a shower",
+    "warhammyLoudnoises",
+    "MAJ SYBAU",
+    "too busy to bathe",
+    "Dunk PMO",
+    "ReallyMad",
+    "Erm hornball"
+   ],
+   "source": "cut from the live stream at a chat spike: 44 chatters in 15 s, 2.8x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-29T03:48:32.287062+00:00",
+   "cam": [
+    1395,
+    259,
+    525,
+    369
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.0,
+   "words": [
+    {
+     "word": " You",
+     "start": 0.11,
+     "end": 0.61
+    },
+    {
+     "word": " haven't",
+     "start": 0.61,
+     "end": 0.79
+    },
+    {
+     "word": " heard",
+     "start": 0.79,
+     "end": 0.91
+    },
+    {
+     "word": " from",
+     "start": 0.91,
+     "end": 1.09
+    },
+    {
+     "word": " me.",
+     "start": 1.09,
+     "end": 1.29
+    },
+    {
+     "word": " You",
+     "start": 1.35,
+     "end": 1.37
+    },
+    {
+     "word": " don't",
+     "start": 1.37,
+     "end": 1.45
+    },
+    {
+     "word": " know",
+     "start": 1.45,
+     "end": 1.55
+    },
+    {
+     "word": " where",
+     "start": 1.55,
+     "end": 1.67
+    },
+    {
+     "word": " I",
+     "start": 1.67,
+     "end": 1.79
+    },
+    {
+     "word": " am",
+     "start": 1.79,
+     "end": 2.03
+    },
+    {
+     "word": " and",
+     "start": 2.03,
+     "end": 2.17
+    },
+    {
+     "word": " cool.",
+     "start": 2.17,
+     "end": 2.67
+    },
+    {
+     "word": " Oh",
+     "start": 3.13,
+     "end": 3.19
+    },
+    {
+     "word": " Okay,",
+     "start": 4.19,
+     "end": 4.55
+    },
+    {
+     "word": " oh",
+     "start": 5.35,
+     "end": 5.41
+    },
+    {
+     "word": " Yeah,",
+     "start": 5.91,
+     "end": 6.27
+    },
+    {
+     "word": " yeah,",
+     "start": 6.43,
+     "end": 6.79
+    },
+    {
+     "word": " yeah,",
+     "start": 6.79,
+     "end": 6.93
+    },
+    {
+     "word": " just",
+     "start": 6.93,
+     "end": 7.71
+    },
+    {
+     "word": " need",
+     "start": 7.71,
+     "end": 7.87
+    },
+    {
+     "word": " to",
+     "start": 7.87,
+     "end": 7.97
+    },
+    {
+     "word": " lay",
+     "start": 7.97,
+     "end": 8.05
+    },
+    {
+     "word": " low",
+     "start": 8.05,
+     "end": 8.21
+    },
+    {
+     "word": " for",
+     "start": 8.21,
+     "end": 8.43
+    },
+    {
+     "word": " a",
+     "start": 8.43,
+     "end": 8.53
+    },
+    {
+     "word": " while",
+     "start": 8.53,
+     "end": 8.79
+    },
+    {
+     "word": " Rip,",
+     "start": 9.59,
+     "end": 9.95
+    },
+    {
+     "word": " but",
+     "start": 10.09,
+     "end": 10.29
+    },
+    {
+     "word": " I'll",
+     "start": 10.29,
+     "end": 10.39
+    },
+    {
+     "word": " reach",
+     "start": 10.39,
+     "end": 10.53
+    },
+    {
+     "word": " out",
+     "start": 10.53,
+     "end": 10.65
+    },
+    {
+     "word": " when",
+     "start": 10.65,
+     "end": 10.75
+    },
+    {
+     "word": " I",
+     "start": 10.75,
+     "end": 10.85
+    },
+    {
+     "word": " can",
+     "start": 10.85,
+     "end": 11.01
+    },
+    {
+     "word": " low",
+     "start": 11.01,
+     "end": 11.59
+    },
+    {
+     "word": " you",
+     "start": 11.59,
+     "end": 12.19
+    },
+    {
+     "word": " guys",
+     "start": 12.19,
+     "end": 12.37
+    },
+    {
+     "word": " have",
+     "start": 12.37,
+     "end": 12.53
+    },
+    {
+     "word": " everything",
+     "start": 12.53,
+     "end": 12.77
+    },
+    {
+     "word": " you",
+     "start": 12.77,
+     "end": 12.91
+    },
+    {
+     "word": " need",
+     "start": 12.91,
+     "end": 13.25
+    },
+    {
+     "word": " food",
+     "start": 13.25,
+     "end": 14.01
+    },
+    {
+     "word": " money",
+     "start": 14.01,
+     "end": 14.35
+    },
+    {
+     "word": " clothes",
+     "start": 14.35,
+     "end": 14.89
+    },
+    {
+     "word": " Tommy's",
+     "start": 15.89,
+     "end": 16.25
+    },
+    {
+     "word": " good",
+     "start": 16.25,
+     "end": 16.59
+    },
+    {
+     "word": " He's",
+     "start": 17.67,
+     "end": 18.03
+    },
+    {
+     "word": " happy.",
+     "start": 18.03,
+     "end": 18.29
+    },
+    {
+     "word": " Good.",
+     "start": 18.69,
+     "end": 19.05
+    },
+    {
+     "word": " That's",
+     "start": 19.21,
+     "end": 19.33
+    },
+    {
+     "word": " good.",
+     "start": 19.33,
+     "end": 19.69
+    },
+    {
+     "word": " Thank",
+     "start": 19.85,
+     "end": 20.21
+    },
+    {
+     "word": " you.",
+     "start": 20.21,
+     "end": 20.39
+    },
+    {
+     "word": " At",
+     "start": 20.45,
+     "end": 20.53
+    },
+    {
+     "word": " least",
+     "start": 20.53,
+     "end": 20.75
+    },
+    {
+     "word": " she",
+     "start": 20.75,
+     "end": 21.05
+    },
+    {
+     "word": " had",
+     "start": 21.05,
+     "end": 21.17
+    },
+    {
+     "word": " something",
+     "start": 21.17,
+     "end": 21.43
+    },
+    {
+     "word": " to",
+     "start": 21.43,
+     "end": 21.85
+    },
+    {
+     "word": " take",
+     "start": 21.85,
+     "end": 22.03
+    },
+    {
+     "word": " care",
+     "start": 22.03,
+     "end": 22.25
+    },
+    {
+     "word": " of",
+     "start": 22.25,
+     "end": 22.39
+    },
+    {
+     "word": " her",
+     "start": 22.39,
+     "end": 22.49
+    },
+    {
+     "word": " kid",
+     "start": 22.49,
+     "end": 22.83
+    },
+    {
+     "word": " That's",
+     "start": 24.15,
+     "end": 24.51
+    },
+    {
+     "word": " a",
+     "start": 24.51,
+     "end": 24.61
+    },
+    {
+     "word": " that's",
+     "start": 24.61,
+     "end": 24.91
+    },
+    {
+     "word": " nice",
+     "start": 24.91,
+     "end": 25.23
+    },
+    {
+     "word": " Okay,",
+     "start": 26.91,
+     "end": 27.27
+    },
+    {
+     "word": " it's",
+     "start": 27.29,
+     "end": 27.45
+    },
+    {
+     "word": " a",
+     "start": 27.45,
+     "end": 27.51
+    },
+    {
+     "word": " shower",
+     "start": 27.51,
+     "end": 27.71
+    },
+    {
+     "word": " time",
+     "start": 27.71,
+     "end": 28.13
+    },
+    {
+     "word": " Hey,",
+     "start": 28.69,
+     "end": 29.25
+    },
+    {
+     "word": " Jason",
+     "start": 29.27,
+     "end": 29.61
+    },
+    {
+     "word": " Hello",
+     "start": 35.55,
+     "end": 36.11
+    },
+    {
+     "word": " Hey,",
+     "start": 36.11,
+     "end": 37.05
+    },
+    {
+     "word": " I",
+     "start": 37.13,
+     "end": 37.53
+    },
+    {
+     "word": " came",
+     "start": 37.53,
+     "end": 39.55
+    },
+    {
+     "word": " to",
+     "start": 39.55,
+     "end": 39.79
+    },
+    {
+     "word": " your",
+     "start": 39.79,
+     "end": 39.91
+    },
+    {
+     "word": " trailer",
+     "start": 39.91,
+     "end": 40.23
+    },
+    {
+     "word": " with",
+     "start": 40.23,
+     "end": 40.47
+    },
+    {
+     "word": " a",
+     "start": 40.47,
+     "end": 40.57
+    },
+    {
+     "word": " Vicki",
+     "start": 40.57,
+     "end": 40.81
+    },
+    {
+     "word": " just",
+     "start": 40.81,
+     "end": 41.41
+    },
+    {
+     "word": " wanted",
+     "start": 41.41,
+     "end": 41.63
+    },
+    {
+     "word": " to",
+     "start": 41.63,
+     "end": 41.81
+    },
+    {
+     "word": " know",
+     "start": 41.81,
+     "end": 41.95
+    },
+    {
+     "word": " if",
+     "start": 41.95,
+     "end": 42.05
+    },
+    {
+     "word": " you",
+     "start": 42.05,
+     "end": 42.13
+    },
+    {
+     "word": " had",
+     "start": 42.13,
+     "end": 42.29
+    },
+    {
+     "word": " any",
+     "start": 42.29,
+     "end": 42.41
+    },
+    {
+     "word": " luck",
+     "start": 42.41,
+     "end": 42.69
+    },
+    {
+     "word": " with",
+     "start": 42.69,
+     "end": 42.85
+    },
+    {
+     "word": " the",
+     "start": 42.85,
+     "end": 42.95
+    },
+    {
+     "word": " doctor",
+     "start": 42.95,
+     "end": 43.29
+    },
+    {
+     "word": " and",
+     "start": 43.29,
+     "end": 43.49
+    },
+    {
+     "word": " the",
+     "start": 43.49,
+     "end": 43.59
+    },
+    {
+     "word": " pills",
+     "start": 43.59,
+     "end": 43.91
+    },
+    {
+     "word": " Doctors,",
+     "start": 47.59,
+     "end": 48.15
+    },
+    {
+     "word": " you",
+     "start": 49.57,
+     "end": 49.71
+    },
+    {
+     "word": " know",
+     "start": 49.71,
+     "end": 49.99
+    },
+    {
+     "word": " solve",
+     "start": 49.99,
+     "end": 50.81
+    },
+    {
+     "word": " appointments",
+     "start": 50.81,
+     "end": 51.73
+    },
+    {
+     "word": " and",
+     "start": 51.73,
+     "end": 52.51
+    },
+    {
+     "word": " schedules",
+     "start": 52.51,
+     "end": 53.15
+    },
+    {
+     "word": " and",
+     "start": 53.15,
+     "end": 53.93
+    },
+    {
+     "word": " like",
+     "start": 53.93,
+     "end": 54.19
+    },
+    {
+     "word": " official",
+     "start": 54.19,
+     "end": 55.37
+    },
+    {
+     "word": " business",
+     "start": 55.37,
+     "end": 55.83
+    }
+   ],
+   "metrics": {
+    "motion": 0.06557881773399014,
+    "motion_p90": 0.38205049261083746,
+    "static_share": 0.14798206278026907,
+    "peak_db": 12.4659423828125,
+    "level_db": -32.14749526977539
    },
    "silence": []
   }
@@ -5423,7 +6058,7 @@
    "sent_at": "2026-12-28T16:07:28.569615+00:00"
   }
  },
- "checked_n": 10,
+ "checked_n": 13,
  "check_errors": {},
  "scheduled": {
   "gta6en": {
