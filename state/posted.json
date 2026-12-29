@@ -4131,14 +4131,6 @@
   }
  },
  "rejected": {
-  "chat-2969349688-329": {
-   "at": "2026-12-26T20:19:38.670615+00:00",
-   "why": "editor: 2/10, Map screen with a robbery marker, then the streamer gets into a pink sports car and drives while talking with chat about what to stream after finishing the game. Chat talk and ordinary driving, nothing happens. Not taken.",
-   "login": "5opka",
-   "kind": "chat",
-   "vod": "2969349688",
-   "vod_t": 14769.6492
-  },
   "LachrymoseSlickLasagnaThunBeast-0M_IvnsoWdoqlmgJ": {
    "at": "2026-12-27T03:16:39.482636+00:00",
    "why": "editor: no webcam in the picture",
@@ -4610,9 +4602,691 @@
    "kind": "chat",
    "vod": "2972300313",
    "vod_t": 8375.481452
+  },
+  "chat-2972300313-239": {
+   "at": "2026-12-29T20:41:16.299863+00:00",
+   "why": "picture is almost static (motion 0.03)",
+   "login": "flight23white",
+   "kind": "chat",
+   "vod": "2972300313",
+   "vod_t": 10757.474806
   }
  },
- "pending": {},
+ "pending": {
+  "chat-2972300313-230": {
+   "id": "chat-2972300313-230",
+   "url": "https://www.twitch.tv/videos/2972300313",
+   "section": [
+    10322.550747,
+    10378.550747
+   ],
+   "kind": "chat",
+   "views": 41,
+   "title": "",
+   "vod": "2972300313",
+   "vod_t": 10322.550747,
+   "group": "en",
+   "login": "flight23white",
+   "name": "Flight23white",
+   "viewers": 5155,
+   "chat_score": 5.12,
+   "found_at": "2026-12-29T20:40:28.990284+00:00",
+   "spike_at": "2026-12-29T20:28:26.550747+00:00",
+   "chat": [
+    "3x L",
+    "2x W",
+    "2x Fuck no",
+    "2x L DRIP",
+    "2x LLLLLLL",
+    "greasy ass fit",
+    "jason looks like a wannabe tomboy",
+    "BIKEEE",
+    "LUL",
+    "yea it drip go play the heist",
+    "take braid off ngl",
+    "burlington fits",
+    "Jesus Christ"
+   ],
+   "source": "cut from the live stream at a chat spike: 41 chatters in 15 s, 5.1x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "at": "2026-12-29T20:40:57.868363+00:00",
+   "cam": [
+    0,
+    198,
+    856,
+    602
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 59.0,
+   "words": [
+    {
+     "word": " Wait,",
+     "start": 1.49,
+     "end": 1.95
+    },
+    {
+     "word": " does",
+     "start": 1.99,
+     "end": 2.05
+    },
+    {
+     "word": " she",
+     "start": 2.05,
+     "end": 2.15
+    },
+    {
+     "word": " have",
+     "start": 2.15,
+     "end": 2.29
+    },
+    {
+     "word": " jury",
+     "start": 2.29,
+     "end": 2.59
+    },
+    {
+     "word": " this",
+     "start": 2.59,
+     "end": 3.49
+    },
+    {
+     "word": " little",
+     "start": 6.53,
+     "end": 6.69
+    },
+    {
+     "word": " choker",
+     "start": 6.69,
+     "end": 7.09
+    },
+    {
+     "word": " Wrist",
+     "start": 10.21,
+     "end": 10.53
+    },
+    {
+     "word": " oh,",
+     "start": 10.53,
+     "end": 10.85
+    },
+    {
+     "word": " she",
+     "start": 10.85,
+     "end": 10.97
+    },
+    {
+     "word": " got",
+     "start": 10.97,
+     "end": 11.09
+    },
+    {
+     "word": " a",
+     "start": 11.09,
+     "end": 11.17
+    },
+    {
+     "word": " little",
+     "start": 11.17,
+     "end": 11.31
+    },
+    {
+     "word": " wrist",
+     "start": 11.31,
+     "end": 11.55
+    },
+    {
+     "word": " on",
+     "start": 11.55,
+     "end": 11.73
+    },
+    {
+     "word": " you.",
+     "start": 11.73,
+     "end": 11.87
+    },
+    {
+     "word": " Oh",
+     "start": 12.37,
+     "end": 12.69
+    },
+    {
+     "word": " There's",
+     "start": 15.39,
+     "end": 15.71
+    },
+    {
+     "word": " a",
+     "start": 15.71,
+     "end": 15.79
+    },
+    {
+     "word": " personal",
+     "start": 15.79,
+     "end": 16.21
+    },
+    {
+     "word": " oh,",
+     "start": 16.21,
+     "end": 16.45
+    },
+    {
+     "word": " yeah",
+     "start": 16.47,
+     "end": 16.55
+    },
+    {
+     "word": " that",
+     "start": 16.55,
+     "end": 16.69
+    },
+    {
+     "word": " personal",
+     "start": 16.69,
+     "end": 17.13
+    },
+    {
+     "word": " nestless",
+     "start": 17.13,
+     "end": 17.83
+    },
+    {
+     "word": " they",
+     "start": 17.83,
+     "end": 18.81
+    },
+    {
+     "word": " should",
+     "start": 20.57,
+     "end": 20.67
+    },
+    {
+     "word": " have",
+     "start": 20.67,
+     "end": 20.81
+    },
+    {
+     "word": " her",
+     "start": 20.81,
+     "end": 21.07
+    },
+    {
+     "word": " have",
+     "start": 21.07,
+     "end": 21.27
+    },
+    {
+     "word": " that",
+     "start": 21.27,
+     "end": 21.49
+    },
+    {
+     "word": " in",
+     "start": 21.49,
+     "end": 21.69
+    },
+    {
+     "word": " Beginning",
+     "start": 24.07,
+     "end": 24.39
+    },
+    {
+     "word": " did",
+     "start": 24.39,
+     "end": 24.71
+    },
+    {
+     "word": " you",
+     "start": 24.71,
+     "end": 24.83
+    },
+    {
+     "word": " get",
+     "start": 24.83,
+     "end": 24.93
+    },
+    {
+     "word": " they",
+     "start": 24.93,
+     "end": 25.07
+    },
+    {
+     "word": " couldn't",
+     "start": 25.07,
+     "end": 25.23
+    },
+    {
+     "word": " pay",
+     "start": 25.23,
+     "end": 25.37
+    },
+    {
+     "word": " to",
+     "start": 25.37,
+     "end": 25.49
+    },
+    {
+     "word": " rent?",
+     "start": 25.49,
+     "end": 25.73
+    },
+    {
+     "word": " Well,",
+     "start": 30.6,
+     "end": 30.92
+    },
+    {
+     "word": " let's",
+     "start": 30.92,
+     "end": 31.1
+    },
+    {
+     "word": " see.",
+     "start": 31.1,
+     "end": 31.22
+    },
+    {
+     "word": " Oh,",
+     "start": 31.26,
+     "end": 31.36
+    },
+    {
+     "word": " she",
+     "start": 31.4,
+     "end": 31.68
+    },
+    {
+     "word": " right",
+     "start": 31.68,
+     "end": 31.84
+    },
+    {
+     "word": " there.",
+     "start": 31.84,
+     "end": 32.02
+    },
+    {
+     "word": " How",
+     "start": 32.06,
+     "end": 32.2
+    },
+    {
+     "word": " does",
+     "start": 32.2,
+     "end": 32.28
+    },
+    {
+     "word": " she",
+     "start": 32.28,
+     "end": 32.4
+    },
+    {
+     "word": " spawn",
+     "start": 32.4,
+     "end": 32.78
+    },
+    {
+     "word": " there?",
+     "start": 32.78,
+     "end": 33.06
+    },
+    {
+     "word": " Come",
+     "start": 34.32,
+     "end": 34.64
+    },
+    {
+     "word": " on",
+     "start": 34.64,
+     "end": 34.74
+    },
+    {
+     "word": " man.",
+     "start": 34.74,
+     "end": 34.9
+    },
+    {
+     "word": " Talk",
+     "start": 34.92,
+     "end": 35.16
+    },
+    {
+     "word": " to",
+     "start": 35.16,
+     "end": 35.32
+    },
+    {
+     "word": " me",
+     "start": 35.32,
+     "end": 35.38
+    },
+    {
+     "word": " check",
+     "start": 35.38,
+     "end": 35.66
+    },
+    {
+     "word": " drip.",
+     "start": 35.66,
+     "end": 36.18
+    },
+    {
+     "word": " Y",
+     "start": 39.01,
+     "end": 39.33
+    },
+    {
+     "word": "'all",
+     "start": 39.33,
+     "end": 39.35
+    },
+    {
+     "word": " need",
+     "start": 39.35,
+     "end": 39.47
+    },
+    {
+     "word": " his",
+     "start": 39.47,
+     "end": 39.61
+    },
+    {
+     "word": " jealous",
+     "start": 39.61,
+     "end": 39.89
+    },
+    {
+     "word": " man.",
+     "start": 39.89,
+     "end": 40.19
+    },
+    {
+     "word": " Take",
+     "start": 40.27,
+     "end": 40.45
+    },
+    {
+     "word": " notes",
+     "start": 40.45,
+     "end": 40.75
+    },
+    {
+     "word": " All",
+     "start": 43.18,
+     "end": 43.5
+    },
+    {
+     "word": " right,",
+     "start": 43.5,
+     "end": 43.62
+    },
+    {
+     "word": " man,",
+     "start": 43.62,
+     "end": 43.68
+    },
+    {
+     "word": " let's",
+     "start": 43.72,
+     "end": 43.82
+    },
+    {
+     "word": " get",
+     "start": 43.82,
+     "end": 43.94
+    },
+    {
+     "word": " rolling",
+     "start": 43.94,
+     "end": 44.22
+    },
+    {
+     "word": " man.",
+     "start": 44.22,
+     "end": 44.46
+    },
+    {
+     "word": " I",
+     "start": 44.48,
+     "end": 44.66
+    },
+    {
+     "word": " ain't",
+     "start": 44.66,
+     "end": 44.76
+    },
+    {
+     "word": " gonna",
+     "start": 44.76,
+     "end": 44.82
+    },
+    {
+     "word": " lie",
+     "start": 44.82,
+     "end": 45.0
+    },
+    {
+     "word": " Let",
+     "start": 45.0,
+     "end": 45.08
+    },
+    {
+     "word": " me",
+     "start": 45.08,
+     "end": 45.18
+    },
+    {
+     "word": " stop",
+     "start": 45.18,
+     "end": 45.48
+    },
+    {
+     "word": " at",
+     "start": 45.48,
+     "end": 45.64
+    },
+    {
+     "word": " the",
+     "start": 45.64,
+     "end": 45.72
+    },
+    {
+     "word": " barber",
+     "start": 45.72,
+     "end": 45.94
+    },
+    {
+     "word": " shop,",
+     "start": 45.94,
+     "end": 46.26
+    },
+    {
+     "word": " and",
+     "start": 46.32,
+     "end": 46.42
+    },
+    {
+     "word": " I",
+     "start": 46.42,
+     "end": 46.56
+    },
+    {
+     "word": " promise",
+     "start": 46.56,
+     "end": 46.84
+    },
+    {
+     "word": " we're",
+     "start": 46.84,
+     "end": 47.02
+    },
+    {
+     "word": " ready",
+     "start": 47.02,
+     "end": 47.18
+    },
+    {
+     "word": " to",
+     "start": 47.18,
+     "end": 47.32
+    },
+    {
+     "word": " start",
+     "start": 47.32,
+     "end": 47.6
+    },
+    {
+     "word": " Hey,",
+     "start": 47.6,
+     "end": 47.98
+    },
+    {
+     "word": " you",
+     "start": 47.98,
+     "end": 48.28
+    },
+    {
+     "word": " know",
+     "start": 50.36,
+     "end": 50.82
+    },
+    {
+     "word": " this",
+     "start": 50.82,
+     "end": 51.04
+    },
+    {
+     "word": " this",
+     "start": 51.04,
+     "end": 51.32
+    },
+    {
+     "word": " is",
+     "start": 51.32,
+     "end": 51.52
+    },
+    {
+     "word": " fine.",
+     "start": 51.52,
+     "end": 51.82
+    },
+    {
+     "word": " It's",
+     "start": 51.96,
+     "end": 52.0
+    },
+    {
+     "word": " fine.",
+     "start": 52.0,
+     "end": 52.2
+    },
+    {
+     "word": " It's",
+     "start": 52.28,
+     "end": 52.38
+    },
+    {
+     "word": " fine.",
+     "start": 52.38,
+     "end": 52.54
+    },
+    {
+     "word": " I",
+     "start": 52.98,
+     "end": 53.3
+    },
+    {
+     "word": " Was",
+     "start": 54.62,
+     "end": 54.94
+    },
+    {
+     "word": " trying",
+     "start": 54.94,
+     "end": 55.18
+    },
+    {
+     "word": " to",
+     "start": 55.18,
+     "end": 55.3
+    },
+    {
+     "word": " look",
+     "start": 55.3,
+     "end": 55.44
+    },
+    {
+     "word": " there",
+     "start": 55.44,
+     "end": 55.64
+    },
+    {
+     "word": " had",
+     "start": 55.64,
+     "end": 55.88
+    },
+    {
+     "word": " these",
+     "start": 55.88,
+     "end": 56.04
+    },
+    {
+     "word": " saggy",
+     "start": 56.04,
+     "end": 56.56
+    },
+    {
+     "word": " they",
+     "start": 56.56,
+     "end": 56.66
+    },
+    {
+     "word": " had",
+     "start": 56.66,
+     "end": 56.78
+    },
+    {
+     "word": " these",
+     "start": 56.78,
+     "end": 56.92
+    },
+    {
+     "word": " sweats",
+     "start": 56.92,
+     "end": 57.26
+    },
+    {
+     "word": " that",
+     "start": 57.26,
+     "end": 57.52
+    },
+    {
+     "word": " like",
+     "start": 57.52,
+     "end": 57.76
+    },
+    {
+     "word": " it's",
+     "start": 57.76,
+     "end": 58.64
+    },
+    {
+     "word": " like",
+     "start": 58.64,
+     "end": 58.78
+    }
+   ],
+   "metrics": {
+    "motion": 0.3340790454884415,
+    "motion_p90": 0.7675801640566742,
+    "static_share": 0.07234042553191489,
+    "peak_db": 24.736167907714844,
+    "level_db": -38.51406478881836
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -5339,87 +6013,9 @@
     "tiktok": "2026-12-29T16:09:54.715522+00:00"
    },
    "sent_at": "2026-12-29T16:09:54.715522+00:00"
-  },
-  "chat-2942519348-536": {
-   "artifact": "shelf-46100801719",
-   "run": "46100801719",
-   "at": "2026-11-28T03:22:39.912113+00:00",
-   "found": "2026-11-28T03:22:18.476807+00:00",
-   "login": "berleezy",
-   "name": "berleezy",
-   "group": "en",
-   "kind": "chat",
-   "score": 6,
-   "url": "https://www.twitch.tv/videos/2942519348",
-   "section": [
-    24115.087043,
-    24171.087043
-   ],
-   "vod": "2942519348",
-   "vod_t": 24115.087043,
-   "title": "",
-   "caption": "\"I can't do anything wrong in this vehicle.\" Seconds later 😭",
-   "hook": "Can't do anything wrong",
-   "video": "berleezy_42519348-536_vertical.mp4",
-   "cover": "berleezy_42519348-536_cover.jpg",
-   "cover_ms": 200,
-   "volume": -18.0,
-   "seconds": 25.1,
-   "sent": {
-    "tiktok": "2026-12-28T23:08:49.446707+00:00",
-    "youtube": "2026-12-29T08:33:19.617671+00:00"
-   },
-   "sent_at": "2026-12-29T08:33:19.617671+00:00",
-   "earlier": [
-    {
-     "at": "2026-12-28T23:08:49.446707+00:00",
-     "profile": "gta6en",
-     "platform": "tiktok",
-     "success": true
-    }
-   ]
-  },
-  "chat-2942641007-452": {
-   "artifact": "shelf-46106121659",
-   "run": "46106121659",
-   "at": "2026-11-28T04:29:56.097185+00:00",
-   "found": "2026-11-28T04:29:39.695472+00:00",
-   "login": "penta",
-   "name": "PENTA",
-   "group": "en",
-   "kind": "chat",
-   "score": 6,
-   "url": "https://www.twitch.tv/videos/2942641007",
-   "section": [
-    20331.540953,
-    20387.540953
-   ],
-   "vod": "2942641007",
-   "vod_t": 20331.540953,
-   "title": "",
-   "caption": "\"I'm gonna get down.\" Technically correct, just faster than planned 💀",
-   "hook": "I'm gonna get down",
-   "video": "penta_42641007-452_vertical.mp4",
-   "cover": "penta_42641007-452_cover.jpg",
-   "cover_ms": 200,
-   "volume": -18.5,
-   "seconds": 21.1,
-   "sent": {
-    "tiktok": "2026-12-28T16:07:28.569615+00:00",
-    "youtube": "2026-12-29T08:20:52.029706+00:00"
-   },
-   "sent_at": "2026-12-29T08:20:52.029706+00:00",
-   "earlier": [
-    {
-     "at": "2026-12-28T16:07:28.569615+00:00",
-     "profile": "gta6en",
-     "platform": "tiktok",
-     "success": true
-    }
-   ]
   }
  },
- "checked_n": 14,
+ "checked_n": 16,
  "check_errors": {},
  "scheduled": {
   "gta6en": {
