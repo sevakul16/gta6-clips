@@ -4102,6 +4102,25 @@
      "thumbnail_error": "Cannot set custom thumbnail: this YouTube channel is not allowed to use custom thumbnails yet. This is a permission of the YouTube channel, not of Upload-Post, and reconnecting the account will not fix it. Verify the channel with a phone number at https://www.youtube.com/verify: in the YouTube Data API, the channel's status.longUploadsStatus must be 'allowed' ('eligible' means it is not verified yet). It also fails while the channel has an active Community Guidelines strike, or when the connected Google account does not own the channel."
     }
    ]
+  },
+  "chat-2942439925-529": {
+   "at": "2026-12-29T16:09:54.715522+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok"
+   ],
+   "shelf": true,
+   "login": "zackrawrr",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2942439925",
+   "kind": "chat",
+   "score": 6,
+   "caption": "Relieved to swap the helicopter for the bike, then lost the bike in seconds 😅",
+   "vod": "2942439925",
+   "vod_t": 23775.482222,
+   "hook": "I'm not on the bike",
+   "request_id": "3481bd80102243b49e318534318a3f19"
   }
  },
  "rejected": {
@@ -5316,7 +5335,11 @@
    "cover": "zackrawrr_42439925-529_cover.jpg",
    "cover_ms": 200,
    "volume": -19.0,
-   "seconds": 25.0
+   "seconds": 25.0,
+   "sent": {
+    "tiktok": "2026-12-29T16:09:54.715522+00:00"
+   },
+   "sent_at": "2026-12-29T16:09:54.715522+00:00"
   },
   "chat-2942519348-536": {
    "artifact": "shelf-46100801719",
@@ -5402,14 +5425,6 @@
  "scheduled": {
   "gta6en": {
    "youtube": {
-    "2026-12-26T16:00:00+00:00": {
-     "cid": "chat-2944273241-49",
-     "at": "2026-12-26T08:22:36.748531+00:00",
-     "request": "b58f7c4d34384ea2aecadc8dc0a93e83",
-     "video": "k2jTJaEgBs0",
-     "asked": "2026-12-26T16:05:12.353792+00:00",
-     "public": "2026-12-26T16:05:12.353792+00:00"
-    },
     "2026-12-26T23:00:00+00:00": {
      "cid": "chat-2943877411-282",
      "at": "2026-12-26T08:33:58.901480+00:00",
@@ -5455,7 +5470,8 @@
      "at": "2026-12-29T08:20:52.029706+00:00",
      "request": "4063fbe5547247c78c45eec52a03b00a",
      "video": "7a3qFgkGYsU",
-     "asked": "2026-12-29T14:52:26.931574+00:00"
+     "asked": "2026-12-29T16:09:43.759119+00:00",
+     "public": "2026-12-29T16:09:43.759119+00:00"
     },
     "2026-12-29T23:00:00+00:00": {
      "cid": "chat-2942519348-536",
