@@ -4,6 +4,11 @@ name: shelf sheets
 # give them a second look (tools/editor.py shelf). Nothing is posted and the state is not changed.
 on:
   workflow_dispatch:
+    inputs:
+      only:
+        description: "Clip id: one dense sheet (30 frames) of just this finished video"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -33,4 +38,5 @@ jobs:
       - name: Sheets of the shelf (branch shelf)
         env:
           GH_TOKEN: ${{ github.token }}
+          ONLY: ${{ inputs.only }}
         run: python3 tools/shelf_sheets.py
