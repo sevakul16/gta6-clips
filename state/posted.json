@@ -4205,22 +4205,6 @@
   }
  },
  "rejected": {
-  "chat-2970329636-363": {
-   "at": "2026-12-27T21:30:51.406939+00:00",
-   "why": "editor: 4/10, Story mission drive with five stars: streamer drives up a raised drawbridge thinking the road block was for the chase, car slides back down the span; mild, no striking payoff, explanation comes after",
-   "login": "5opka",
-   "kind": "chat",
-   "vod": "2970329636",
-   "vod_t": 16333.07936
-  },
-  "chat-2970329636-387": {
-   "at": "2026-12-27T21:30:51.407245+00:00",
-   "why": "editor: 2/10, Story cutscene in a meat locker in chapter 4: a man is forced to kneel and the player is told to shoot, three mission-failed screens while chat shouts what to press; dark execution scene, story spoiler",
-   "login": "5opka",
-   "kind": "chat",
-   "vod": "2970329636",
-   "vod_t": 17379.459302
-  },
   "chat-2970329636-454": {
    "at": "2026-12-27T21:52:21.889971+00:00",
    "why": "streamer fills the screen, no gameplay",
@@ -5084,6 +5068,22 @@
    "kind": "chat",
    "vod": "2973347130",
    "vod_t": 6076.0153
+  },
+  "chat-2973347130-192": {
+   "at": "2026-12-30T21:42:27.235012+00:00",
+   "why": "picture is almost static (motion 0.01)",
+   "login": "realkatieb",
+   "kind": "chat",
+   "vod": "2973347130",
+   "vod_t": 8612.976962
+  },
+  "chat-2973347130-195": {
+   "at": "2026-12-30T21:44:15.132983+00:00",
+   "why": "picture is almost static (motion 0.01)",
+   "login": "realkatieb",
+   "kind": "chat",
+   "vod": "2973347130",
+   "vod_t": 8742.730341
   }
  },
  "pending": {
@@ -5830,6 +5830,511 @@
     "level_db": -34.66661071777344
    },
    "silence": []
+  },
+  "chat-2973347130-177": {
+   "id": "chat-2973347130-177",
+   "url": "https://www.twitch.tv/videos/2973347130",
+   "section": [
+    7942.712727,
+    7998.712727
+   ],
+   "kind": "chat",
+   "views": 44,
+   "title": "",
+   "vod": "2973347130",
+   "vod_t": 7942.712727,
+   "group": "en",
+   "login": "realkatieb",
+   "name": "RealKatieB",
+   "viewers": 5118,
+   "chat_score": 2.93,
+   "found_at": "2026-12-30T21:41:57.077910+00:00",
+   "spike_at": "2026-12-30T21:26:44.712727+00:00",
+   "chat": [
+    "9x that part",
+    "4x what he do",
+    "2x AYYYY",
+    "2x That parttt",
+    "2x AYEEE",
+    "YASSSS QUEEN",
+    "Where they at?",
+    "OKAYY",
+    "WHERE THWY AT",
+    "hello…",
+    "SEXXXXXYYYYYY",
+    "HOOCHIE DADDIESSS",
+    "vanill171Chonies WHAT HE DO???"
+   ],
+   "source": "cut from the live stream at a chat spike: 44 chatters in 15 s, 2.9x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "exact": true,
+   "at": "2026-12-30T21:42:55.256607+00:00",
+   "cam": [
+    135,
+    359,
+    403,
+    283
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.0,
+   "words": [
+    {
+     "word": " Yeah",
+     "start": 27.34,
+     "end": 28.74
+    },
+    {
+     "word": " He's",
+     "start": 30.34,
+     "end": 31.88
+    },
+    {
+     "word": " gonna",
+     "start": 31.88,
+     "end": 31.88
+    },
+    {
+     "word": " have",
+     "start": 31.88,
+     "end": 31.88
+    },
+    {
+     "word": " a",
+     "start": 31.88,
+     "end": 31.88
+    },
+    {
+     "word": " plan",
+     "start": 31.88,
+     "end": 31.88
+    },
+    {
+     "word": " Oh",
+     "start": 43.93,
+     "end": 45.33
+    }
+   ],
+   "metrics": {
+    "motion": 0.5907011070110701,
+    "motion_p90": 0.7219188191881919,
+    "static_share": 0.0,
+    "peak_db": 6.607490539550781,
+    "level_db": -31.66350555419922
+   },
+   "silence": []
+  },
+  "chat-2973347130-179": {
+   "id": "chat-2973347130-179",
+   "url": "https://www.twitch.tv/videos/2973347130",
+   "section": [
+    8037.624095,
+    8093.624095
+   ],
+   "kind": "chat",
+   "views": 40,
+   "title": "",
+   "vod": "2973347130",
+   "vod_t": 8037.624095,
+   "group": "en",
+   "login": "realkatieb",
+   "name": "RealKatieB",
+   "viewers": 5118,
+   "chat_score": 2.86,
+   "found_at": "2026-12-30T21:41:57.077924+00:00",
+   "spike_at": "2026-12-30T21:28:19.624095+00:00",
+   "chat": [
+    "9x NO",
+    "2x oop",
+    "2x Shot in the booty",
+    "get everything",
+    "Omfg Katieeeee",
+    "why lucia got dookie stains",
+    "wait im getting deja vu",
+    "Right in the g spot",
+    "@hisempireofdirt 😊😊",
+    "The way u go about these",
+    "Rooting for you girl"
+   ],
+   "source": "cut from the live stream at a chat spike: 40 chatters in 15 s, 2.9x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "exact": true,
+   "at": "2026-12-30T21:43:21.634270+00:00",
+   "cam": [
+    140,
+    354,
+    457,
+    322
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.0,
+   "words": [
+    {
+     "word": " Find",
+     "start": 0.24,
+     "end": 0.86
+    },
+    {
+     "word": " it",
+     "start": 0.86,
+     "end": 1.0
+    },
+    {
+     "word": " find",
+     "start": 1.0,
+     "end": 1.24
+    },
+    {
+     "word": " it",
+     "start": 1.24,
+     "end": 2.0
+    },
+    {
+     "word": " Didn't",
+     "start": 32.41,
+     "end": 32.81
+    },
+    {
+     "word": " mean",
+     "start": 32.81,
+     "end": 32.93
+    },
+    {
+     "word": " to",
+     "start": 32.93,
+     "end": 33.05
+    },
+    {
+     "word": " kill",
+     "start": 33.05,
+     "end": 33.23
+    },
+    {
+     "word": " him",
+     "start": 33.23,
+     "end": 33.45
+    },
+    {
+     "word": " didn't",
+     "start": 33.45,
+     "end": 34.49
+    },
+    {
+     "word": " know",
+     "start": 34.49,
+     "end": 34.61
+    },
+    {
+     "word": " booty",
+     "start": 34.61,
+     "end": 34.81
+    },
+    {
+     "word": " shot",
+     "start": 34.81,
+     "end": 35.05
+    },
+    {
+     "word": " was",
+     "start": 35.05,
+     "end": 35.19
+    },
+    {
+     "word": " a",
+     "start": 35.19,
+     "end": 35.31
+    },
+    {
+     "word": " kill",
+     "start": 35.31,
+     "end": 35.43
+    },
+    {
+     "word": " shot",
+     "start": 35.43,
+     "end": 35.81
+    },
+    {
+     "word": " Am",
+     "start": 37.57,
+     "end": 37.97
+    },
+    {
+     "word": " I",
+     "start": 39.54,
+     "end": 39.94
+    },
+    {
+     "word": " doing",
+     "start": 39.94,
+     "end": 40.12
+    },
+    {
+     "word": " it",
+     "start": 40.12,
+     "end": 40.26
+    },
+    {
+     "word": " good",
+     "start": 40.26,
+     "end": 40.46
+    },
+    {
+     "word": " better",
+     "start": 40.46,
+     "end": 42.08
+    },
+    {
+     "word": " I",
+     "start": 48.74,
+     "end": 49.32
+    },
+    {
+     "word": " don't",
+     "start": 55.02,
+     "end": 55.36
+    },
+    {
+     "word": " need",
+     "start": 55.36,
+     "end": 55.4
+    },
+    {
+     "word": " cigarettes",
+     "start": 55.4,
+     "end": 55.64
+    }
+   ],
+   "metrics": {
+    "motion": 0.39863240156296964,
+    "motion_p90": 0.6735647730688309,
+    "static_share": 0.017937219730941704,
+    "peak_db": 16.092472076416016,
+    "level_db": -41.43113708496094
+   },
+   "silence": []
+  },
+  "chat-2973347130-175": {
+   "id": "chat-2973347130-175",
+   "url": "https://www.twitch.tv/videos/2973347130",
+   "section": [
+    7847.947223,
+    7903.947223
+   ],
+   "kind": "chat",
+   "views": 36,
+   "title": "",
+   "vod": "2973347130",
+   "vod_t": 7847.947223,
+   "group": "en",
+   "login": "realkatieb",
+   "name": "RealKatieB",
+   "viewers": 5118,
+   "chat_score": 2.67,
+   "found_at": "2026-12-30T21:41:57.077934+00:00",
+   "spike_at": "2026-12-30T21:25:09.947223+00:00",
+   "chat": [
+    "4x dance",
+    "3x bounce",
+    "2x katiedance",
+    "2x Oh",
+    "2x ayeee",
+    "???",
+    "realka58Hey",
+    "katie your so sexy",
+    "o",
+    "??",
+    "I accidentally fell asleep what’s happening",
+    "LMAO",
+    "[Rap Facepalm GIF by Lil Durk]"
+   ],
+   "source": "cut from the live stream at a chat spike: 36 chatters in 15 s, 2.7x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "exact": true,
+   "at": "2026-12-30T21:43:50.579734+00:00",
+   "cam": [
+    139,
+    354,
+    411,
+    289
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.0,
+   "words": [
+    {
+     "word": " I'm",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "word": " out",
+     "start": 0.16,
+     "end": 0.22
+    },
+    {
+     "word": " to",
+     "start": 0.22,
+     "end": 0.42
+    },
+    {
+     "word": " the",
+     "start": 0.42,
+     "end": 0.5
+    },
+    {
+     "word": " north",
+     "start": 0.5,
+     "end": 0.72
+    },
+    {
+     "word": " QSMP",
+     "start": 2.94,
+     "end": 3.46
+    },
+    {
+     "word": " mentioned",
+     "start": 3.46,
+     "end": 3.86
+    },
+    {
+     "word": " All",
+     "start": 10.38,
+     "end": 10.9
+    },
+    {
+     "word": " right,",
+     "start": 10.9,
+     "end": 11.04
+    },
+    {
+     "word": " I'm",
+     "start": 11.04,
+     "end": 11.18
+    },
+    {
+     "word": " robbing",
+     "start": 11.18,
+     "end": 11.56
+    },
+    {
+     "word": " this",
+     "start": 11.56,
+     "end": 11.82
+    },
+    {
+     "word": " shit",
+     "start": 11.82,
+     "end": 12.02
+    },
+    {
+     "word": " with",
+     "start": 12.02,
+     "end": 12.3
+    },
+    {
+     "word": " my",
+     "start": 12.3,
+     "end": 12.7
+    },
+    {
+     "word": " mask",
+     "start": 12.7,
+     "end": 13.18
+    },
+    {
+     "word": " on",
+     "start": 13.18,
+     "end": 13.58
+    },
+    {
+     "word": " this",
+     "start": 13.58,
+     "end": 13.86
+    },
+    {
+     "word": " time.",
+     "start": 13.86,
+     "end": 14.22
+    },
+    {
+     "word": " Let's",
+     "start": 22.48,
+     "end": 23.0
+    },
+    {
+     "word": " get",
+     "start": 23.0,
+     "end": 23.12
+    },
+    {
+     "word": " a",
+     "start": 23.12,
+     "end": 23.24
+    },
+    {
+     "word": " little",
+     "start": 23.24,
+     "end": 23.4
+    },
+    {
+     "word": " pump",
+     "start": 23.4,
+     "end": 23.7
+    },
+    {
+     "word": " up",
+     "start": 23.7,
+     "end": 23.9
+    },
+    {
+     "word": " before",
+     "start": 23.9,
+     "end": 24.14
+    },
+    {
+     "word": " we",
+     "start": 24.14,
+     "end": 24.4
+    },
+    {
+     "word": " go",
+     "start": 24.4,
+     "end": 24.58
+    },
+    {
+     "word": " Homicide",
+     "start": 37.64,
+     "end": 38.16
+    },
+    {
+     "word": " This",
+     "start": 51.28,
+     "end": 51.58
+    },
+    {
+     "word": " is",
+     "start": 51.58,
+     "end": 51.7
+    },
+    {
+     "word": " all",
+     "start": 51.7,
+     "end": 51.9
+    }
+   ],
+   "metrics": {
+    "motion": 0.4384473197781885,
+    "motion_p90": 0.6772495378927912,
+    "static_share": 0.013452914798206279,
+    "peak_db": 11.375003814697266,
+    "level_db": -34.25275802612305
+   },
+   "silence": []
   }
  },
  "pool": {},
@@ -6560,7 +7065,7 @@
    "seconds": 33.8
   }
  },
- "checked_n": 72,
+ "checked_n": 77,
  "check_errors": {},
  "scheduled": {
   "gta6en": {
@@ -6618,7 +7123,7 @@
      "at": "2026-12-30T08:26:48.989989+00:00",
      "request": "cf06d761c7724621b1ae2b93047bd3ae",
      "video": "forLoOTpw8g",
-     "asked": "2026-12-30T19:07:35.050414+00:00"
+     "asked": "2026-12-30T21:21:55.433108+00:00"
     }
    }
   }
