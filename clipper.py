@@ -441,15 +441,20 @@ def find_chat_moments(cfg, state):
     moments = []
     import math
     rank = lambda x: x["score"] * math.log10(max(live[x["login"]]["viewer_count"], 100))
+    vods = {}                                            # login -> its recording or None: asked once a run
     for sp in sorted(spikes, key=rank, reverse=True):
         st = live[sp["login"]]
-        try:
-            vod = chatspikes.vod_for(tw, st)
-        except Exception as e:  # noqa
-            log("  WARN vod lookup", sp["login"], repr(e))
-            continue
+        if sp["login"] not in vods:
+            why = {}
+            try:
+                vods[sp["login"]] = chatspikes.vod_for(tw, st, why)
+            except Exception as e:  # noqa
+                log("  WARN vod lookup", sp["login"], repr(e))
+                continue
+            if not vods[sp["login"]]:
+                log(f"  no recording (VOD) for {sp['login']}: {why.get('why') or 'no reason given'}")
+        vod = vods[sp["login"]]
         if not vod:
-            log("  no recording (VOD) for", sp["login"])
             continue
         vstart = dt.datetime.fromisoformat(vod["created_at"].replace("Z", "+00:00"))
         off = (sp["at"] - vstart).total_seconds()

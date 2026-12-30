@@ -176,14 +176,22 @@ def live_targets(tw, logins, game_id):
     return out
 
 
-def vod_for(tw, stream):
-    """In-progress VOD of a live stream (archive whose start matches the stream)."""
+def vod_for(tw, stream, note=None):
+    """In-progress VOD of a live stream (archive whose start matches the stream).
+
+    When there is none and `note` is a dict, note["why"] says why, for the log."""
     vids = tw.get("videos", {"user_id": stream["user_id"], "type": "archive", "first": 1})
     if not vids:
+        if note is not None:
+            note["why"] = "Twitch lists no recordings of this channel at all"
         return None
     v = vids[0]
     st = dt.datetime.fromisoformat(stream["started_at"].replace("Z", "+00:00"))
     vt = dt.datetime.fromisoformat(v["created_at"].replace("Z", "+00:00"))
-    if abs((vt - st).total_seconds()) > 600:
+    gap = (st - vt).total_seconds()
+    if abs(gap) > 600:
+        if note is not None:
+            note["why"] = (f"the newest recording started {abs(gap) / 3600:.1f} h "
+                           f"{'before' if gap > 0 else 'after'} this stream did, so it is of another stream")
         return None
     return v
