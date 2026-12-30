@@ -4854,7 +4854,233 @@
    "vod_t": 22380.535013
   }
  },
- "pending": {},
+ "pending": {
+  "chat-2972470149-446": {
+   "id": "chat-2972470149-446",
+   "url": "https://www.twitch.tv/videos/2972470149",
+   "section": [
+    20047.8049,
+    20103.8049
+   ],
+   "kind": "chat",
+   "views": 0,
+   "title": "",
+   "vod": "2972470149",
+   "vod_t": 20047.8049,
+   "group": "en",
+   "login": "cinna",
+   "name": "Cinna",
+   "source": "cut again from the recording at the editor's request: the first finished video was not cut as meant. Measure the cut on this sheet, not on the earlier one",
+   "redo": "2026-12-30T04:31:59.750228+00:00",
+   "at": "2026-12-30T04:32:23.796638+00:00",
+   "cam": [
+    137,
+    59,
+    319,
+    224
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.0,
+   "words": [
+    {
+     "word": " Hold",
+     "start": 2.35,
+     "end": 2.93
+    },
+    {
+     "word": " square.",
+     "start": 2.93,
+     "end": 3.37
+    },
+    {
+     "word": " Oh",
+     "start": 3.83,
+     "end": 3.95
+    },
+    {
+     "word": " in",
+     "start": 3.95,
+     "end": 4.83
+    },
+    {
+     "word": " the",
+     "start": 15.3,
+     "end": 15.38
+    },
+    {
+     "word": " middle",
+     "start": 15.38,
+     "end": 15.54
+    },
+    {
+     "word": " of",
+     "start": 15.54,
+     "end": 15.68
+    },
+    {
+     "word": " the",
+     "start": 15.68,
+     "end": 15.72
+    },
+    {
+     "word": " road.",
+     "start": 15.72,
+     "end": 15.94
+    },
+    {
+     "word": " Really",
+     "start": 19.27,
+     "end": 19.85
+    },
+    {
+     "word": " Jason.",
+     "start": 19.85,
+     "end": 20.15
+    },
+    {
+     "word": " How",
+     "start": 22.69,
+     "end": 23.27
+    },
+    {
+     "word": " long",
+     "start": 23.27,
+     "end": 23.57
+    },
+    {
+     "word": " is",
+     "start": 23.57,
+     "end": 23.75
+    },
+    {
+     "word": " this",
+     "start": 23.75,
+     "end": 23.89
+    },
+    {
+     "word": " hug?",
+     "start": 23.89,
+     "end": 24.17
+    },
+    {
+     "word": " I'm",
+     "start": 26.72,
+     "end": 26.96
+    },
+    {
+     "word": " not",
+     "start": 26.96,
+     "end": 27.08
+    },
+    {
+     "word": " holding",
+     "start": 27.08,
+     "end": 27.36
+    },
+    {
+     "word": " square",
+     "start": 27.36,
+     "end": 27.64
+    },
+    {
+     "word": " anymore",
+     "start": 27.64,
+     "end": 28.02
+    },
+    {
+     "word": " God",
+     "start": 41.6,
+     "end": 42.18
+    },
+    {
+     "word": " it's",
+     "start": 46.98,
+     "end": 47.44
+    },
+    {
+     "word": " like",
+     "start": 47.44,
+     "end": 47.56
+    },
+    {
+     "word": " every",
+     "start": 47.56,
+     "end": 47.82
+    },
+    {
+     "word": " time",
+     "start": 47.82,
+     "end": 48.18
+    },
+    {
+     "word": " I",
+     "start": 48.18,
+     "end": 48.38
+    },
+    {
+     "word": " just",
+     "start": 48.38,
+     "end": 48.54
+    },
+    {
+     "word": " shot",
+     "start": 48.54,
+     "end": 48.72
+    },
+    {
+     "word": " any",
+     "start": 48.72,
+     "end": 49.16
+    },
+    {
+     "word": " affection",
+     "start": 49.16,
+     "end": 49.58
+    },
+    {
+     "word": " like",
+     "start": 49.58,
+     "end": 49.9
+    },
+    {
+     "word": " Jason",
+     "start": 49.9,
+     "end": 51.4
+    },
+    {
+     "word": " you",
+     "start": 51.4,
+     "end": 51.64
+    },
+    {
+     "word": " stupid",
+     "start": 51.64,
+     "end": 51.98
+    },
+    {
+     "word": " crumb",
+     "start": 51.98,
+     "end": 52.64
+    }
+   ],
+   "metrics": {
+    "motion": 0.09544797687861271,
+    "motion_p90": 0.5921098265895957,
+    "static_share": 0.08968609865470852,
+    "peak_db": 15.221120834350586,
+    "level_db": -44.74969482421875
+   },
+   "silence": [
+    [
+     43.9,
+     1.7
+    ]
+   ]
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -5585,32 +5811,6 @@
     "tiktok": "2026-12-29T16:09:54.715522+00:00"
    },
    "sent_at": "2026-12-29T16:09:54.715522+00:00"
-  },
-  "chat-2972470149-446": {
-   "artifact": "shelf-52667969265",
-   "run": "52667969265",
-   "at": "2026-12-30T03:26:07.527599+00:00",
-   "found": "2026-12-30T03:25:49.594728+00:00",
-   "login": "cinna",
-   "name": "Cinna",
-   "group": "en",
-   "kind": "chat",
-   "score": 6,
-   "url": "https://www.twitch.tv/videos/2972470149",
-   "section": [
-    20047.8049,
-    20103.8049
-   ],
-   "vod": "2972470149",
-   "vod_t": 20047.8049,
-   "title": "",
-   "caption": "Hugging in the middle of the road. What could go wrong? 😅",
-   "hook": "The hug won't end",
-   "video": "cinna_72470149-446_vertical.mp4",
-   "cover": "cinna_72470149-446_cover.jpg",
-   "cover_ms": 200,
-   "volume": -18.7,
-   "seconds": 25.1
   }
  },
  "checked_n": 44,
@@ -5669,5 +5869,6 @@
    }
   }
  },
- "ahead_off": {}
+ "ahead_off": {},
+ "redo": {}
 }
