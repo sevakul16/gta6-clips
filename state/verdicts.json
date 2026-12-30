@@ -498,14 +498,14 @@
   "caption": ""
  },
  "chat-2972470149-446": {
-  "at": "2026-12-30T03:15:36.495384+00:00",
+  "at": "2026-12-30T05:21:16.326149+00:00",
   "moment_score": 6,
-  "what_happens": "Free roam hang-out: the streamer starts a hug with the partner character in the middle of the road, asks how long this hug is, lets go of the button with both hands up, the hug goes on until a van reaches them; the game line asks if it hurts. The hit itself falls between two sheet frames (46 and 50 s): check the rendered video before its slot.",
+  "what_happens": "Cut again from the finished recording (file is exactly 56 s, no extra start). Free roam: the streamer starts a hug in the middle of the road, asks how long this hug is, says they are not holding square anymore and holds both hands up while the hug goes on; right after it ends a van hits the character (game line: Oof, does it hurt really bad?). Kept 18.7-41.5: from Really, Jason to just after the hit, before the pause menu at about 42 s",
   "gameplay_visible": true,
   "gambling_ad": false,
   "caption": "Hugging in the middle of the road. What could go wrong? 😅",
-  "keep_start": 27.0,
-  "keep_end": 52.0,
+  "keep_start": 18.7,
+  "keep_end": 41.5,
   "cam": [
    0.02,
    0.0,
@@ -513,6 +513,6 @@
    0.3
   ],
   "hook": "The hug won't end",
-  "cover_at": 46.0
+  "cover_at": 35.5
  }
 }
