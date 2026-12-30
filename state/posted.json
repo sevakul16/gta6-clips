@@ -4176,6 +4176,25 @@
      "thumbnail_error": "Cannot set custom thumbnail: this YouTube channel is not allowed to use custom thumbnails yet. This is a permission of the YouTube channel, not of Upload-Post, and reconnecting the account will not fix it. Verify the channel with a phone number at https://www.youtube.com/verify: in the YouTube Data API, the channel's status.longUploadsStatus must be 'allowed' ('eligible' means it is not verified yet). It also fails while the channel has an active Community Guidelines strike, or when the connected Google account does not own the channel."
     }
    ]
+  },
+  "chat-2972470149-446": {
+   "at": "2026-12-30T16:10:29.285519+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok"
+   ],
+   "shelf": true,
+   "login": "cinna",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2972470149",
+   "kind": "chat",
+   "score": 6,
+   "caption": "Hugging in the middle of the road. What could go wrong? 😅",
+   "vod": "2972470149",
+   "vod_t": 20047.8049,
+   "hook": "The hug won't end",
+   "request_id": "672e6887a2cf463a8907b14f8a38858b"
   }
  },
  "rejected": {
@@ -5738,7 +5757,11 @@
    "cover": "cinna_72470149-446_cover.jpg",
    "cover_ms": 200,
    "volume": -18.4,
-   "seconds": 22.9
+   "seconds": 22.9,
+   "sent": {
+    "tiktok": "2026-12-30T16:10:29.285519+00:00"
+   },
+   "sent_at": "2026-12-30T16:10:29.285519+00:00"
   }
  },
  "checked_n": 56,
@@ -5746,14 +5769,6 @@
  "scheduled": {
   "gta6en": {
    "youtube": {
-    "2026-12-27T16:00:00+00:00": {
-     "cid": "chat-2943524212-349",
-     "at": "2026-12-27T08:23:54.366108+00:00",
-     "request": "1b238ed2897d415eabd53ec4f25c335a",
-     "video": "a0H17IGCYcA",
-     "asked": "2026-12-27T16:09:26.744374+00:00",
-     "public": "2026-12-27T16:09:26.744374+00:00"
-    },
     "2026-12-27T23:00:00+00:00": {
      "cid": "chat-2943354257-441",
      "at": "2026-12-27T08:24:01.557831+00:00",
@@ -5799,7 +5814,8 @@
      "at": "2026-12-30T08:26:37.254019+00:00",
      "request": "13c63fd864a749418eefeca6a0bd28e1",
      "video": "Qn7X0saPEmk",
-     "asked": "2026-12-30T15:04:26.742022+00:00"
+     "asked": "2026-12-30T16:10:23.171962+00:00",
+     "public": "2026-12-30T16:10:23.171962+00:00"
     },
     "2026-12-30T23:00:00+00:00": {
      "cid": "chat-2942384261-259",
