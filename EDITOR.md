@@ -85,6 +85,21 @@ files in the workflow artifact `shelf-<run id>` (90 days). `state/posted.json`, 
 artifact name, file names, caption, hook, score. When the group gets its own upload-post profile, set
 `groups.<name>.profile`, remove `publish: false`, and post the kept files from the artifacts.
 
+## Checking a finished video and cutting it again (since 30.12.2026)
+
+The finished video is rendered from a second download of the recording, and that download does not always begin
+where the first one did: on 30.12 the review file of a 56 s stretch was 65.8 s long (10 s more picture at its
+start, see `duration` in the candidate's json), the file used for the render had no such lead, and `--keep`
+measured on the sheet landed 10 s late. Each download now logs what came ("cut of 56 s came as: picture from ...
+for ..., sound from ... for ..."). Until both downloads are made alike, look at a video after it is finished
+whenever `duration` is more than a second above the length of `section`:
+- `gh api -X POST repos/sevakul16/gta6-clips/actions/workflows/shelf-sheets.yml/dispatches -f ref=main -f "inputs[only]=<id>"`
+  puts one dense sheet (6 x 5 frames, about one a second) of that video on the branch `shelf`.
+- If the cut is off: `python tools/editor.py shelf <id> --score N --why "..." --redo`, then `push`. The video
+  leaves the shelf (only while it has gone nowhere), the moment is downloaded and packed for review again in the
+  next run and shows in `pending` marked CUT AGAIN. Its first verdict does not count any more: measure the cut
+  on the new sheet and `set` a new verdict. Log: "shelf: ... goes back to the editor to be cut again".
+
 ## YouTube videos uploaded ahead of their slot (EN channel, since 22.12.2026)
 
 With `youtube_ahead_minutes` set for a group, the YouTube videos of the coming slots are uploaded in the morning

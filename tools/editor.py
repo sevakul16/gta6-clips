@@ -5,9 +5,10 @@
                                 [--gambling] [--cam 0.0 0.6 0.25 0.4] [--hook "2-4 WORDS"] [--cover-at 18.5]
                                 [--no-subs]
   python tools/editor.py amend ID [--hook "..."] [--cover-at 18.5] [--caption "..."] [--no-subs]   change a verdict
-  python tools/editor.py shelf ID --score 7 --why "..." [--drop] [--caption "..."]
+  python tools/editor.py shelf ID --score 7 --why "..." [--drop] [--redo] [--caption "..."]
                                 second look at a finished video on the shelf: a new score moves it in the line
-                                (best first), --drop takes it off for good, --caption rewords the post text
+                                (best first), --drop takes it off for good, --caption rewords the post text,
+                                --redo takes it off and sends the moment back to be cut again (new verdict needed)
   python tools/editor.py push               commit state/verdicts.json and state/shelf_review.json, push to main
 
 Rubric (same as judge.py): worth posting only when GTA 6 gameplay or an in-game cutscene is clearly on
@@ -73,6 +74,8 @@ def main():
     sh.add_argument("--score", type=int, required=True)
     sh.add_argument("--why", required=True)
     sh.add_argument("--drop", action="store_true")
+    sh.add_argument("--redo", action="store_true",
+                    help="take the finished video off the shelf and send the moment back to be cut again")
     sh.add_argument("--caption", help="new post text for the finished video, at most 80 characters")
     sub.add_parser("push")
     a = ap.parse_args()
@@ -86,10 +89,12 @@ def main():
         git("pull", "-q", "--rebase", check=False)
         done = load()
         plist = json.loads((d / "pending.json").read_text())
-        todo = [i for i in plist["pending"] if i["id"] not in done]
+        # a moment sent back to be cut again still has its first verdict in the file: only a newer one counts
+        todo = [i for i in plist["pending"] if i["id"] not in done
+                or (i.get("redo") and str(done[i["id"]].get("at") or "") <= str(i.get("at") or ""))]
         print(f"queue updated {plist['updated']}; waiting {len(plist['pending'])}, without a verdict {len(todo)}")
         for i in todo:
-            print(f"{i['id']}\t{i['login']}\t{i['kind']}\t{d / (i['id'] + '.jpg')}")
+            print(f"{i['id']}\t{i['login']}\t{i['kind']}\t{d / (i['id'] + '.jpg')}" + ("\tCUT AGAIN" if i.get("redo") else ""))
     elif a.cmd == "set":
         v = load()
         cutoff = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=2)).isoformat()
@@ -123,8 +128,17 @@ def main():
     elif a.cmd == "shelf":
         rv = json.loads(SHELF_REVIEW.read_text()) if SHELF_REVIEW.exists() else {}
         rv[a.id] = {"at": dt.datetime.now(dt.timezone.utc).isoformat(), "score": a.score, "why": a.why}
+        if a.drop and a.redo:
+            sys.exit("--drop and --redo do not go together")
         if a.drop:
             rv[a.id]["drop"] = True
+        if a.redo:
+            ent = (json.loads((ROOT / "state" / "posted.json").read_text()).get("shelf") or {}).get(a.id)
+            if not ent:
+                sys.exit(f"{a.id} is not on the shelf (git pull first)")
+            if ent.get("sent"):
+                sys.exit(f"{a.id} is already out on {sorted(ent['sent'])}: it cannot be cut again")
+            rv[a.id]["redo"] = True
         if (a.caption or "").strip():
             if len(a.caption.strip()) > 80:
                 sys.exit(f"caption is {len(a.caption.strip())} characters, at most 80")

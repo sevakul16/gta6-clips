@@ -66,6 +66,7 @@ def load_state():
     st.setdefault("pool", {})        # id -> approved moments waiting for a publishing slot
     st.setdefault("no_vod", {})      # login -> channel whose recordings cannot be downloaded (subscribers only)
     st.setdefault("shelf", {})       # id -> finished video kept for a channel that does not exist yet (see shelve_due)
+    st.setdefault("redo", {})        # id -> moment whose finished video the editor sent back to be cut again
     return st
 
 
@@ -497,7 +498,32 @@ def download(url, dest, section=None):
     r = subprocess.run(cmd + [url], capture_output=True, text=True, timeout=600)
     if r.returncode or not Path(dest).exists():
         raise RuntimeError("yt-dlp: " + (r.stderr.strip() or "no file")[-300:])
+    if section:     # 30.12: the same stretch came with 10 s more picture at its start in one download than in the next
+        try:
+            pic, snd = stream_times(dest)
+            log(f"   cut of {section[1] - section[0]:.0f} s came as: picture "
+                + (f"from {pic[0]:.2f} s for {pic[1]:.1f} s" if pic else "none") + ", sound "
+                + (f"from {snd[0]:.2f} s for {snd[1]:.1f} s" if snd else "none"))
+        except Exception as e:  # noqa
+            log("   WARN could not measure the cut:", repr(e)[:120])
     return dest
+
+
+def stream_times(path):
+    """(start, seconds) of the first picture stream and of the first sound stream of a file, None for a missing one."""
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,start_time,duration",
+                        "-of", "json", str(path)], capture_output=True, text=True)
+    found = {}
+    for st in json.loads(r.stdout or "{}").get("streams", []):
+        kind = st.get("codec_type")
+        if kind in ("video", "audio") and kind not in found:
+            def num(x):
+                try:
+                    return float(x)
+                except (TypeError, ValueError):
+                    return 0.0
+            found[kind] = (num(st.get("start_time")), num(st.get("duration")))
+    return found.get("video"), found.get("audio")
 
 
 # ---------------------------------------------------------------- cam detection
@@ -1393,6 +1419,23 @@ def review_shelf(state):
         except (TypeError, ValueError):
             continue
         why = str(r.get("why") or "")[:200]
+        if r.get("redo"):
+            # cut again: the request stays in the file, so it counts only if it was written after this video was
+            # finished (the new cut must not be caught by it), and only while the video has gone nowhere
+            ahead = any(isinstance(m, dict) and m.get("cid") == cid for pls in (state.get("scheduled") or {}).values()
+                        for ms in pls.values() for m in ms.values())
+            if str(r.get("at") or "") > str(ent.get("at") or "") and not ent.get("sent") and not ahead:
+                del state["shelf"][cid]
+                state.setdefault("redo", {})[cid] = {
+                    "id": cid, "url": ent.get("url"), "section": ent.get("section"), "kind": ent.get("kind") or "chat",
+                    "views": 0, "title": ent.get("title") or "", "vod": ent.get("vod"), "vod_t": ent.get("vod_t"),
+                    "group": ent.get("group"), "login": ent.get("login"), "name": ent.get("name") or ent.get("login"),
+                    "source": "cut again from the recording at the editor's request: the first finished video was "
+                              "not cut as meant. Measure the cut on this sheet, not on the earlier one",
+                    "redo": now_utc().isoformat()}
+                log(f"shelf: {ent.get('login')} {cid[-12:]} ({ent.get('hook')}) goes back to the editor to be cut "
+                    f"again: {why[:120]}")
+            continue
         if r.get("drop"):
             del state["shelf"][cid]
             state["rejected"][cid] = {"at": now_utc().isoformat(), "login": ent.get("login"), "kind": ent.get("kind"),
@@ -1419,9 +1462,12 @@ def apply_reviews(cfg, state, verdicts=None):
         return
     n = 0
     for cid, v in verdicts.items():
-        c = state["pending"].pop(cid, None)
+        c = state["pending"].get(cid)
         if not c:
             continue
+        if c.get("redo") and str(v.get("at") or "") <= str(c.get("at") or ""):
+            continue        # cut again: this verdict was written for the first cut, the editor has to look anew
+        state["pending"].pop(cid)
         n += 1
         log(f"-> editor's verdict for {c['login']} {cid}: {v.get('moment_score')}/10 {v.get('what_happens', '')}")
         try:
@@ -2278,6 +2324,15 @@ def main():
     order = prefer_publishing(cfg, hot[:hot_first] + new[:max(1, limit - 2)] + clips + hot[hot_first:],
                               state.get("checked_n", 0))
     log(f"Waiting for the editor or a slot: {waiting}; checking up to {limit} new candidate(s)")
+    for c in list((state.get("redo") or {}).values()):     # finished videos the editor sent back to be cut again
+        state["redo"].pop(c["id"], None)                   # one try: a moment that fails here is given up
+        try:
+            with tempfile.TemporaryDirectory() as td:
+                evaluate(cfg, state, c, td)
+        except Exception as e:  # noqa
+            log("   ERROR while checking again:", repr(e)[:400])
+            reject(state, c, f"cutting again failed: {repr(e)[:120]}")
+        save_state(state)
     checked = 0
     for c in order:
         if checked >= limit:
@@ -2303,7 +2358,8 @@ def main():
     REVIEW_DIR.mkdir(parents=True, exist_ok=True)
     (REVIEW_DIR / "pending.json").write_text(json.dumps(
         {"updated": now_utc().isoformat(),
-         "pending": [{"id": k, "login": v["login"], "kind": v["kind"], "at": v["at"]}
+         "pending": [{"id": k, "login": v["login"], "kind": v["kind"], "at": v["at"],
+                      **({"redo": True} if v.get("redo") else {})}
                      for k, v in state["pending"].items()]}, indent=1))
 
     publish_due(cfg, state, dry)   # verdicts that arrived while this run was listening and checking
