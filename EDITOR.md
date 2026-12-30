@@ -93,7 +93,7 @@ up to 10 s more at its start, picture and sound alike, and ends where asked. Onc
 request gives the stretch exactly. On 30.12 a moment was measured on a 65.8 s file of a 56 s stretch, rendered
 after the stream had ended, and `--keep` landed 10 s late (the subtitles too).
 
-Since 30.12 05:35 UTC every download is trimmed to the second asked for, so the sheet, the transcript and the
+Since commit 9ccaf48 (30.12 05:29 UTC) every download is trimmed to the second asked for, so the sheet, the transcript and the
 render share one clock. What the log says:
 - "cut of 56 s came as: picture from ... for ..., sound from ... for ...": the file as it came.
 - "the cut began N s before the second asked for ...: that start is taken off": the usual line while a stream is live.
