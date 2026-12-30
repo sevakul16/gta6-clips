@@ -4876,7 +4876,204 @@
    "vod_t": 22380.535013
   }
  },
- "pending": {},
+ "pending": {
+  "chat-2972655400-691": {
+   "id": "chat-2972655400-691",
+   "url": "https://www.twitch.tv/videos/2972655400",
+   "section": [
+    31070.380431,
+    31126.380431
+   ],
+   "kind": "chat",
+   "views": 36,
+   "title": "",
+   "vod": "2972655400",
+   "vod_t": 31070.380431,
+   "group": "en",
+   "login": "peter",
+   "name": "Peter",
+   "viewers": 3241,
+   "chat_score": 4.5,
+   "found_at": "2026-12-30T09:19:59.620342+00:00",
+   "spike_at": "2026-12-30T09:07:26.380431+00:00",
+   "chat": [
+    "15x o7",
+    "2x PausersHype",
+    "Cinema",
+    "HOLD",
+    "YOLO o7",
+    "o",
+    "Whheeeeeeeeee!!!",
+    "True florida style",
+    "om",
+    "henyaO7"
+   ],
+   "source": "cut from the live stream at a chat spike: 36 chatters in 15 s, 4.5x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "exact": true,
+   "at": "2026-12-30T09:20:22.150545+00:00",
+   "cam": [
+    1458,
+    685,
+    457,
+    322
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.0,
+   "words": [
+    {
+     "word": " Check",
+     "start": 1.23,
+     "end": 1.73
+    },
+    {
+     "word": " over",
+     "start": 1.73,
+     "end": 1.97
+    },
+    {
+     "word": " check",
+     "start": 1.97,
+     "end": 2.71
+    },
+    {
+     "word": " all",
+     "start": 2.71,
+     "end": 3.19
+    },
+    {
+     "word": " available",
+     "start": 3.19,
+     "end": 3.71
+    },
+    {
+     "word": " areas.",
+     "start": 3.71,
+     "end": 4.31
+    },
+    {
+     "word": " I",
+     "start": 4.83,
+     "end": 5.29
+    },
+    {
+     "word": " don't",
+     "start": 11.92,
+     "end": 12.14
+    },
+    {
+     "word": " know",
+     "start": 12.14,
+     "end": 12.26
+    },
+    {
+     "word": " if",
+     "start": 12.26,
+     "end": 12.38
+    },
+    {
+     "word": " I",
+     "start": 12.38,
+     "end": 12.48
+    },
+    {
+     "word": " can",
+     "start": 12.48,
+     "end": 12.62
+    },
+    {
+     "word": " make",
+     "start": 12.62,
+     "end": 12.84
+    },
+    {
+     "word": " that",
+     "start": 12.84,
+     "end": 13.14
+    },
+    {
+     "word": " jump.",
+     "start": 13.14,
+     "end": 13.56
+    },
+    {
+     "word": " Oh",
+     "start": 13.92,
+     "end": 14.42
+    },
+    {
+     "word": " wait.",
+     "start": 14.42,
+     "end": 14.64
+    },
+    {
+     "word": " There's",
+     "start": 14.72,
+     "end": 14.98
+    },
+    {
+     "word": " a",
+     "start": 14.98,
+     "end": 15.06
+    },
+    {
+     "word": " pool",
+     "start": 15.06,
+     "end": 15.28
+    },
+    {
+     "word": " there",
+     "start": 15.28,
+     "end": 15.64
+    },
+    {
+     "word": " No,",
+     "start": 15.64,
+     "end": 16.62
+    },
+    {
+     "word": " I",
+     "start": 25.82,
+     "end": 25.96
+    },
+    {
+     "word": " know",
+     "start": 25.96,
+     "end": 26.08
+    },
+    {
+     "word": " there's",
+     "start": 26.08,
+     "end": 26.3
+    },
+    {
+     "word": " a",
+     "start": 26.3,
+     "end": 26.38
+    },
+    {
+     "word": " door",
+     "start": 26.38,
+     "end": 26.66
+    },
+    {
+     "word": " but",
+     "start": 30.36,
+     "end": 30.86
+    }
+   ],
+   "metrics": {
+    "motion": 0.46062785644714166,
+    "motion_p90": 0.7308159136884693,
+    "static_share": 0.13004484304932734,
+    "peak_db": 18.741544723510742,
+    "level_db": -32.629638671875
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -5653,7 +5850,7 @@
    "seconds": 22.9
   }
  },
- "checked_n": 44,
+ "checked_n": 45,
  "check_errors": {},
  "scheduled": {
   "gta6en": {
