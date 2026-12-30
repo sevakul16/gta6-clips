@@ -87,12 +87,23 @@ artifact name, file names, caption, hook, score. When the group gets its own upl
 
 ## Checking a finished video and cutting it again (since 30.12.2026)
 
-The finished video is rendered from a second download of the recording, and that download does not always begin
-where the first one did: on 30.12 the review file of a 56 s stretch was 65.8 s long (10 s more picture at its
-start, see `duration` in the candidate's json), the file used for the render had no such lead, and `--keep`
-measured on the sheet landed 10 s late. Each download now logs what came ("cut of 56 s came as: picture from ...
-for ..., sound from ... for ..."). Until both downloads are made alike, look at a video after it is finished
-whenever `duration` is more than a second above the length of `section`:
+The finished video is rendered from a second download of the recording. While a stream is on air its recording
+is cut from the start of one of its pieces (about 10 s each), not from the second asked for: the file comes with
+up to 10 s more at its start, picture and sound alike, and ends where asked. Once the stream is over the same
+request gives the stretch exactly. On 30.12 a moment was measured on a 65.8 s file of a 56 s stretch, rendered
+after the stream had ended, and `--keep` landed 10 s late (the subtitles too).
+
+Since 30.12 05:35 UTC every download is trimmed to the second asked for, so the sheet, the transcript and the
+render share one clock. What the log says:
+- "cut of 56 s came as: picture from ... for ..., sound from ... for ...": the file as it came.
+- "the cut began N s before the second asked for ...: that start is taken off": the usual line while a stream is live.
+- At the render: "the cut lines up with the one the editor saw" (its sound was laid over the sound saved at the
+  review). "WARN this cut began N s before ...: that start is taken off" is mended on the spot. "WARN this cut
+  begins N s after the one the editor saw" is not: the video is cut N s late, so check it and cut it again.
+- "WARN the start of the cut was not put right": the trim failed and the file is used as it came.
+
+`duration` in the json should now equal the length of `section` (less when the recording did not reach the end
+of the stretch yet). To look at a finished video, and to cut it again:
 - `gh api -X POST repos/sevakul16/gta6-clips/actions/workflows/shelf-sheets.yml/dispatches -f ref=main -f "inputs[only]=<id>"`
   puts one dense sheet (6 x 5 frames, about one a second) of that video on the branch `shelf`.
 - If the cut is off: `python tools/editor.py shelf <id> --score N --why "..." --redo`, then `push`. The video

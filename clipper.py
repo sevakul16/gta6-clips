@@ -489,7 +489,13 @@ def by_language(items):
     return out
 
 
-def download(url, dest, section=None):
+def asked(section):
+    """Seconds of a stretch as yt-dlp is asked for it (whole seconds at both ends)."""
+    return int(f"{section[1]:.0f}") - int(f"{section[0]:.0f}")
+
+
+def download(url, dest, section=None, exact=True):
+    """exact: a stretch that came with more at its start than asked for is trimmed to the asked start."""
     cmd = [sys.executable, "-m", "yt_dlp", "-q", "--no-warnings", "-o", str(dest)]
     if section:
         cmd += ["-f", "best[height<=1080]/best", "--download-sections", f"*{section[0]:.0f}-{section[1]:.0f}"]
@@ -506,7 +512,64 @@ def download(url, dest, section=None):
                 + (f"from {snd[0]:.2f} s for {snd[1]:.1f} s" if snd else "none"))
         except Exception as e:  # noqa
             log("   WARN could not measure the cut:", repr(e)[:120])
+        if exact:
+            try:
+                cut_start(url, dest, section)
+            except Exception as e:  # noqa  (the file is used as it came)
+                log("   WARN the start of the cut was not put right:", repr(e)[:200])
     return dest
+
+
+def trim_start(path, extra):
+    """Take `extra` seconds off the start of a video file in place; returns the seconds that are left.
+    A copy, nothing is encoded again: the file notes where its picture begins and ffmpeg reads that to the frame."""
+    path = Path(path)
+    before = probe(path)[2]
+    tmp = path.with_name(path.stem + "_cut" + path.suffix)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{extra:.3f}", "-i", str(path), "-map", "0:v:0",
+                    "-map", "0:a:0?", "-c", "copy", str(tmp)], check=True, timeout=300)
+    left = probe(tmp)[2]
+    if abs(left - (before - extra)) > 0.5:
+        tmp.unlink(missing_ok=True)
+        raise RuntimeError(f"after the trim the file is {left:.1f} s, expected {before - extra:.1f} s")
+    tmp.replace(path)
+    return left
+
+
+def start_extra(url, section, secs=2):
+    """Seconds a cut of this recording begins before the second asked for, measured on a short cut of its start."""
+    a = int(f"{section[0]:.0f}")
+    with tempfile.TemporaryDirectory() as td:
+        p = Path(td) / "start.mp4"
+        r = subprocess.run([sys.executable, "-m", "yt_dlp", "-q", "--no-warnings", "-o", str(p), "-f",
+                            "best[height<=1080]/best", "--download-sections", f"*{a}-{a + secs}", url],
+                           capture_output=True, text=True, timeout=300)
+        if r.returncode or not p.exists():
+            raise RuntimeError("yt-dlp: " + (r.stderr.strip() or "no file")[-200:])
+        return probe(p)[2] - secs
+
+
+def cut_start(url, dest, section):
+    """Make a downloaded stretch begin at the second it was asked to begin at; returns the seconds taken off.
+
+    While a stream is on air its recording is cut from the start of one of its pieces (about 10 s each), not from
+    the second asked for, so the file comes with up to 10 s more at its start; its end is where it was asked to be.
+    Once the stream is over the same request gives the stretch exactly (30.12, cinna: 65.8 s while live, 56.0 s
+    after). The editor measures on the first download and the video is rendered from a second one, so both have
+    to begin at the same second: the first finished video of that moment was cut 10 s late."""
+    want = asked(section)
+    dur = probe(dest)[2]
+    extra = dur - want
+    if extra < -1.0:        # the recording does not reach the end of the stretch yet, so the length says nothing
+        extra = start_extra(url, section)
+        log(f"   the recording ends {want - dur + max(extra, 0.0):.0f} s before the end of the stretch; "
+            f"a 2 s cut of its start came with {max(extra, 0.0):.1f} s more")
+    if extra <= 0.3:
+        return 0.0
+    left = trim_start(dest, extra)
+    log(f"   the cut began {extra:.1f} s before the second asked for (the stream is still on air): "
+        f"that start is taken off, {left:.1f} s left")
+    return extra
 
 
 def stream_times(path):
@@ -925,6 +988,57 @@ def restore_sound(src, cid):
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-i", str(spare), "-map", "0:v:0", "-map", "1:a:0",
                     "-c", "copy", str(dst)], check=True, timeout=120)
     return dst
+
+
+def sound_shift(src, cid, reach=15.0):
+    """(seconds, match) the file starts before (+) or after (-) the cut the editor saw, found by laying its sound
+    over the sound saved from that cut; None when nothing was saved or the two do not match anywhere."""
+    spare = audio_file(cid)
+    if not spare.exists():
+        return None
+    import numpy as np
+
+    def loud(p):        # how loud the sound is, 20 values a second
+        r = subprocess.run(["ffmpeg", "-v", "error", "-i", str(p), "-vn", "-ac", "1", "-ar", "8000", "-f", "s16le",
+                            "-"], capture_output=True, timeout=120)
+        a = np.abs(np.frombuffer(r.stdout[:len(r.stdout) // 2 * 2], dtype=np.int16).astype(np.float32))
+        n = len(a) // 400
+        return a[:n * 400].reshape(n, 400).mean(axis=1)
+    now, then = loud(src), loud(spare)
+    if len(now) < 200 or len(then) < 200:
+        return None
+    now, then = now - now.mean(), then - then.mean()
+    best, at = -1.0, 0
+    for lag in range(-int(reach * 20), int(reach * 20) + 1):
+        a, b = (now[lag:], then) if lag >= 0 else (now, then[-lag:])
+        n = min(len(a), len(b))
+        if n < 200:
+            continue
+        a, b = a[:n], b[:n]
+        den = float(np.sqrt((a * a).sum() * (b * b).sum()))
+        if den > 0 and float((a * b).sum()) / den > best:
+            best, at = float((a * b).sum()) / den, lag
+    return (at / 20.0, round(best, 2)) if best >= 0.6 else None
+
+
+def line_up(src, cid):
+    """Check that the file to render begins where the cut the editor measured began. A file that begins earlier is
+    trimmed to it; one that begins later cannot be mended here, the log says by how much the video will be off."""
+    try:
+        found = sound_shift(src, cid)
+        if not found:
+            return log("   could not compare this cut with the one the editor saw (no saved sound, or no match)")
+        d, match = found
+        if abs(d) < 0.3:
+            return log(f"   the cut lines up with the one the editor saw (sound match {match})")
+        if d > 0:
+            trim_start(src, d)
+            return log(f"   WARN this cut began {d:.1f} s before the one the editor saw (sound match {match}): "
+                       f"that start is taken off")
+        log(f"   WARN this cut begins {-d:.1f} s after the one the editor saw (sound match {match}): "
+            f"the video will be cut that much later than the editor meant")
+    except Exception as e:  # noqa  (a check, never a reason to skip the post)
+        log("   WARN the cut could not be compared with the one the editor saw:", repr(e)[:200])
 
 
 def prune_audio(state):
@@ -1523,6 +1637,8 @@ def evaluate(cfg, state, c, td):
             state["no_vod"][c["login"].lower()] = {"at": now_utc().isoformat()}
         return reject(state, c, "download failed")
     vw, vh, dur = probe(src)
+    if c.get("section"):        # the editor measures on a file that begins at the second asked for
+        c["exact"] = abs(dur - asked(c["section"])) <= 0.5
     why = muted(src)
     if why:
         return reject(state, c, f"no sound in the recording ({why})")
@@ -1645,7 +1761,11 @@ def publish(cfg, state, c, dry, to=None, shelve=False):
     log(f"=> {'shelving' if shelve else 'publishing'} [{c['kind']}] {c['login']} {c['score']}/10: "
         f"{c.get('caption') or c['title']}")
     with tempfile.TemporaryDirectory() as td:
-        src = download(c["url"], Path(td) / f"{c['id']}.mp4", c.get("section"))
+        # a moment measured on a file that still had its extra start is cut the old way: its times mean that file
+        old = bool(c.get("section")) and not c.get("exact") and (c.get("dur") or 0) > asked(c["section"]) + 0.5
+        src = download(c["url"], Path(td) / f"{c['id']}.mp4", c.get("section"), exact=not old)
+        if c.get("section"):
+            line_up(src, c["id"])
         why = muted(src, c.get("keep"))
         if not why:
             lost = sound_lost(src, c["id"], c.get("keep"))
