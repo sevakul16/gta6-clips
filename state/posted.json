@@ -4210,7 +4210,7 @@
      "success": true,
      "post_url": "Scheduled on YouTube for 2026-12-31T23:00:00Z (private until then): https://www.youtube.com/watch?v=GVt26d5hnxw",
      "thumbnail_set": false,
-     "thumbnail_pending": true
+     "thumbnail_error": "Cannot set custom thumbnail: this YouTube channel is not allowed to use custom thumbnails yet. This is a permission of the YouTube channel, not of Upload-Post, and reconnecting the account will not fix it. Verify the channel with a phone number at https://www.youtube.com/verify: in the YouTube Data API, the channel's status.longUploadsStatus must be 'allowed' ('eligible' means it is not verified yet). It also fails while the channel has an active Community Guidelines strike, or when the connected Google account does not own the channel."
     }
    ]
   },
@@ -4247,7 +4247,7 @@
      "success": true,
      "post_url": "Scheduled on YouTube for 2026-12-31T16:00:00Z (private until then): https://www.youtube.com/watch?v=NSZFibUbQLg",
      "thumbnail_set": false,
-     "thumbnail_pending": true
+     "thumbnail_error": "Cannot set custom thumbnail: this YouTube channel is not allowed to use custom thumbnails yet. This is a permission of the YouTube channel, not of Upload-Post, and reconnecting the account will not fix it. Verify the channel with a phone number at https://www.youtube.com/verify: in the YouTube Data API, the channel's status.longUploadsStatus must be 'allowed' ('eligible' means it is not verified yet). It also fails while the channel has an active Community Guidelines strike, or when the connected Google account does not own the channel."
     }
    ]
   }
