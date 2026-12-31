@@ -4250,6 +4250,25 @@
      "thumbnail_error": "Cannot set custom thumbnail: this YouTube channel is not allowed to use custom thumbnails yet. This is a permission of the YouTube channel, not of Upload-Post, and reconnecting the account will not fix it. Verify the channel with a phone number at https://www.youtube.com/verify: in the YouTube Data API, the channel's status.longUploadsStatus must be 'allowed' ('eligible' means it is not verified yet). It also fails while the channel has an active Community Guidelines strike, or when the connected Google account does not own the channel."
     }
    ]
+  },
+  "RenownedUninterestedOrcaAMPEnergy-fyL5CkAsqUYjbW5-": {
+   "at": "2026-12-31T16:03:47.401220+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok"
+   ],
+   "shelf": true,
+   "login": "cohhcarnage",
+   "group": "en",
+   "url": "https://www.twitch.tv/cohhcarnage/clip/RenownedUninterestedOrcaAMPEnergy-fyL5CkAsqUYjbW5-",
+   "kind": "clip",
+   "score": 6,
+   "caption": "Called the car very responsive, then spun it into a crash seconds later 😅",
+   "vod": null,
+   "vod_t": null,
+   "hook": "It's very responsive",
+   "request_id": "0b66af481c9f4e44a19dbb9fbaa4a74e"
   }
  },
  "rejected": {
@@ -5996,7 +6015,11 @@
    "cover": "cohhcarnage_CkAsqUYjbW5-_cover.jpg",
    "cover_ms": 200,
    "volume": -18.1,
-   "seconds": 22.1
+   "seconds": 22.1,
+   "sent": {
+    "tiktok": "2026-12-31T16:03:47.401220+00:00"
+   },
+   "sent_at": "2026-12-31T16:03:47.401220+00:00"
   },
   "chat-2972470149-446": {
    "artifact": "shelf-52683705552",
@@ -6082,14 +6105,6 @@
  "scheduled": {
   "gta6en": {
    "youtube": {
-    "2026-12-28T16:00:00+00:00": {
-     "cid": "chat-2943427718-95",
-     "at": "2026-12-28T08:21:28.028815+00:00",
-     "request": "d0f82587cab94a7697a304e696149626",
-     "video": "bpreZvSmE1Q",
-     "asked": "2026-12-28T16:07:19.352464+00:00",
-     "public": "2026-12-28T16:07:19.352464+00:00"
-    },
     "2026-12-28T23:00:00+00:00": {
      "cid": "chat-2943252066-164",
      "at": "2026-12-28T08:32:51.483947+00:00",
@@ -6135,7 +6150,8 @@
      "at": "2026-12-31T08:30:37.929904+00:00",
      "request": "411ed89061ba494895117cf9bf32c321",
      "video": "NSZFibUbQLg",
-     "asked": "2026-12-31T14:45:43.064855+00:00"
+     "asked": "2026-12-31T16:02:42.487976+00:00",
+     "public": "2026-12-31T16:02:42.487976+00:00"
     },
     "2026-12-31T23:00:00+00:00": {
      "cid": "chat-2972470149-446",
