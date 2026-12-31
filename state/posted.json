@@ -4203,7 +4203,16 @@
      "success": true
     }
    ],
-   "publish_at": "2026-12-31T23:00:00+00:00"
+   "publish_at": "2026-12-31T23:00:00+00:00",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "Scheduled on YouTube for 2026-12-31T23:00:00Z (private until then): https://www.youtube.com/watch?v=GVt26d5hnxw",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    }
+   ]
   },
   "chat-2973347130-44": {
    "at": "2026-12-31T08:30:37.929904+00:00",
@@ -4231,7 +4240,16 @@
      "success": true
     }
    ],
-   "publish_at": "2026-12-31T16:00:00+00:00"
+   "publish_at": "2026-12-31T16:00:00+00:00",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "Scheduled on YouTube for 2026-12-31T16:00:00Z (private until then): https://www.youtube.com/watch?v=NSZFibUbQLg",
+     "thumbnail_set": false,
+     "thumbnail_pending": true
+    }
+   ]
   }
  },
  "rejected": {
@@ -5282,6 +5300,14 @@
    "kind": "chat",
    "vod": "2973503458",
    "vod_t": 19248.100636
+  },
+  "NurturingVivaciousLettucePeteZaroll-9iLVlYJrMy-UfsKu": {
+   "at": "2026-12-31T08:43:11.216465+00:00",
+   "why": "picture is almost static (motion 0.03)",
+   "login": "tminnzy",
+   "kind": "clip",
+   "vod": "2973543085",
+   "vod_t": 10543
   }
  },
  "pending": {
@@ -6335,7 +6361,7 @@
    ]
   }
  },
- "checked_n": 111,
+ "checked_n": 112,
  "check_errors": {},
  "scheduled": {
   "gta6en": {
@@ -6391,12 +6417,16 @@
     "2026-12-31T16:00:00+00:00": {
      "cid": "chat-2973347130-44",
      "at": "2026-12-31T08:30:37.929904+00:00",
-     "request": "411ed89061ba494895117cf9bf32c321"
+     "request": "411ed89061ba494895117cf9bf32c321",
+     "video": "NSZFibUbQLg",
+     "asked": "2026-12-31T08:42:45.275895+00:00"
     },
     "2026-12-31T23:00:00+00:00": {
      "cid": "chat-2972470149-446",
      "at": "2026-12-31T08:31:03.022982+00:00",
-     "request": "c981f64f046f44f1be14258fb6938594"
+     "request": "c981f64f046f44f1be14258fb6938594",
+     "video": "GVt26d5hnxw",
+     "asked": "2026-12-31T08:42:45.275895+00:00"
     }
    }
   }
