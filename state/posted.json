@@ -4276,6 +4276,25 @@
      "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7725499609400757543"
     }
    ]
+  },
+  "chat-2941998603-605": {
+   "at": "2026-12-31T23:07:57.055072+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok"
+   ],
+   "shelf": true,
+   "login": "ironmouse",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2941998603",
+   "kind": "chat",
+   "score": 6,
+   "caption": "Paused to save mid shark attack. The shark didn't wait 🦈",
+   "vod": "2941998603",
+   "vod_t": 27199.184033,
+   "hook": "Too late to save",
+   "request_id": "f340911722d64dafbbd42a879c7774cf"
   }
  },
  "rejected": {
@@ -8192,7 +8211,11 @@
    "cover": "ironmouse_41998603-605_cover.jpg",
    "cover_ms": 200,
    "volume": -18.8,
-   "seconds": 19.1
+   "seconds": 19.1,
+   "sent": {
+    "tiktok": "2026-12-31T23:07:57.055072+00:00"
+   },
+   "sent_at": "2026-12-31T23:07:57.055072+00:00"
   },
   "RenownedUninterestedOrcaAMPEnergy-fyL5CkAsqUYjbW5-": {
    "artifact": "shelf-46048158090",
@@ -8227,14 +8250,6 @@
  "scheduled": {
   "gta6en": {
    "youtube": {
-    "2026-12-28T23:00:00+00:00": {
-     "cid": "chat-2943252066-164",
-     "at": "2026-12-28T08:32:51.483947+00:00",
-     "request": "b3003fafc0874cf6b897f27141e3e739",
-     "video": "eIY5kcvXKm4",
-     "asked": "2026-12-28T23:08:21.687061+00:00",
-     "public": "2026-12-28T23:08:21.687061+00:00"
-    },
     "2026-12-29T16:00:00+00:00": {
      "cid": "chat-2942641007-452",
      "at": "2026-12-29T08:20:52.029706+00:00",
@@ -8280,7 +8295,8 @@
      "at": "2026-12-31T08:31:03.022982+00:00",
      "request": "c981f64f046f44f1be14258fb6938594",
      "video": "GVt26d5hnxw",
-     "asked": "2026-12-31T20:58:17.354331+00:00"
+     "asked": "2026-12-31T23:07:46.904074+00:00",
+     "public": "2026-12-31T23:07:46.904074+00:00"
     }
    }
   }
