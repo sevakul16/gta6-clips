@@ -4350,6 +4350,25 @@
      "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7725873466120899879"
     }
    ]
+  },
+  "chat-2941891026-518": {
+   "at": "2027-01-01T23:10:46.074672+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok"
+   ],
+   "shelf": true,
+   "login": "39daph",
+   "group": "en",
+   "url": "https://www.twitch.tv/videos/2941891026",
+   "kind": "chat",
+   "score": 6,
+   "caption": "One car on the ramp and Jason nearly flew off the overpass 😳",
+   "vod": "2941891026",
+   "vod_t": 23310.586157,
+   "hook": "Almost off the overpass",
+   "request_id": "fb05e48c12624ab79571d2066b2b91c9"
   }
  },
  "rejected": {
@@ -5800,7 +5819,11 @@
    "cover": "39daph_41891026-518_cover.jpg",
    "cover_ms": 200,
    "volume": -18.2,
-   "seconds": 18.1
+   "seconds": 18.1,
+   "sent": {
+    "tiktok": "2027-01-01T23:10:46.074672+00:00"
+   },
+   "sent_at": "2027-01-01T23:10:46.074672+00:00"
   },
   "LazyRoundKaleOMGScoots-S7r-zxD3lJawPNcQ": {
    "artifact": "shelf-46003250861",
@@ -5835,14 +5858,6 @@
  "scheduled": {
   "gta6en": {
    "youtube": {
-    "2026-12-29T23:00:00+00:00": {
-     "cid": "chat-2942519348-536",
-     "at": "2026-12-29T08:33:19.617671+00:00",
-     "request": "ec4ab8c1a38144e1b889733fe810e0b7",
-     "video": "9_n2CSsio-0",
-     "asked": "2026-12-29T23:05:55.886973+00:00",
-     "public": "2026-12-29T23:05:55.886973+00:00"
-    },
     "2026-12-30T16:00:00+00:00": {
      "cid": "chat-2942439925-529",
      "at": "2026-12-30T08:26:37.254019+00:00",
