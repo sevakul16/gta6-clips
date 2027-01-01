@@ -4314,7 +4314,16 @@
      "success": true
     }
    ],
-   "publish_at": "2027-01-01T23:00:00+00:00"
+   "publish_at": "2027-01-01T23:00:00+00:00",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "Scheduled on YouTube for 2027-01-01T23:00:00Z (private until then): https://www.youtube.com/watch?v=Xg8uSL_aEEE",
+     "thumbnail_set": false,
+     "thumbnail_error": "Cannot set custom thumbnail: this YouTube channel is not allowed to use custom thumbnails yet. This is a permission of the YouTube channel, not of Upload-Post, and reconnecting the account will not fix it. Verify the channel with a phone number at https://www.youtube.com/verify: in the YouTube Data API, the channel's status.longUploadsStatus must be 'allowed' ('eligible' means it is not verified yet). It also fails while the channel has an active Community Guidelines strike, or when the connected Google account does not own the channel."
+    }
+   ]
   }
  },
  "rejected": {
@@ -6041,7 +6050,9 @@
     "2027-01-01T23:00:00+00:00": {
      "cid": "chat-2941998603-605",
      "at": "2027-01-01T08:36:02.082068+00:00",
-     "request": "80e010bbedfc4f42b6059c5ce8554704"
+     "request": "80e010bbedfc4f42b6059c5ce8554704",
+     "video": "Xg8uSL_aEEE",
+     "asked": "2027-01-01T08:46:53.392035+00:00"
     }
    }
   }
