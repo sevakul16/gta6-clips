@@ -4368,18 +4368,17 @@
    "vod": "2941891026",
    "vod_t": 23310.586157,
    "hook": "Almost off the overpass",
-   "request_id": "fb05e48c12624ab79571d2066b2b91c9"
+   "request_id": "fb05e48c12624ab79571d2066b2b91c9",
+   "result": [
+    {
+     "platform": "tiktok",
+     "success": true,
+     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7725980698137480487"
+    }
+   ]
   }
  },
  "rejected": {
-  "chat-2972300313-370": {
-   "at": "2026-12-29T23:17:09.297199+00:00",
-   "why": "editor: 1/10, Finds a closed gas station, gets back in the car and signs off the stream. Stream ending, no event.",
-   "login": "flight23white",
-   "kind": "chat",
-   "vod": "2972300313",
-   "vod_t": 16623.155545
-  },
   "chat-2972470149-359": {
    "at": "2026-12-30T02:19:07.337526+00:00",
    "why": "editor: no webcam in the picture",
