@@ -4277,14 +4277,23 @@
      "success": true
     }
    ],
-   "publish_at": "2027-01-01T16:00:00+00:00"
+   "publish_at": "2027-01-01T16:00:00+00:00",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "Scheduled on YouTube for 2027-01-01T16:00:00Z (private until then): https://www.youtube.com/watch?v=Va42zUj3x50",
+     "thumbnail_set": false,
+     "thumbnail_error": "Cannot set custom thumbnail: this YouTube channel is not allowed to use custom thumbnails yet. This is a permission of the YouTube channel, not of Upload-Post, and reconnecting the account will not fix it. Verify the channel with a phone number at https://www.youtube.com/verify: in the YouTube Data API, the channel's status.longUploadsStatus must be 'allowed' ('eligible' means it is not verified yet). It also fails while the channel has an active Community Guidelines strike, or when the connected Google account does not own the channel."
+    }
+   ]
   },
   "chat-2941998603-605": {
-   "at": "2026-12-31T23:07:57.055072+00:00",
+   "at": "2027-01-01T08:36:02.082068+00:00",
    "ok": true,
    "profile": "gta6en",
    "platforms": [
-    "tiktok"
+    "youtube"
    ],
    "shelf": true,
    "login": "ironmouse",
@@ -4296,14 +4305,16 @@
    "vod": "2941998603",
    "vod_t": 27199.184033,
    "hook": "Too late to save",
-   "request_id": "f340911722d64dafbbd42a879c7774cf",
-   "result": [
+   "request_id": "80e010bbedfc4f42b6059c5ce8554704",
+   "earlier": [
     {
+     "at": "2026-12-31T23:07:57.055072+00:00",
+     "profile": "gta6en",
      "platform": "tiktok",
-     "success": true,
-     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7725608915739659559"
+     "success": true
     }
-   ]
+   ],
+   "publish_at": "2027-01-01T23:00:00+00:00"
   }
  },
  "rejected": {
@@ -5917,9 +5928,18 @@
    "volume": -18.8,
    "seconds": 19.1,
    "sent": {
-    "tiktok": "2026-12-31T23:07:57.055072+00:00"
+    "tiktok": "2026-12-31T23:07:57.055072+00:00",
+    "youtube": "2027-01-01T08:36:02.082068+00:00"
    },
-   "sent_at": "2026-12-31T23:07:57.055072+00:00"
+   "sent_at": "2027-01-01T08:36:02.082068+00:00",
+   "earlier": [
+    {
+     "at": "2026-12-31T23:07:57.055072+00:00",
+     "profile": "gta6en",
+     "platform": "tiktok",
+     "success": true
+    }
+   ]
   },
   "RenownedUninterestedOrcaAMPEnergy-fyL5CkAsqUYjbW5-": {
    "artifact": "shelf-46048158090",
@@ -6014,7 +6034,14 @@
     "2027-01-01T16:00:00+00:00": {
      "cid": "RenownedUninterestedOrcaAMPEnergy-fyL5CkAsqUYjbW5-",
      "at": "2027-01-01T08:24:57.052799+00:00",
-     "request": "d6707e97ff7c45d0a529f0ef20a8f98a"
+     "request": "d6707e97ff7c45d0a529f0ef20a8f98a",
+     "video": "Va42zUj3x50",
+     "asked": "2027-01-01T08:35:45.364219+00:00"
+    },
+    "2027-01-01T23:00:00+00:00": {
+     "cid": "chat-2941998603-605",
+     "at": "2027-01-01T08:36:02.082068+00:00",
+     "request": "80e010bbedfc4f42b6059c5ce8554704"
     }
    }
   }
