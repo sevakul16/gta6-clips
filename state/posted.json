@@ -4324,6 +4324,25 @@
      "thumbnail_error": "Cannot set custom thumbnail: this YouTube channel is not allowed to use custom thumbnails yet. This is a permission of the YouTube channel, not of Upload-Post, and reconnecting the account will not fix it. Verify the channel with a phone number at https://www.youtube.com/verify: in the YouTube Data API, the channel's status.longUploadsStatus must be 'allowed' ('eligible' means it is not verified yet). It also fails while the channel has an active Community Guidelines strike, or when the connected Google account does not own the channel."
     }
    ]
+  },
+  "LazyRoundKaleOMGScoots-S7r-zxD3lJawPNcQ": {
+   "at": "2027-01-01T16:04:50.466404+00:00",
+   "ok": true,
+   "profile": "gta6en",
+   "platforms": [
+    "tiktok"
+   ],
+   "shelf": true,
+   "login": "banksatkin",
+   "group": "en",
+   "url": "https://www.twitch.tv/banksatkin/clip/LazyRoundKaleOMGScoots-S7r-zxD3lJawPNcQ",
+   "kind": "clip",
+   "score": 6,
+   "caption": "A car flips on its side out of nowhere. 13 years of development 😅",
+   "vod": "2941383016",
+   "vod_t": 8836,
+   "hook": "13 years, Rockstar?",
+   "request_id": "e8f49a77204c4f3d9a1ac96df2f351a8"
   }
  },
  "rejected": {
@@ -5909,7 +5928,11 @@
    "cover": "banksatkin_zxD3lJawPNcQ_cover.jpg",
    "cover_ms": 200,
    "volume": -20.3,
-   "seconds": 20.0
+   "seconds": 20.0,
+   "sent": {
+    "tiktok": "2027-01-01T16:04:50.466404+00:00"
+   },
+   "sent_at": "2027-01-01T16:04:50.466404+00:00"
   },
   "chat-2941998603-605": {
    "artifact": "shelf-46003250861",
@@ -5992,14 +6015,6 @@
  "scheduled": {
   "gta6en": {
    "youtube": {
-    "2026-12-29T16:00:00+00:00": {
-     "cid": "chat-2942641007-452",
-     "at": "2026-12-29T08:20:52.029706+00:00",
-     "request": "4063fbe5547247c78c45eec52a03b00a",
-     "video": "7a3qFgkGYsU",
-     "asked": "2026-12-29T16:09:43.759119+00:00",
-     "public": "2026-12-29T16:09:43.759119+00:00"
-    },
     "2026-12-29T23:00:00+00:00": {
      "cid": "chat-2942519348-536",
      "at": "2026-12-29T08:33:19.617671+00:00",
@@ -6045,7 +6060,8 @@
      "at": "2027-01-01T08:24:57.052799+00:00",
      "request": "d6707e97ff7c45d0a529f0ef20a8f98a",
      "video": "Va42zUj3x50",
-     "asked": "2027-01-01T14:36:49.659020+00:00"
+     "asked": "2027-01-01T16:03:57.285144+00:00",
+     "public": "2027-01-01T16:03:57.285144+00:00"
     },
     "2027-01-01T23:00:00+00:00": {
      "cid": "chat-2941998603-605",
