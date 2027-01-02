@@ -4354,11 +4354,11 @@
    "publish_at": "2027-01-02T16:00:00+00:00"
   },
   "chat-2941891026-518": {
-   "at": "2027-01-01T23:10:46.074672+00:00",
+   "at": "2027-01-02T08:25:42.536950+00:00",
    "ok": true,
    "profile": "gta6en",
    "platforms": [
-    "tiktok"
+    "youtube"
    ],
    "shelf": true,
    "login": "39daph",
@@ -4370,14 +4370,16 @@
    "vod": "2941891026",
    "vod_t": 23310.586157,
    "hook": "Almost off the overpass",
-   "request_id": "fb05e48c12624ab79571d2066b2b91c9",
-   "result": [
+   "request_id": "5aab8ccf60af4524b61f9fc9e5f0bbe1",
+   "earlier": [
     {
+     "at": "2027-01-01T23:10:46.074672+00:00",
+     "profile": "gta6en",
      "platform": "tiktok",
-     "success": true,
-     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7725980698137480487"
+     "success": true
     }
-   ]
+   ],
+   "publish_at": "2027-01-02T23:00:00+00:00"
   }
  },
  "rejected": {
@@ -5910,9 +5912,18 @@
    "volume": -18.2,
    "seconds": 18.1,
    "sent": {
-    "tiktok": "2027-01-01T23:10:46.074672+00:00"
+    "tiktok": "2027-01-01T23:10:46.074672+00:00",
+    "youtube": "2027-01-02T08:25:42.536950+00:00"
    },
-   "sent_at": "2027-01-01T23:10:46.074672+00:00"
+   "sent_at": "2027-01-02T08:25:42.536950+00:00",
+   "earlier": [
+    {
+     "at": "2027-01-01T23:10:46.074672+00:00",
+     "profile": "gta6en",
+     "platform": "tiktok",
+     "success": true
+    }
+   ]
   },
   "LazyRoundKaleOMGScoots-S7r-zxD3lJawPNcQ": {
    "artifact": "shelf-46003250861",
@@ -6008,6 +6019,11 @@
      "cid": "LazyRoundKaleOMGScoots-S7r-zxD3lJawPNcQ",
      "at": "2027-01-02T08:24:42.404548+00:00",
      "request": "b51f04cb8cbd447abe6b33820e55f2dd"
+    },
+    "2027-01-02T23:00:00+00:00": {
+     "cid": "chat-2941891026-518",
+     "at": "2027-01-02T08:25:42.536950+00:00",
+     "request": "5aab8ccf60af4524b61f9fc9e5f0bbe1"
     }
    }
   }
