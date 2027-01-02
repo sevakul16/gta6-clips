@@ -4326,11 +4326,11 @@
    ]
   },
   "LazyRoundKaleOMGScoots-S7r-zxD3lJawPNcQ": {
-   "at": "2027-01-01T16:04:50.466404+00:00",
+   "at": "2027-01-02T08:24:42.404548+00:00",
    "ok": true,
    "profile": "gta6en",
    "platforms": [
-    "tiktok"
+    "youtube"
    ],
    "shelf": true,
    "login": "banksatkin",
@@ -4342,14 +4342,16 @@
    "vod": "2941383016",
    "vod_t": 8836,
    "hook": "13 years, Rockstar?",
-   "request_id": "e8f49a77204c4f3d9a1ac96df2f351a8",
-   "result": [
+   "request_id": "b51f04cb8cbd447abe6b33820e55f2dd",
+   "earlier": [
     {
+     "at": "2027-01-01T16:04:50.466404+00:00",
+     "profile": "gta6en",
      "platform": "tiktok",
-     "success": true,
-     "post_url": "https://www.tiktok.com/@gta6.clips8961/video/7725873466120899879"
+     "success": true
     }
-   ]
+   ],
+   "publish_at": "2027-01-02T16:00:00+00:00"
   },
   "chat-2941891026-518": {
    "at": "2027-01-01T23:10:46.074672+00:00",
@@ -5935,9 +5937,18 @@
    "volume": -20.3,
    "seconds": 20.0,
    "sent": {
-    "tiktok": "2027-01-01T16:04:50.466404+00:00"
+    "tiktok": "2027-01-01T16:04:50.466404+00:00",
+    "youtube": "2027-01-02T08:24:42.404548+00:00"
    },
-   "sent_at": "2027-01-01T16:04:50.466404+00:00"
+   "sent_at": "2027-01-02T08:24:42.404548+00:00",
+   "earlier": [
+    {
+     "at": "2027-01-01T16:04:50.466404+00:00",
+     "profile": "gta6en",
+     "platform": "tiktok",
+     "success": true
+    }
+   ]
   }
  },
  "checked_n": 161,
@@ -5992,6 +6003,11 @@
      "video": "Xg8uSL_aEEE",
      "asked": "2027-01-01T23:11:23.731105+00:00",
      "public": "2027-01-01T23:11:23.731105+00:00"
+    },
+    "2027-01-02T16:00:00+00:00": {
+     "cid": "LazyRoundKaleOMGScoots-S7r-zxD3lJawPNcQ",
+     "at": "2027-01-02T08:24:42.404548+00:00",
+     "request": "b51f04cb8cbd447abe6b33820e55f2dd"
     }
    }
   }
