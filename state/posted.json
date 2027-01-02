@@ -4351,7 +4351,16 @@
      "success": true
     }
    ],
-   "publish_at": "2027-01-02T16:00:00+00:00"
+   "publish_at": "2027-01-02T16:00:00+00:00",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "Scheduled on YouTube for 2027-01-02T16:00:00Z (private until then): https://www.youtube.com/watch?v=bF6PyIuvUJY",
+     "thumbnail_set": false,
+     "thumbnail_error": "Cannot set custom thumbnail: this YouTube channel is not allowed to use custom thumbnails yet. This is a permission of the YouTube channel, not of Upload-Post, and reconnecting the account will not fix it. Verify the channel with a phone number at https://www.youtube.com/verify: in the YouTube Data API, the channel's status.longUploadsStatus must be 'allowed' ('eligible' means it is not verified yet). It also fails while the channel has an active Community Guidelines strike, or when the connected Google account does not own the channel."
+    }
+   ]
   },
   "chat-2941891026-518": {
    "at": "2027-01-02T08:25:42.536950+00:00",
@@ -4379,7 +4388,16 @@
      "success": true
     }
    ],
-   "publish_at": "2027-01-02T23:00:00+00:00"
+   "publish_at": "2027-01-02T23:00:00+00:00",
+   "result": [
+    {
+     "platform": "youtube",
+     "success": true,
+     "post_url": "Scheduled on YouTube for 2027-01-02T23:00:00Z (private until then): https://www.youtube.com/watch?v=fPy4xLXetwU",
+     "thumbnail_set": false,
+     "thumbnail_error": "Cannot set custom thumbnail: this YouTube channel is not allowed to use custom thumbnails yet. This is a permission of the YouTube channel, not of Upload-Post, and reconnecting the account will not fix it. Verify the channel with a phone number at https://www.youtube.com/verify: in the YouTube Data API, the channel's status.longUploadsStatus must be 'allowed' ('eligible' means it is not verified yet). It also fails while the channel has an active Community Guidelines strike, or when the connected Google account does not own the channel."
+    }
+   ]
   }
  },
  "rejected": {
@@ -6018,12 +6036,16 @@
     "2027-01-02T16:00:00+00:00": {
      "cid": "LazyRoundKaleOMGScoots-S7r-zxD3lJawPNcQ",
      "at": "2027-01-02T08:24:42.404548+00:00",
-     "request": "b51f04cb8cbd447abe6b33820e55f2dd"
+     "request": "b51f04cb8cbd447abe6b33820e55f2dd",
+     "video": "bF6PyIuvUJY",
+     "asked": "2027-01-02T08:47:11.805735+00:00"
     },
     "2027-01-02T23:00:00+00:00": {
      "cid": "chat-2941891026-518",
      "at": "2027-01-02T08:25:42.536950+00:00",
-     "request": "5aab8ccf60af4524b61f9fc9e5f0bbe1"
+     "request": "5aab8ccf60af4524b61f9fc9e5f0bbe1",
+     "video": "fPy4xLXetwU",
+     "asked": "2027-01-02T08:47:11.805735+00:00"
     }
    }
   }
