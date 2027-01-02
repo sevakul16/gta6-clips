@@ -5220,7 +5220,237 @@
    "vod_t": 13634
   }
  },
- "pending": {},
+ "pending": {
+  "chat-2975305460-165": {
+   "id": "chat-2975305460-165",
+   "url": "https://www.twitch.tv/videos/2975305460",
+   "section": [
+    7392.817828,
+    7448.817828
+   ],
+   "kind": "chat",
+   "views": 42,
+   "title": "",
+   "vod": "2975305460",
+   "vod_t": 7392.817828,
+   "group": "en",
+   "login": "penta",
+   "name": "PENTA",
+   "viewers": 2476,
+   "chat_score": 4.67,
+   "found_at": "2027-01-02T00:47:52.722570+00:00",
+   "spike_at": "2027-01-02T00:30:49.817828+00:00",
+   "chat": [
+    "8x Pog",
+    "7x Clap",
+    "3x RIGGED",
+    "3x OOOO",
+    "2x OH SHIT",
+    "i know them",
+    "u r fat",
+    "OOOO chatter",
+    "OH MY DAYS",
+    "Pog Clap",
+    "Oh what the fuck",
+    "WOAH GRATS",
+    "Known chatter Clap"
+   ],
+   "source": "cut from the live stream at a chat spike: 42 chatters in 15 s, 4.7x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "exact": true,
+   "at": "2027-01-02T00:48:25.789687+00:00",
+   "cam": [
+    1399,
+    0,
+    520,
+    366
+   ],
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.0,
+   "words": [
+    {
+     "word": " What's",
+     "start": 12.11,
+     "end": 12.53
+    },
+    {
+     "word": " he",
+     "start": 12.53,
+     "end": 12.55
+    },
+    {
+     "word": " doing",
+     "start": 12.55,
+     "end": 12.79
+    },
+    {
+     "word": " what's",
+     "start": 12.79,
+     "end": 13.71
+    },
+    {
+     "word": " that",
+     "start": 20.02,
+     "end": 20.12
+    },
+    {
+     "word": " boy",
+     "start": 20.12,
+     "end": 20.32
+    },
+    {
+     "word": " doing",
+     "start": 20.32,
+     "end": 20.58
+    },
+    {
+     "word": " look",
+     "start": 20.58,
+     "end": 21.58
+    },
+    {
+     "word": " at",
+     "start": 36.87,
+     "end": 36.99
+    },
+    {
+     "word": " that",
+     "start": 36.99,
+     "end": 37.21
+    },
+    {
+     "word": " look",
+     "start": 37.21,
+     "end": 38.17
+    },
+    {
+     "word": " at",
+     "start": 38.17,
+     "end": 38.33
+    },
+    {
+     "word": " who",
+     "start": 38.33,
+     "end": 38.47
+    },
+    {
+     "word": " just",
+     "start": 38.47,
+     "end": 38.69
+    },
+    {
+     "word": " won",
+     "start": 38.69,
+     "end": 39.07
+    },
+    {
+     "word": " Beluga",
+     "start": 40.81,
+     "end": 41.33
+    },
+    {
+     "word": " torta",
+     "start": 41.33,
+     "end": 41.85
+    },
+    {
+     "word": " you",
+     "start": 41.85,
+     "end": 42.27
+    },
+    {
+     "word": " are",
+     "start": 42.27,
+     "end": 42.49
+    },
+    {
+     "word": " starting",
+     "start": 42.49,
+     "end": 43.09
+    },
+    {
+     "word": " off",
+     "start": 43.09,
+     "end": 43.65
+    },
+    {
+     "word": " 2027",
+     "start": 45.15,
+     "end": 45.67
+    },
+    {
+     "word": " is",
+     "start": 45.67,
+     "end": 46.09
+    },
+    {
+     "word": " a",
+     "start": 46.09,
+     "end": 46.21
+    },
+    {
+     "word": " winner",
+     "start": 46.21,
+     "end": 46.55
+    },
+    {
+     "word": " It's",
+     "start": 47.87,
+     "end": 48.39
+    },
+    {
+     "word": " you",
+     "start": 48.39,
+     "end": 48.45
+    },
+    {
+     "word": " look",
+     "start": 48.45,
+     "end": 48.65
+    },
+    {
+     "word": " at",
+     "start": 48.65,
+     "end": 48.75
+    },
+    {
+     "word": " it's",
+     "start": 48.75,
+     "end": 48.95
+    },
+    {
+     "word": " your",
+     "start": 48.95,
+     "end": 49.07
+    },
+    {
+     "word": " year",
+     "start": 49.07,
+     "end": 49.33
+    },
+    {
+     "word": " man",
+     "start": 49.33,
+     "end": 49.71
+    },
+    {
+     "word": " Wow",
+     "start": 49.71,
+     "end": 50.81
+    }
+   ],
+   "metrics": {
+    "motion": 0.089367904265112,
+    "motion_p90": 0.13445842282908868,
+    "static_share": 0.013452914798206279,
+    "peak_db": 26.622802734375,
+    "level_db": -51.96323776245117
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -5852,7 +6082,7 @@
    "sent_at": "2027-01-01T16:04:50.466404+00:00"
   }
  },
- "checked_n": 136,
+ "checked_n": 137,
  "check_errors": {},
  "scheduled": {
   "gta6en": {
