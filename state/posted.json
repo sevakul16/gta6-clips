@@ -4379,70 +4379,6 @@
   }
  },
  "rejected": {
-  "chat-2972470149-509": {
-   "at": "2026-12-30T03:25:49.212301+00:00",
-   "why": "no sound in the recording (44 s of 56 s are silent)",
-   "login": "cinna",
-   "kind": "chat",
-   "vod": "2972470149",
-   "vod_t": 22875.583675
-  },
-  "chat-2972470149-437": {
-   "at": "2026-12-30T03:25:49.591872+00:00",
-   "why": "editor: 4/10, Crashes into a car on a mission drive, the character knocks the other driver down and takes the sunglasses, streamer praises the new look; violence against a passer-by and chat-driven jokes.",
-   "login": "cinna",
-   "kind": "chat",
-   "vod": "2972470149",
-   "vod_t": 19630.300798
-  },
-  "chat-2972470149-455": {
-   "at": "2026-12-30T03:25:49.592277+00:00",
-   "why": "editor: 5/10, Story mission drive: streamer loses patience with the slow driver, takes the wheel and at once crashes into a construction site. Impatience then crash is a type well covered on the shelf and close to the cinna clip posted 14.12; story dialogue throughout.",
-   "login": "cinna",
-   "kind": "chat",
-   "vod": "2972470149",
-   "vod_t": 20467.818365
-  },
-  "chat-2972470149-457": {
-   "at": "2026-12-30T03:25:49.592735+00:00",
-   "why": "editor: 5/10, Highway drive to a mission marker ends in a crash that throws both characters out of the convertible. Striking but no setup, and crash clips are well covered on the shelf.",
-   "login": "cinna",
-   "kind": "chat",
-   "vod": "2972470149",
-   "vod_t": 20562.671637
-  },
-  "chat-2972470149-466": {
-   "at": "2026-12-30T03:25:49.593148+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "cinna",
-   "kind": "chat",
-   "vod": "2972470149",
-   "vod_t": 20942.717209
-  },
-  "chat-2972470149-468": {
-   "at": "2026-12-30T03:25:49.593564+00:00",
-   "why": "editor: 3/10, Buys ice cream at a stand and hugs the partner character; a small activity without an event.",
-   "login": "cinna",
-   "kind": "chat",
-   "vod": "2972470149",
-   "vod_t": 21037.92469
-  },
-  "chat-2972470149-496": {
-   "at": "2026-12-30T03:25:49.593954+00:00",
-   "why": "editor: no webcam in the picture",
-   "login": "cinna",
-   "kind": "chat",
-   "vod": "2972470149",
-   "vod_t": 22285.636236
-  },
-  "chat-2972470149-498": {
-   "at": "2026-12-30T03:25:49.594327+00:00",
-   "why": "editor: 3/10, Very dark night picture: streamer operates an excavator and kills the partner character with the claw; dark and cruel, payoff hard to see.",
-   "login": "cinna",
-   "kind": "chat",
-   "vod": "2972470149",
-   "vod_t": 22380.535013
-  },
   "chat-2972655400-691": {
    "at": "2026-12-30T10:14:50.204303+00:00",
    "why": "editor: 5/10, Free roam on a skyscraper roof with a BMX bike: the streamer checks the edges, says they do not know if they can make that jump, spots a pool below, admits there is a door, then rides off the roof (falling past balconies at 50 s) and dies (red death screen at 54 s). A real verbal setup, but about 20 s of silent waiting on the edge, the jump and the death fall on the last 6 s, the landing is not seen on the sheet and there is no reaction from the streamer inside the clip; chat is what pushes the jump. Webcam bottom right is outside the gameplay crop",
@@ -5340,7 +5276,810 @@
    "vod_t": 14121.634921
   }
  },
- "pending": {},
+ "pending": {
+  "chat-2975305460-409": {
+   "id": "chat-2975305460-409",
+   "url": "https://www.twitch.tv/videos/2975305460",
+   "section": [
+    18395.144994,
+    18451.144994
+   ],
+   "kind": "chat",
+   "views": 40,
+   "title": "",
+   "vod": "2975305460",
+   "vod_t": 18395.144994,
+   "group": "en",
+   "login": "penta",
+   "name": "PENTA",
+   "viewers": 2241,
+   "chat_score": 13.33,
+   "found_at": "2027-01-02T03:45:59.945931+00:00",
+   "spike_at": "2027-01-02T03:34:12.144994+00:00",
+   "chat": [
+    "6x Clap",
+    "4x RIGGED",
+    "3x OOOO",
+    "2x omg",
+    "2x Susge",
+    "BS",
+    "Clap bigfur...",
+    "deserved",
+    "WOOW",
+    "This is fucking bullshit",
+    "?????",
+    "THIS IS FKKN HORRRSEEEE SHITTTTT",
+    "DAMN LUL"
+   ],
+   "source": "cut from the live stream at a chat spike: 40 chatters in 15 s, 13.3x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "exact": true,
+   "at": "2027-01-02T03:46:42.393008+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.0,
+   "words": [
+    {
+     "word": " Incredible",
+     "start": 0.0,
+     "end": 0.32
+    },
+    {
+     "word": " Petra.",
+     "start": 0.32,
+     "end": 1.56
+    },
+    {
+     "word": " Can",
+     "start": 1.68,
+     "end": 1.88
+    },
+    {
+     "word": " I",
+     "start": 1.88,
+     "end": 2.06
+    },
+    {
+     "word": " introduce",
+     "start": 2.06,
+     "end": 2.38
+    },
+    {
+     "word": " you",
+     "start": 2.38,
+     "end": 2.64
+    },
+    {
+     "word": " to",
+     "start": 2.64,
+     "end": 2.76
+    },
+    {
+     "word": " Andres's",
+     "start": 2.76,
+     "end": 3.28
+    },
+    {
+     "word": " new",
+     "start": 3.28,
+     "end": 3.5
+    },
+    {
+     "word": " security",
+     "start": 3.5,
+     "end": 3.86
+    },
+    {
+     "word": " detail",
+     "start": 3.86,
+     "end": 4.5
+    },
+    {
+     "word": " Jason",
+     "start": 4.5,
+     "end": 5.3
+    },
+    {
+     "word": " and",
+     "start": 5.3,
+     "end": 5.6
+    },
+    {
+     "word": " Lucia?",
+     "start": 5.6,
+     "end": 6.02
+    },
+    {
+     "word": " This",
+     "start": 6.38,
+     "end": 6.4
+    },
+    {
+     "word": " is",
+     "start": 6.4,
+     "end": 6.6
+    },
+    {
+     "word": " Petra",
+     "start": 6.6,
+     "end": 6.92
+    },
+    {
+     "word": " Barro",
+     "start": 6.92,
+     "end": 7.46
+    },
+    {
+     "word": " CEO",
+     "start": 7.46,
+     "end": 7.84
+    },
+    {
+     "word": " of",
+     "start": 7.84,
+     "end": 8.36
+    },
+    {
+     "word": " Mega",
+     "start": 8.36,
+     "end": 8.7
+    },
+    {
+     "word": " Mundo.",
+     "start": 8.7,
+     "end": 9.08
+    },
+    {
+     "word": " Good.",
+     "start": 9.28,
+     "end": 9.72
+    },
+    {
+     "word": " Can",
+     "start": 9.8,
+     "end": 10.16
+    },
+    {
+     "word": " I",
+     "start": 10.16,
+     "end": 10.26
+    },
+    {
+     "word": " take",
+     "start": 10.26,
+     "end": 10.4
+    },
+    {
+     "word": " you",
+     "start": 10.4,
+     "end": 10.52
+    },
+    {
+     "word": " up?",
+     "start": 10.52,
+     "end": 10.7
+    },
+    {
+     "word": " Yes,",
+     "start": 10.9,
+     "end": 11.1
+    },
+    {
+     "word": " please?",
+     "start": 11.18,
+     "end": 11.46
+    },
+    {
+     "word": " Let's",
+     "start": 11.78,
+     "end": 11.9
+    },
+    {
+     "word": " go.",
+     "start": 11.9,
+     "end": 12.12
+    },
+    {
+     "word": " I",
+     "start": 12.3,
+     "end": 12.48
+    },
+    {
+     "word": " don't",
+     "start": 12.48,
+     "end": 12.58
+    },
+    {
+     "word": " want",
+     "start": 12.58,
+     "end": 12.68
+    },
+    {
+     "word": " to",
+     "start": 12.68,
+     "end": 12.74
+    },
+    {
+     "word": " spend",
+     "start": 12.74,
+     "end": 12.88
+    },
+    {
+     "word": " the",
+     "start": 12.88,
+     "end": 13.04
+    },
+    {
+     "word": " whole",
+     "start": 13.04,
+     "end": 13.18
+    },
+    {
+     "word": " night",
+     "start": 13.18,
+     "end": 13.42
+    },
+    {
+     "word": " in",
+     "start": 13.42,
+     "end": 13.54
+    },
+    {
+     "word": " the",
+     "start": 13.54,
+     "end": 13.64
+    },
+    {
+     "word": " lobby",
+     "start": 13.64,
+     "end": 13.86
+    },
+    {
+     "word": " I",
+     "start": 13.86,
+     "end": 14.26
+    },
+    {
+     "word": " want",
+     "start": 14.26,
+     "end": 14.42
+    },
+    {
+     "word": " one",
+     "start": 14.42,
+     "end": 14.64
+    },
+    {
+     "word": " of",
+     "start": 14.64,
+     "end": 14.76
+    },
+    {
+     "word": " you",
+     "start": 14.76,
+     "end": 15.0
+    },
+    {
+     "word": " on",
+     "start": 15.0,
+     "end": 15.32
+    },
+    {
+     "word": " Andres",
+     "start": 15.32,
+     "end": 15.78
+    },
+    {
+     "word": " all",
+     "start": 15.78,
+     "end": 16.32
+    },
+    {
+     "word": " night",
+     "start": 16.32,
+     "end": 16.66
+    },
+    {
+     "word": " tonight.",
+     "start": 16.66,
+     "end": 16.96
+    },
+    {
+     "word": " Understood",
+     "start": 17.02,
+     "end": 17.46
+    },
+    {
+     "word": " Jason.",
+     "start": 17.46,
+     "end": 18.24
+    },
+    {
+     "word": " Yes,",
+     "start": 18.46,
+     "end": 18.88
+    },
+    {
+     "word": " no",
+     "start": 18.96,
+     "end": 19.14
+    },
+    {
+     "word": " problem",
+     "start": 19.14,
+     "end": 19.4
+    },
+    {
+     "word": " Good",
+     "start": 19.4,
+     "end": 19.82
+    },
+    {
+     "word": " the",
+     "start": 19.82,
+     "end": 20.34
+    },
+    {
+     "word": " conference",
+     "start": 20.34,
+     "end": 20.64
+    },
+    {
+     "word": " room",
+     "start": 20.64,
+     "end": 20.9
+    },
+    {
+     "word": " is",
+     "start": 20.9,
+     "end": 21.02
+    },
+    {
+     "word": " on",
+     "start": 21.02,
+     "end": 21.14
+    },
+    {
+     "word": " the",
+     "start": 21.14,
+     "end": 21.22
+    },
+    {
+     "word": " 24th",
+     "start": 21.22,
+     "end": 21.7
+    },
+    {
+     "word": " floor",
+     "start": 21.7,
+     "end": 21.86
+    },
+    {
+     "word": " guys",
+     "start": 21.86,
+     "end": 22.42
+    },
+    {
+     "word": " enter",
+     "start": 22.42,
+     "end": 22.8
+    },
+    {
+     "word": " the",
+     "start": 22.8,
+     "end": 22.88
+    },
+    {
+     "word": " pizza",
+     "start": 22.88,
+     "end": 23.24
+    },
+    {
+     "word": " right",
+     "start": 23.24,
+     "end": 23.56
+    },
+    {
+     "word": " now",
+     "start": 23.56,
+     "end": 23.76
+    },
+    {
+     "word": " if",
+     "start": 23.76,
+     "end": 23.88
+    },
+    {
+     "word": " you",
+     "start": 23.88,
+     "end": 23.98
+    },
+    {
+     "word": " want",
+     "start": 23.98,
+     "end": 24.2
+    },
+    {
+     "word": " it",
+     "start": 24.2,
+     "end": 24.32
+    },
+    {
+     "word": " I",
+     "start": 24.32,
+     "end": 24.5
+    },
+    {
+     "word": " know",
+     "start": 24.5,
+     "end": 24.58
+    },
+    {
+     "word": " the",
+     "start": 24.58,
+     "end": 24.7
+    },
+    {
+     "word": " beats",
+     "start": 24.7,
+     "end": 24.98
+    },
+    {
+     "word": " time",
+     "start": 24.98,
+     "end": 25.1
+    },
+    {
+     "word": " party",
+     "start": 25.1,
+     "end": 25.56
+    },
+    {
+     "word": " for",
+     "start": 25.56,
+     "end": 25.72
+    },
+    {
+     "word": " the",
+     "start": 25.72,
+     "end": 25.84
+    },
+    {
+     "word": " speeches,",
+     "start": 25.84,
+     "end": 26.16
+    },
+    {
+     "word": " okay,",
+     "start": 26.16,
+     "end": 26.84
+    },
+    {
+     "word": " five",
+     "start": 26.88,
+     "end": 27.26
+    },
+    {
+     "word": " understood",
+     "start": 27.26,
+     "end": 27.76
+    },
+    {
+     "word": " four",
+     "start": 27.76,
+     "end": 28.2
+    },
+    {
+     "word": " three",
+     "start": 28.2,
+     "end": 29.34
+    },
+    {
+     "word": " two",
+     "start": 29.34,
+     "end": 30.44
+    },
+    {
+     "word": " Okay,",
+     "start": 31.08,
+     "end": 31.58
+    },
+    {
+     "word": " big",
+     "start": 31.64,
+     "end": 32.58
+    },
+    {
+     "word": " for",
+     "start": 42.02,
+     "end": 42.26
+    },
+    {
+     "word": " what",
+     "start": 42.26,
+     "end": 42.54
+    },
+    {
+     "word": " is",
+     "start": 42.54,
+     "end": 42.78
+    },
+    {
+     "word": " going",
+     "start": 42.78,
+     "end": 43.02
+    },
+    {
+     "word": " on?",
+     "start": 43.02,
+     "end": 43.56
+    },
+    {
+     "word": " Elevator",
+     "start": 44.44,
+     "end": 45.2
+    },
+    {
+     "word": " Jay",
+     "start": 45.2,
+     "end": 45.5
+    },
+    {
+     "word": " Dude",
+     "start": 46.56,
+     "end": 47.32
+    },
+    {
+     "word": " What",
+     "start": 48.24,
+     "end": 48.72
+    },
+    {
+     "word": " is",
+     "start": 48.72,
+     "end": 48.94
+    },
+    {
+     "word": " happening?",
+     "start": 48.94,
+     "end": 49.36
+    },
+    {
+     "word": " Wow",
+     "start": 51.87,
+     "end": 52.53
+    }
+   ],
+   "metrics": {
+    "motion": 0.15652777777777777,
+    "motion_p90": 0.4706805555555556,
+    "static_share": 0.20179372197309417,
+    "peak_db": 10.362855911254883,
+    "level_db": -35.46923065185547
+   },
+   "silence": []
+  },
+  "chat-2975305460-421": {
+   "id": "chat-2975305460-421",
+   "url": "https://www.twitch.tv/videos/2975305460",
+   "section": [
+    18925.243299,
+    18981.243299
+   ],
+   "kind": "chat",
+   "views": 36,
+   "title": "",
+   "vod": "2975305460",
+   "vod_t": 18925.243299,
+   "group": "en",
+   "login": "penta",
+   "name": "PENTA",
+   "viewers": 2241,
+   "chat_score": 4.5,
+   "found_at": "2027-01-02T03:45:59.945964+00:00",
+   "spike_at": "2027-01-02T03:43:02.243299+00:00",
+   "chat": [
+    "10x om",
+    "2x Stare",
+    "2x LUL",
+    "2x Deadge",
+    "Why are you laughing",
+    "Nice",
+    "D:",
+    "jeebus",
+    "Wasted indeed",
+    "you're a sick man",
+    "angy DO NOT ABUSE LUCIA",
+    "the good ending"
+   ],
+   "source": "cut from the live stream at a chat spike: 36 chatters in 15 s, 4.5x the usual pace; the chat reacted about 42 s into the clip, so the moment itself is usually 5-20 s before that",
+   "exact": true,
+   "at": "2027-01-02T03:47:08.784900+00:00",
+   "cam": null,
+   "size": [
+    1920,
+    1080
+   ],
+   "dur": 56.0,
+   "words": [
+    {
+     "word": " Motherfucker",
+     "start": 0.0,
+     "end": 0.82
+    },
+    {
+     "word": " nice",
+     "start": 0.82,
+     "end": 2.0
+    },
+    {
+     "word": " distraction",
+     "start": 10.8,
+     "end": 11.6
+    },
+    {
+     "word": " jay",
+     "start": 11.6,
+     "end": 12.6
+    },
+    {
+     "word": " a",
+     "start": 12.6,
+     "end": 12.86
+    },
+    {
+     "word": " bit",
+     "start": 12.86,
+     "end": 13.0
+    },
+    {
+     "word": " dramatic",
+     "start": 13.0,
+     "end": 13.22
+    },
+    {
+     "word": " Yeah,",
+     "start": 14.04,
+     "end": 14.68
+    },
+    {
+     "word": " well",
+     "start": 14.74,
+     "end": 14.98
+    },
+    {
+     "word": " you're",
+     "start": 14.98,
+     "end": 15.38
+    },
+    {
+     "word": " welcome.",
+     "start": 15.38,
+     "end": 15.6
+    },
+    {
+     "word": " I'm",
+     "start": 15.7,
+     "end": 16.16
+    },
+    {
+     "word": " going",
+     "start": 16.16,
+     "end": 16.3
+    },
+    {
+     "word": " upstairs",
+     "start": 16.3,
+     "end": 16.62
+    },
+    {
+     "word": " Little",
+     "start": 28.78,
+     "end": 29.42
+    },
+    {
+     "word": " I'm",
+     "start": 29.42,
+     "end": 30.06
+    },
+    {
+     "word": " a",
+     "start": 30.06,
+     "end": 30.16
+    },
+    {
+     "word": " big",
+     "start": 30.16,
+     "end": 30.42
+    },
+    {
+     "word": " girl",
+     "start": 30.42,
+     "end": 30.8
+    },
+    {
+     "word": " Oh",
+     "start": 42.1,
+     "end": 42.62
+    },
+    {
+     "word": " And",
+     "start": 42.62,
+     "end": 43.26
+    },
+    {
+     "word": " Tomas",
+     "start": 43.26,
+     "end": 45.8
+    },
+    {
+     "word": " went",
+     "start": 45.8,
+     "end": 46.04
+    },
+    {
+     "word": " on",
+     "start": 46.04,
+     "end": 46.22
+    },
+    {
+     "word": " to",
+     "start": 46.22,
+     "end": 46.4
+    },
+    {
+     "word": " live",
+     "start": 46.4,
+     "end": 46.54
+    },
+    {
+     "word": " a",
+     "start": 46.54,
+     "end": 46.68
+    },
+    {
+     "word": " happy",
+     "start": 46.68,
+     "end": 46.96
+    },
+    {
+     "word": " life",
+     "start": 46.96,
+     "end": 47.46
+    },
+    {
+     "word": " he",
+     "start": 47.46,
+     "end": 47.9
+    },
+    {
+     "word": " got",
+     "start": 47.9,
+     "end": 48.08
+    },
+    {
+     "word": " into",
+     "start": 48.08,
+     "end": 48.24
+    },
+    {
+     "word": " Harvard",
+     "start": 48.24,
+     "end": 48.6
+    }
+   ],
+   "metrics": {
+    "motion": 0.31256944444444446,
+    "motion_p90": 0.6340972222222222,
+    "static_share": 0.17937219730941703,
+    "peak_db": 6.338335037231445,
+    "level_db": -27.99960708618164
+   },
+   "silence": []
+  }
+ },
  "pool": {},
  "no_vod": {},
  "holds": {
@@ -5972,7 +6711,7 @@
    "sent_at": "2027-01-01T16:04:50.466404+00:00"
   }
  },
- "checked_n": 157,
+ "checked_n": 159,
  "check_errors": {},
  "scheduled": {
   "gta6en": {
